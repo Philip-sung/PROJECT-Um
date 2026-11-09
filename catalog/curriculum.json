@@ -1,0 +1,72 @@
+[
+  {
+    "stage": 1,
+    "title": "감쇠하는 세 가지 방식",
+    "focus": "타건·현의 진동·타격",
+    "instruments": ["piano", "acoustic-guitar", "marimba"],
+    "why": "세 악기 모두 소리를 낸 뒤 감쇠하지만, 해머가 현을 치는지, 손가락이 현을 튕기는지, 말렛이 나무 음판을 때리는지에 따라 어택과 배음이 다르다. 감쇠 곡선을 비교하는 첫 기준점으로 좋다."
+  },
+  {
+    "stage": 2,
+    "title": "현악기 4형제",
+    "focus": "현악기의 음역과 활 연주",
+    "instruments": ["violin", "viola", "cello", "double-bass"],
+    "why": "같은 구조를 크기만 바꾼 악기들이라, 음역이 겹치는 구간에서 음색 차이를 비교하면 몸통 크기가 소리에 주는 영향을 정확히 들을 수 있다."
+  },
+  {
+    "stage": 3,
+    "title": "공기와 리드",
+    "focus": "공기 흐름과 리드의 차이",
+    "instruments": ["flute", "clarinet", "oboe", "bassoon"],
+    "why": "가장자리 진동(플루트), 홑리드(클라리넷), 겹리드(오보에·바순)를 같은 음역에서 비교하면 리드가 배음을 어떻게 바꾸는지 들린다."
+  },
+  {
+    "stage": 4,
+    "title": "금관의 발음과 배음",
+    "focus": "금관악기의 발음과 배음",
+    "instruments": ["trumpet", "trombone", "french-horn", "tuba"],
+    "why": "모두 입술 진동이지만 관의 굵기(원통형·원추형)와 벨 방향에 따라 밝기와 둥근 정도가 달라진다. 셈여림에 따른 밝기 변화를 비교한다."
+  },
+  {
+    "stage": 5,
+    "title": "저음의 리듬",
+    "focus": "저음역과 리듬 역할",
+    "instruments": ["electric-bass", "upright-bass", "fretless-bass"],
+    "why": "같은 베이스 라인이 프렛 유무와 픽업 증폭 여부에 따라 어떻게 다른 그루브를 만드는지 비교한다."
+  },
+  {
+    "stage": 6,
+    "title": "리듬 구조와 타격음",
+    "focus": "리듬 구조와 타격음",
+    "instruments": ["drum-kit", "congas-bongos", "cajon", "shakers-tambourine"],
+    "why": "드럼 키트의 각 구성 요소가 차지하는 주파수 대역과 핸드 퍼커션의 역할을 비교해 편곡 시 겹침을 피하는 감각을 기른다."
+  },
+  {
+    "stage": 7,
+    "title": "아시아의 현",
+    "focus": "전통 악기의 독특한 음색",
+    "instruments": ["sitar", "erhu", "koto", "gayageum"],
+    "why": "공명현(시타르), 활로 켜는 2현(얼후), 기러기발로 조율하는 치터(고토·가야금)를 비교해 서양 악기에 없는 표현(미끄러짐·농현)을 익힌다."
+  },
+  {
+    "stage": 8,
+    "title": "전자음과 테이프",
+    "focus": "전자음·샘플 기반 음색",
+    "instruments": ["synth-pad", "synth-lead", "mellotron"],
+    "why": "오실레이터로 만든 소리와 테이프에 녹음된 실제 악기 소리를 비교해, 어쿠스틱 악기 학습에서 익힌 어택·지속·감쇠 개념을 신스 파라미터로 옮긴다."
+  },
+  {
+    "stage": 9,
+    "title": "건반 뒤의 발음 장치",
+    "focus": "같은 건반, 다른 소리",
+    "instruments": ["piano", "rhodes", "wurlitzer", "harpsichord", "organ"],
+    "why": "MIDI controller로 같은 음형을 직접 쳐 보며 해머·톤바·리드·뜯는 장치·톤휠의 차이를 손과 귀로 동시에 익힌다."
+  },
+  {
+    "stage": 10,
+    "title": "나무와 금속 음판",
+    "focus": "말렛 재질과 잔향",
+    "instruments": ["marimba", "vibraphone", "xylophone", "glockenspiel"],
+    "why": "나무 음판(마림바·실로폰)과 금속 음판(비브라폰·글로켄슈필)의 감쇠 길이와 배음 차이를 비교한다."
+  }
+]

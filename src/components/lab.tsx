@@ -1,0 +1,427 @@
+import { useRef, useState } from 'react';
+import { fileUrl } from '../../shared/api';
+import { MIDI_KINDS } from '../../shared/midi-kinds';
+import { SLOT_DIRS, TEST_SLOTS } from '../../shared/slots';
+import type { Generation, GenerationInput, Instrument, LibFile, Scores, SlotId } from '../../shared/schema';
+import { api } from '../lib/api';
+import { useStore } from '../lib/store';
+import { cx, fmtDate, fmtSize } from '../lib/util';
+import { Empty } from './ui';
+
+// ── 업로드 ──────────────────────────────────────────────────
+
+export function UploadZone({
+  ins,
+  slot,
+  source,
+  prefix,
+  onDone,
+  compact,
+  label,
+}: {
+  ins: Instrument;
+  slot: SlotId;
+  source: 'suno' | 'mine';
+  prefix?: string;
+  onDone: () => void;
+  compact?: boolean;
+  label?: string;
+}) {
+  const [over, setOver] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+  const input = useRef<HTMLInputElement>(null);
+  const send = async (files: File[]) => {
+    if (files.length === 0) return;
+    setBusy(true);
+    setMsg('');
+    try {
+      const r = await api.upload(ins.id, slot, source, files, prefix);
+      setMsg(`${r.saved.length}개 저장됨`);
+      onDone();
+    } catch (e) {
+      setMsg(e instanceof Error ? e.message : '업로드 실패');
+    } finally {
+      setBusy(false);
+    }
+  };
+  const folder = `${ins.family}/${ins.id}/${SLOT_DIRS[slot]}${TEST_SLOTS.has(slot) ? `/${source}` : ''}`;
+  return (
+    <div
+      className={cx('dropzone', over && 'over', compact && 'compact')}
+      onDragOver={(e) => {
+        e.preventDefault();
+        setOver(true);
+      }}
+      onDragLeave={() => setOver(false)}
+      onDrop={(e) => {
+        e.preventDefault();
+        setOver(false);
+        void send([...e.dataTransfer.files]);
+      }}
+      onClick={() => input.current?.click()}
+      role="button"
+      tabIndex={0}
+    >
+      <input ref={input} type="file" multiple hidden onChange={(e) => void send([...(e.currentTarget.files ?? [])])} />
+      <strong>{busy ? '올리는 중…' : (label ?? '파일을 끌어다 놓거나 클릭')}</strong>
+      {!compact && <span className="muted small">library/{folder}/</span>}
+      {msg && <span className="small accent">{msg}</span>}
+    </div>
+  );
+}
+
+// ── 파일 목록 ───────────────────────────────────────────────
+
+const SLOT_LABEL: Record<SlotId, string> = {
+  sounds: 'Sounds',
+  timbre: 'T1 음색',
+  register: 'T2 음역',
+  articulation: 'T3 주법',
+  dynamics: 'T4 강약',
+  role: 'T5 역할',
+  explore: '심화',
+  logic: 'Logic',
+  mine: '내 녹음',
+  study: '스터디',
+};
+
+export function FileList({
+  ins,
+  files,
+  onChange,
+  onEvaluate,
+  showSlot,
+  empty,
+}: {
+  ins: Instrument;
+  files: LibFile[];
+  onChange: () => void;
+  onEvaluate?: (f: LibFile) => void;
+  showSlot?: boolean;
+  empty?: string;
+}) {
+  const [moving, setMoving] = useState<string | null>(null);
+  if (files.length === 0) return <Empty>{empty ?? '아직 파일이 없습니다.'}</Empty>;
+  return (
+    <ul className="files">
+      {files.map((f) => {
+        const url = fileUrl(ins.family, ins.id, f.rel);
+        return (
+          <li key={f.rel} className={cx('file', `src-${f.source}`)}>
+            <div className="file-head">
+              <span className={cx('badge', `src-${f.source}`)}>{f.source === 'suno' ? 'Suno' : f.source === 'mine' ? '내 녹음' : SLOT_LABEL[f.slot]}</span>
+              {showSlot && f.source !== 'other' && <span className="badge ghost">{SLOT_LABEL[f.slot]}</span>}
+              <a className="file-name" href={url} target="_blank" rel="noreferrer" title={f.rel}>
+                {f.name}
+              </a>
+              <span className="muted small">
+                {fmtDate(f.mtime)} · {fmtSize(f.size)}
+              </span>
+              <span className="file-actions">
+                {onEvaluate && f.kind === 'audio' && (
+                  <button className="btn small" onClick={() => onEvaluate(f)}>
+                    평가
+                  </button>
+                )}
+                <button className="btn small ghost" onClick={() => setMoving(moving === f.rel ? null : f.rel)} title="다른 테스트/출처로 옮기기">
+                  이동
+                </button>
+                <button className="btn small ghost" onClick={() => void api.open(ins.id, f.rel)} title="Finder에서 보기">
+                  Finder
+                </button>
+                <button
+                  className="btn small ghost danger"
+                  onClick={async () => {
+                    if (!window.confirm(`${f.name} 을(를) library/.trash 로 옮길까요?`)) return;
+                    await api.trashFile(ins.id, f.rel);
+                    onChange();
+                  }}
+                >
+                  삭제
+                </button>
+              </span>
+            </div>
+            {f.kind === 'audio' && <audio controls preload="none" src={url} />}
+            {f.kind === 'image' && <img className="thumb" src={url} alt={f.name} loading="lazy" />}
+            {moving === f.rel && (
+              <MoveForm
+                file={f}
+                onMove={async (slot, source) => {
+                  await api.moveFile(ins.id, f.rel, slot, source);
+                  setMoving(null);
+                  onChange();
+                }}
+              />
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function MoveForm({ file, onMove }: { file: LibFile; onMove: (slot: SlotId, source: 'suno' | 'mine') => void }) {
+  const [slot, setSlot] = useState<SlotId>(file.slot);
+  const [source, setSource] = useState<'suno' | 'mine'>(file.source === 'mine' ? 'mine' : 'suno');
+  const slots = Object.keys(SLOT_LABEL).filter((s): s is SlotId => s in SLOT_LABEL);
+  return (
+    <div className="move-form">
+      <select value={slot} onChange={(e) => setSlot(slots.find((s) => s === e.target.value) ?? slot)}>
+        {slots.map((s) => (
+          <option key={s} value={s}>
+            {SLOT_LABEL[s]}
+          </option>
+        ))}
+      </select>
+      {TEST_SLOTS.has(slot) && (
+        <select value={source} onChange={(e) => setSource(e.target.value === 'mine' ? 'mine' : 'suno')}>
+          <option value="suno">Suno 결과</option>
+          <option value="mine">내 녹음</option>
+        </select>
+      )}
+      <button className="btn small" onClick={() => onMove(slot, source)}>
+        옮기기
+      </button>
+    </div>
+  );
+}
+
+// ── 평가 (설계안 6장의 25점 평가표) ─────────────────────────
+
+export const RUBRIC: readonly { key: keyof Scores; label: string; q: string }[] = [
+  { key: 'purity', label: '악기 순도', q: '다른 악기나 보컬이 들리지 않는가?' },
+  { key: 'timbre', label: '음색 타당성', q: '실제 악기와 유사한가?' },
+  { key: 'technique', label: '주법 정확도', q: '지정한 연주 기법이 구현됐는가?' },
+  { key: 'natural', label: '자연스러움', q: '아티팩트나 부자연스러운 음이 없는가?' },
+  { key: 'learning', label: '학습 활용도', q: '음색이나 특징을 이해하는 데 도움이 되는가?' },
+];
+
+export const EMPTY_SCORES: Scores = { purity: 0, timbre: 0, technique: 0, natural: 0, learning: 0 };
+
+export function total(s: Scores): number {
+  return s.purity + s.timbre + s.technique + s.natural + s.learning;
+}
+export function passes(s: Scores): boolean {
+  return total(s) >= 20 && s.purity >= 4;
+}
+
+export function Rubric({ scores, onChange }: { scores: Scores; onChange: (s: Scores) => void }) {
+  const t = total(scores);
+  const complete = RUBRIC.every((r) => scores[r.key] > 0);
+  return (
+    <div className="rubric">
+      {RUBRIC.map((r) => (
+        <div key={r.key} className="rubric-row">
+          <div>
+            <strong>{r.label}</strong>
+            <span className="muted small"> {r.q}</span>
+          </div>
+          <div className="rubric-scale">
+            {[1, 2, 3, 4, 5].map((n) => (
+              <button key={n} className={cx('score', scores[r.key] === n && 'on')} onClick={() => onChange({ ...scores, [r.key]: n })}>
+                {n}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+      <div className="rubric-total">
+        <span className="big">{t}</span>
+        <span className="muted">/25점</span>
+        {complete ? (
+          passes(scores) ? (
+            <span className="badge pass">합격 · 학습용 채택</span>
+          ) : scores.purity < 4 ? (
+            <span className="badge fail">악기 순도 미달 · 독립 학습용 비채택</span>
+          ) : (
+            <span className="badge fail">20점 미만 · 재생성 권장</span>
+          )
+        ) : (
+          <span className="muted small">평가 진행 중</span>
+        )}
+      </div>
+      <p className="muted small">20점은 시스템 운영을 위한 임시 합격 기준이며, 실제 악기 정확성을 인증하는 점수는 아니다. 악기 순도가 4점 미만이면 다른 항목이 높아도 채택하지 않는다.</p>
+    </div>
+  );
+}
+
+export function GenerationForm({
+  ins,
+  test,
+  style,
+  exclude,
+  files,
+  initialFile,
+  onSaved,
+  onCancel,
+}: {
+  ins: Instrument;
+  test: Generation['test'];
+  style: string;
+  exclude: string;
+  files: LibFile[];
+  initialFile?: string;
+  onSaved: () => void;
+  onCancel: () => void;
+}) {
+  const { settings } = useStore();
+  const [g, setG] = useState<GenerationInput>({
+    test,
+    sunoUrl: '',
+    model: settings.sunoModel,
+    style,
+    exclude,
+    midi: '',
+    file: initialFile ?? '',
+    scores: EMPTY_SCORES,
+    note: '',
+  });
+  const [busy, setBusy] = useState(false);
+  const audio = files.filter((f) => f.kind === 'audio');
+  return (
+    <div className="gen-form">
+      <div className="grid-2">
+        <label>
+          Suno URL
+          <input value={g.sunoUrl} placeholder="https://suno.com/song/…" onChange={(e) => setG({ ...g, sunoUrl: e.target.value })} />
+        </label>
+        <label>
+          모델 버전
+          <input value={g.model} onChange={(e) => setG({ ...g, model: e.target.value })} />
+        </label>
+        <label>
+          사용한 MIDI
+          <select value={g.midi} onChange={(e) => setG({ ...g, midi: e.target.value })}>
+            <option value="">없음 (프롬프트만)</option>
+            {MIDI_KINDS.map((m) => (
+              <option key={m.id} value={m.id}>
+                {m.ko}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          연결할 파일 (다운로드한 경우)
+          <select value={g.file} onChange={(e) => setG({ ...g, file: e.target.value })}>
+            <option value="">다운로드 안 함 (URL로만 추적)</option>
+            {audio.map((f) => (
+              <option key={f.rel} value={f.rel}>
+                {f.name}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <Rubric scores={g.scores} onChange={(scores) => setG({ ...g, scores })} />
+      <label>
+        메모 — 들은 것, 실제 악기와 다른 점, 다음 시도에서 바꿀 것
+        <textarea rows={3} value={g.note} onChange={(e) => setG({ ...g, note: e.target.value })} />
+      </label>
+      <details>
+        <summary className="muted small">기록될 프롬프트 보기·수정</summary>
+        <label>
+          Style
+          <textarea rows={4} value={g.style} onChange={(e) => setG({ ...g, style: e.target.value })} />
+        </label>
+        <label>
+          Exclude
+          <textarea rows={2} value={g.exclude} onChange={(e) => setG({ ...g, exclude: e.target.value })} />
+        </label>
+      </details>
+      <div className="row gap">
+        <button
+          className="btn primary"
+          disabled={busy}
+          onClick={async () => {
+            setBusy(true);
+            try {
+              await api.addGeneration(ins.id, g);
+              onSaved();
+            } finally {
+              setBusy(false);
+            }
+          }}
+        >
+          생성 기록 저장
+        </button>
+        <button className="btn ghost" onClick={onCancel}>
+          취소
+        </button>
+      </div>
+    </div>
+  );
+}
+
+export function GenerationLog({
+  ins,
+  generations,
+  files,
+  onChange,
+}: {
+  ins: Instrument;
+  generations: Generation[];
+  files: LibFile[];
+  onChange: () => void;
+}) {
+  const [editing, setEditing] = useState<string | null>(null);
+  if (generations.length === 0) return <Empty>아직 생성 기록이 없습니다. 생성 후 결과를 듣고 평가를 남기세요.</Empty>;
+  const sorted = [...generations].sort((a, b) => total(b.scores) - total(a.scores) || b.createdAt.localeCompare(a.createdAt));
+  return (
+    <ul className="gens">
+      {sorted.map((g) => {
+        const t = total(g.scores);
+        const file = files.find((f) => f.rel === g.file);
+        return (
+          <li key={g.id} className={cx('gen', passes(g.scores) && 'pass')}>
+            <div className="gen-head">
+              <span className={cx('score-pill', passes(g.scores) ? 'pass' : 'fail')}>{t}/25</span>
+              <span className="small">{fmtDate(g.createdAt)}</span>
+              {g.model && <span className="badge ghost">{g.model}</span>}
+              {g.midi && <span className="badge ghost">MIDI · {MIDI_KINDS.find((m) => m.id === g.midi)?.ko ?? g.midi}</span>}
+              {g.sunoUrl && (
+                <a href={g.sunoUrl} target="_blank" rel="noreferrer" className="small">
+                  Suno에서 열기 ↗
+                </a>
+              )}
+              <span className="gen-actions">
+                <button className="btn small ghost" onClick={() => setEditing(editing === g.id ? null : g.id)}>
+                  {editing === g.id ? '닫기' : '점수 수정'}
+                </button>
+                <button
+                  className="btn small ghost danger"
+                  onClick={async () => {
+                    if (!window.confirm('이 생성 기록을 지울까요?')) return;
+                    await api.deleteGeneration(ins.id, g.id);
+                    onChange();
+                  }}
+                >
+                  삭제
+                </button>
+              </span>
+            </div>
+            <div className="gen-scores small muted">
+              {RUBRIC.map((r) => `${r.label} ${g.scores[r.key]}`).join(' · ')}
+            </div>
+            {g.note && <p className="gen-note">{g.note}</p>}
+            {file && <audio controls preload="none" src={fileUrl(ins.family, ins.id, file.rel)} />}
+            {editing === g.id && (
+              <Rubric
+                scores={g.scores}
+                onChange={async (scores) => {
+                  await api.updateGeneration(ins.id, g.id, { scores });
+                  onChange();
+                }}
+              />
+            )}
+            <details>
+              <summary className="muted small">프롬프트</summary>
+              <pre className="prompt-pre">{g.style}</pre>
+              {g.exclude && <pre className="prompt-pre muted">Exclude: {g.exclude}</pre>}
+            </details>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}

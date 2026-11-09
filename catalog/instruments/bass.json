@@ -1,0 +1,624 @@
+[
+  {
+    "id": "electric-bass",
+    "family": "bass",
+    "nameKo": "일렉트릭 베이스",
+    "nameEn": "Electric Bass",
+    "aka": ["Bass Guitar", "E-Bass", "Electric Bass Guitar"],
+    "summary": "강철 현의 진동을 픽업으로 받아 앰프로 키우는 4현 베이스. 단단하고 또렷한 저음으로 드럼과 함께 대중음악의 그루브를 만드는, 현대 밴드 음악의 기초 악기다.",
+    "mechanism": "손가락이나 피크로 강철 현을 튕기면 현이 진동하고, 현 아래의 자석 픽업(magnetic pickup)이 그 진동을 전기 신호로 바꾼다. 몸통은 속이 찬 나무(solid body)라 몸통 공명이 거의 없고, 소리는 현·픽업·앰프의 조합으로 결정된다. 표준 4현은 더블베이스와 같은 E1·A1·D2·G2로 조율하고, 줄 길이(scale)는 약 34인치(864mm)다. 지판의 프렛이 음높이를 정확히 고정해 주므로 음정이 안정적이며, 넥 쪽 픽업은 둥글고 두꺼운 소리를, 브리지 쪽 픽업은 단단하고 비음 섞인 소리를 낸다. 1951년에 나온 Fender Precision Bass가 대량 생산된 첫 일렉트릭 베이스로 꼽힌다.",
+    "range": {
+      "low": "E1",
+      "high": "Eb4",
+      "lowMidi": 28,
+      "highMidi": 63,
+      "sweetSpot": "E1–C3",
+      "sweetLowMidi": 28,
+      "sweetHighMidi": 48,
+      "notes": "기보음보다 한 옥타브 낮게 소리 나는 옥타브 이조 악기이며, 낮은음자리표로 적는다. 표의 최고음 Eb4는 20프렛 4현 베이스 기준이고, 24프렛 악기는 G4까지 올라간다. 5현 베이스는 E현 아래에 B0(MIDI 23) 현을 하나 더 단다. Logic Pro는 가온 C를 C3로 표기하므로 최저음 E1(MIDI 28)이 Logic 화면에서 E0으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["단단한 tight", "둥근 round", "펀치감 있는 punchy", "그루비한 groovy", "따뜻한 warm", "또렷한 defined"],
+      "low": "E현·A현(E1–D2)은 그루브의 바닥을 만드는 굵고 두꺼운 저음이다. 킥 드럼과 같은 대역에서 맞물려 리듬의 무게를 만든다.",
+      "mid": "D현·G현(D2–C3)은 음높이가 가장 또렷하게 들리는 구간으로, 멜로딕한 베이스 라인과 필인이 잘 들린다.",
+      "high": "높은 프렛(C3 이상)은 기타에 가까운 음역이라 저음의 무게는 줄고 노래하는 듯한 솔로 음색이 된다. 베이스 솔로와 코드 연주가 이 음역에서 이루어진다."
+    },
+    "articulations": [
+      {
+        "id": "fingerstyle",
+        "name": "Fingerstyle",
+        "ko": "검지와 중지로 현을 번갈아 튕긴다. 둥글고 따뜻하며 손가락 끝의 부드러운 어택이 있는 가장 기본적인 주법이다.",
+        "suno": "Play a steady bass line with fingerstyle plucking, alternating index and middle fingers, round, warm and even."
+      },
+      {
+        "id": "picked",
+        "name": "Pick",
+        "ko": "피크로 현을 친다. 어택이 단단하고 밝아서 록·펑크(punk) 음악에서 리듬이 또렷하게 들린다.",
+        "suno": "Play a driving bass line with a pick, steady downstrokes giving a bright, hard, clicky attack on every note."
+      },
+      {
+        "id": "slap",
+        "name": "Slap (Thumb)",
+        "ko": "엄지 옆면으로 낮은 현을 내리쳐 현이 프렛에 부딪히게 한다. 타악기처럼 밝고 날카로운 '퉁' 하는 어택이 난다.",
+        "suno": "Play a funky slap bass line, striking the low strings with the side of the thumb so they snap against the frets, percussive and bright."
+      },
+      {
+        "id": "pop",
+        "name": "Pop",
+        "ko": "검지나 중지를 높은 현 밑에 걸어 당겼다 놓아 현이 지판에 부딪히게 한다. 슬랩과 짝을 이뤄 '딱' 하는 날카로운 고음 악센트를 만든다.",
+        "suno": "Play a slap-and-pop funk groove, thumb slaps on the low strings answered by sharp, snapping finger pops on the high strings."
+      },
+      {
+        "id": "palm-mute",
+        "name": "Palm mute",
+        "ko": "손바닥 옆면을 브리지 근처 현에 살짝 대고 친다. 여운이 짧고 둔해져서 빈티지 소울풍의 '툭툭' 끊기는 소리가 난다.",
+        "suno": "Play a bass line with the palm resting on the strings near the bridge, muted, short and thumpy notes with almost no sustain."
+      },
+      {
+        "id": "ghost-notes",
+        "name": "Ghost notes",
+        "ko": "왼손으로 현을 누르지 않고 살짝 대기만 한 채 쳐서 음높이 없는 '툭' 소리를 낸다. 실제 음 사이의 리듬을 채워 그루브를 살린다.",
+        "suno": "Play a sixteenth-note funk groove filled with ghost notes, muted percussive dead notes between the pitched notes."
+      },
+      {
+        "id": "slide",
+        "name": "Slide",
+        "ko": "음을 누른 채 손가락을 넥 위로 미끄러뜨려 다른 음으로 옮겨 간다. 프렛 때문에 미끄러지는 중간에 음이 계단처럼 살짝 들린다.",
+        "suno": "Play a bass line with expressive slides, the finger gliding up and down the neck between notes, especially into the downbeats."
+      },
+      {
+        "id": "hammer-pull",
+        "name": "Hammer-on / Pull-off",
+        "ko": "오른손으로 치지 않고 왼손 손가락으로 현을 때려 누르거나(hammer-on) 뜯어 떼어(pull-off) 다음 음을 낸다. 음이 매끄럽게 이어지는 레가토가 된다.",
+        "suno": "Play a fluid bass line using hammer-ons and pull-offs, notes sounded by the fretting hand alone so they connect smoothly."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "12·7·5프렛 바로 위에 손가락을 살짝 대고 쳐서 종소리 같은 배음을 낸다.",
+        "suno": "Play bell-like harmonics, lightly touching the strings over the twelfth, seventh and fifth frets to produce chiming, glassy tones."
+      }
+    ],
+    "dynamics": {
+      "overview": "일렉트릭 베이스의 셈여림은 손가락이나 피크로 현을 치는 세기에서 출발하지만, 실제 녹음에서는 컴프레서(compressor, 큰 소리와 작은 소리의 차이를 줄이는 장치)로 음량 차이를 크게 줄이는 경우가 많다. 그래서 세게 칠 때의 변화는 음량보다 음색으로 더 잘 들린다. 세게 치면 현이 프렛에 부딪히는 금속성 클랭크(clank)와 고음이 늘어나고, 여리게 치면 둥글고 부드러워진다. 치는 위치도 중요해서, 브리지 쪽은 단단하고 넥 쪽은 둥글다.",
+      "techniques": [
+        {
+          "id": "attack-dynamics",
+          "name": "Attack 강약",
+          "ko": "같은 베이스 라인을 아주 부드럽게 시작해 점점 세게 친다. 셈여림이 커질수록 프렛 소리와 고음이 늘어나는 변화를 듣는다.",
+          "suno": "Play the same bass line four times, starting very softly with gentle fingertips and getting harder each time until the strings clank against the frets."
+        },
+        {
+          "id": "pluck-position",
+          "name": "Plucking position",
+          "ko": "현을 치는 위치를 넥 쪽에서 브리지 쪽으로 옮긴다. 같은 세기라도 넥 쪽은 둥글고 두껍게, 브리지 쪽은 단단하고 비음 섞이게 들린다.",
+          "suno": "Play a repeated bass phrase, first plucking near the neck for a round, deep tone, then gradually moving toward the bridge for a tight, punchy, nasal tone."
+        },
+        {
+          "id": "accent-groove",
+          "name": "Accent groove",
+          "ko": "정박과 엇박 중 몇 개의 음에만 강세를 주고 나머지 음은 여리게 쳐서 그루브의 굴곡을 만든다.",
+          "suno": "Play a groove with strong accents on chosen beats and soft, light notes in between, so the line breathes and swings."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "root-groove",
+        "name": "Root-note groove",
+        "ko": "코드의 근음을 8분음표로 꾸준히 치며 드럼과 함께 곡의 바닥을 만든다. 록과 팝의 가장 기본적인 베이스 역할이다.",
+        "suno": "Play a steady eighth-note root-note bass line that follows a simple chord progression, locked in as it would be with a rock drummer, but performed alone."
+      },
+      {
+        "id": "melodic-line",
+        "name": "Melodic bass line",
+        "ko": "근음 사이를 지나가는 음과 당김음으로 노래하듯 움직이는 베이스 라인. 1960년대 모타운 소울 베이스의 어법이다.",
+        "suno": "Play a busy, melodic 1960s soul bass line with syncopation, passing tones and chromatic approach notes, as it would drive a Motown band, but performed alone."
+      },
+      {
+        "id": "slap-funk",
+        "name": "Slap funk groove",
+        "ko": "슬랩과 팝, 고스트 노트로 리듬 악기처럼 그루브를 주도한다.",
+        "suno": "Play an aggressive slap-and-pop funk groove with octave jumps and ghost notes, leading the rhythm like a drum, but performed alone."
+      },
+      {
+        "id": "ballad-support",
+        "name": "Ballad support",
+        "ko": "발라드에서 긴 음과 적은 음만으로 화성의 바닥을 조용히 받친다. 무엇을 치지 않을지가 중요한 역할이다.",
+        "suno": "Play a sparse, warm ballad bass part of long sustained root notes and gentle passing tones, leaving lots of space, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "음이 시작될 때 손가락이 현을 치는 부드러운 어택인지, 피크의 딱딱한 '틱' 소리인지, 슬랩의 타악기 같은 '퉁'인지 구분한다.",
+      "음과 음이 바뀔 때 음정이 계단처럼 딱 떨어지는지 확인한다. 프렛이 있는 베이스는 미끄러짐 없이 음정이 정확히 고정된다.",
+      "세게 친 음에서 현이 프렛에 부딪히는 금속성 클랭크 소리가 들리는지 확인한다.",
+      "음의 여운(sustain)이 업라이트 베이스보다 훨씬 길고 고르게 유지되는지 비교한다.",
+      "드럼 없이 들어도 고스트 노트와 쉼표가 만드는 리듬의 굴곡이 그루브로 느껴지는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "fretless-bass",
+        "tip": "프렛리스는 음과 음 사이가 미끄러지며 이어지고, 길게 끄는 음 끝에 '므와(mwah)' 하는 노래 같은 울림이 붙는다. 프렛 베이스는 음정이 계단처럼 딱 떨어지고 어택이 더 단단하다."
+      },
+      {
+        "id": "upright-bass",
+        "tip": "업라이트 베이스는 어택 직후 '둥' 하고 부풀었다가 빨리 사라지는 나무 울림이 있다. 일렉트릭 베이스는 어택이 단단하고 여운이 길고 고르게 유지된다."
+      },
+      {
+        "id": "synth-bass",
+        "tip": "신스 베이스는 모든 음의 어택과 음색이 완전히 같고, 필터가 열리고 닫히는 '와우' 같은 움직임이 들린다. 일렉트릭 베이스는 음마다 손가락의 세기와 현의 떨림이 조금씩 다르다."
+      }
+    ],
+    "references": [
+      { "title": "What's Going On", "by": "Marvin Gaye (bass: James Jamerson)", "why": "모타운의 전설적 베이시스트 제임스 제머슨이 당김음과 경과음으로 노래하듯 움직이는 멜로딕 베이스 라인을 들을 수 있다." },
+      { "title": "Thank You (Falettinme Be Mice Elf Agin)", "by": "Sly and the Family Stone (bass: Larry Graham)", "why": "엄지로 현을 내리치는 슬랩 주법을 대중화한 래리 그레이엄의 대표 연주." },
+      { "title": "Good Times", "by": "Chic (bass: Bernard Edwards)", "why": "디스코 베이스 라인의 교과서. 옥타브 도약과 당김음, 쉼표로 만드는 그루브를 들을 수 있다." },
+      { "title": "Come Together", "by": "The Beatles (bass: Paul McCartney)", "why": "몇 개의 음만으로 곡 전체의 정체성을 만드는 베이스 리프의 대표 사례." }
+    ],
+    "suno": {
+      "noun": "electric bass",
+      "descriptor": "tight, round, punchy electric bass tone with a clear fingerstyle attack",
+      "loop": "repeating syncopated one-bar bass groove",
+      "excludeAdd": ["electric guitar", "acoustic guitar", "synth bass"],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "모타운 멜로딕 베이스",
+          "goal": "핑거스타일과 당김음으로 노래하는 1960년대 소울 베이스를 듣는다.",
+          "style": "Solo electric bass playing a busy, melodic 1960s Motown soul line, flatwound strings, warm thumpy tone, syncopated passing tones and chromatic approach notes. Only one electric bass is playing. Dry, close-miked vintage studio recording, no drums, no other instruments. Instrumental, 100 BPM."
+        },
+        {
+          "title": "슬랩 펑크",
+          "goal": "엄지 슬랩과 손가락 팝, 고스트 노트가 만드는 타악기 같은 그루브를 듣는다.",
+          "style": "Solo electric bass slap funk, aggressive thumb slaps and snapping finger pops, octave jumps, ghost notes and hammer-ons, bright and percussive tone. Only one electric bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 108 BPM."
+        },
+        {
+          "title": "피크로 치는 펑크 록",
+          "goal": "피크의 단단한 어택과 드라이브 걸린 앰프 톤을 듣는다.",
+          "style": "Solo electric bass punk rock part, relentless eighth-note downstrokes with a pick, gritty overdriven amp tone, aggressive and fast, simple driving root notes with short fills. Only one electric bass is playing. Dry studio recording, no guitars, no drums. Instrumental, 170 BPM."
+        },
+        {
+          "title": "디스코 옥타브 그루브",
+          "goal": "옥타브 도약과 쉼표로 만드는 디스코 베이스의 탄력을 듣는다.",
+          "style": "Solo electric bass disco groove, bouncing octave jumps, syncopated sixteenth notes and tight muted rests, bright fingerstyle tone, joyful and danceable. Only one electric bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 116 BPM."
+        },
+        {
+          "title": "고음역 코드와 하모닉스 솔로",
+          "goal": "베이스가 높은 음역에서 코드와 하모닉스로 솔로 악기가 될 때의 소리를 듣는다.",
+          "style": "Solo electric bass ballad played as a lead instrument, chords and double stops high on the neck, chiming harmonics, melodic phrases with gentle vibrato, warm and intimate. Only one electric bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 70 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Bass/Fingerstyle Bass",
+          "hint": "핑거스타일로 녹음한 일렉트릭 베이스. 둥글고 따뜻한 기본 음색이라 팝·록·R&B 어디에나 무난하게 쓰는 첫 선택지다."
+        },
+        {
+          "path": "Bass/Picked Bass",
+          "hint": "피크로 친 록 베이스(Picked Rock Bass 샘플). 어택이 단단하고 밝아서 록·펑크(punk)에서 기타와 함께 리듬을 밀어붙일 때 고른다."
+        },
+        {
+          "path": "Bass/Thumb Bass",
+          "hint": "엄지로 현을 치는 썸스트로크(Thumbstroke) 샘플. 손가락보다 굵고 타악기적인 어택이 있는지 Fingerstyle Bass와 비교해 들어 보고, 펑크·소울 그루브에 써 본다."
+        },
+        {
+          "path": "Bass/Muted Bass",
+          "hint": "여운을 짧게 끊어 녹음한 뮤트 일렉트릭 베이스. '툭툭' 끊기는 빈티지 소울풍의 짧은 음에 어울린다."
+        },
+        {
+          "path": "Bass/Liverpool Bass",
+          "hint": "이름이 가리키는 1960년대 리버풀 비트 음악 시대의 베이스 음색을 겨냥한 패치. 현대적인 Fingerstyle Bass보다 얼마나 빈티지하게 들리는지 비교해 본다."
+        },
+        {
+          "path": "Bass/Prog Rock Bass",
+          "hint": "이름처럼 프로그레시브 록 편곡을 겨냥한 베이스 샘플. 밝고 공격적인 음색인지 Picked Bass와 비교해 들어 본다."
+        },
+        {
+          "path": "Bass/Solid Soul Electric Bass",
+          "hint": "Producer Packs에 들어 있는 소울 스타일 일렉트릭 베이스. 따뜻하고 둥근 R&B·소울 그루브용 음색인지 확인하며 들어 본다."
+        },
+        {
+          "path": "Bass/Stinger Bass",
+          "hint": "Electric Bass 샘플 폴더에 들어 있는 일렉트릭 베이스 패치. 이름만으로 성격을 단정하기 어려우므로 Fingerstyle Bass와 나란히 들어 보고 어택과 밝기의 차이를 메모한다."
+        },
+        {
+          "path": "Bass/Subby Bass",
+          "hint": "Electric Bass 샘플 폴더의 일렉트릭 베이스 패치. 이름처럼 초저역(sub)이 강조된 소리인지 확인하고, 힙합·R&B처럼 저역이 두꺼워야 하는 곡에 써 본다."
+        }
+      ],
+      "tips": "먼저 Fingerstyle Bass를 기준 음색으로 정하고, 록에서는 Picked Bass, 빈티지 소울에서는 Muted Bass, 펑크(funk)에서는 Thumb Bass를 비교해 고른다. 샘플 베이스는 실제 연주보다 어택이 균일하게 들리기 쉬우므로, velocity를 음마다 조금씩 다르게 주고 고스트 노트 자리에 아주 약한 velocity의 짧은 음을 섞으면 그루브가 살아난다. 슬라이드는 Pitch Bend 휠로 그린다. 베이스는 기보음보다 한 옥타브 낮게 소리 나지만 Logic의 MIDI 노트는 실음 기준이므로, 악보를 보고 입력할 때는 적힌 음보다 한 옥타브 내려 친다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "fretless-bass",
+    "family": "bass",
+    "nameKo": "프렛리스 베이스",
+    "nameEn": "Fretless Bass",
+    "aka": ["Fretless Bass Guitar"],
+    "summary": "지판에 프렛이 없는 일렉트릭 베이스. 음과 음 사이를 미끄러지듯 잇고, 길게 끄는 음 끝에 '므와(mwah)' 하는 노래 같은 울림이 붙어 사람의 목소리처럼 들린다.",
+    "mechanism": "구조와 픽업은 일렉트릭 베이스와 같지만 지판에 금속 프렛이 없다. 왼손 손가락이 현을 지판에 직접 눌러 진동하는 길이를 정하므로 음높이가 연속적으로 변하고, 연주자는 귀로 음정을 맞춘다. 현이 진동하면서 지판 표면을 스치듯 부딪혀 어택 뒤에 부풀어 오르는 듯한 '므와(mwah)' 울림이 생기며, 이 효과는 감은 현(roundwound)과 단단하게 코팅한 지판에서 더 강해진다. 프렛 위치를 표시하는 선(fret line)만 새겨 둔 지판도 많다.",
+    "range": {
+      "low": "E1",
+      "high": "Eb4",
+      "lowMidi": 28,
+      "highMidi": 63,
+      "sweetSpot": "D2–C4",
+      "sweetLowMidi": 38,
+      "sweetHighMidi": 60,
+      "notes": "일렉트릭 베이스와 같이 기보음보다 한 옥타브 낮게 소리 나며 낮은음자리표로 적는다. 프렛이 없으므로 표의 최고음은 지판 끝까지의 대략적인 실용 한계이고, 하모닉스로는 더 높은 음도 낸다. 5현 프렛리스는 B0(MIDI 23)까지 내려간다. Logic Pro 표기로는 최저음 E1(MIDI 28)이 E0으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["노래하는 singing", "부드러운 smooth", "목소리 같은 vocal", "따뜻한 warm", "미끄러지는 gliding", "그윽한 mellow"],
+      "low": "E현·A현 저음(E1–D2)은 프렛 베이스보다 어택이 부드럽고 둥글다. 그루브의 바닥을 깔면서도 음의 경계가 덜 딱딱하게 들린다.",
+      "mid": "D현·G현(D2–G3)은 '므와' 울림이 가장 잘 들리는 구간으로, 길게 끄는 음과 비브라토가 노래하듯 들린다.",
+      "high": "높은 음역(G3 이상)은 첼로나 사람 목소리처럼 노래하는 솔로 음색이 된다. 브리지 픽업을 쓰면 비음 섞인 호른 같은 소리가 난다."
+    },
+    "articulations": [
+      {
+        "id": "mwah-fingerstyle",
+        "name": "Fingerstyle (Mwah)",
+        "ko": "손가락으로 현을 튕기고 음을 길게 끈다. 음이 지속되는 동안 지판과의 마찰로 '므와' 하는 울림이 부풀어 오른다.",
+        "suno": "Play long, singing fingerstyle notes and let each one ring, so the growling 'mwah' tone of the fretless fingerboard blooms after the attack."
+      },
+      {
+        "id": "slide",
+        "name": "Glissando / Slide",
+        "ko": "음을 누른 채 손가락을 미끄러뜨려 다음 음으로 간다. 프렛이 없어서 계단 없이 완전히 매끄러운 미끄러짐이 된다.",
+        "suno": "Play a melodic bass line full of smooth glissando slides between notes, perfectly continuous with no steps in pitch."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "현을 살짝 대고 쳐서 종소리 같은 배음을 낸다. 프렛리스에서는 하모닉스를 겹쳐 몽환적인 화음 질감을 만든다.",
+        "suno": "Play chiming natural and artificial harmonics, bell-like tones and harmonic chords ringing over each other."
+      },
+      {
+        "id": "double-stops",
+        "name": "Double stops",
+        "ko": "두 현을 동시에 쳐서 화음을 낸다. 프렛이 없어 두 음의 음정을 귀로 정확히 맞춰야 하며, 맞았을 때 따뜻하게 울린다.",
+        "suno": "Play sustained double stops on two strings at once, warm intervals of tenths, sixths and fifths ringing together."
+      },
+      {
+        "id": "hammer-pull",
+        "name": "Hammer-on / Pull-off",
+        "ko": "왼손 손가락만으로 다음 음을 낸다. 미끄러짐과 섞으면 관악기처럼 매끄러운 레가토 선율이 된다.",
+        "suno": "Play a fluid legato line using hammer-ons and pull-offs mixed with short slides, notes connected like a horn player's phrasing."
+      },
+      {
+        "id": "muted-staccato",
+        "name": "Muted staccato",
+        "ko": "손바닥이나 왼손으로 여운을 바로 끊어 짧게 친다. 프렛리스 특유의 울림이 사라지고 둥글고 짧은 '툭' 소리가 된다.",
+        "suno": "Play a tight, funky line of short muted staccato notes, each note stopped immediately so it sounds round and dry."
+      }
+    ],
+    "dynamics": {
+      "overview": "프렛리스 베이스의 셈여림은 치는 세기와 함께, 음을 얼마나 오래 끌고 어떻게 떨리게 하느냐로 표현된다. 세게 치면 '므와' 울림이 더 거칠고 크게 부풀고, 여리게 치면 둥글고 부드러운 소리가 된다. 비브라토는 첼로처럼 손가락을 현 방향으로 굴려 만들기 때문에 프렛 베이스보다 훨씬 넓고 표현력이 크다.",
+      "techniques": [
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "긴 음을 비브라토 없이 시작해 점점 넓고 느린 비브라토로 바꾼다. 프렛이 없어서 첼로처럼 깊은 비브라토가 가능하다.",
+          "suno": "Play long notes that start perfectly straight and gradually develop a wide, slow, cello-like vibrato."
+        },
+        {
+          "id": "attack-dynamics",
+          "name": "Attack 강약",
+          "ko": "같은 선율을 여리게부터 세게까지 반복한다. 세게 칠수록 '므와' 울림이 거칠어지고 커지는 변화를 듣는다.",
+          "suno": "Play the same melodic phrase four times, from very soft and round to hard and growling, so the fretless 'mwah' grows with each repetition."
+        },
+        {
+          "id": "pluck-position",
+          "name": "Plucking position",
+          "ko": "넥 쪽에서 치면 둥글고 부드럽고, 브리지 쪽에서 치면 비음 섞인 호른 같은 소리가 된다.",
+          "suno": "Play a repeated melody first plucked near the neck for a soft, round tone, then near the bridge for a nasal, horn-like, singing tone."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "melodic-solo",
+        "name": "Melodic solo voice",
+        "ko": "프렛리스 베이스가 주인공이 되어 사람 목소리처럼 노래하는 선율을 연주한다. 재즈 퓨전에서 많이 쓴다.",
+        "suno": "Play a lyrical, singing solo melody in the upper register, with slides and wide vibrato like a human voice."
+      },
+      {
+        "id": "ballad-bass",
+        "name": "Ballad bass",
+        "ko": "팝 발라드에서 긴 음과 부드러운 미끄러짐으로 노래 밑을 감싸는 베이스. 프렛 베이스보다 따뜻하고 감성적이다.",
+        "suno": "Play a slow, warm ballad bass part with long notes and gentle slides into each chord change, as it would sit beneath a pop singer, but performed alone."
+      },
+      {
+        "id": "fusion-groove",
+        "name": "Fusion groove",
+        "ko": "빠른 16분음표와 당김음, 미끄러짐을 섞은 재즈 퓨전 그루브. 프렛리스의 유연함이 리듬 안에서 드러난다.",
+        "suno": "Play an agile jazz-fusion groove of syncopated sixteenth notes with quick slides and ghost notes, as it would drive a fusion band, but performed alone."
+      },
+      {
+        "id": "ambient-texture",
+        "name": "Ambient harmonic texture",
+        "ko": "하모닉스와 긴 미끄러짐으로 리듬 대신 공간을 채우는 몽환적인 텍스처를 만든다.",
+        "suno": "Play a slow ambient texture of ringing harmonics and long, gliding notes, more atmosphere than rhythm."
+      }
+    ],
+    "listenFor": [
+      "음과 음 사이가 계단 없이 완전히 매끄럽게 미끄러지는지 확인한다. 프렛 베이스의 슬라이드는 중간에 음이 계단처럼 들린다.",
+      "길게 끈 음에서 어택 직후 '므와' 하고 부풀어 오르는 울림이 들리는지 들어 본다.",
+      "비브라토가 첼로처럼 넓고 깊게 흔들리는지 확인한다.",
+      "어택이 프렛 베이스보다 부드럽고, 프렛에 부딪히는 금속성 클랭크가 없는지 확인한다.",
+      "빠른 음형에서 음정이 미세하게 흔들리는지 들어 본다. 귀로 음정을 맞추는 악기라 연주자의 실력이 음정에 그대로 드러난다."
+    ],
+    "confusedWith": [
+      {
+        "id": "electric-bass",
+        "tip": "프렛 베이스는 음정이 계단처럼 딱 떨어지고 어택이 단단하며 프렛 클랭크가 들린다. 프렛리스는 미끄러짐이 매끄럽고, 음 끝에 '므와' 울림과 넓은 비브라토가 붙는다."
+      },
+      {
+        "id": "upright-bass",
+        "tip": "둘 다 프렛이 없어 미끄러짐이 가능하다. 업라이트 베이스는 어택 직후 '둥' 하고 퍼졌다가 빨리 사라지는 나무 울림이 있고, 프렛리스는 픽업 소리라 여운이 길고 고르며 '므와' 울림이 있다."
+      }
+    ],
+    "references": [
+      { "title": "Portrait of Tracy", "by": "Jaco Pastorius", "why": "프렛리스 베이스 한 대가 자연 하모닉스와 인공 하모닉스를 중심으로 화음과 선율을 만드는 독주곡." },
+      { "title": "Donna Lee", "by": "Jaco Pastorius", "why": "비밥 선율을 프렛리스 베이스로 빠르게 연주해, 프렛 없이도 또렷한 음정과 속주가 가능함을 보여 준다." },
+      { "title": "Hejira", "by": "Joni Mitchell (bass: Jaco Pastorius)", "why": "노래 밑에서 프렛리스 베이스가 미끄러짐과 하모닉스로 대선율처럼 노래하는 방식을 들을 수 있다." },
+      { "title": "Wherever I Lay My Hat (That's My Home)", "by": "Paul Young (bass: Pino Palladino)", "why": "1980년대 팝에서 프렛리스 베이스가 선율적인 훅(hook) 역할까지 맡은 대표 사례." }
+    ],
+    "suno": {
+      "noun": "fretless bass",
+      "descriptor": "smooth, singing fretless bass tone with a vocal 'mwah' growl and gliding pitch",
+      "loop": "repeating melodic bass phrase with slides between notes",
+      "excludeAdd": ["electric guitar", "synth bass"],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "하모닉스 독주",
+          "goal": "프렛리스 베이스 한 대가 하모닉스로 화음과 선율을 동시에 만드는 소리를 듣는다.",
+          "style": "Solo fretless bass ballad built from chiming natural and artificial harmonics, bell-like chords ringing over soft low notes, intimate and dreamy, gentle vibrato. Only one fretless bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 66 BPM."
+        },
+        {
+          "title": "목소리 같은 브리지 픽업 솔로",
+          "goal": "브리지 픽업의 비음 섞인 음색과 넓은 비브라토가 만드는 노래하는 솔로를 듣는다.",
+          "style": "Solo fretless bass jazz-fusion solo on the bridge pickup, nasal horn-like singing tone, long slides, wide expressive vibrato and fast legato runs, very vocal phrasing. Only one fretless bass is playing. Dry, close-miked studio recording, no drums, no keyboards. Instrumental, 96 BPM."
+        },
+        {
+          "title": "1980년대 팝 발라드 베이스",
+          "goal": "프렛리스 베이스가 노래 밑에서 따뜻하게 미끄러지는 1980년대 팝 사운드를 듣는다.",
+          "style": "Solo fretless bass playing a 1980s pop ballad bass part, warm round tone, long notes that slide gently into each chord change, melodic fills with the signature mwah growl. Only one fretless bass is playing. Dry studio recording, no other instruments. Instrumental, 76 BPM."
+        },
+        {
+          "title": "퓨전 16비트 그루브",
+          "goal": "빠른 리듬 안에서 프렛리스의 미끄러짐과 고스트 노트가 어떻게 섞이는지 듣는다.",
+          "style": "Solo fretless bass funky fusion groove, syncopated sixteenth notes, quick slides into accents, ghost notes and short muted staccato, tight and agile. Only one fretless bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 104 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Bass/Fretless Bass",
+          "hint": "Logic 기본 라이브러리의 유일한 프렛리스 일렉트릭 베이스 샘플. 프렛 베이스보다 어택이 둥글고 부드러우며 지속음이 노래하듯 이어진다."
+        },
+        {
+          "path": "Bass/Fingerstyle Bass",
+          "hint": "프렛이 있는 핑거스타일 일렉트릭 베이스. 같은 라인을 이 패치로 바꿔 연주해 프렛 유무에 따른 어택과 여운의 차이를 비교하는 기준으로 쓴다."
+        }
+      ],
+      "tips": "Logic에는 프렛리스 패치가 Fretless Bass 하나뿐이다. 샘플은 음마다 따로 녹음되어 있어 실제 연주처럼 저절로 미끄러지지 않으므로, 슬라이드와 비브라토는 Pitch Bend 휠로 직접 그린다. 패치를 연 Sampler에서 피치 벤드 범위를 위아래 2반음보다 넓게 잡으면 큰 슬라이드도 그릴 수 있다. 녹음한 뒤에는 같은 라인을 Fingerstyle Bass로 바꿔 들어 보고 프렛 유무가 만드는 차이를 귀로 확인한다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "upright-bass",
+    "family": "bass",
+    "nameKo": "업라이트 베이스",
+    "nameEn": "Upright Bass",
+    "aka": ["Acoustic Bass", "String Bass", "Bull Fiddle", "Doghouse Bass"],
+    "summary": "오케스트라의 더블베이스와 같은 악기를 재즈·팝 방식으로 손가락으로 뜯어 연주하는 항목. 어택 직후 '둥' 하고 퍼졌다가 빠르게 사라지는 나무 울림으로 재즈의 워킹 베이스와 로커빌리의 슬랩 리듬을 만든다.",
+    "mechanism": "물리적으로 오케스트라의 더블베이스와 같은 악기다. 같은 몸통과 같은 4도 조율(E1·A1·D2·G2)을 쓰지만, 이 항목은 활 대신 검지와 중지의 옆면으로 현을 뜯는 재즈·팝의 Pizzicato 어법에 집중한다. 손가락이 현을 옆으로 당겼다 놓으면 현이 크게 흔들리고, 몸통이 그 에너지를 받아 '둥' 하는 짧은 울림(bloom)을 만든 뒤 빠르게 감쇠한다. 재즈 연주자는 손가락 힘을 덜 들이도록 현과 지판 사이의 높이(action)를 낮추는 경우가 많고, 무대에서는 브리지에 단 픽업과 마이크를 함께 써서 소리를 키운다. 오래된 재즈·로커빌리 녹음의 짧고 '퉁퉁' 하는 소리는 거트(gut, 동물 창자로 만든) 현에서 나온 것이다.",
+    "range": {
+      "low": "E1",
+      "high": "G3",
+      "lowMidi": 28,
+      "highMidi": 55,
+      "sweetSpot": "G1–C3",
+      "sweetLowMidi": 31,
+      "sweetHighMidi": 48,
+      "notes": "더블베이스와 똑같이 기보음보다 한 옥타브 낮게 소리 나며 낮은음자리표로 적는다. 워킹 베이스는 대부분 E1–C3 사이에서 움직이고, 솔로에서는 엄지 포지션으로 G3 위까지 올라간다. Logic Pro 표기로는 최저음 E1(MIDI 28)이 E0으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["둥근 round", "나무 울림의 woody", "따뜻한 warm", "퍼커시브한 percussive", "탄력 있는 bouncy", "어쿠스틱한 acoustic"],
+      "low": "E현·A현(E1–D2)은 '둥' 하는 묵직한 어택 뒤에 몸통의 깊은 울림이 짧게 퍼진다. 템포가 빨라도 음과 음이 뭉개지지 않고 또렷한 박을 만든다.",
+      "mid": "D현·G현(D2–C3)은 워킹 베이스가 가장 많이 머무는 구간으로, 음높이와 나무 울림이 가장 균형 있게 들린다.",
+      "high": "엄지 포지션 음역(C3 이상)은 가늘고 노래하는 솔로 음색이 된다. 어택 소리가 상대적으로 커져서 손가락이 현을 치는 질감이 잘 들린다."
+    },
+    "articulations": [
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato (Jazz)",
+        "ko": "검지와 중지의 옆면으로 현을 옆으로 당겼다 놓는다. 어택은 둥글고, '둥' 하고 퍼진 울림이 빨리 사라진다. 업라이트 베이스의 기본 주법이다.",
+        "suno": "Play a walking line with jazz pizzicato, plucking with the side of the fingers, round woody attacks that bloom and decay quickly."
+      },
+      {
+        "id": "slap",
+        "name": "Slap",
+        "ko": "현을 강하게 당겨 지판에 '탁' 부딪히게 하고, 손바닥으로 현을 쳐서 타악기 소리를 섞는다. 로커빌리와 초기 스윙에서 쓰는 주법이다.",
+        "suno": "Play a rockabilly slap bass pattern, each note pulled so it snaps against the fingerboard, followed by percussive clicks of the hand slapping the strings."
+      },
+      {
+        "id": "dead-notes",
+        "name": "Dead notes / Ghost notes",
+        "ko": "왼손으로 현을 누르지 않고 대기만 한 채 뜯어 음높이 없는 '툭' 소리를 낸다. 셔플과 스윙에서 셋잇단 리듬을 채운다.",
+        "suno": "Play a swinging line with muted dead notes, pitchless thumps between the pitched notes that fill in the triplet feel."
+      },
+      {
+        "id": "slide",
+        "name": "Slide",
+        "ko": "손가락을 긴 지판 위에서 미끄러뜨려 음을 잇는다. 프렛이 없어 완전히 매끄럽고, 프레이즈 끝을 부드럽게 떨어뜨릴 때 자주 쓴다.",
+        "suno": "Play a bass line with smooth slides along the fingerboard, sliding into target notes and gliding down at the ends of phrases."
+      },
+      {
+        "id": "double-stops",
+        "name": "Double stops",
+        "ko": "두 현을 동시에 뜯어 화음을 만든다. 발라드의 마지막 음이나 솔로에서 따뜻한 화음을 더한다.",
+        "suno": "Play warm double stops, plucking two strings together to sound open fifths, sixths and tenths at the ends of phrases."
+      },
+      {
+        "id": "arco",
+        "name": "Arco (in jazz)",
+        "ko": "재즈에서도 가끔 활을 쓴다. 발라드 인트로나 솔로에서 활로 선율을 켜면 피치카토와 전혀 다른 부드럽고 거친 지속음이 난다.",
+        "suno": "Play a slow jazz ballad melody with the bow, arco, warm and slightly rough, with gentle swells."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "현을 살짝 대고 뜯어 맑은 종소리 같은 배음을 낸다. 솔로에서 장식으로 쓴다.",
+        "suno": "Play a short solo phrase decorated with ringing natural harmonics, clear bell-like tones on the upper strings."
+      }
+    ],
+    "dynamics": {
+      "overview": "업라이트 베이스의 셈여림은 손가락이 현을 얼마나 깊이 당기는지(dig in)로 정해진다. 깊이 당겨 세게 뜯으면 어택이 커지고 현이 지판에 부딪히는 소리까지 섞이며, 가볍게 뜯으면 둥글고 부드럽게 퍼진다. 음 길이도 중요해서, 같은 워킹 라인이라도 음을 길게 이어 주면 부드럽게, 짧게 끊으면 경쾌하게 들린다.",
+      "techniques": [
+        {
+          "id": "dig-in",
+          "name": "Dig in (Attack 강약)",
+          "ko": "같은 워킹 라인을 아주 가볍게 시작해 점점 깊이 당겨 세게 뜯는다. 세게 칠수록 어택이 커지고 현이 지판에 부딪히는 소리가 섞인다.",
+          "suno": "Play the same walking line four times, starting with light, soft plucking and digging in harder each time until the strings snap against the fingerboard."
+        },
+        {
+          "id": "note-length",
+          "name": "Long vs short notes",
+          "ko": "음을 다음 음까지 길게 이어 주는 연주와 짧게 끊는 연주를 번갈아 한다. 길게 이으면 부드러운 스윙이 되고, 짧게 끊으면 통통 튀는 리듬이 된다.",
+          "suno": "Play a walking line first with long, connected legato notes that ring into each other, then with short, clipped notes that bounce."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato",
+          "ko": "발라드의 긴 음에 왼손 비브라토를 걸어 노래하듯 흔들리게 한다.",
+          "suno": "Play a slow ballad line with long plucked notes, each one held and shaped with a warm, slow left-hand vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "walking-bass",
+        "name": "Walking bass",
+        "ko": "4분음표로 한 박에 한 음씩 걸어가듯 코드 진행을 그린다. 재즈 리듬 섹션의 심장이다.",
+        "suno": "Play a walking bass line as it would support a jazz combo, but performed alone, steady quarter notes outlining a swinging chord progression."
+      },
+      {
+        "id": "two-feel",
+        "name": "Two-feel",
+        "ko": "한 마디에 2분음표 두 개만 쳐서 여유 있는 느낌을 만든다. 재즈 스탠더드의 첫 코러스에서 자주 쓰고, 이후 워킹으로 넘어간다.",
+        "suno": "Play a relaxed two-feel bass part with half notes on beats one and three, as it would start a jazz standard, then switch into a walking line, but performed alone."
+      },
+      {
+        "id": "latin-tumbao",
+        "name": "Latin tumbao",
+        "ko": "살사의 툼바오(tumbao)처럼 첫 박을 비우고 2박 뒤의 엇박과 4박에 음을 찍는 라틴 베이스 패턴. 음이 다음 마디로 미리 넘어가는 느낌(anticipation)이 핵심이다.",
+        "suno": "Play a Latin salsa tumbao bass pattern with anticipated notes on the 'and' of two and on beat four, as it would lock with a conga player, but performed alone."
+      },
+      {
+        "id": "rockabilly-slap",
+        "name": "Rockabilly slap",
+        "ko": "음과 손바닥 타격음을 번갈아 내서 베이스 혼자 드럼 같은 리듬을 만든다.",
+        "suno": "Play a fast rockabilly slap bass groove, alternating plucked notes with percussive slaps, driving like a drummer, but performed alone."
+      },
+      {
+        "id": "jazz-solo",
+        "name": "Jazz solo",
+        "ko": "리듬 반주에서 벗어나 선율적인 즉흥 솔로를 한다. 엄지 포지션의 높은 음역과 슬라이드가 자주 쓰인다.",
+        "suno": "Play a melodic improvised jazz bass solo, conversational phrases, slides into high thumb-position notes and swinging rhythms."
+      }
+    ],
+    "listenFor": [
+      "어택 직후 '둥' 하고 퍼졌다가 빨리 사라지는 나무 몸통의 울림(bloom)을 들어 본다. 일렉트릭 베이스는 여운이 훨씬 길고 고르다.",
+      "워킹 라인에서 음과 음이 박마다 또렷하게 분리되며 스윙의 흔들림이 느껴지는지 확인한다.",
+      "손가락이 현을 치는 소리와 현이 지판에 부딪히는 '탁' 하는 잡음이 음색의 일부로 들리는지 확인한다.",
+      "같은 악기의 오케스트라 arco 소리와 비교하면, 재즈 피치카토는 어택이 짧고 리듬이 앞으로 나아가는지 들어 본다.",
+      "슬랩 주법에서 음 사이사이에 들리는 손바닥 타격음이 스네어 드럼처럼 리듬을 채우는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "double-bass",
+        "tip": "물리적으로 같은 악기다. 활로 긴 음을 켜고 오케스트라 잔향과 함께 들리면 더블베이스 항목, 손가락으로 짧게 뜯으며 박마다 걷듯 움직이는 재즈·팝 리듬이면 이 업라이트 베이스 항목으로 구분한다."
+      },
+      {
+        "id": "electric-bass",
+        "tip": "일렉트릭 베이스는 어택이 단단하고 여운이 길고 고르게 유지된다. 업라이트는 '둥' 하고 퍼졌다가 빨리 사라지며, 프렛이 없어 음정이 미세하게 흔들리고 나무 울림이 섞인다."
+      },
+      {
+        "id": "fretless-bass",
+        "tip": "둘 다 프렛 없이 미끄러진다. 프렛리스는 픽업 소리라 지속음이 길고 '므와' 울림이 있고, 업라이트는 어택 뒤 울림이 빨리 사라지며 나무 몸통의 공기감이 있다."
+      }
+    ],
+    "references": [
+      { "title": "So What", "by": "Miles Davis (bass: Paul Chambers)", "why": "앨범 Kind of Blue의 첫 곡으로, 베이스가 주제 선율을 맡는 도입부와 이어지는 워킹 베이스를 들을 수 있다." },
+      { "title": "Haitian Fight Song", "by": "Charles Mingus", "why": "베이스 독주로 시작해, 깊이 당겨 뜯는 거친 피치카토와 블루스 감성을 들을 수 있다." },
+      { "title": "Sunday at the Village Vanguard", "by": "Bill Evans Trio (bass: Scott LaFaro)", "why": "베이스가 반주에 머물지 않고 피아노와 대화하듯 선율을 주고받는 재즈 피아노 트리오의 교과서." },
+      { "title": "Rock This Town", "by": "Stray Cats (bass: Lee Rocker)", "why": "로커빌리 슬랩 업라이트 베이스가 드럼처럼 리듬을 끌고 가는 소리를 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "upright bass",
+      "descriptor": "warm, woody, round upright bass tone with a percussive pizzicato bloom",
+      "loop": "repeating one-bar walking bass figure",
+      "excludeAdd": ["electric bass", "guitar", "saxophone", "horns"],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "스윙 워킹 베이스",
+          "goal": "4분음표 워킹 라인이 혼자서도 스윙을 만드는 방식을 듣는다.",
+          "style": "Solo upright bass swinging walking bass line through a jazz blues, steady quarter notes with chromatic approach tones, occasional triplet skips and dead notes, warm woody pizzicato. Only one upright bass is playing. Dry, close-miked jazz club recording, no drums, no piano. Instrumental, 132 BPM."
+        },
+        {
+          "title": "밍거스풍 블루스 독주",
+          "goal": "깊이 당겨 뜯는 거친 피치카토와 슬라이드가 만드는 표현력을 듣는다.",
+          "style": "Solo upright bass bluesy improvisation, dramatic dig-in pizzicato, strings snapping against the fingerboard, long slides, double stops and sudden tempo changes, raw and emotional. Only one upright bass is playing. Dry, close-miked live recording, no accompaniment. Instrumental, free tempo around 80 BPM."
+        },
+        {
+          "title": "로커빌리 슬랩",
+          "goal": "음과 손바닥 타격음이 번갈아 나오며 베이스가 드럼 역할까지 하는 소리를 듣는다.",
+          "style": "Solo upright bass rockabilly slap, fast driving notes alternating with percussive clicky slaps of the hand on the strings, energetic 1950s feel. Only one upright bass is playing. Dry, close-miked studio recording, no drums, no guitars. Instrumental, 168 BPM."
+        },
+        {
+          "title": "라틴 툼바오",
+          "goal": "엇박에 미리 찍는 라틴 베이스의 리듬 감각을 듣는다.",
+          "style": "Solo upright bass Latin salsa tumbao, anticipated bass notes on the and of two and on beat four, tied over the bar line, deep round pizzicato, hypnotic and syncopated. Only one upright bass is playing. Dry studio recording, no congas, no piano. Instrumental, 170 BPM."
+        },
+        {
+          "title": "재즈 발라드 arco와 하모닉스",
+          "goal": "재즈에서도 쓰이는 활 연주와 하모닉스의 부드러운 색채를 듣는다.",
+          "style": "Solo upright bass jazz ballad, opening with a warm bowed arco melody, then soft pizzicato with long sustained notes, gentle vibrato and ringing harmonics, intimate late-night mood. Only one upright bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 60 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Bass/Upright Studio Bass",
+          "hint": "Upright Jazz Bass 샘플을 쓰는 재즈 업라이트 베이스. 둥근 피치카토 어택과 나무 울림이 있어 워킹 베이스의 첫 선택지다."
+        },
+        {
+          "path": "Bass/Upright Ballad Bass",
+          "hint": "이름처럼 발라드용으로 녹음한 업라이트 베이스 샘플. 더 부드럽고 길게 울리는지 Upright Studio Bass와 비교해 보고, 느린 재즈 발라드나 어쿠스틱 팝에 쓴다."
+        },
+        {
+          "path": "Bass/Upright Baby Bass",
+          "hint": "World 폴더의 Latin Baby Bass 샘플을 쓰는 패치. Baby Bass는 작은 몸통에 픽업을 단 전기 업라이트 베이스로, 살사 같은 라틴 음악의 둥글고 깊은 툼바오에 쓴다."
+        },
+        {
+          "path": "Piano/Piano & Upright Bass",
+          "hint": "Upright Jazz Bass 샘플과 Steinway 피아노 샘플을 하나로 묶은 조합 패치. 건반 어느 구간에서 어떤 악기가 나는지 먼저 확인한 뒤, 재즈 트리오 스케치를 한 트랙으로 빠르게 만들 때 쓴다."
+        },
+        {
+          "path": "Studio Strings/Studio Double Basses",
+          "hint": "오케스트라 더블베이스 섹션. Pizzicato Articulation이 있지만 여러 명이 함께 뜯는 오케스트라 피치카토라 재즈 워킹에는 맞지 않는다. 같은 악기의 두 어법을 비교할 때만 쓴다."
+        }
+      ],
+      "tips": "재즈 워킹 베이스는 Upright Studio Bass, 느린 발라드는 Upright Ballad Bass, 살사·라틴은 Upright Baby Bass가 기본 선택이다. 실제 연주자는 같은 음이 이어져도 세기와 길이가 조금씩 다르므로, velocity를 음마다 조금씩 흔들고 음 길이를 다음 음 직전까지 채우거나 살짝 끊어 스윙의 느낌을 만든다. 슬라이드는 Pitch Bend 휠로 그린다. 같은 악기라도 활로 켜는 오케스트라 소리가 필요하면 더블베이스 항목의 Studio Double Basses를 쓴다."
+    },
+    "midi": { "kind": "pitched" }
+  }
+]

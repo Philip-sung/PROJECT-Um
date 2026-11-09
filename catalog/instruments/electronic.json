@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "synth-pad",
+    "family": "electronic",
+    "subgroup": "신시사이저",
+    "nameKo": "신스 패드",
+    "nameEn": "Synth Pad",
+    "aka": [
+      "Pad",
+      "Synth Strings",
+      "Ambient Pad"
+    ],
+    "summary": "느리게 피어올라 길게 지속되는 신시사이저 화음 음색. 곡의 배경을 공기처럼 채우는 역할을 하며, 필터와 모듈레이션으로 천천히 움직이는 따뜻하고 넓은 소리가 특징이다.",
+    "mechanism": "신시사이저의 소리는 세 단계를 거쳐 만들어진다. 먼저 오실레이터(oscillator)가 톱니파(sawtooth)·사각파(square)·삼각파·사인파 같은 기본 파형을 만든다. 파형마다 배음이 정해진 비율로 들어 있어서, 이 단계가 소리의 재료를 정한다. 다음으로 필터(filter)가 그 배음 가운데 일부를 깎는다. 패드에는 주로 높은 배음을 줄이는 low-pass 필터를 써서 소리를 부드럽게 만들고, 필터가 열리는 정도를 cutoff라고 부른다. 마지막으로 엔벨로프(envelope)가 소리의 시간 모양을 정한다. 엔벨로프는 attack(소리가 커지는 시간), decay(줄어드는 시간), sustain(누르는 동안 유지되는 크기), release(손을 뗀 뒤 사라지는 시간)의 네 값으로 이루어지고, 패드는 attack과 release를 길게 잡아 소리가 서서히 피어났다가 천천히 사라지게 한다. 여기에 음정을 조금씩 어긋나게 한 오실레이터를 여러 개 겹치고(unison detune), LFO라는 느린 반복 진동으로 필터나 음량을 흔들어 소리가 살아 움직이게 만든다.",
+    "range": {
+      "low": "C2",
+      "high": "C6",
+      "lowMidi": 36,
+      "highMidi": 84,
+      "sweetSpot": "C3–C5",
+      "sweetLowMidi": 48,
+      "sweetHighMidi": 72,
+      "notes": "신시사이저에는 물리적 음역 제한이 없다. 이 범위는 편곡에서 패드가 실제로 쓰이는 구간이다. C2 아래로 내려가면 베이스와 부딪쳐 탁해지고, C6 위는 얇아져 패드보다 반짝이는 효과음에 가까워진다. Logic Pro는 가온 C를 C3로 표기한다."
+    },
+    "timbre": {
+      "keywords": [
+        "넓은 wide",
+        "따뜻한 warm",
+        "공기 같은 airy",
+        "몽환적인 dreamy",
+        "풍성한 lush",
+        "천천히 변하는 evolving"
+      ],
+      "low": "C2–B2의 패드는 두껍고 어두운 바닥을 만들지만, 베이스와 겹치면 금세 탁해진다. 이 음역에서는 화음을 5도나 옥타브처럼 넓게 둔다.",
+      "mid": "C3–C5는 패드의 본래 자리다. 3~4음 화음이 사람 목소리 음역과 겹치며 곡 전체를 감싸는 따뜻한 배경이 된다.",
+      "high": "C5 이상은 필터를 열면 반짝이고 공기 같은 질감이 되어, 현악기의 고음 지속음처럼 곡의 위쪽 공간을 채운다."
+    },
+    "articulations": [
+      {
+        "id": "slow-attack",
+        "name": "Slow Attack Swell",
+        "ko": "엔벨로프의 attack을 길게 잡아 소리가 아무 어택 없이 서서히 피어오르게 한다. 패드의 가장 기본적인 성격이다.",
+        "suno": "Play long chords that fade in slowly with no attack at all, each one blooming gently out of silence."
+      },
+      {
+        "id": "filter-sweep",
+        "name": "Filter Sweep",
+        "ko": "필터의 cutoff를 천천히 열고 닫아 소리가 어두움에서 밝음으로, 다시 어두움으로 움직이게 한다.",
+        "suno": "Hold a sustained chord while a low-pass filter slowly sweeps open from dark and muffled to bright and airy, then closes again."
+      },
+      {
+        "id": "long-release",
+        "name": "Long Release Tails",
+        "ko": "release를 길게 잡아 건반을 뗀 뒤에도 소리가 오래 남게 한다. 화음이 바뀔 때 앞 화음의 꼬리가 다음 화음에 스며든다.",
+        "suno": "Play slow chord changes where each chord keeps ringing and fading long after it is released, the tails overlapping softly."
+      },
+      {
+        "id": "unison-detune",
+        "name": "Unison Detune / Chorus",
+        "ko": "음정을 조금씩 어긋나게 한 오실레이터 여러 개를 겹쳐 소리를 넓고 두껍게 만든다. 좌우로 퍼지는 풍성함이 생긴다.",
+        "suno": "Play warm chords with many slightly detuned oscillators stacked together, a wide, thick, shimmering stereo sound."
+      },
+      {
+        "id": "lfo-motion",
+        "name": "LFO Movement",
+        "ko": "LFO라는 느린 반복 진동으로 필터·음량·좌우 위치를 천천히 흔들어 정지된 화음이 숨 쉬듯 움직이게 한다.",
+        "suno": "Hold one sustained chord that slowly breathes and pulses as its brightness and stereo position gently move back and forth."
+      },
+      {
+        "id": "sidechain-pumping",
+        "name": "Sidechain Pumping",
+        "ko": "킥 드럼에 맞춰 패드의 음량을 순간적으로 눌렀다 놓아 '훅훅' 펌핑하는 리듬을 만든다. EDM과 하우스에서 패드를 리듬 악기로 바꾸는 기법이다.",
+        "suno": "Play sustained chords that pump rhythmically on every beat, ducking and swelling back like dance music sidechain compression, with no drums audible."
+      },
+      {
+        "id": "evolving-texture",
+        "name": "Evolving Texture (Wavetable / Granular)",
+        "ko": "여러 파형을 차례로 훑는 wavetable 합성이나, 소리를 아주 잘게 쪼개 다시 뿌리는 granular 합성으로 음색 자체가 시간에 따라 계속 변하게 한다. 앰비언트와 영화 음악의 배경으로 쓴다.",
+        "suno": "Hold a single evolving drone chord whose texture slowly morphs and shimmers, grainy and alive, constantly changing color."
+      },
+      {
+        "id": "mod-wheel-morph",
+        "name": "Mod Wheel Morph",
+        "ko": "연주 중 mod wheel을 올려 음색을 실시간으로 바꾼다. Logic의 신스 패치 중에는 mod wheel에 필터나 모듈레이션 깊이를 연결해 둔 것이 많으니 직접 움직여 확인한다.",
+        "suno": "Play slow chords while the sound gradually morphs from soft and simple to bright and complex, as if a performer were slowly turning a control knob."
+      }
+    ],
+    "dynamics": {
+      "overview": "패드는 손의 세기(velocity)보다 attack 길이, 필터가 열린 정도, 볼륨·expression 자동화로 셈여림을 만드는 경우가 많다. 같은 화음이라도 필터가 닫히면 멀고 작게, 열리면 가깝고 크게 들린다는 점이 핵심이다. MIDI controller에서는 mod wheel과 expression pedal이 사실상 셈여림 손잡이가 된다.",
+      "techniques": [
+        {
+          "id": "volume-swell",
+          "name": "Volume Swell",
+          "ko": "화음을 누른 채 음량을 아주 작게부터 크게 키운 뒤 다시 줄인다.",
+          "suno": "Hold a single chord that swells from almost silent to full and loud, then slowly fades back to nothing."
+        },
+        {
+          "id": "filter-crescendo",
+          "name": "Filter-opening Crescendo",
+          "ko": "음량은 그대로 두고 필터만 열어 소리가 가까워지고 커지는 듯한 착각을 만든다. 신시사이저 셈여림의 핵심 원리다.",
+          "suno": "Hold a chord at a steady volume while the filter slowly opens, so it feels like it is growing louder and closer only through brightness."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "harmonic-bed",
+        "name": "Harmonic bed",
+        "ko": "주선율 아래에서 화음을 길게 깔아 곡의 공간을 채운다.",
+        "suno": "Play a slow, sustained four-chord progression as a soft harmonic bed, the kind of pad that sits under a vocal or lead melody, but performed alone."
+      },
+      {
+        "id": "ambient-drone",
+        "name": "Ambient drone",
+        "ko": "한두 화음을 길게 유지하며 질감만 천천히 변하게 해 명상적인 공간을 만든다.",
+        "suno": "Play a slowly evolving ambient drone on one or two chords, spacious, calm and meditative, performed alone."
+      },
+      {
+        "id": "eighties-pad",
+        "name": "80s synth-pop chord pad",
+        "ko": "80년대 신스팝처럼 밝은 화음 패드로 곡의 분위기를 정한다.",
+        "suno": "Play bright, lush 1980s synth-pop chord pads with a slight chorus, uplifting and nostalgic, performed alone."
+      },
+      {
+        "id": "trance-pad",
+        "name": "Trance supersaw pad",
+        "ko": "수많은 톱니파를 겹친 supersaw 패드에 펌핑을 걸어 EDM 클라이맥스를 채운다.",
+        "suno": "Play huge, euphoric supersaw trance chords pumping in time with an implied beat, wide and emotional, performed alone with no drums."
+      },
+      {
+        "id": "film-tension",
+        "name": "Cinematic tension bed",
+        "ko": "영화 장면 아래에 어둡게 깔리는 긴장감 있는 지속음이다.",
+        "suno": "Play a dark, ominous cinematic pad that slowly grows in tension, low and brooding with subtle movement, performed alone."
+      }
+    ],
+    "listenFor": [
+      "소리의 시작이 어택 없이 서서히 피어오르는지 듣고, attack 시간이 몇 박쯤인지 귀로 가늠해 본다.",
+      "화음을 바꿀 때 앞 화음의 꼬리(release)가 얼마나 남아 다음 화음과 겹치는지 듣는다.",
+      "정지된 화음 안에서 밝기·좌우 위치·음량이 천천히 움직이는 LFO의 변화를 찾는다.",
+      "여러 오실레이터가 살짝 어긋나 생기는 넓고 출렁이는 두께(detune)를 헤드폰으로 확인한다.",
+      "필터가 열리고 닫힐 때 음량은 같은데도 소리가 가까워지고 멀어지는 듯 들리는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "string-ensemble",
+        "tip": "현악 합주에는 활을 바꿀 때의 미세한 끊김, 연주자마다 다른 비브라토, 활이 현을 긁는 소리가 있다. 신스 패드는 이런 불규칙함 없이 매끈하고, 대신 필터가 열리고 닫히는 전자적인 움직임이 있다."
+      },
+      {
+        "id": "organ",
+        "tip": "오르간은 건반을 누르는 즉시 소리가 시작되어 일정하게 유지되고 손을 떼면 바로 멈춘다. 패드는 대개 천천히 피어오르고, 손을 뗀 뒤에도 꼬리가 길게 남는다."
+      },
+      {
+        "id": "mellotron",
+        "tip": "Mellotron의 현악·합창은 실제 녹음이라 음정이 살짝 흔들리고 테이프 잡음이 있으며, 약 8초가 지나면 소리가 끊긴다. 신스 패드는 매끈하고 원하는 만큼 무한히 지속된다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Blade Runner (Original Soundtrack)",
+        "by": "Vangelis",
+        "why": "Yamaha CS-80으로 만든 따뜻하고 넓은 패드가 영화 전체의 공기를 만든다."
+      },
+      {
+        "title": "Oxygène",
+        "by": "Jean-Michel Jarre",
+        "why": "70년대 아날로그 신시사이저와 스트링 머신으로 만든 패드와 효과음의 고전이다."
+      },
+      {
+        "title": "An Ending (Ascent)",
+        "by": "Brian Eno",
+        "why": "어택 없이 피어오르는 느린 패드만으로 이루어진 앰비언트 음악의 대표곡이다."
+      }
+    ],
+    "suno": {
+      "noun": "synth pad",
+      "descriptor": "warm, lush analog synth pad with a slow attack, gentle filter movement and a wide detuned stereo image",
+      "loop": "slowly evolving sustained chord progression",
+      "excludeAdd": [
+        "string section",
+        "lead melody",
+        "bass"
+      ],
+      "excludeRemove": [
+        "synthesizers"
+      ],
+      "explore": [
+        {
+          "title": "Blade Runner식 아날로그 패드",
+          "goal": "필터가 부풀어 오르는 따뜻한 폴리포닉 아날로그 패드의 표정을 듣는다.",
+          "style": "Solo synth pad in the style of Vangelis, warm brassy polyphonic analog chords with a slow attack, expressive filter swells and a long hall reverb, melancholic and cinematic. Only one synth pad is playing. Studio recording, no drums, no melody instruments. Instrumental, 60 BPM."
+        },
+        {
+          "title": "앰비언트 진화 텍스처",
+          "goal": "음색 자체가 시간에 따라 바뀌는 granular·wavetable 계열 패드의 움직임을 듣는다.",
+          "style": "Solo ambient synth pad, one slowly evolving granular texture that morphs over time, shimmering and grainy, deep and spacious with very slow movement. Only one synth pad is playing. Clean studio recording with long reverb, no beat. Instrumental, 50 BPM."
+        },
+        {
+          "title": "트랜스 supersaw 펌핑",
+          "goal": "detune된 톱니파를 겹친 두께와 사이드체인 펌핑의 리듬을 듣는다.",
+          "style": "Solo synth pad of huge detuned supersaw chords pumping rhythmically like sidechain compression on every beat, a euphoric trance progression. Only one synth pad is playing. Clean digital recording, no kick drum heard, no lead. Instrumental, 138 BPM."
+        },
+        {
+          "title": "필터 스윕 연구",
+          "goal": "같은 화음에서 필터 cutoff만 움직일 때 음색이 얼마나 극적으로 바뀌는지 듣는다.",
+          "style": "Solo synth pad holding one chord at a time while a resonant low-pass filter sweeps slowly from closed and dark to fully open and bright, then back down, warm analog character. Only one synth pad is playing. Dry studio recording, no other instruments. Instrumental, 80 BPM."
+        },
+        {
+          "title": "80년대 신스팝 화음",
+          "goal": "chorus가 걸린 밝은 폴리포닉 패드가 곡의 분위기를 정하는 방식을 듣는다.",
+          "style": "Solo synth pad in 1980s synth-pop style, bright chorused polyphonic chords with a medium attack, nostalgic and uplifting, a simple chord progression. Only one synth pad is playing. Dry studio recording, no drums, no bass. Instrumental, 112 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Synthesizer/Pad/Classic Analog Pad",
+          "hint": "Retro Synth로 만든 고전 아날로그 패드에 Tremolo를 더한 패치다. Retro Synth 화면에 오실레이터·필터·엔벨로프가 한눈에 보여 원리 학습용으로 가장 좋다."
+        },
+        {
+          "path": "Synthesizer/Pad/Los Angeles 2019",
+          "hint": "Retro Synth에 Phaser를 건 패치로, 이름처럼 Blade Runner(2019년 LA가 배경)의 Vangelis 패드를 떠올리게 하는 음색이다."
+        },
+        {
+          "path": "Synthesizer/Pad/Warm Synth Pad",
+          "hint": "Alchemy 기반의 따뜻한 범용 패드다. 팝·발라드 배경 화음의 무난한 출발점이다."
+        },
+        {
+          "path": "Synthesizer/Pad/Massive Trance Pad",
+          "hint": "ES2 기반에 Spreader로 좌우를 넓힌 트랜스용 대형 패드다. supersaw처럼 꽉 찬 EDM 화음에 쓴다."
+        },
+        {
+          "path": "Synthesizer/Pad/Pumping Motion",
+          "hint": "ES2 패드에 Compressor와 Tape Delay를 더한 패치로, 이름처럼 펌핑하는 움직임을 들려준다. 사이드체인 펌핑 개념을 듣는 예시로 쓴다."
+        },
+        {
+          "path": "Synthesizer/Pad/Hypersweep",
+          "hint": "ES2 기반 패드로, 이름처럼 스윕(sweep) 움직임이 두드러진다. 필터가 열리고 닫히며 소리가 변하는 과정을 듣기 좋다."
+        },
+        {
+          "path": "Synthesizer/Pad/Ambient Modwheel Morpher",
+          "hint": "ES2에 AutoFilter와 SilverVerb를 건 앰비언트 패드다. 이름처럼 mod wheel로 음색이 변하므로 MIDI controller의 mod wheel을 움직이며 연주한다."
+        },
+        {
+          "path": "Synthesizer/Pad/Vowel Pad",
+          "hint": "Alchemy 기반의 모음(vowel) 질감 패드다. '아'나 '오' 같은 사람 목소리 느낌이 섞인다."
+        },
+        {
+          "path": "Synthesizer/Strings/Vintage Synth Strings",
+          "hint": "ES2로 만든 70~80년대 스트링 머신풍 패드다. 현악 합주와 신스 패드의 경계를 비교할 때 쓴다."
+        },
+        {
+          "path": "Synthesizer/Soundscape/Infinite Drone",
+          "hint": "Alchemy 기반의 끝없이 이어지는 드론이다. 앰비언트·영화 음악의 배경 텍스처에 쓴다."
+        }
+      ],
+      "tips": "Logic의 Synthesizer 카테고리에는 약 1,170개의 패치가 있어서 모두 듣는 것은 현실적이지 않다. 여기 고른 10개는 Pad·Strings·Soundscape 하위 폴더에서 성격이 겹치지 않도록 뽑은 대표 표본이다. 원리 학습은 Retro Synth 기반의 Classic Analog Pad로 시작한다. Retro Synth 화면에서 attack·release와 필터 cutoff를 직접 돌려 보며 소리 변화를 익힌다. 그다음 Alchemy 패치(Warm Synth Pad·Vowel Pad·Infinite Drone)와 ES2 패치(Massive Trance Pad·Hypersweep)를 비교해 엔진에 따른 질감 차이를 듣는다. 같은 하위 폴더의 다른 패치는 이 표본을 기준으로 '더 밝은지, 더 움직이는지'를 메모하며 넓혀 간다. MIDI controller로 칠 때는 레가토로 화음을 바꾸고, mod wheel과 expression pedal을 셈여림 손잡이로 쓴다. 서스테인 페달은 release가 긴 패드에서 화음을 흐리게 만들기 쉬우므로 짧게 쓴다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "synth-lead",
+    "family": "electronic",
+    "subgroup": "신시사이저",
+    "nameKo": "신스 리드",
+    "nameEn": "Synth Lead",
+    "aka": [
+      "Lead Synth",
+      "Mono Lead",
+      "Solo Synth"
+    ],
+    "summary": "주선율이나 솔로를 맡는 신시사이저 음색. 보통 한 번에 한 음만 내는 모노포닉(monophonic) 소리로, 음과 음 사이를 미끄러지는 glide와 pitch bend로 사람 목소리나 기타처럼 노래한다.",
+    "mechanism": "오실레이터가 톱니파나 사각파처럼 배음이 많은 파형을 만들어 밝고 또렷한 재료를 준다. 필터는 이 배음을 깎는데, resonance 값을 올리면 cutoff 근처의 배음이 강조되어 '삐융' 하는 특유의 날카로운 소리가 난다. 엔벨로프는 attack을 짧게, sustain을 높게 잡아 음이 즉시 시작되고 건반을 누르는 동안 유지되게 한다. 리드는 대개 모노포닉으로 설정해 새 음을 누르면 이전 음이 끊기고, portamento(glide)를 켜면 이전 음에서 새 음으로 음정이 미끄러진다. 여기에 mod wheel로 LFO 비브라토를 더하고 pitch bend wheel로 음을 구부리면 노래하는 듯한 표현이 생긴다.",
+    "range": {
+      "low": "C3",
+      "high": "C7",
+      "lowMidi": 48,
+      "highMidi": 96,
+      "sweetSpot": "C4–C6",
+      "sweetLowMidi": 60,
+      "sweetHighMidi": 84,
+      "notes": "신시사이저에는 물리적 음역 제한이 없다. 이 범위는 리드 선율이 실제로 놓이는 구간이다. 리드는 보컬 음역(C4–C6) 근처나 그 위에 둘 때 가장 잘 들린다. Logic Pro는 가온 C를 C3로 표기한다."
+    },
+    "timbre": {
+      "keywords": [
+        "날카로운 cutting",
+        "밝은 bright",
+        "노래하는 singing",
+        "공격적인 aggressive",
+        "미끄러지는 gliding",
+        "윙윙거리는 buzzy"
+      ],
+      "low": "C3–B3의 리드는 두껍고 으르렁거리며 베이스와 리드의 중간 같은 존재감을 가진다. 필터를 열면 공격적인 록 리프처럼 들린다.",
+      "mid": "C4–C6는 리드가 가장 잘 노래하는 구간이다. 사람 목소리와 같은 높이라 귀가 가장 먼저 따라가는 주선율의 자리다.",
+      "high": "C6 이상은 귀를 찌르듯 날카롭고 얇아진다. 클라이맥스의 짧은 외침이나 높은 휘파람 같은 리드에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "glide",
+        "name": "Portamento / Glide",
+        "ko": "이전 음에서 다음 음으로 음정이 미끄러지게 한다. glide 시간을 길게 하면 '우웅' 하고 늘어지고, 짧게 하면 살짝만 미끄러진다.",
+        "suno": "Play a singing synth melody with smooth portamento glide, the pitch sliding audibly from each note to the next."
+      },
+      {
+        "id": "pitch-bend",
+        "name": "Pitch Bend",
+        "ko": "pitch bend wheel로 음을 반음이나 온음 위아래로 구부린다. 기타의 벤딩처럼 감정을 싣는 기법이다.",
+        "suno": "Play an expressive synth lead that bends notes up and down like a guitar, with long pitch bends into and out of the melody notes."
+      },
+      {
+        "id": "mod-vibrato",
+        "name": "Mod Wheel Vibrato",
+        "ko": "mod wheel을 올리면 LFO가 음정을 주기적으로 흔들어 비브라토가 생긴다. 긴 음의 끝에서 서서히 걸면 노래처럼 들린다.",
+        "suno": "Play long sustained lead notes that begin perfectly straight and gradually develop a wide vibrato toward the end."
+      },
+      {
+        "id": "mono-legato",
+        "name": "Mono Legato",
+        "ko": "모노 모드에서 음을 겹쳐 누르면 엔벨로프가 다시 시작되지 않고 음정만 바뀐다. 빠른 패시지가 매끄럽게 이어진다.",
+        "suno": "Play a fast, flowing monophonic synth line where connected notes slur together smoothly without re-attacking."
+      },
+      {
+        "id": "resonant-filter",
+        "name": "Resonant Filter Sweep",
+        "ko": "resonance를 높인 필터의 cutoff를 움직여 '와우' 하거나 '삐융' 하는 소리를 만든다.",
+        "suno": "Play a funky lead line with a highly resonant filter sweeping open and closed, squelchy and vocal."
+      },
+      {
+        "id": "osc-sync",
+        "name": "Oscillator Sync",
+        "ko": "한 오실레이터가 다른 오실레이터의 주기에 맞춰 강제로 다시 시작하게 하는 기법이다. 음정을 움직이면 찢어지는 듯한 금속성 '위잉' 소리가 난다.",
+        "suno": "Play an aggressive, tearing sync lead with a metallic, ripping tone that sweeps through harmonics on every note."
+      },
+      {
+        "id": "supersaw",
+        "name": "Supersaw Unison",
+        "ko": "어긋나게 조율한 톱니파 여러 개를 겹쳐 넓고 거대한 리드를 만든다. 트랜스와 EDM 훅의 표준이다.",
+        "suno": "Play an anthemic EDM hook on a huge, wide supersaw lead, many detuned saw waves stacked together."
+      },
+      {
+        "id": "square-chiptune",
+        "name": "Square Wave (Chiptune)",
+        "ko": "사각파만 써서 속이 빈 듯한 단순한 소리를 만든다. 옛 비디오 게임 음악의 음색이다.",
+        "suno": "Play a bouncy, fast 8-bit chiptune melody on a pure square wave, hollow and retro like an old video game."
+      },
+      {
+        "id": "distortion",
+        "name": "Overdrive / Distortion",
+        "ko": "리드를 일그러뜨려 록 기타처럼 거칠게 만든다.",
+        "suno": "Play a screaming, distorted synth lead solo like a rock guitar, gritty and aggressive."
+      }
+    ],
+    "dynamics": {
+      "overview": "리드 신스는 velocity가 음량이나 필터 밝기에 연결되어 있을 때가 많지만, 표현의 중심은 손의 세기보다 두 개의 휠(pitch bend와 mod wheel)과 필터의 움직임에 있다. 같은 선율이라도 비브라토를 늦게 걸고 필터를 서서히 열면 점점 커지는 것처럼 들린다. MIDI controller에서는 왼손으로 휠을, 오른손으로 선율을 치는 분업을 익히는 것이 리드 연주의 출발점이다.",
+      "techniques": [
+        {
+          "id": "filter-build",
+          "name": "Filter Opening Build",
+          "ko": "같은 리프를 반복하며 필터를 조금씩 열어 소리가 점점 밝고 강해지게 한다.",
+          "suno": "Repeat a short lead riff while the filter gradually opens, so the sound grows from muffled and soft to bright and piercing."
+        },
+        {
+          "id": "vibrato-swell",
+          "name": "Vibrato Swell",
+          "ko": "긴 음에서 비브라토 깊이를 0부터 서서히 키워 감정이 고조되는 듯한 효과를 만든다.",
+          "suno": "Hold long lead notes whose vibrato slowly deepens and quickens, building emotional intensity."
+        },
+        {
+          "id": "velocity-accents",
+          "name": "Velocity Accents",
+          "ko": "velocity가 필터에 연결된 패치에서 세게 친 음이 더 밝게 튀어나오게 한다.",
+          "suno": "Play a rhythmic lead line where accented notes punch out brighter and louder than the soft notes around them."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "main-hook",
+        "name": "Main hook melody",
+        "ko": "곡에서 가장 기억에 남는 선율을 맡는다. EDM과 신스팝에서는 보컬 대신 훅을 노래한다.",
+        "suno": "Play a catchy, memorable main hook melody that would be the centerpiece of a synth-pop song, repeated with small variations, performed alone."
+      },
+      {
+        "id": "prog-solo",
+        "name": "Improvised solo",
+        "ko": "프로그레시브 록과 퓨전에서 기타 솔로처럼 즉흥 연주를 한다.",
+        "suno": "Play a virtuosic 1970s progressive rock synth solo with fast runs, pitch bends and portamento, performed alone."
+      },
+      {
+        "id": "gfunk-whistle",
+        "name": "G-funk whistle lead",
+        "ko": "90년대 웨스트코스트 힙합의 높고 가는 사인파 리드다. portamento로 휘파람처럼 미끄러진다.",
+        "suno": "Play a high, thin, whistling sine-wave lead with lazy portamento slides in a laid-back West Coast G-funk style, performed alone."
+      },
+      {
+        "id": "answer-riff",
+        "name": "Countermelody riff",
+        "ko": "보컬 사이사이에 짧은 응답 선율을 끼워 넣는다.",
+        "suno": "Play short, punchy synth riffs that answer an imagined vocal line, leaving space between phrases, performed alone."
+      }
+    ],
+    "listenFor": [
+      "음이 바뀔 때 음정이 미끄러지는(glide) 구간이 있는지, 그 길이가 얼마인지 듣는다.",
+      "한 번에 한 음만 들리는 모노포닉인지, 화음이 섞이는지 확인한다.",
+      "긴 음 끝에서 비브라토가 언제 시작되는지, 깊이가 일정한지 서서히 커지는지 듣는다.",
+      "톱니파의 '지이' 하는 밝은 소리와 사각파의 속 빈 '뽀' 하는 소리를 구분해 본다.",
+      "resonance가 높은 필터가 움직일 때 '삐융' 하는 휘파람 같은 배음이 들리는지 찾는다."
+    ],
+    "confusedWith": [
+      {
+        "id": "electric-guitar",
+        "tip": "일렉트릭 기타 리드에는 피크가 줄을 치는 어택, 손가락 비브라토의 불규칙함, 피드백이 있다. 신스 리드는 음정이 완벽하게 고정되어 있고, glide가 기계적으로 일정하며, 어택이 매번 똑같다."
+      },
+      {
+        "id": "flute",
+        "tip": "사인파나 삼각파 리드는 플루트처럼 부드럽게 들릴 수 있다. 플루트에는 숨소리와 혀로 끊는 텅잉(tonguing) 어택, 숨을 쉬기 위한 쉼이 있지만, 신스 리드는 숨 없이 무한히 이어진다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Lucky Man",
+        "by": "Emerson, Lake & Palmer",
+        "why": "곡 끝의 Moog 솔로에서 portamento와 pitch bend로 노래하는 모노 리드의 원형을 들을 수 있다."
+      },
+      {
+        "title": "Frankenstein",
+        "by": "The Edgar Winter Group",
+        "why": "ARP 2600 리드가 록 밴드의 주인공으로 나선 연주곡이다."
+      },
+      {
+        "title": "Cars",
+        "by": "Gary Numan",
+        "why": "차갑고 두꺼운 신스 리프가 곡 전체를 이끄는 신스팝의 고전이다."
+      }
+    ],
+    "suno": {
+      "noun": "synth lead",
+      "descriptor": "bright, cutting monophonic analog synth lead with portamento glide and expressive vibrato",
+      "loop": "repeating catchy synth riff",
+      "excludeAdd": [
+        "electric guitar",
+        "synth pads",
+        "bass"
+      ],
+      "excludeRemove": [
+        "synthesizers"
+      ],
+      "explore": [
+        {
+          "title": "70년대 Moog 솔로",
+          "goal": "긴 portamento와 pitch bend로 노래하는 두꺼운 아날로그 모노 리드를 듣는다.",
+          "style": "Solo synth lead in 1970s progressive rock style, a fat monophonic analog lead with long portamento glides, expressive pitch bends and slow vibrato, improvised and virtuosic. Only one synth lead is playing. Vintage analog studio recording, no band. Instrumental, 96 BPM."
+        },
+        {
+          "title": "G-funk 휘파람 리드",
+          "goal": "가는 사인파 리드가 느슨한 glide로 휘파람처럼 미끄러지는 소리를 듣는다.",
+          "style": "Solo synth lead in 1990s West Coast G-funk style, a high, thin whistling sine lead with lazy portamento slides and bluesy phrasing, laid-back and smooth. Only one synth lead is playing. Dry studio recording, no beat, no bass. Instrumental, 92 BPM."
+        },
+        {
+          "title": "Sync 리드 록",
+          "goal": "oscillator sync가 만드는 찢어지는 금속성 배음의 움직임을 듣는다.",
+          "style": "Solo synth lead with aggressive oscillator sync, a tearing, metallic lead riff that sweeps through harmonics, overdriven and loud with 1980s rock energy. Only one synth lead is playing. Dry studio recording, no guitar, no drums. Instrumental, 128 BPM."
+        },
+        {
+          "title": "Supersaw EDM 훅",
+          "goal": "detune된 톱니파를 겹친 거대한 리드가 훅을 노래하는 방식을 듣는다.",
+          "style": "Solo synth lead playing a soaring festival EDM hook on a huge detuned supersaw, euphoric and anthemic with long reverb tails. Only one synth lead is playing. Clean digital recording, no drums, no chords. Instrumental, 128 BPM."
+        },
+        {
+          "title": "8-bit 칩튠",
+          "goal": "사각파 하나로 만드는 속 빈 게임 음악 음색과 빠른 꾸밈을 듣는다.",
+          "style": "Solo synth lead in 8-bit chiptune style, a pure square-wave melody with fast arpeggiated ornaments and quick vibrato, a bouncy retro video game feel. Only one synth lead is playing. Clean digital recording, no drums, no bass. Instrumental, 150 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Synthesizer/Lead/70s Analog Lead",
+          "hint": "Retro Synth 기반의 70년대 모노 리드다. 오실레이터·필터·Glide 설정을 화면에서 보며 리드의 구조를 익히기 좋다."
+        },
+        {
+          "path": "Synthesizer/Lead/Analog Mono Lead",
+          "hint": "Retro Synth 기반 모노 리드다. 70s Analog Lead와 비교하며 필터와 glide의 차이를 듣는다."
+        },
+        {
+          "path": "Synthesizer/Lead/Classic Sawtooth Lead",
+          "hint": "ES2로 만든 톱니파 리드다. 밝고 '지이' 하는 톱니파 배음을 가장 순수하게 들을 수 있다."
+        },
+        {
+          "path": "Synthesizer/Lead/Soft Square Lead",
+          "hint": "ES2로 만든 사각파 리드다. 속이 빈 듯 부드러운 사각파 음색을 톱니파와 비교한다."
+        },
+        {
+          "path": "Synthesizer/Lead/Sync Lead",
+          "hint": "Retro Synth 기반의 oscillator sync 리드다. 찢어지는 금속성 소리의 원리를 들을 수 있다."
+        },
+        {
+          "path": "Synthesizer/Lead/Supersaw Lead",
+          "hint": "Alchemy 기반 supersaw 리드다. EDM 훅용의 넓고 거대한 소리다."
+        },
+        {
+          "path": "Synthesizer/Lead/Chip Tune Lead",
+          "hint": "Alchemy로 만든 8-bit 게임 음악 리드다."
+        },
+        {
+          "path": "Synthesizer/Lead/Screaming Lead",
+          "hint": "Retro Synth에 Bitcrusher·Dist II·Phaser를 겹친 공격적인 록 리드다."
+        },
+        {
+          "path": "Synthesizer/Lead/Bending Lead",
+          "hint": "Alchemy 기반 리드로, 이름처럼 pitch bend 표현을 연습하기 좋다."
+        },
+        {
+          "path": "Synthesizer/Lead/Synth Flute",
+          "hint": "ES2로 플루트를 흉내 낸 부드러운 리드다. 실제 플루트와 비교해 숨소리와 텅잉의 유무를 듣는다."
+        }
+      ],
+      "tips": "Synthesizer 카테고리의 약 1,170개 패치 가운데 Lead 하위 폴더(149개)에서 파형과 기법이 겹치지 않도록 대표 10개를 골랐다. 원리 학습은 Retro Synth 기반의 70s Analog Lead와 Sync Lead에서 시작해, Glide 값과 필터 cutoff·resonance를 직접 움직이며 소리 변화를 확인한다. 톱니파와 사각파의 차이는 Classic Sawtooth Lead와 Soft Square Lead를 같은 선율로 번갈아 쳐서 익힌다. 같은 폴더의 나머지 리드는 이 표본과 비교해 '더 두꺼운지, 더 일그러졌는지'를 메모하며 넓혀 간다. MIDI controller에서는 pitch bend wheel과 mod wheel을 왼손으로 다루는 연습이 필수다. 모노로 설정된 리드 패치는 레가토로 겹쳐 치면 glide가 걸리고 떼었다 치면 새로 어택이 생기므로, 이 차이를 손으로 익힌다. 서스테인 페달은 리드 선율을 지저분하게 겹치게 만들기 쉬워 거의 쓰지 않는다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "synth-bass",
+    "family": "electronic",
+    "subgroup": "신시사이저",
+    "nameKo": "신스 베이스",
+    "nameEn": "Synth Bass",
+    "aka": [
+      "Bass Synth",
+      "Sub Bass",
+      "808 Bass",
+      "Moog Bass"
+    ],
+    "summary": "신시사이저로 만든 저음 파트. 사인파에 가까운 깊은 서브 베이스부터 필터가 '뿅' 하고 튀는 펑키한 베이스, 거칠게 일그러진 EDM 베이스까지, 곡의 저음 바닥과 그루브를 동시에 책임진다.",
+    "mechanism": "오실레이터가 저음의 기본 파형을 만든다. 사인파는 기음만 있어 몸으로 느껴지는 깊은 서브 베이스가 되고, 톱니파나 사각파는 배음이 많아 작은 스피커에서도 음높이가 들린다. 필터는 이 배음을 깎는데, 필터에도 엔벨로프를 짧게 걸면 음의 시작에만 필터가 열렸다 닫혀 '뿅' 하는 탄력 있는 어택이 생긴다. 음량 엔벨로프는 attack을 거의 0으로 두어 음이 즉시 시작되게 하고, decay와 sustain으로 음의 길이감을 정한다. 808 베이스는 원래 Roland TR-808 드럼 머신의 킥 드럼 소리에서 decay를 길게 늘린 사인파 계열 소리로, 음의 시작에 음정이 위에서 짧게 떨어지는 것이 특징이다.",
+    "range": {
+      "low": "C1",
+      "high": "C4",
+      "lowMidi": 24,
+      "highMidi": 60,
+      "sweetSpot": "E1–E3",
+      "sweetLowMidi": 28,
+      "sweetHighMidi": 52,
+      "notes": "신시사이저에는 물리적 음역 제한이 없다. 이 범위는 베이스 파트가 실제로 놓이는 구간이다. C1(약 33Hz) 근처의 서브 베이스는 작은 스피커와 이어폰에서는 거의 들리지 않고 큰 스피커나 클럽에서 몸으로 느껴지므로, 모니터 환경에 따라 같은 패치가 전혀 다르게 들릴 수 있다. Logic Pro는 가온 C를 C3로 표기하므로 C1은 Logic 화면에서 C0으로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "깊은 deep",
+        "묵직한 heavy",
+        "펀치감 있는 punchy",
+        "둥근 round",
+        "으르렁대는 growling",
+        "끈적한 squelchy"
+      ],
+      "low": "C1–B1은 귀보다 몸으로 느끼는 서브 베이스 구간이다. 사인파에 가까울수록 깨끗하고, 배음이 많을수록 작은 스피커에서도 존재감이 생긴다.",
+      "mid": "C2–C3는 베이스 라인이 가장 또렷하게 들리는 구간이다. 필터 엔벨로프의 '뿅' 하는 어택과 리듬이 여기서 가장 잘 드러난다.",
+      "high": "C3 이상은 베이스라기보다 리드에 가까워진다. 펑크 신스 베이스의 짧은 필인이나 옥타브 점프의 윗음에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "filter-pluck",
+        "name": "Filter Envelope Pluck",
+        "ko": "필터 엔벨로프로 음의 시작에만 필터를 열어 '뿅' 하는 탄력 있는 어택을 만든다. 펑크와 디스코 신스 베이스의 기본이다.",
+        "suno": "Play a bouncy synth bass line where each note starts with a quick, plucky filter snap and then settles into a round low tone."
+      },
+      {
+        "id": "acid",
+        "name": "Acid Resonance & Slide",
+        "ko": "resonance를 높인 필터, 음 사이를 미끄러지는 slide, 강세(accent)를 섞어 '뀨잉' 하고 꿈틀거리는 소리를 낸다. Roland TB-303에서 나온 acid house의 소리다.",
+        "suno": "Play a squelchy acid bass line with a highly resonant filter, accented notes and short pitch slides between them, hypnotic and rubbery."
+      },
+      {
+        "id": "glide-808",
+        "name": "808 Glide",
+        "ko": "길게 울리는 808 베이스에서 다음 음으로 음정을 미끄러뜨린다. 트랩과 힙합의 저음 선율이다.",
+        "suno": "Play long, booming 808 bass notes that glide smoothly down and up in pitch between notes, deep and sustained."
+      },
+      {
+        "id": "sub-sine",
+        "name": "Pure Sub Sine",
+        "ko": "배음이 거의 없는 사인파 베이스다. 소리보다 압력처럼 느껴지는 깊은 저음이다.",
+        "suno": "Play a very deep, clean sine-wave sub bass line, simple long notes that feel more like pressure than sound."
+      },
+      {
+        "id": "octave-bass",
+        "name": "Octave Bass",
+        "ko": "같은 음을 옥타브 위아래로 번갈아 8분음표로 친다. 디스코와 신스웨이브의 상징적인 패턴이다.",
+        "suno": "Play a driving octave bass pattern, alternating low and high octave notes in steady eighth notes, disco and synthwave style."
+      },
+      {
+        "id": "wobble",
+        "name": "Wobble (LFO Filter)",
+        "ko": "LFO로 필터를 리듬에 맞춰 열고 닫아 '워브워브' 하는 소리를 만든다. 덥스텝의 대표 기법이다.",
+        "suno": "Play a heavy wobble bass with a low-pass filter opening and closing rhythmically, growling and syncopated."
+      },
+      {
+        "id": "gate-length",
+        "name": "Staccato / Gate Length",
+        "ko": "음을 얼마나 짧게 끊느냐(gate length)로 그루브의 탄력이 정해진다. 짧으면 튀고, 길면 끈적해진다.",
+        "suno": "Play the same bass groove twice, first with very short, bouncy staccato notes, then with long, smooth legato notes."
+      },
+      {
+        "id": "sidechain",
+        "name": "Sidechain Pumping",
+        "ko": "킥 드럼이 칠 때마다 베이스 음량을 눌러 킥과 베이스가 겹치지 않게 한다. 음량이 '훅훅' 펌핑하는 리듬이 생긴다.",
+        "suno": "Play sustained synth bass notes that duck and pump on every beat as if sidechained to an invisible kick drum."
+      },
+      {
+        "id": "fm-bass",
+        "name": "FM Bass",
+        "ko": "한 오실레이터가 다른 오실레이터의 음정을 아주 빠르게 흔드는 FM 합성으로 금속성 '퉁' 하는 어택을 만든다. 80년대 팝 베이스의 음색이다.",
+        "suno": "Play a punchy 1980s FM synth bass line with a bright, metallic, slap-like attack and a tight rhythm."
+      }
+    ],
+    "dynamics": {
+      "overview": "신스 베이스는 음량을 일정하게 유지하는 것이 기본이다. 저음은 믹스의 바닥이라 크기가 들쭉날쭉하면 곡 전체가 흔들리기 때문이다. 대신 velocity를 필터 밝기에 연결해 세게 친 음이 더 '뿅' 하고 튀게 만들거나, TB-303식 accent로 특정 음만 강조한다. 패치에 따라 velocity가 음량 대신 필터 밝기를 바꾸기도 하므로, MIDI controller로 칠 때는 강세를 줄 음만 의도적으로 세게 친다.",
+      "techniques": [
+        {
+          "id": "accent",
+          "name": "Accent",
+          "ko": "특정 음만 세게 쳐서 필터가 더 열리고 소리가 튀어나오게 한다.",
+          "suno": "Play a repeating sixteenth-note bass line where certain accented notes snap out brighter and louder than the rest."
+        },
+        {
+          "id": "filter-build",
+          "name": "Filter Build",
+          "ko": "베이스 라인을 반복하며 필터를 조금씩 열어 곡의 긴장을 끌어올린다. 하우스와 테크노 빌드업의 기본이다.",
+          "suno": "Repeat a hypnotic bass line while the filter slowly opens over many bars, building tension from muffled to bright and aggressive."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "trap-808",
+        "name": "Trap 808 sub",
+        "ko": "트랩과 힙합에서 길게 울리는 808로 저음 선율과 킥의 역할을 함께 한다.",
+        "suno": "Play long, booming 808 sub bass notes with occasional pitch glides, the kind of bass that anchors a trap beat, but performed alone with no drums."
+      },
+      {
+        "id": "funk-bass",
+        "name": "Funk synth bass",
+        "ko": "펑크와 G-funk에서 엇박과 짧은 음으로 그루브를 만든다.",
+        "suno": "Play a syncopated, rubbery funk synth bass line with plucky filter snaps and slides, as it would groove with a funk band, but performed alone."
+      },
+      {
+        "id": "synthwave-octave",
+        "name": "Synthwave octave drive",
+        "ko": "80년대풍 신스웨이브에서 8분음표 옥타브 베이스로 추진력을 만든다.",
+        "suno": "Play a relentless eighth-note octave bass line in 1980s synthwave style, driving and nocturnal, performed alone."
+      },
+      {
+        "id": "acid-sequence",
+        "name": "Acid / techno sequence",
+        "ko": "반복되는 16분음표 시퀀스와 필터의 움직임으로 최면 같은 그루브를 만든다.",
+        "suno": "Play a hypnotic, repeating sixteenth-note acid bass sequence with an evolving resonant filter, as it would drive a techno track, performed alone."
+      }
+    ],
+    "listenFor": [
+      "음의 시작에서 필터가 '뿅' 하고 열렸다 닫히는 어택이 있는지, 곧바로 둥근 저음으로 가라앉는지 듣는다.",
+      "작은 스피커와 헤드폰(또는 큰 스피커)에서 같은 소리를 비교해 서브 베이스가 얼마나 사라지는지 확인한다.",
+      "808 베이스의 시작에 음정이 위에서 툭 떨어지는 짧은 pitch drop을 찾는다.",
+      "음과 음 사이가 미끄러지는(glide) 구간과 끊기는 구간을 구분해 그루브의 차이를 듣는다.",
+      "음 길이(gate)가 짧은지 긴지에 따라 같은 라인의 느낌이 어떻게 바뀌는지 듣는다."
+    ],
+    "confusedWith": [
+      {
+        "id": "electric-bass",
+        "tip": "일렉트릭 베이스에는 손가락이나 피크가 줄을 치는 어택, 줄과 프렛의 잡음, 음마다 다른 세기가 있다. 신스 베이스는 매 음의 어택과 음색이 똑같고, 필터가 열리고 닫히는 전자적인 움직임이 있다."
+      },
+      {
+        "id": "drum-machine",
+        "tip": "808 킥과 808 베이스는 같은 회로에서 나온 소리라 헷갈리기 쉽다. 킥은 박에 맞춰 짧게 떨어지는 하나의 타격이고, 808 베이스는 음정이 있는 긴 지속음으로 선율을 만든다."
+      }
+    ],
+    "references": [
+      {
+        "title": "I Feel Love",
+        "by": "Donna Summer",
+        "why": "Moog 모듈러 신시사이저로 만든 시퀀스 베이스가 곡 전체를 끌고 가는 전자 음악의 이정표다."
+      },
+      {
+        "title": "Acid Tracks",
+        "by": "Phuture",
+        "why": "Roland TB-303의 resonance·slide·accent가 만든 acid 베이스의 원점이다."
+      },
+      {
+        "title": "Chameleon",
+        "by": "Herbie Hancock",
+        "why": "아날로그 신스 베이스 리프가 펑크 그루브의 주인공이 되는 대표곡이다."
+      },
+      {
+        "title": "Boogie On Reggae Woman",
+        "by": "Stevie Wonder",
+        "why": "Moog 신스 베이스의 둥글고 탄력 있는 펑크 라인을 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "synth bass",
+      "descriptor": "deep, punchy analog synth bass with a round sub low end and a plucky filter envelope",
+      "loop": "repeating syncopated sixteenth-note bass groove",
+      "excludeAdd": [
+        "bass guitar",
+        "kick drum",
+        "synth pads"
+      ],
+      "excludeRemove": [
+        "synthesizers"
+      ],
+      "explore": [
+        {
+          "title": "Acid 303 라인",
+          "goal": "resonance·slide·accent가 만드는 TB-303식 acid 베이스의 꿈틀거림을 듣는다.",
+          "style": "Solo synth bass playing a squelchy acid house line, highly resonant filter, accented notes and pitch slides, a hypnotic sixteenth-note sequence with a slowly evolving filter. Only one synth bass is playing. Dry studio recording, no drums, no pads. Instrumental, 124 BPM."
+        },
+        {
+          "title": "트랩 808 글라이드",
+          "goal": "길게 울리는 808과 음 사이를 미끄러지는 glide가 만드는 저음 선율을 듣는다.",
+          "style": "Solo synth bass of long, booming 808 sub notes with deep pitch glides between them, sparse and heavy, slight saturation on the low end. Only one synth bass is playing. Clean digital recording, no hi-hats, no drums. Instrumental, 140 BPM in a half-time feel."
+        },
+        {
+          "title": "Minimoog 펑크",
+          "goal": "필터의 '뿅' 하는 어택과 옥타브 점프가 만드는 펑크 신스 베이스의 탄력을 듣는다.",
+          "style": "Solo synth bass in 1970s funk style, a fat, rubbery analog bass with plucky filter snaps, syncopated rhythm, octave jumps and slides. Only one synth bass is playing. Dry vintage studio recording, no drums, no guitar. Instrumental, 104 BPM."
+        },
+        {
+          "title": "Dubstep wobble",
+          "goal": "LFO가 필터를 리듬에 맞춰 여닫는 wobble의 원리를 듣는다.",
+          "style": "Solo synth bass dubstep wobble, a heavy growling bass with an LFO-driven low-pass filter opening and closing in syncopated rhythms, distorted and aggressive. Only one synth bass is playing. Clean digital recording, no drums. Instrumental, 140 BPM."
+        },
+        {
+          "title": "신스웨이브 옥타브",
+          "goal": "8분음표 옥타브 패턴이 만드는 신스웨이브의 추진력을 듣는다.",
+          "style": "Solo synth bass synthwave line, a relentless eighth-note octave pattern on a warm analog saw bass, nocturnal and driving with a 1980s retro mood. Only one synth bass is playing. Dry studio recording, no drums, no chords. Instrumental, 110 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Synthesizer/Bass/Simple Bass",
+          "hint": "Retro Synth 기반의 가장 단순한 신스 베이스다. 오실레이터·필터·엔벨로프를 직접 돌려 보며 원리를 익히는 출발점이다."
+        },
+        {
+          "path": "Synthesizer/Bass/Classic Funk Synth Bass",
+          "hint": "Alchemy 기반의 펑크 신스 베이스다. 필터 엔벨로프의 '뿅' 하는 어택을 듣기 좋다."
+        },
+        {
+          "path": "Synthesizer/Bass/Deep Sub Bass",
+          "hint": "Alchemy 기반의 깊은 서브 베이스다. 헤드폰이나 큰 스피커로 들어야 차이가 들린다."
+        },
+        {
+          "path": "Synthesizer/Bass/808 Bass",
+          "hint": "Alchemy 기반의 808 베이스다. 트랩·힙합의 긴 저음의 기본형이다."
+        },
+        {
+          "path": "Synthesizer/Bass/Gliding 808 Bass",
+          "hint": "이름처럼 음 사이를 미끄러지는 glide를 살린 808 베이스다. 트랩 베이스 선율에 쓴다."
+        },
+        {
+          "path": "Synthesizer/Bass/Acid Etched Bass",
+          "hint": "Alchemy로 만든 TB-303풍 acid 베이스다. resonance와 slide를 들어 본다."
+        },
+        {
+          "path": "Synthesizer/Bass/80s FM Bass Attack",
+          "hint": "Alchemy로 만든 80년대 FM 베이스다. 금속성 어택이 특징이다."
+        },
+        {
+          "path": "Synthesizer/Bass/Hoover Bass",
+          "hint": "ES2로 만든 90년대 레이브의 'Hoover' 사운드다. 두껍게 일그러지며 음정이 휘어지는 독특한 소리다."
+        },
+        {
+          "path": "Synthesizer/EDM Bass/Massive Wobble Bass",
+          "hint": "Alchemy 기반의 덥스텝 wobble 베이스다."
+        },
+        {
+          "path": "Synthesizer/EDM Bass/Sidechain Electro Bass",
+          "hint": "Alchemy 기반 EDM 베이스로, 이름처럼 사이드체인 펌핑 움직임을 담고 있다."
+        }
+      ],
+      "tips": "Synthesizer 카테고리의 약 1,170개 패치 가운데 Bass(183개)와 EDM Bass(83개) 하위 폴더에서 장르와 합성 방식이 겹치지 않도록 대표 10개를 골랐다. 원리 학습은 Retro Synth 기반의 Simple Bass로 시작해 필터 cutoff와 필터 엔벨로프 양을 돌려 '뿅' 하는 어택이 어떻게 생기는지 확인한다. 장르별 출발점은 펑크는 Classic Funk Synth Bass, 트랩은 808 Bass와 Gliding 808 Bass, 하우스·테크노는 Acid Etched Bass, 덥스텝은 Massive Wobble Bass다. 서브 베이스는 노트북 스피커로는 거의 들리지 않으므로 반드시 헤드폰이나 모니터 스피커로 판단한다. MIDI controller로 칠 때는 음 길이(gate)가 그루브를 결정하므로 손을 떼는 타이밍을 정확히 맞춘다. glide가 걸린 패치는 앞 음을 누른 채 다음 음을 겹쳐 눌러야 미끄러지는 경우가 많으니 직접 확인한다. 서스테인 페달은 베이스 음을 겹치게 만들어 저음을 탁하게 하므로 쓰지 않는다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "synth-pluck",
+    "family": "electronic",
+    "subgroup": "신시사이저",
+    "nameKo": "신스 플럭·아르페지오",
+    "nameEn": "Synth Pluck & Arpeggio",
+    "aka": [
+      "Pluck",
+      "Arp",
+      "Sequence",
+      "Arpeggiator"
+    ],
+    "summary": "건반을 치는 순간 '톡' 하고 튀었다가 금방 사라지는 짧은 신시사이저 음색과, 이 음색으로 화음을 자동으로 펼쳐 반복하는 아르페지오. 현을 뜯는 소리처럼 짧고 리듬감이 강해 곡에 반짝이는 움직임을 준다.",
+    "mechanism": "오실레이터는 톱니파나 사각파처럼 배음이 많은 파형으로 밝은 재료를 만든다. 필터에 건 엔벨로프는 음의 시작에 필터를 활짝 열었다가 빠르게 닫아, 처음에는 밝고 곧 어두워지는 '톡' 소리를 만든다. 음량 엔벨로프는 attack을 0에 가깝게, sustain을 0으로 두고 decay만 짧게 잡아서, 건반을 누르고 있어도 소리가 현을 뜯은 것처럼 금방 사라지게 한다. 아르페지에이터(arpeggiator)는 누르고 있는 화음의 음을 정해진 순서(위로·아래로·무작위)와 박자로 하나씩 자동 연주하는 장치다. 여기에 템포에 맞춘 딜레이를 더하면 짧은 음의 메아리가 박 사이를 채운다.",
+    "range": {
+      "low": "C3",
+      "high": "C7",
+      "lowMidi": 48,
+      "highMidi": 96,
+      "sweetSpot": "C4–C6",
+      "sweetLowMidi": 60,
+      "sweetHighMidi": 84,
+      "notes": "신시사이저에는 물리적 음역 제한이 없다. 이 범위는 플럭과 아르페지오가 실제로 놓이는 구간이다. 아르페지에이터는 누른 화음을 여러 옥타브(Logic Arpeggiator는 1~4옥타브)로 넓혀 연주할 수 있어서 실제 소리가 누른 건반보다 높게 퍼질 수 있다. Logic Pro는 가온 C를 C3로 표기한다."
+    },
+    "timbre": {
+      "keywords": [
+        "짧은 short",
+        "반짝이는 sparkling",
+        "통통 튀는 bouncy",
+        "리드미컬한 rhythmic",
+        "또렷한 crisp",
+        "최면적인 hypnotic"
+      ],
+      "low": "C3–B3의 플럭은 둥글고 묵직한 '퉁' 소리가 나서 베이스와 리듬 사이를 오가는 역할을 한다.",
+      "mid": "C4–C6는 플럭이 가장 또렷하게 반짝이는 구간이다. 아르페지오와 플럭 화음이 대부분 여기에 놓인다.",
+      "high": "C6 이상은 아주 짧고 가는 '틱' 소리가 되어 반짝이는 장식이나 높은 아르페지오에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "short-decay",
+        "name": "Short Decay Pluck",
+        "ko": "sustain을 0으로 두고 decay를 짧게 잡아 현을 뜯은 듯 금방 사라지는 소리를 만든다. decay 길이에 따라 '톡'에서 '토옹'까지 달라진다.",
+        "suno": "Play a simple melody with short, plucky synth notes that pop and die away quickly, like plucked strings made of light."
+      },
+      {
+        "id": "arpeggiator",
+        "name": "Arpeggiator",
+        "ko": "화음을 누르고 있으면 아르페지에이터가 구성음을 일정한 박자로 하나씩 자동 연주한다. 방향(up·down·random)과 옥타브 범위를 바꾸면 같은 화음이 전혀 다른 패턴이 된다.",
+        "suno": "Play a fast, steady sixteenth-note arpeggio that climbs up and down through each chord across two octaves, hypnotic and precise."
+      },
+      {
+        "id": "tempo-delay",
+        "name": "Tempo-synced Delay",
+        "ko": "템포에 맞춘 딜레이(예를 들어 점8분음표)로 짧은 음의 메아리가 박 사이를 채워 리듬이 촘촘해진다.",
+        "suno": "Play sparse plucky notes with a dotted-eighth echo delay, the repeats filling the gaps and creating a rolling rhythmic pattern."
+      },
+      {
+        "id": "filter-decay-mod",
+        "name": "Filter Decay Modulation",
+        "ko": "연주 중 필터 엔벨로프의 decay나 cutoff를 점점 올려, 플럭이 짧고 어두운 '톡'에서 길고 밝은 소리로 열리게 한다.",
+        "suno": "Repeat an arpeggio while the plucky notes slowly grow longer and brighter, opening up from tight and dark to ringing and bright."
+      },
+      {
+        "id": "pluck-chords",
+        "name": "Pluck Chord Stabs",
+        "ko": "화음 전체를 플럭 음색으로 짧게 찍는다. 트로피컬 하우스와 퓨처 베이스의 리듬 화음이다.",
+        "suno": "Play bouncy, short pluck chord stabs in a syncopated rhythm, bright and summery like tropical house."
+      },
+      {
+        "id": "step-sequence",
+        "name": "Step Sequence",
+        "ko": "16칸 같은 스텝 시퀀서에 음정과 길이를 미리 찍어 기계적으로 반복한다. 사람이 칠 수 없는 정확함과 반복이 매력이다.",
+        "suno": "Play a machine-like sixteen-step synth sequence that repeats exactly, with small pitch changes every few bars, precise and hypnotic."
+      },
+      {
+        "id": "resonant-ping",
+        "name": "Resonant Ping",
+        "ko": "resonance를 높인 필터가 어택에서 '핑' 하고 울리게 해 물방울 같은 소리를 만든다.",
+        "suno": "Play a sparkling pattern of short, resonant, water-drop-like synth plucks that ping and bounce."
+      }
+    ],
+    "dynamics": {
+      "overview": "플럭은 velocity를 필터 밝기에 연결해 세게 친 음이 더 밝고 길게 울리게 만드는 경우가 많다. 아르페지오에서는 모든 음이 같은 세기로 반복되기 쉬우므로, 박마다 강세를 다르게 주거나 필터를 천천히 움직여야 기계적인 반복 속에서도 숨 쉬는 느낌이 생긴다. 아르페지에이터 설정에서 velocity를 연주한 그대로 쓸지 일정하게 고정할지 바꿔 가며 비교해 본다.",
+      "techniques": [
+        {
+          "id": "accent-pattern",
+          "name": "Accent Pattern",
+          "ko": "아르페지오의 특정 박만 세게 쳐서 반복 속에 리듬의 굴곡을 만든다.",
+          "suno": "Play a repeating arpeggio where the first note of every group of four is accented and brighter, creating a pulsing rhythmic shape."
+        },
+        {
+          "id": "filter-open-build",
+          "name": "Filter Opening Build",
+          "ko": "같은 아르페지오를 반복하며 필터를 서서히 열어 곡의 고조를 만든다.",
+          "suno": "Repeat one arpeggio for many bars while it gradually gets brighter and louder, building toward a climax."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "arp-ostinato",
+        "name": "Arpeggiated ostinato",
+        "ko": "곡 전체를 관통하는 반복 아르페지오로 긴장과 추진력을 만든다.",
+        "suno": "Play a dark, repeating synth arpeggio ostinato that never stops, the kind that drives a 1980s-inspired thriller soundtrack, performed alone."
+      },
+      {
+        "id": "house-pluck-chords",
+        "name": "House / future bass pluck chords",
+        "ko": "짧은 플럭 화음으로 리듬과 화성을 함께 제공한다.",
+        "suno": "Play bright pluck chord patterns in a bouncy syncopated rhythm, as they would carry a tropical house song, but performed alone with no drums."
+      },
+      {
+        "id": "trance-pluck-lead",
+        "name": "Trance pluck lead",
+        "ko": "딜레이가 걸린 플럭으로 선율을 연주해 반짝이는 리드를 만든다.",
+        "suno": "Play an uplifting trance melody on a bright pluck synth with a long tempo-synced delay, euphoric and sparkling, performed alone."
+      },
+      {
+        "id": "ambient-twinkle",
+        "name": "Ambient twinkle",
+        "ko": "느린 템포에서 드문드문 반짝이는 플럭으로 공간을 장식한다.",
+        "suno": "Play sparse, twinkling synth plucks scattered gently across the high register with long echoes, calm and dreamy, performed alone."
+      }
+    ],
+    "listenFor": [
+      "건반을 누르고 있어도 소리가 금방 사라지는지(sustain 0) 확인한다. 패드나 리드와 가장 다른 점이다.",
+      "각 음의 시작이 밝았다가 곧 어두워지는 필터 엔벨로프의 움직임을 듣는다.",
+      "아르페지오의 방향(위로·아래로·왕복)과 옥타브 범위를 귀로 맞혀 본다.",
+      "딜레이 메아리가 원래 음과 어떤 리듬 간격(8분음표·점8분음표)으로 겹치는지 구분한다.",
+      "반복되는 패턴 속에서 필터나 음 길이가 천천히 변하며 곡이 고조되는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "harp",
+        "tip": "하프는 손가락이 현을 뜯는 부드러운 어택과 큰 몸통의 긴 울림, 음마다 다른 세기가 있다. 신스 플럭은 모든 음의 어택이 똑같고, 필터가 '톡' 하고 닫히는 전자적인 감쇠가 있다."
+      },
+      {
+        "id": "marimba",
+        "tip": "마림바는 나무 음판을 말렛으로 쳐서 '통' 하는 둥근 어택과 나무 공명관의 울림이 있다. 신스 플럭이 마림바를 흉내 내더라도 음의 끝이 지나치게 매끈하고, 딜레이와 필터의 움직임이 섞여 있다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Stranger Things (Main Title Theme)",
+        "by": "Kyle Dixon & Michael Stein",
+        "why": "끊임없이 반복되는 아날로그 아르페지오가 긴장감을 만드는 대표 사례다."
+      },
+      {
+        "title": "Love on a Real Train",
+        "by": "Tangerine Dream",
+        "why": "시퀀서로 반복되는 짧은 신스 음형이 최면 같은 흐름을 만든다."
+      },
+      {
+        "title": "Strobe",
+        "by": "deadmau5",
+        "why": "단순한 플럭 아르페지오가 몇 분에 걸쳐 필터와 함께 서서히 열리는 빌드업을 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "pluck synth",
+      "descriptor": "bright, short plucky synth tone with a snappy filter envelope and a quick decay",
+      "loop": "repeating sixteenth-note arpeggio pattern",
+      "excludeAdd": [
+        "synth pads",
+        "bass",
+        "harp"
+      ],
+      "excludeRemove": [
+        "synthesizers"
+      ],
+      "explore": [
+        {
+          "title": "80년대 스릴러 아르페지오",
+          "goal": "쉬지 않고 반복되는 아날로그 아르페지오가 만드는 긴장과 필터의 고조를 듣는다.",
+          "style": "Solo pluck synth playing a dark, relentless analog arpeggio in 1980s thriller style, steady sixteenth notes cycling through minor chords with a slowly opening filter. Only one pluck synth is playing. Dry studio recording, no drums, no pads. Instrumental, 106 BPM."
+        },
+        {
+          "title": "트로피컬 하우스 플럭 화음",
+          "goal": "짧은 플럭 화음이 리듬과 화성을 동시에 맡는 방식을 듣는다.",
+          "style": "Solo pluck synth playing bouncy, bright pluck chords in a syncopated tropical house rhythm, short marimba-like decay, warm and summery. Only one pluck synth is playing. Clean digital recording, no drums, no vocals. Instrumental, 102 BPM."
+        },
+        {
+          "title": "점8분 딜레이 플럭",
+          "goal": "템포에 맞춘 딜레이 메아리가 드문드문한 음을 촘촘한 리듬으로 바꾸는 과정을 듣는다.",
+          "style": "Solo pluck synth playing sparse notes through a dotted-eighth tempo-synced delay, the echoes weaving a rolling, sparkling rhythm with a progressive house mood. Only one pluck synth is playing. Clean studio recording, no drums. Instrumental, 124 BPM."
+        },
+        {
+          "title": "Berlin School 시퀀스",
+          "goal": "스텝 시퀀서의 기계적 반복 속에서 필터와 음정이 천천히 변하는 흐름을 듣는다.",
+          "style": "Solo pluck synth playing a 1970s Berlin School sequencer pattern, a hypnotic repeating sixteen-step sequence that slowly shifts in filter brightness and pitch over time. Only one pluck synth is playing. Analog studio recording, no drums. Instrumental, 120 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Synthesizer/Plucked/Tight Synth Pluck",
+          "hint": "Alchemy 기반의 짧고 단단한 플럭이다. decay가 짧은 기본형이라 플럭의 원리를 듣기 좋다."
+        },
+        {
+          "path": "Synthesizer/Plucked/Punchy Synth Pluck",
+          "hint": "Alchemy 기반의 펀치감 있는 플럭이다. EDM 플럭 화음에 쓴다."
+        },
+        {
+          "path": "Synthesizer/Plucked/Retro Pluck",
+          "hint": "Retro Synth 기반 플럭에 Overdrive·Phaser·Stereo Delay를 더한 패치다. Retro Synth 화면에서 필터 엔벨로프를 직접 조절하며 플럭이 만들어지는 과정을 확인할 수 있다."
+        },
+        {
+          "path": "Synthesizer/Plucked/Pumping Pluck",
+          "hint": "Retro Synth 플럭에 Tremolo와 Bitcrusher 등을 걸어 펌핑하는 리듬감을 만든 패치다."
+        },
+        {
+          "path": "Synthesizer/Plucked/Plucky Sine",
+          "hint": "Alchemy 기반의 사인파 계열 플럭이다. 배음이 적어 마림바나 물방울처럼 둥글게 들린다."
+        },
+        {
+          "path": "Synthesizer/Classics/Simple Short Pluck",
+          "hint": "Classics 폴더의 단순한 짧은 플럭이다. 다른 플럭과 비교하는 기준점으로 쓴다."
+        },
+        {
+          "path": "Synthesizer/EDM Chord/Third Pluck",
+          "hint": "Retro Synth 기반의 EDM 화음 플럭이다. EDM Chord 폴더 패치는 건반 하나로 화음이 울리도록 만든 것이 많으니, 단음을 눌렀을 때 몇 음이 나는지 먼저 확인한다."
+        },
+        {
+          "path": "Synthesizer/Rhythmic/Pitch Black Night Arp",
+          "hint": "Alchemy 기반의 아르페지오 패치다. Rhythmic 폴더에는 건반을 누르고만 있어도 패턴이 움직이도록 만든 패치가 모여 있다."
+        },
+        {
+          "path": "Synthesizer/Lead/Oceans and Space Arp",
+          "hint": "Retro Synth와 Tape Delay로 만든 아르페지오 패치다. 딜레이 메아리와 아르페지오가 겹치는 효과를 듣기 좋다."
+        },
+        {
+          "path": "Quick Sampler/Arpeggiator/Never-ending Arp",
+          "hint": "Quick Sampler 샘플에 Logic의 Arpeggiator MIDI FX와 ChromaVerb·Tape Delay를 건 패치다. 채널 스트립에서 Arpeggiator를 열어 방향·Rate·옥타브 범위를 바꿔 보는 실습용이다."
+        }
+      ],
+      "tips": "Synthesizer 카테고리의 약 1,170개 패치 가운데 Plucked·Classics·EDM Chord·Rhythmic·Lead 하위 폴더에서 플럭과 아르페지오의 대표 표본 9개를 골랐고, Arpeggiator가 걸린 패치가 모인 Quick Sampler/Arpeggiator 폴더에서 1개를 더했다. 원리 학습은 Retro Pluck에서 시작해 필터 엔벨로프의 decay와 양을 바꿔 보며 '톡'의 길이를 조절한다. 아르페지오는 어떤 신스 패치든 MIDI FX 슬롯에 Logic의 Arpeggiator를 넣어 만들 수 있으므로, Tight Synth Pluck 같은 단순한 플럭에 Arpeggiator를 걸고 방향·Rate·옥타브 범위를 바꿔 본다. Arpeggiator의 Latch 기능을 켜면 건반을 놓아도 패턴이 계속되어 두 손이 자유로워진다. Rhythmic 폴더의 패치는 건반을 누르고만 있어도 움직이므로, MIDI controller로는 화음을 바꾸는 타이밍과 mod wheel 조작에 집중한다. 서스테인 페달은 아르페지에이터와 함께 쓸 때 동작이 패치마다 다를 수 있으니 직접 확인하고, 플럭 선율에서는 거의 쓰지 않는다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "mellotron",
+    "family": "electronic",
+    "subgroup": "샘플·리듬 머신",
+    "nameKo": "멜로트론",
+    "nameEn": "Mellotron",
+    "aka": [
+      "Tron",
+      "Mellotron M400",
+      "Mellotron MkII"
+    ],
+    "summary": "건반마다 실제 악기 소리를 녹음한 자기 테이프가 달려 있어, 건반을 누르면 그 테이프를 재생하는 1960~70년대의 테이프 재생 건반. 흔들리는 음정과 테이프 질감이 섞인 현악·플루트·합창 소리가 아련하고 유령 같은 분위기를 만든다.",
+    "mechanism": "건반 하나마다 그 음높이로 연주한 실제 악기 소리가 녹음된 테이프 조각이 하나씩 있다. 건반을 누르면 고무 롤러가 테이프를 계속 돌고 있는 축(capstan)에 눌러 붙여 재생 헤드 위로 끌고 가고, 건반을 놓으면 스프링이 테이프를 처음 위치로 되감는다. 녹음 길이가 약 8초라서 한 음을 그 이상 누르면 소리가 끝나 버린다. 소리 자체가 녹음이므로 원래 연주자의 비브라토와 숨이 담겨 있고, 테이프 속도가 미세하게 흔들려(wow & flutter) 음정이 살짝 출렁인다. 건반의 세기는 소리에 영향을 주지 않으며, 음량은 볼륨 노브로 조절한다. 오늘날의 샘플러(sampler)가 디지털로 하는 일을 테이프로 먼저 한 악기다.",
+    "range": {
+      "low": "G2",
+      "high": "F5",
+      "lowMidi": 43,
+      "highMidi": 77,
+      "sweetSpot": "C3–C5",
+      "sweetLowMidi": 48,
+      "sweetHighMidi": 72,
+      "notes": "이조 없음. 가장 흔한 Mellotron M400의 35건반(G2–F5) 기준이다. 음역이 좁아서 원래 악기의 저음과 고음을 모두 담지 못하며, 이 좁은 음역 안의 화음과 선율이 Mellotron다운 소리를 만든다. Logic Pro는 가온 C를 C3로 표기하므로 최저음 G2는 Logic 화면에서 G1로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "아련한 nostalgic",
+        "흔들리는 wobbly",
+        "유령 같은 ghostly",
+        "테이프 질감 tape-saturated",
+        "몽환적인 dreamy",
+        "빈티지한 vintage"
+      ],
+      "low": "G2–B2의 저음은 Cello·Brass 테이프에서 굵고 어둡게 울리지만, 테이프 잡음과 흔들림이 더 잘 들려 다소 탁하다.",
+      "mid": "C3–C5는 Mellotron의 현악·플루트·합창이 가장 아름답게 들리는 구간이다. 화음을 길게 누르면 프로그레시브 록의 장엄한 벽 같은 소리가 된다.",
+      "high": "C5–F5의 고음은 얇고 가늘어지며 테이프 특유의 아련함이 강해진다. 플루트 테이프에서는 숨결이 섞인 맑은 선율이 된다."
+    },
+    "articulations": [
+      {
+        "id": "sustained-chords",
+        "name": "Sustained Chords",
+        "ko": "현악이나 합창 테이프로 화음을 길게 누른다. 녹음된 연주자들의 비브라토가 겹쳐 출렁이는 벽 같은 소리가 된다.",
+        "suno": "Play slow, majestic sustained chords on Mellotron strings, a wavering wall of vintage tape sound."
+      },
+      {
+        "id": "flute-melody",
+        "name": "Flute Melody",
+        "ko": "플루트 테이프로 단선율을 연주한다. 숨소리와 흔들리는 음정이 섞인 아련한 선율이 된다.",
+        "suno": "Play a gentle, wistful melody on the Mellotron flute sound, breathy and slightly wobbly in pitch."
+      },
+      {
+        "id": "restrike",
+        "name": "Re-striking (8-second limit)",
+        "ko": "테이프가 약 8초 뒤에 끝나므로 긴 화음은 중간에 건반을 다시 눌러 이어 간다. 이 미세한 끊김과 재시작도 Mellotron 소리의 일부다.",
+        "suno": "Play long held chords that are re-struck every few seconds, each restart giving a soft new attack in the vintage tape sound."
+      },
+      {
+        "id": "choir-pad",
+        "name": "Choir Pad",
+        "ko": "합창 테이프로 화음을 깔아 신비롭고 유령 같은 분위기를 만든다.",
+        "suno": "Play haunting, slow chords on the Mellotron choir sound, ghostly vocal aah tones with tape wobble."
+      },
+      {
+        "id": "tape-wobble",
+        "name": "Tape Wow & Flutter",
+        "ko": "테이프 속도의 흔들림 때문에 음정이 미세하게 출렁인다. 오래된 사진처럼 시간의 흔적을 소리에 남긴다.",
+        "suno": "Play a slow melody where the pitch gently wobbles and drifts like old tape, warm and slightly out of tune."
+      },
+      {
+        "id": "layered-tapes",
+        "name": "Layered Tapes (Strings & Flute)",
+        "ko": "두 가지 테이프를 섞어 현악과 플루트 같은 소리를 한 건반에서 겹친다.",
+        "suno": "Play chords that blend Mellotron strings and flute together on every note, a soft, layered vintage texture."
+      },
+      {
+        "id": "brass-chords",
+        "name": "Brass Chords",
+        "ko": "금관 테이프로 짧고 둔탁한 화음을 낸다. 실제 금관보다 부드럽고 흐릿한 질감이다.",
+        "suno": "Play short, punchy chords on the Mellotron brass sound, soft-edged and vintage, slightly blurry."
+      }
+    ],
+    "dynamics": {
+      "overview": "Mellotron 건반은 velocity를 감지하지 않는다. 세게 쳐도 녹음된 테이프가 같은 크기로 재생될 뿐이다. 셈여림은 볼륨 노브(오늘날에는 expression pedal이나 볼륨 자동화)와 화음의 음 수로 만든다. 소리 안에는 원래 녹음된 연주자의 셈여림과 비브라토가 이미 들어 있어서, 연주자가 바꿀 수 없는 '고정된 표정'이 Mellotron의 개성이다. MIDI controller로 칠 때는 velocity를 신경 쓰기보다 레가토로 화음을 잇고, 긴 음은 8초가 되기 전에 다시 치는 손 습관을 익힌다.",
+      "techniques": [
+        {
+          "id": "volume-swell",
+          "name": "Volume Swell",
+          "ko": "화음을 누른 채 볼륨을 천천히 올렸다 내려 소리가 다가왔다 멀어지게 한다.",
+          "suno": "Hold Mellotron string chords that slowly swell louder and fade away using only the volume control."
+        },
+        {
+          "id": "chord-density",
+          "name": "Chord Density",
+          "ko": "단선율에서 시작해 화음의 음을 하나씩 늘려 소리를 두껍게 만든다. velocity가 없는 Mellotron에서 크레셴도를 만드는 방법이다.",
+          "suno": "Start with a single note and add more notes to the chord one by one, so the Mellotron sound grows thicker and fuller."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "prog-strings",
+        "name": "Prog-rock string wall",
+        "ko": "프로그레시브 록에서 Mellotron 현악 화음으로 곡의 장엄한 배경을 만든다.",
+        "suno": "Play grand, melancholic Mellotron string chords as the backdrop of a 1970s progressive rock ballad, performed alone."
+      },
+      {
+        "id": "flute-intro",
+        "name": "Flute intro melody",
+        "ko": "곡을 여는 Mellotron 플루트 선율이다. 사이키델릭 팝의 상징적인 소리다.",
+        "suno": "Play a dreamy psychedelic intro melody on Mellotron flute, simple and haunting, performed alone."
+      },
+      {
+        "id": "choir-atmosphere",
+        "name": "Choir atmosphere",
+        "ko": "합창 테이프로 신비롭고 쓸쓸한 분위기를 깐다.",
+        "suno": "Play a slow, eerie Mellotron choir progression that creates a ghostly, otherworldly atmosphere, performed alone."
+      },
+      {
+        "id": "vintage-texture",
+        "name": "Lo-fi / indie texture",
+        "ko": "현대 인디와 lo-fi 음악에서 흔들리는 빈티지 질감을 더한다.",
+        "suno": "Play a short looping Mellotron string and flute phrase with warm tape wobble, the kind of vintage texture used in indie and lo-fi music, performed alone."
+      }
+    ],
+    "listenFor": [
+      "음정이 미세하게 출렁이는 테이프 흔들림(wow & flutter)을 찾는다. 신스 패드에는 없는 질감이다.",
+      "한 음을 오래 누르면 약 8초 뒤에 소리가 끊기는지 확인한다.",
+      "현악 테이프 안에 원래 녹음된 연주자들의 비브라토와 활 소리가 들리는지 듣는다.",
+      "건반마다 음량과 음색이 조금씩 다른 불균일함을 찾는다. 각 건반이 별도의 테이프이기 때문이다.",
+      "음의 시작이 부드럽게 번지듯 시작하는지, 테이프 잡음(hiss)이 바닥에 깔려 있는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "string-ensemble",
+        "tip": "실제 현악 합주는 셈여림이 자유롭고, 음과 음 사이가 활로 매끄럽게 이어지며 음정이 안정적이다. Mellotron 현악은 셈여림이 고정되어 있고 음정이 테이프처럼 출렁이며, 긴 음이 약 8초에서 끊긴다."
+      },
+      {
+        "id": "flute",
+        "tip": "실제 플루트는 혀로 끊는 텅잉 어택과 숨을 쉬기 위한 쉼이 있고, 한 번에 한 음만 낸다. Mellotron 플루트는 음의 시작이 부드럽게 번지고 화음도 낼 수 있으며, 음정이 살짝 흔들린다."
+      },
+      {
+        "id": "synth-pad",
+        "tip": "신스 패드는 매끈하고 무한히 지속된다. Mellotron은 실제 녹음이라 숨결과 비브라토가 들어 있고, 테이프 잡음과 약 8초의 길이 제한이 있다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Strawberry Fields Forever",
+        "by": "The Beatles",
+        "why": "곡을 여는 Mellotron 플루트 선율로, 이 악기를 대중음악에 각인시킨 소리다."
+      },
+      {
+        "title": "Nights in White Satin",
+        "by": "The Moody Blues",
+        "why": "Mike Pinder의 Mellotron 현악이 곡 전체의 장엄하고 슬픈 분위기를 만든다."
+      },
+      {
+        "title": "Epitaph",
+        "by": "King Crimson",
+        "why": "앨범 In the Court of the Crimson King에 실린 곡으로, Mellotron 현악의 벽 같은 화음이 비극적인 분위기를 만든다."
+      },
+      {
+        "title": "The Rain Song",
+        "by": "Led Zeppelin",
+        "why": "John Paul Jones의 Mellotron 현악이 어쿠스틱 기타와 어우러지는 서정적인 사례다."
+      }
+    ],
+    "suno": {
+      "noun": "Mellotron",
+      "descriptor": "vintage tape-replay Mellotron tone with wobbly pitch, soft attacks and the ghostly sound of recorded strings, flutes and choir",
+      "loop": "repeating wistful chord progression with tape wobble",
+      "excludeAdd": [
+        "synth pad",
+        "acoustic guitar"
+      ],
+      "excludeRemove": [
+        "keyboards"
+      ],
+      "explore": [
+        {
+          "title": "Strawberry Fields 플루트",
+          "goal": "숨결과 테이프 흔들림이 섞인 Mellotron 플루트의 아련한 선율을 듣는다.",
+          "style": "Solo Mellotron flute in 1960s psychedelic style, a wistful, wobbly melody with soft breathy attacks and simple chords, dreamy and nostalgic. Only one Mellotron is playing. Vintage analog tape recording, no drums, no bass. Instrumental, 92 BPM."
+        },
+        {
+          "title": "프로그 록 현악의 벽",
+          "goal": "다시 눌러 이어 가는 긴 현악 화음과 테이프 포화가 만드는 장엄함을 듣는다.",
+          "style": "Solo Mellotron strings in 1970s progressive rock style, grand, melancholic sustained minor chords re-struck every few seconds, wavering tape pitch and rich vintage saturation. Only one Mellotron is playing. Analog studio recording, no band. Instrumental, 66 BPM."
+        },
+        {
+          "title": "유령 같은 합창",
+          "goal": "합창 테이프와 테이프 잡음이 만드는 섬뜩하고 몽환적인 분위기를 듣는다.",
+          "style": "Solo Mellotron choir, a slow, haunting chord progression of ghostly vocal tones with heavy tape wobble and hiss, eerie and cinematic. Only one Mellotron is playing. Lo-fi tape recording, no singers, no other instruments. Instrumental, 60 BPM."
+        },
+        {
+          "title": "Brass와 Cello 테이프",
+          "goal": "현악·플루트 밖의 테이프인 금관과 첼로가 Mellotron에서 어떻게 들리는지 비교한다.",
+          "style": "Solo Mellotron exploring its brass and cello tapes, short soft-edged brass chords answered by a slow, mournful cello melody, vintage and slightly out of tune. Only one Mellotron is playing. Dry analog recording. Instrumental, 76 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Vintage Mellotron/3 Violins",
+          "hint": "Mellotron의 대표 현악 테이프다. 프로그레시브 록 현악 화음의 기본 선택이다."
+        },
+        {
+          "path": "Vintage Mellotron/Cello",
+          "hint": "첼로 테이프다. 낮고 어두운 선율이나 화음의 바닥에 쓴다."
+        },
+        {
+          "path": "Vintage Mellotron/Flute",
+          "hint": "플루트 테이프다. Strawberry Fields Forever류 선율의 기본이다."
+        },
+        {
+          "path": "Vintage Mellotron/Flutes",
+          "hint": "이름처럼 여러 플루트 계열의 테이프다. Flute와 번갈아 들으며 두께 차이를 비교한다."
+        },
+        {
+          "path": "Vintage Mellotron/Strings & Flute",
+          "hint": "현악과 플루트 테이프를 섞은 패치다. 부드럽게 겹친 빈티지 질감을 낸다."
+        },
+        {
+          "path": "Vintage Mellotron/Brass",
+          "hint": "금관 테이프다. 실제 금관보다 부드럽고 흐릿한 화음을 낸다."
+        },
+        {
+          "path": "Vintage Mellotron/GC 3 Brass",
+          "hint": "또 다른 금관 테이프다. Brass와 비교해 밝기와 어택의 차이를 메모한다."
+        },
+        {
+          "path": "Vintage Mellotron/Mixed Choir",
+          "hint": "혼성 합창 테이프다. 유령 같은 분위기의 대표 음색이다."
+        },
+        {
+          "path": "Vintage Mellotron/Boys Choir",
+          "hint": "소년 합창 테이프다. Mixed Choir보다 가늘고 맑다."
+        },
+        {
+          "path": "Vintage Mellotron/8 Choir & Flute",
+          "hint": "합창과 플루트 테이프를 섞은 패치다. 몽환적인 화음에 쓴다."
+        },
+        {
+          "path": "Keyboards/Mellotron Flutes",
+          "hint": "Producer Pack의 Mellotron 플루트 샘플에 Amp와 Tape Delay를 더한 패치다. 더 거칠고 lo-fi한 질감이 필요할 때 Vintage Mellotron 쪽과 비교한다."
+        }
+      ],
+      "tips": "Vintage Mellotron 폴더의 10개 패치는 모두 같은 Mellotron 샘플 악기에서 테이프 종류만 바꾸고 Pedalboard와 Amp로 빈티지 색을 입힌 구조다. 처음에는 3 Violins(현악), Flute(플루트), Mixed Choir(합창) 세 개로 Mellotron의 세 얼굴을 익힌다. 실제 Mellotron은 velocity가 없으므로 MIDI controller에서는 일정한 세기로 치고, 셈여림은 볼륨이나 expression 자동화로 만든다. 실제 악기처럼 한 음을 약 8초 이상 누르지 않고 다시 치는 습관을 들이면 더 진짜 같은 연주가 된다. 원래 악기는 35건반(G2–F5)이므로 이 음역 밖의 음은 원래 Mellotron에서는 낼 수 없는 소리라는 점도 기억한다. 서스테인 페달은 원래 악기에 없으니 손가락 레가토로 화음을 잇는다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "drum-machine",
+    "family": "electronic",
+    "subgroup": "샘플·리듬 머신",
+    "nameKo": "드럼 머신",
+    "nameEn": "Drum Machine",
+    "aka": [
+      "Rhythm Machine",
+      "Beat Box",
+      "TR-808",
+      "TR-909",
+      "808"
+    ],
+    "summary": "전자 회로나 녹음된 샘플로 드럼 소리를 만들고, 미리 입력한 패턴을 기계적으로 정확하게 반복하는 리듬 장치. Roland TR-808의 길게 울리는 킥과 TR-909의 단단한 킥·하이햇은 힙합·하우스·테크노의 기본 언어가 되었다.",
+    "mechanism": "드럼 머신의 소리는 두 방식으로 만들어진다. TR-808 같은 아날로그 드럼 머신은 소리마다 작은 전자 회로가 있어서, 짧게 울리고 사라지도록 만든 회로의 사인파로 킥과 탐을 만들고, 잡음(noise)을 필터로 깎아 스네어·클랩을, 여러 개의 사각파를 섞어 금속성 하이햇과 심벌을 합성한다. LinnDrum 같은 샘플 방식은 실제 드럼 소리를 디지털로 녹음해 재생한다. TR-909는 킥·스네어·탐·클랩을 아날로그 회로로, 하이햇과 심벌을 샘플로 만든 혼합형이다. 연주자는 16칸짜리 스텝 시퀀서(step sequencer)에 어느 박에 어떤 소리를 낼지 찍어 넣고, 기계는 이를 템포에 맞춰 정확히 반복한다. 소리마다 음정(tune)·감쇠 길이(decay)·음색(tone) 노브가 있어서 같은 킥도 짧고 단단하게, 또는 길고 웅장하게 바꿀 수 있다.",
+    "range": {
+      "low": "B1",
+      "high": "A5",
+      "lowMidi": 35,
+      "highMidi": 81,
+      "sweetSpot": "C2–D#3",
+      "sweetLowMidi": 36,
+      "sweetHighMidi": 51,
+      "notes": "이 숫자는 음높이가 아니라 MIDI 건반 배치(key mapping)다. 범위는 General MIDI(GM) 드럼 배치의 35번(어쿠스틱 베이스 드럼)부터 81번(열린 트라이앵글)까지다. Logic의 Drum Machine Designer 키트는 MIDI 36번(Logic 표기 C1)부터 패드가 놓이고, 주요 소리는 대체로 GM 배치를 따라 36번 킥, 38번 스네어, 39번 클랩, 42번 닫힌 하이햇, 46번 열린 하이햇 근처에 있다. sweet spot에 적은 36–51번은 기본 16패드가 놓이는 구간이다. 키트마다 배치가 조금씩 다르므로 처음 쓰는 키트는 C1부터 한 건반씩 눌러 소리 지도를 그려 본다."
+    },
+    "timbre": {
+      "keywords": [
+        "기계적인 mechanical",
+        "펀치감 있는 punchy",
+        "붐 하고 울리는 booming",
+        "건조한 dry",
+        "정확한 tight",
+        "레트로한 retro"
+      ],
+      "low": "킥(MIDI 35–36)과 낮은 탐은 곡의 바닥이다. 808 킥은 decay를 길게 하면 음정이 있는 긴 '부웅' 소리가 되어 베이스 역할까지 하고, 909 킥은 짧고 단단한 '쿵'으로 댄스 음악의 박을 찍는다.",
+      "mid": "스네어·클랩·림샷(MIDI 37–40)은 2박과 4박의 backbeat를 맡는다. 808 클랩은 여러 번 겹친 잡음이 '착' 하고 퍼지며, 909 스네어는 잡음이 많아 거칠고 밝다.",
+      "high": "하이햇·심벌·카우벨(MIDI 42–59 근처)은 리듬을 잘게 쪼갠 움직임을 맡는다. 808 하이햇은 가늘고 '칙' 하는 금속성이고, 909 하이햇은 샘플이라 실제 심벌에 더 가깝다."
+    },
+    "articulations": [
+      {
+        "id": "kick-decay",
+        "name": "808 Kick Decay & Tune",
+        "ko": "808 킥의 decay를 길게, tune을 낮게 잡아 음정이 있는 긴 저음으로 만든다. 트랩과 힙합에서 킥이 베이스 역할까지 하는 이유다.",
+        "suno": "Play a sparse beat built around a deep, booming 808 kick with a long decay that rings out like a bass note."
+      },
+      {
+        "id": "clap-snare",
+        "name": "Clap & Snare",
+        "ko": "2박과 4박에 클랩이나 스네어를 놓아 backbeat를 만든다. 808 클랩의 퍼지는 '착'과 909 스네어의 거친 '탁'을 비교한다.",
+        "suno": "Play a simple backbeat that alternates between a crisp, spreading 808 handclap and a bright, noisy 909 snare."
+      },
+      {
+        "id": "hihat-choke",
+        "name": "Closed / Open Hi-hat Choke",
+        "ko": "열린 하이햇이 울리는 도중 닫힌 하이햇을 치면 열린 소리가 곧바로 끊긴다(choke). 하우스 음악의 오프비트 열린 하이햇이 리듬감 있게 들리는 이유다.",
+        "suno": "Play a house groove with open hi-hats on every off-beat that are cut short by tight closed hi-hats, crisp and choked."
+      },
+      {
+        "id": "hihat-rolls",
+        "name": "Hi-hat Rolls",
+        "ko": "하이햇을 16분음표·32분음표·셋잇단음표로 빠르게 몰아 친다. 트랩 비트의 대표 기법이다.",
+        "suno": "Play trap hi-hats with fast rolls that switch between sixteenth notes, thirty-second notes and triplets, crisp and stuttering."
+      },
+      {
+        "id": "swing",
+        "name": "Swing / Shuffle",
+        "ko": "짝수 번째 16분음표를 살짝 늦게 밀어 기계적인 패턴에 사람 같은 그루브를 준다.",
+        "suno": "Play a drum machine groove with heavy swing on the sixteenth notes, the hi-hats lilting and bouncing instead of rigid."
+      },
+      {
+        "id": "toms-cowbell",
+        "name": "Toms, Cowbell & Rimshot",
+        "ko": "탐·카우벨·림샷·클라베 같은 보조 소리로 리듬에 색을 더한다. 808 카우벨은 80년대 일렉트로의 상징이다.",
+        "suno": "Play an electro groove decorated with pitched toms, a ringing cowbell pattern and sharp rimshots and claves."
+      },
+      {
+        "id": "step-sequencing",
+        "name": "Step Sequencing",
+        "ko": "16칸 스텝 시퀀서에 소리를 찍어 기계적으로 정확한 패턴을 만든다. 사람의 흔들림이 전혀 없는 정확함이 드럼 머신의 정체성이다.",
+        "suno": "Play a perfectly quantized sixteen-step drum machine pattern that repeats exactly, mechanical and precise."
+      }
+    ],
+    "dynamics": {
+      "overview": "초기 드럼 머신은 음마다 세기를 바꿀 수 없었고, 대신 특정 스텝에 일괄적으로 강세를 거는 Accent 기능만 있었다. 그래서 드럼 머신 리듬은 셈여림보다 어떤 소리를 어느 칸에 놓느냐로 표정을 만든다. Logic의 Drum Machine Designer는 MIDI velocity에 반응하므로, 하이햇에 velocity 차이를 주면 기계적인 패턴에 숨결이 생긴다. MIDI controller의 패드나 건반으로 칠 때는 킥과 스네어는 일정하게, 하이햇은 강약을 섞어 치는 연습이 좋다.",
+      "techniques": [
+        {
+          "id": "accent",
+          "name": "Accent",
+          "ko": "특정 스텝에 강세를 걸어 그 박의 소리를 크게 만든다. 808과 909의 원래 셈여림 방식이다.",
+          "suno": "Play a drum machine pattern where accented steps hit noticeably harder, creating a punchy rhythmic emphasis."
+        },
+        {
+          "id": "hat-velocity",
+          "name": "Hi-hat Velocity Groove",
+          "ko": "하이햇을 강·약·약·강처럼 세기를 섞어 쳐서 정확한 리듬 속에 움직임을 만든다.",
+          "suno": "Play steady sixteenth-note hi-hats with alternating loud and soft hits that give the beat a natural, breathing groove."
+        },
+        {
+          "id": "build-up",
+          "name": "Build-up",
+          "ko": "스네어나 클랩을 점점 촘촘하게 쳐서 긴장을 끌어올리는 EDM 빌드업이다.",
+          "suno": "Play a dance music build-up where the snare rolls get faster and denser, from quarter notes to sixteenths to thirty-seconds, rising in intensity."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "four-on-the-floor",
+        "name": "Four-on-the-floor house/techno",
+        "ko": "매 박의 킥, 오프비트의 열린 하이햇, 2박과 4박의 클랩으로 하우스와 테크노의 기본 그루브를 만든다.",
+        "suno": "Play a classic four-on-the-floor house beat on a 909-style drum machine with a kick on every beat, off-beat open hi-hats and a clap on two and four, performed alone."
+      },
+      {
+        "id": "trap-beat",
+        "name": "Trap beat",
+        "ko": "느린 하프타임 킥과 스네어 위에서 빠른 하이햇 롤과 긴 808이 움직인다.",
+        "suno": "Play a trap beat with booming 808 kicks, a half-time snare and fast stuttering hi-hat rolls, performed alone with no melody."
+      },
+      {
+        "id": "boom-bap",
+        "name": "Boom bap hip-hop",
+        "ko": "묵직한 킥과 강한 스네어, 스윙이 걸린 하이햇으로 90년대 힙합의 '붐 뱁' 리듬을 만든다.",
+        "suno": "Play a dusty, swung boom bap hip-hop beat with a punchy kick, a fat snare and loose hi-hats, performed alone."
+      },
+      {
+        "id": "eighties-pop",
+        "name": "80s synth-pop / electro",
+        "ko": "LinnDrum이나 808로 80년대 신스팝과 일렉트로의 단단한 리듬을 만든다.",
+        "suno": "Play a 1980s synth-pop drum machine beat with a gated snare, tight hi-hats and electronic toms, performed alone."
+      }
+    ],
+    "listenFor": [
+      "모든 타격의 세기와 음색이 똑같은지 확인한다. 이 기계적인 동일함이 어쿠스틱 드럼과의 가장 큰 차이다.",
+      "킥이 짧게 끝나는지, 음정을 가진 긴 저음으로 이어지는지(808 decay) 듣는다.",
+      "열린 하이햇이 닫힌 하이햇에 의해 갑자기 끊기는 choke를 찾는다.",
+      "하이햇이 정확히 일정한지, 스윙 때문에 짝수 박이 살짝 늦게 밀리는지 구분한다.",
+      "클랩의 '착' 소리가 여러 번 겹쳐 퍼지는 808식인지, 실제 손뼉 샘플에 가까운지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "drum-kit",
+        "tip": "어쿠스틱 드럼 키트는 같은 스네어도 칠 때마다 세기와 음색이 다르고, 심벌의 잔향과 방의 울림이 섞인다. 드럼 머신은 매 타격이 완전히 같고 박자가 기계적으로 정확하다."
+      },
+      {
+        "id": "synth-bass",
+        "tip": "길게 울리는 808 킥은 음정이 있어서 808 베이스와 헷갈린다. 킥은 리듬의 박에 맞춰 한 번 떨어지는 타격이고, 808 베이스는 여러 음정으로 선율을 만들며 음 사이를 미끄러지기도 한다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Planet Rock",
+        "by": "Afrika Bambaataa & the Soulsonic Force",
+        "why": "TR-808의 킥·클랩·카우벨이 만든 일렉트로 리듬의 원형이다."
+      },
+      {
+        "title": "Sexual Healing",
+        "by": "Marvin Gaye",
+        "why": "TR-808이 소울·R&B의 그루브를 이끈 대표곡이다."
+      },
+      {
+        "title": "In the Air Tonight",
+        "by": "Phil Collins",
+        "why": "곡 앞부분의 Roland CR-78 리듬 패턴에서 초기 드럼 머신의 가볍고 기계적인 소리를 들을 수 있다."
+      },
+      {
+        "title": "When Doves Cry",
+        "by": "Prince",
+        "why": "Linn LM-1 드럼 머신으로 만든 건조하고 독특한 리듬이 곡의 뼈대다."
+      }
+    ],
+    "suno": {
+      "noun": "drum machine",
+      "descriptor": "punchy, mechanical analog drum machine sound with a booming 808-style kick, crisp claps and tight metallic hi-hats",
+      "loop": "repeating sixteen-step drum machine pattern",
+      "excludeAdd": [
+        "acoustic drums",
+        "synth bass",
+        "melody"
+      ],
+      "excludeRemove": [
+        "drums",
+        "percussion"
+      ],
+      "registerOverride": "Play each drum machine voice one at a time, clearly separated, from the lowest to the highest: the deep booming kick, then low, mid and high toms, then the snare, clap and rimshot, then cowbell and claves, and finally closed hi-hat, open hi-hat and cymbal.",
+      "explore": [
+        {
+          "title": "TR-808 일렉트로",
+          "goal": "808의 킥·클랩·카우벨·콩가가 함께 만드는 일렉트로 리듬을 듣는다.",
+          "style": "Solo drum machine in classic 1980s electro style on a Roland TR-808 sound, booming kick, snappy handclaps, ringing cowbell, congas and crisp hi-hats, perfectly quantized. Only one drum machine is playing. Dry direct recording, no bass, no synths. Instrumental, 127 BPM."
+        },
+        {
+          "title": "TR-909 하우스",
+          "goal": "909의 단단한 킥과 오프비트 열린 하이햇, choke가 만드는 하우스 그루브를 듣는다.",
+          "style": "Solo drum machine playing a Chicago house groove on a TR-909 sound, four-on-the-floor kick, off-beat open hi-hats choked by closed hats, claps on two and four, rides building the energy. Only one drum machine is playing. Dry direct recording, no bass, no chords. Instrumental, 124 BPM."
+        },
+        {
+          "title": "트랩 하이햇 롤",
+          "goal": "긴 808 킥과 셋잇단·32분음표를 오가는 하이햇 롤의 대비를 듣는다.",
+          "style": "Solo drum machine trap beat, long booming 808 kicks, a half-time snare and fast stuttering hi-hat rolls switching between triplets and thirty-second notes, sparse and heavy. Only one drum machine is playing. Clean digital recording, no melody, no bass synth. Instrumental, 140 BPM."
+        },
+        {
+          "title": "CR-78과 LinnDrum 레트로",
+          "goal": "초기 리듬 박스의 가벼운 소리와 80년대 샘플 드럼 머신의 단단한 소리를 비교한다.",
+          "style": "Solo drum machine study of vintage rhythm boxes, first a soft, ticking CR-78 style rhythm with bongos, claves and tambourine, then a punchy LinnDrum style 1980s pop beat with a gated snare. Only one drum machine is playing. Dry recording, no other instruments. Instrumental, 96 BPM."
+        },
+        {
+          "title": "Boom bap 스윙",
+          "goal": "스윙이 걸린 하이햇과 묵직한 킥·스네어가 만드는 힙합 그루브를 듣는다.",
+          "style": "Solo drum machine boom bap hip-hop beat, a punchy dusty kick, a fat cracking snare and loosely swung sixteenth-note hi-hats, gritty sampler character. Only one drum machine is playing. Lo-fi sampler recording, no bass, no musical samples. Instrumental, 90 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Drum Machine/Roland TR-808",
+          "hint": "TR-808을 재현한 키트다. 킥 2종, 스네어 2종, 클랩, 림샷, 카우벨, 콩가, 클라베, 셰이커, 하이햇(닫힘·열림·페달), 탐 3종, 라이드, 크래시가 들어 있다. 808 음색 학습의 기준점이다."
+        },
+        {
+          "path": "Drum Machine/Roland TR-909",
+          "hint": "TR-909를 재현한 키트다. 하우스·테크노의 단단한 킥과 밝은 하이햇·라이드를 들을 수 있다."
+        },
+        {
+          "path": "Drum Machine/Roland TR-606",
+          "hint": "TR-606을 재현한 키트다. 808보다 가볍고 얇은 소리로, acid와 미니멀 일렉트로에 어울린다."
+        },
+        {
+          "path": "Drum Machine/Roland CR-78",
+          "hint": "CR-78을 재현한 키트다. 카바사·탬버린·메탈 같은 부드럽고 아기자기한 리듬 박스 소리가 들어 있다."
+        },
+        {
+          "path": "Drum Machine/LinnDrum",
+          "hint": "샘플 방식 드럼 머신 LinnDrum을 재현한 키트다. 80년대 팝의 단단하고 실제 드럼에 가까운 소리다."
+        },
+        {
+          "path": "Drum Machine/Sequential DrumTraks",
+          "hint": "Sequential Circuits DrumTraks를 재현한 80년대 샘플 드럼 머신 키트다."
+        },
+        {
+          "path": "Drum Machine/Simmons SDS-V",
+          "hint": "Simmons SDS-V 전자 드럼을 재현한 키트다. 80년대의 '퓨웅' 하는 전자 탐(Laser Tom·Noise Tom)이 특징이다."
+        },
+        {
+          "path": "Drum Machine/Modern 808",
+          "hint": "808 소리를 현대 믹스에 맞게 다듬은 키트다. Roland TR-808 키트와 번갈아 들으며 차이를 비교한다."
+        },
+        {
+          "path": "Drum Machine/Modern 909",
+          "hint": "909 소리를 현대적으로 다듬은 키트다. Roland TR-909 키트와 비교해 듣는다."
+        },
+        {
+          "path": "Drum Machine/Tight Trap",
+          "hint": "트랩용 키트다. 서브 킥(Kick3 Sub)과 하이햇·클랩·FX가 트랩 비트에 맞춰 준비되어 있다."
+        },
+        {
+          "path": "Drum Machine/Boom Bap",
+          "hint": "90년대 힙합의 붐 뱁 키트다. 여러 스네어와 Sub·Thump·Knock 같은 저음 소리가 들어 있다."
+        },
+        {
+          "path": "Drum Machine/Pure House",
+          "hint": "하우스용 키트다. 킥 3종, 클랩 2종, 스네어 3종, 하이햇, 탬버린, 셰이커 등 하우스 그루브의 재료가 모여 있다."
+        }
+      ],
+      "tips": "Logic의 Drum Machine 카테고리에는 Drum Machine Designer로 만든 키트가 약 180개 있다. 여기 고른 12개는 역사적인 기계를 재현한 키트(Roland TR-808·TR-909·TR-606·CR-78, LinnDrum, Sequential DrumTraks, Simmons SDS-V)와 장르별 대표 키트(Modern 808·Modern 909·Tight Trap·Boom Bap·Pure House)다. 원리 학습은 Roland TR-808과 TR-909를 같은 패턴으로 번갈아 들으며 킥·스네어·하이햇의 차이를 메모하는 것에서 시작한다. Drum Machine Designer에서 패드를 선택하면 그 소리의 음정이나 감쇠 같은 값을 조절할 수 있는 경우가 많으니, 808 킥의 decay를 길게 늘려 베이스처럼 만드는 실험을 해 본다. 패턴 입력은 Step Sequencer로 16칸을 찍는 방식과, MIDI controller의 패드나 건반으로 직접 쳐서 녹음한 뒤 quantize하는 방식을 모두 익힌다. 키트마다 건반 배치가 조금씩 다르므로 처음 쓰는 키트는 C1(MIDI 36)부터 한 건반씩 눌러 소리 지도를 확인한다."
+    },
+    "midi": {
+      "kind": "drumkit",
+      "note": 36
+    }
+  }
+]

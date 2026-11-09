@@ -1,0 +1,94 @@
+import { z } from 'zod';
+import {
+  CurriculumStageSchema,
+  FamilySchema,
+  GenerationSchema,
+  InstrumentSchema,
+  LabStateSchema,
+  LibFileSchema,
+  PatchNoteSchema,
+  PatchNotesSchema,
+  QuizLogSchema,
+  SettingsSchema,
+} from './schema';
+
+export const CatalogResponseSchema = z.object({
+  families: z.array(FamilySchema),
+  instruments: z.array(InstrumentSchema),
+  curriculum: z.array(CurriculumStageSchema),
+});
+export type CatalogResponse = z.infer<typeof CatalogResponseSchema>;
+
+export const InstrumentSummarySchema = z.object({
+  checklist: z.record(z.string(), z.boolean()),
+  done: z.number(),
+  total: z.number(),
+  generations: z.number(),
+  passes: z.number(),
+  files: z.number(),
+  audio: z.number(),
+  updatedAt: z.string(),
+});
+export type InstrumentSummary = z.infer<typeof InstrumentSummarySchema>;
+
+export const OverviewResponseSchema = z.object({
+  instruments: z.record(z.string(), InstrumentSummarySchema),
+  month: z.object({ label: z.string(), generations: z.number(), downloads: z.number() }),
+  settings: SettingsSchema,
+  libraryDir: z.string(),
+});
+export type OverviewResponse = z.infer<typeof OverviewResponseSchema>;
+
+export const InstrumentLabResponseSchema = z.object({
+  lab: LabStateSchema,
+  files: z.array(LibFileSchema),
+  notes: z.string(),
+  dir: z.string(),
+  exists: z.boolean(),
+});
+export type InstrumentLabResponse = z.infer<typeof InstrumentLabResponseSchema>;
+
+export const LogicPatchViewSchema = z.object({
+  path: z.string(),
+  category: z.string(),
+  folder: z.string(),
+  name: z.string(),
+  articulations: z.array(z.string()),
+  installed: z.boolean(),
+});
+export type LogicPatchView = z.infer<typeof LogicPatchViewSchema>;
+
+export const LogicResponseSchema = z.object({
+  found: z.boolean(),
+  logicApp: z.string(),
+  logicVersion: z.string(),
+  scannedAt: z.string(),
+  patches: z.array(LogicPatchViewSchema),
+  notes: PatchNotesSchema,
+});
+export type LogicResponse = z.infer<typeof LogicResponseSchema>;
+
+export const PatchNoteUpdateSchema = z.object({ path: z.string(), note: PatchNoteSchema.partial() });
+
+export const QuizItemSchema = z.object({
+  instrument: z.string(),
+  family: z.string(),
+  rel: z.string(),
+  url: z.string(),
+  slot: z.string(),
+  source: z.string(),
+});
+export type QuizItem = z.infer<typeof QuizItemSchema>;
+export const QuizPoolResponseSchema = z.object({ items: z.array(QuizItemSchema), log: QuizLogSchema });
+
+export const GenerationRowSchema = GenerationSchema.extend({ instrument: z.string(), family: z.string() });
+export type GenerationRow = z.infer<typeof GenerationRowSchema>;
+export const GenerationsResponseSchema = z.object({ rows: z.array(GenerationRowSchema) });
+
+export const OkSchema = z.object({ ok: z.boolean() });
+export const UploadResponseSchema = z.object({ saved: z.array(z.string()) });
+
+/** library 상대 경로를 /files URL로 바꾼다 (각 세그먼트 인코딩). */
+export function fileUrl(family: string, instrument: string, rel: string): string {
+  return ['/files', family, instrument, ...rel.split('/')].map((s, i) => (i === 0 ? s : encodeURIComponent(s))).join('/');
+}

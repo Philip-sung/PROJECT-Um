@@ -1,0 +1,104 @@
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import type { CatalogResponse, LogicResponse, OverviewResponse, InstrumentSummary } from '../../shared/api';
+import type { Family, Instrument, Settings } from '../../shared/schema';
+import { SettingsSchema } from '../../shared/schema';
+import { api } from './api';
+
+interface Store {
+  catalog: CatalogResponse;
+  overview: OverviewResponse | null;
+  settings: Settings;
+  refreshOverview: () => void;
+  instrument: (id: string) => Instrument | undefined;
+  family: (id: string) => Family | undefined;
+  summary: (id: string) => InstrumentSummary | undefined;
+  logic: LogicResponse | null;
+  loadLogic: (force?: boolean) => Promise<LogicResponse>;
+  setLogic: (l: LogicResponse) => void;
+  setSettings: (s: Settings) => void;
+}
+
+const Ctx = createContext<Store | null>(null);
+
+export function useStore(): Store {
+  const s = useContext(Ctx);
+  if (!s) throw new Error('StoreProvider missing');
+  return s;
+}
+
+export function StoreProvider({ children }: { children: ReactNode }) {
+  const [catalog, setCatalog] = useState<CatalogResponse | null>(null);
+  const [overview, setOverview] = useState<OverviewResponse | null>(null);
+  const [logic, setLogic] = useState<LogicResponse | null>(null);
+  const [settings, setSettings] = useState<Settings>(SettingsSchema.parse({}));
+  const [error, setError] = useState<string | null>(null);
+
+  const refreshOverview = useCallback(() => {
+    api
+      .overview()
+      .then((o) => {
+        setOverview(o);
+        setSettings(o.settings);
+      })
+      .catch((e: unknown) => console.error(e));
+  }, []);
+
+  useEffect(() => {
+    api
+      .catalog()
+      .then(setCatalog)
+      .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
+    refreshOverview();
+    const onFocus = () => refreshOverview();
+    window.addEventListener('focus', onFocus);
+    return () => window.removeEventListener('focus', onFocus);
+  }, [refreshOverview]);
+
+  const loadLogic = useCallback(
+    async (force = false) => {
+      if (logic && !force) return logic;
+      const l = await api.logic();
+      setLogic(l);
+      return l;
+    },
+    [logic],
+  );
+
+  const value = useMemo<Store | null>(() => {
+    if (!catalog) return null;
+    const byId = new Map(catalog.instruments.map((i) => [i.id, i]));
+    const famById = new Map(catalog.families.map((f) => [f.id, f]));
+    return {
+      catalog,
+      overview,
+      settings,
+      refreshOverview,
+      instrument: (id) => byId.get(id),
+      family: (id) => famById.get(id),
+      summary: (id) => overview?.instruments[id],
+      logic,
+      loadLogic,
+      setLogic,
+      setSettings,
+    };
+  }, [catalog, overview, settings, refreshOverview, logic, loadLogic]);
+
+  if (error) {
+    return (
+      <div className="boot-error">
+        <h1>카탈로그를 불러오지 못했습니다</h1>
+        <pre>{error}</pre>
+        <p>catalog/ 폴더의 JSON을 고친 뒤 새로고침하세요. 터미널에서 <code>npm run validate</code>로 오류 위치를 볼 수 있습니다.</p>
+      </div>
+    );
+  }
+  if (!value) return <div className="boot">불러오는 중…</div>;
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
+
+export type Status = 'todo' | 'doing' | 'done';
+export function statusOf(s: InstrumentSummary | undefined): Status {
+  if (!s || (s.done === 0 && s.files === 0 && s.generations === 0)) return 'todo';
+  return s.done >= s.total ? 'done' : 'doing';
+}
+export const STATUS_LABEL: Record<Status, string> = { todo: '미착수', doing: '진행 중', done: '정복' };

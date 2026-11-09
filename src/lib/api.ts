@@ -1,0 +1,83 @@
+import { z } from 'zod';
+import {
+  CatalogResponseSchema,
+  GenerationsResponseSchema,
+  InstrumentLabResponseSchema,
+  LogicResponseSchema,
+  OkSchema,
+  OverviewResponseSchema,
+  QuizPoolResponseSchema,
+  UploadResponseSchema,
+} from '../../shared/api';
+import {
+  LabStateSchema,
+  PatchNoteSchema,
+  SettingsSchema,
+  type GenerationInput,
+  type PatchNote,
+  type Settings,
+  type SlotId,
+} from '../../shared/schema';
+
+const ErrorSchema = z.object({ error: z.string() });
+
+async function request<S extends z.ZodType>(schema: S, url: string, init?: RequestInit): Promise<z.output<S>> {
+  const res = await fetch(url, init);
+  const data: unknown = await res.json().catch(() => null);
+  if (!res.ok) {
+    const e = ErrorSchema.safeParse(data);
+    throw new Error(e.success ? e.data.error : `HTTP ${res.status}`);
+  }
+  return schema.parse(data);
+}
+
+function json(method: string, body: unknown): RequestInit {
+  return { method, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) };
+}
+
+const enc = encodeURIComponent;
+
+export const api = {
+  catalog: () => request(CatalogResponseSchema, '/api/catalog'),
+  overview: () => request(OverviewResponseSchema, '/api/overview'),
+  instrument: (id: string) => request(InstrumentLabResponseSchema, `/api/instruments/${enc(id)}`),
+  setChecklist: (id: string, item: string, done: boolean) =>
+    request(LabStateSchema, `/api/instruments/${enc(id)}/checklist`, json('PUT', { item, done })),
+  addGeneration: (id: string, g: GenerationInput) =>
+    request(LabStateSchema, `/api/instruments/${enc(id)}/generations`, json('POST', g)),
+  updateGeneration: (id: string, gid: string, g: Partial<GenerationInput>) =>
+    request(LabStateSchema, `/api/instruments/${enc(id)}/generations/${enc(gid)}`, json('PUT', g)),
+  deleteGeneration: (id: string, gid: string) =>
+    request(LabStateSchema, `/api/instruments/${enc(id)}/generations/${enc(gid)}`, { method: 'DELETE' }),
+  addLink: (id: string, title: string, url: string) =>
+    request(LabStateSchema, `/api/instruments/${enc(id)}/links`, json('POST', { title, url })),
+  deleteLink: (id: string, lid: string) =>
+    request(LabStateSchema, `/api/instruments/${enc(id)}/links/${enc(lid)}`, { method: 'DELETE' }),
+  saveNotes: (id: string, text: string) => request(OkSchema, `/api/instruments/${enc(id)}/notes`, json('PUT', { text })),
+  upload: (id: string, slot: SlotId, source: 'suno' | 'mine', files: File[], prefix?: string) => {
+    const fd = new FormData();
+    for (const f of files) fd.append('files', f, f.name);
+    const q = new URLSearchParams({ slot, source });
+    if (prefix) q.set('prefix', prefix);
+    return request(UploadResponseSchema, `/api/instruments/${enc(id)}/upload?${q}`, { method: 'POST', body: fd });
+  },
+  moveFile: (id: string, rel: string, slot: SlotId, source: 'suno' | 'mine') =>
+    request(z.object({ rel: z.string() }), `/api/instruments/${enc(id)}/files/move`, json('POST', { rel, slot, source })),
+  trashFile: (id: string, rel: string) =>
+    request(OkSchema, `/api/instruments/${enc(id)}/files?rel=${enc(rel)}`, { method: 'DELETE' }),
+  open: (id?: string, rel?: string) => request(OkSchema, '/api/open', json('POST', { id, rel })),
+  logic: () => request(LogicResponseSchema, '/api/logic'),
+  rescanLogic: () => request(z.object({ ok: z.boolean(), patches: z.number() }), '/api/logic/rescan', { method: 'POST' }),
+  savePatchNote: (path: string, note: Partial<PatchNote>) =>
+    request(PatchNoteSchema, '/api/logic/notes', json('PUT', { path, note })),
+  quizPool: () => request(QuizPoolResponseSchema, '/api/quiz/pool'),
+  quizResult: (answer: string, guess: string, file: string) =>
+    request(OkSchema, '/api/quiz/result', json('POST', { answer, guess, file })),
+  generations: () => request(GenerationsResponseSchema, '/api/generations'),
+  settings: () => request(SettingsSchema, '/api/settings'),
+  saveSettings: (s: Settings) => request(SettingsSchema, '/api/settings', json('PUT', s)),
+};
+
+export function midiUrl(id: string, kind: string, bpm: number): string {
+  return `/api/midi/${enc(id)}/${kind}.mid?bpm=${bpm}`;
+}

@@ -1,0 +1,2722 @@
+[
+  {
+    "id": "sitar",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "시타르",
+    "nameEn": "Sitar",
+    "aka": [
+      "Sitār",
+      "सितार"
+    ],
+    "summary": "북인도 힌두스타니 고전음악을 대표하는 긴 목의 발현악기다. 금속 줄의 날카로운 attack에 자와리(jawari) 브리지가 만드는 '지잉' 하는 버즈와 공명현의 은은한 잔향이 겹쳐, 한 음만 쳐도 소리가 반짝이며 번져 나간다.",
+    "mechanism": "호리병박(gourd)으로 만든 둥근 울림통에 속이 빈 긴 나무 목이 붙어 있고, 목 위에는 활처럼 휜 금속 프렛 약 20개가 끈으로 묶여 있다. 줄은 두 층으로 나뉜다. 위층의 연주현 6~7줄은 검지에 끼운 철사 pick(mizrab)으로 직접 치는 줄이며, 선율은 주로 가장 가는 주선율 현 하나에서 연주하고 나머지는 drone과 리듬을 맡는 치카리(chikari) 현이다. 프렛 아래층에는 공명현(taraf) 11~13줄이 숨어 있는데, 연주자는 이 줄을 직접 치지 않는다. 공명현은 연주할 라가(raga, 인도 음악의 선법)의 음들에 맞춰 조율되어 있어서, 연주현이 같은 음을 내면 브리지와 공기를 통해 진동을 받아 저절로 따라 울린다. 이것이 소리 뒤에 남는 반짝이는 잔향의 정체다. 자와리는 줄이 얹히는 넓고 완만하게 휜 뼈(또는 합성재) 브리지를 말한다. 진동하는 줄이 이 곡면에 주기적으로 스쳤다 떨어지면서 고배음이 계속 새로 생기고, 그 결과 '지잉' 하고 떨리는 버즈가 음이 사라질 때까지 이어진다. 프렛이 높고 휘어 있어서 왼손이 줄을 프렛 위에서 옆으로 당기면 한 프렛에서 음높이를 여러 음 위까지 끌어 올릴 수 있는데, 이것을 meend라 한다.",
+    "range": {
+      "low": "C#2",
+      "high": "C#6",
+      "lowMidi": 37,
+      "highMidi": 85,
+      "sweetSpot": "F#3–F#5",
+      "sweetLowMidi": 54,
+      "sweetHighMidi": 78,
+      "notes": "실음 기준의 대략적인 범위다. 시타르는 곡마다 기준음 Sa(서양의 도에 해당)를 정하는데 흔히 C# 근처로 잡는다. 이 경우 주선율 현은 F#3 근처로 조율하고, 가장 낮은 kharaj 현은 C#2 근처까지 내려가며, 실제 선율은 대부분 주선율 현의 F#3 이상에서 움직인다. 프렛은 반음마다 고정된 것이 아니라 라가에 맞춰 옮겨 묶으며, meend로 프렛 위의 음보다 높은 음까지 끌어 올린다. 악보는 오선보보다 인도식 사르감(Sa Re Ga Ma Pa Dha Ni) 표기를 주로 쓴다."
+    },
+    "timbre": {
+      "keywords": [
+        "반짝이는 shimmering",
+        "윙윙거리는 buzzing",
+        "금속성 metallic",
+        "최면적인 hypnotic",
+        "울림이 긴 resonant",
+        "노래하는 singing"
+      ],
+      "low": "kharaj 현과 jod 현이 있는 저음(C#2–C#3 부근)은 선율보다 drone과 리듬 강조에 쓴다. 굵고 묵직한 버즈가 섞여 tanpura처럼 음악의 바닥을 깔아 준다.",
+      "mid": "주선율 현의 F#3–C#5 부근은 시타르가 가장 많이 노래하는 구간이다. 자와리 버즈와 공명현의 잔향이 가장 풍부하게 겹쳐서, 느린 meend가 사람 목소리처럼 들린다.",
+      "high": "C#5 이상은 손이 울림통 쪽의 높은 프렛으로 내려가는 구간이다. 소리가 가늘고 날카로워지며, 빠른 음형과 jhala의 정점에서 주로 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "da-ra-strokes",
+        "name": "Da / Ra mizrab strokes",
+        "ko": "철사 pick(mizrab)으로 줄을 연주자 쪽으로 치는 Da와 바깥쪽으로 치는 Ra를 번갈아 쓴다. Da가 더 강하고 둥글며 Ra는 가볍고 얇다. 이 두 stroke의 조합이 시타르 리듬 표현의 기본 단위다.",
+        "suno": "Play clear single notes with a wire plectrum, alternating strong inward and lighter outward strokes, so the crisp metallic attack and the buzzing bridge tone are clearly audible."
+      },
+      {
+        "id": "meend",
+        "name": "Meend",
+        "ko": "왼손으로 줄을 프렛 위에서 옆으로 당겨, 한 번 친 음을 끊김 없이 여러 음에 걸쳐 끌어 올리거나 내린다. 시타르를 시타르답게 만드는 가장 중요한 주법이며, 기타의 bend보다 폭이 훨씬 넓고 느리다.",
+        "suno": "Play long, slow meend, pulling the main string sideways across a fret so a single stroke glides smoothly up and down through several notes like a singing voice."
+      },
+      {
+        "id": "gamak",
+        "name": "Gamak",
+        "ko": "인접한 음 사이를 힘 있고 빠르게 오르내리며 음을 흔드는 장식이다. 줄을 당겼다 놓기를 반복해 만들며, 단순한 vibrato보다 음 간격이 넓고 무게감이 있다.",
+        "suno": "Play heavy gamak ornaments, forceful rapid oscillations between adjacent notes made by repeatedly pulling and releasing the string."
+      },
+      {
+        "id": "krintan",
+        "name": "Krintan",
+        "ko": "오른손으로 한 번 친 뒤 왼손 손가락으로 줄을 뜯어 내리거나(pull-off) 두드려(hammer-on) 여러 음을 연달아 낸다. 다시 치지 않고도 짧은 음 무리가 매끄럽게 이어진다.",
+        "suno": "Play quick krintan ornaments, one plectrum stroke followed by fast left-hand pull-offs and hammer-ons that sound a cluster of notes without restriking."
+      },
+      {
+        "id": "murki",
+        "name": "Murki",
+        "ko": "주된 음 주위를 아주 빠르게 돌아 나오는 짧은 꾸밈음 묶음이다. 성악의 꾸밈음을 흉내 낸 것으로, 선율에 섬세한 떨림을 준다.",
+        "suno": "Play a lyrical phrase decorated with murki, very fast delicate turns of a few grace notes around the main melody notes."
+      },
+      {
+        "id": "chikari",
+        "name": "Chikari strokes",
+        "ko": "선율 사이사이에 가장 높은 drone 현(chikari)을 쳐서 '찰랑' 하는 리듬 강세를 넣는다. 음높이가 고정된 높은 Sa가 박자를 표시하는 역할을 한다.",
+        "suno": "Play a melody punctuated by rhythmic strokes on the high drone strings, a bright ringing jingle on the tonic between the melodic notes."
+      },
+      {
+        "id": "jhala",
+        "name": "Jhala",
+        "ko": "주선율 현과 치카리 현을 아주 빠르게 번갈아 쳐서 리듬 밀도를 극한까지 끌어올린다. 라가 연주의 마지막 정점에서 쓰며, 선율보다 리듬의 질주감이 앞선다.",
+        "suno": "Play a fast jhala, rapid repeated strokes alternating between the melody string and the bright drone strings, building an intense, driving rhythmic climax."
+      },
+      {
+        "id": "taraf-sweep",
+        "name": "Sympathetic string sweep",
+        "ko": "오른손 새끼손가락 등으로 공명현(taraf)을 하프처럼 쓸어 내린다. 연주 시작이나 구절 끝에 반짝이는 소리의 막을 펼칠 때 쓰며, 공명현이 어떤 음들로 조율되어 있는지 직접 들을 수 있다.",
+        "suno": "Begin each phrase with a soft, harp-like sweep across the sympathetic strings, then let single plucked notes ring inside the shimmering halo of sympathetic resonance."
+      }
+    ],
+    "dynamics": {
+      "overview": "시타르는 한 번 치면 decay만 남는 발현악기라서 셈여림은 mizrab stroke의 세기와 밀도로 만든다. 세게 칠수록 자와리 버즈가 거칠고 두꺼워지고, 여리게 칠수록 공명현의 잔향이 상대적으로 크게 들린다. 라가 연주 전체는 느리고 조용한 alap에서 빠르고 격렬한 jhala로 서서히 고조되는 구조라서, 셈여림은 한 음보다 긴 흐름 단위로 변한다.",
+      "techniques": [
+        {
+          "id": "stroke-weight",
+          "name": "Soft vs. strong strokes",
+          "ko": "같은 구절을 아주 여린 stroke로 치다가 점점 강한 stroke로 바꾼다. 셈여림이 커질 때 버즈의 거칠기와 attack의 금속성이 어떻게 변하는지 듣는다.",
+          "suno": "Play the same short phrase several times, starting with very soft, gentle plectrum strokes and growing to strong, biting strokes, so the change in buzz and attack is audible."
+        },
+        {
+          "id": "alap-to-jhala",
+          "name": "Alap-to-jhala build",
+          "ko": "박자 없는 느린 도입에서 시작해 박이 생기고 점점 빨라져 jhala로 끝나는 라가 연주의 큰 고조 곡선을 한 곡 안에서 듣는다.",
+          "suno": "Start with a slow, quiet, unmetered meditative opening, gradually add a steady pulse, and keep increasing speed and intensity until the piece ends in a fast, loud, driving climax."
+        },
+        {
+          "id": "ringing-vs-running",
+          "name": "Ringing notes vs. rapid passages",
+          "ko": "한 음을 충분히 울리게 둘 때와 빠르게 다음 음으로 넘어갈 때를 비교한다. 울리게 두면 공명현의 잔향이 피어오르고, 빠르게 넘어가면 버즈 섞인 attack만 또렷하게 남는다.",
+          "suno": "Alternate between single notes left to ring for a long time, so the sympathetic strings bloom, and quick passages where each note is cut short by the next."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "alap",
+        "name": "Alap (unmetered raga exposition)",
+        "ko": "타블라 없이 박자도 없이 라가의 음들을 하나씩 천천히 펼쳐 보이는 도입부다. 시타르 연주에서 가장 명상적이고 표현이 깊은 부분이다.",
+        "suno": "Play a slow, unmetered alap that unfolds a raga note by note with long meend slides and pauses, meditative and free, performed alone."
+      },
+      {
+        "id": "gat",
+        "name": "Gat (composed rhythmic theme)",
+        "ko": "타블라의 리듬 주기(tala) 위에서 반복되는 작곡된 주제 선율과 그 변주다. 혼자 연주해도 주기마다 첫 박으로 돌아오는 구조가 들린다.",
+        "suno": "Play a gat, a composed rhythmic melody repeating over a steady sixteen-beat cycle with improvised variations, as it would be played with tabla, but performed alone."
+      },
+      {
+        "id": "rock-riff",
+        "name": "Psychedelic rock riff",
+        "ko": "1960년대 록이 시타르를 이국적인 색채로 쓴 방식이다. 짧은 riff를 반복하며 drone 현을 함께 울린다.",
+        "suno": "Play a short, catchy repeating riff in the style of 1960s psychedelic rock, with drone strings ringing underneath, performed alone."
+      },
+      {
+        "id": "film-color",
+        "name": "Cinematic color line",
+        "ko": "영화·광고 음악에서 인도나 명상의 분위기를 한두 마디로 즉시 만들어 내는 짧은 선율 장식이다.",
+        "suno": "Play a short, evocative melodic phrase with a long meend and a shimmering sympathetic tail, the kind of atmospheric color line used in film scoring, performed alone."
+      }
+    ],
+    "listenFor": [
+      "한 음을 친 직후 '지잉' 하고 떨리는 버즈가 음이 사라질 때까지 이어지는지 듣는다. 이것이 자와리 브리지의 소리이며, 기타나 부주키에는 없다.",
+      "음이 멈춘 뒤에도 뒤에서 희미하게 반짝이며 남는 잔향이 있는지 확인한다. 연주자가 치지 않은 공명현이 따라 울리는 소리다.",
+      "meend에서 음이 계단식으로 끊기지 않고 연속적으로 미끄러지는지, 그리고 그 폭이 기타 bend보다 얼마나 넓은지 들어 본다.",
+      "선율 사이에 끼어드는 높고 일정한 '찰랑' 소리가 치카리 현인지 구분해 본다.",
+      "곡이 진행될수록 박이 생기고 빨라지는지, 즉 alap에서 jhala로 가는 전체 흐름을 따라간다."
+    ],
+    "confusedWith": [
+      {
+        "id": "bouzouki",
+        "tip": "둘 다 금속 줄의 밝은 소리지만 부주키는 attack이 깨끗하고 버즈가 없으며, 같은 음을 빠르게 반복하는 Tremolo가 많다. 시타르는 한 음 안에 '지잉' 하는 버즈와 공명현 잔향이 섞이고, 음과 음 사이를 넓은 meend로 잇는다."
+      },
+      {
+        "id": "oud",
+        "tip": "우드도 음 사이를 미끄러지지만 프렛 없는 손가락 slide라서 폭이 짧고 소리가 둥글고 어둡다. 시타르는 소리가 더 밝고 금속성이며, 음이 끝난 뒤 공명현의 반짝임이 남는다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Three Ragas",
+        "by": "Ravi Shankar",
+        "why": "alap부터 빠른 마무리까지 라가 연주의 전체 구조와 정통 시타르 음색을 들을 수 있는 고전 음반이다."
+      },
+      {
+        "title": "Norwegian Wood (This Bird Has Flown)",
+        "by": "The Beatles",
+        "why": "George Harrison이 연주한 시타르가 서양 록 음반에 쓰인 대표적인 초기 사례다. 짧은 riff 속에서도 버즈 섞인 음색이 또렷하다."
+      },
+      {
+        "title": "Paint It Black",
+        "by": "The Rolling Stones",
+        "why": "Brian Jones가 연주한 시타르 riff가 곡 전체를 이끈다. 록 편곡 속에서 시타르가 어느 대역을 차지하는지 들을 수 있다."
+      },
+      {
+        "title": "Within You Without You",
+        "by": "The Beatles",
+        "why": "인도 악기 연주자들과 함께 녹음한 곡으로, meend와 drone 중심의 인도 음악 어법이 그대로 담겨 있다."
+      }
+    ],
+    "suno": {
+      "noun": "sitar",
+      "descriptor": "bright, buzzing plucked tone with a shimmering halo of sympathetic strings and long, expressive pitch slides",
+      "loop": "repeating plucked melodic phrase punctuated by bright drone-string strokes",
+      "excludeAdd": [
+        "tabla",
+        "tanpura",
+        "string section"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "Alap: 박자 없는 라가의 시작",
+          "goal": "타블라 없이 meend와 공명현 잔향만으로 라가를 펼치는 시타르 본연의 소리를 듣는다.",
+          "style": "Solo sitar alap in a slow evening raga, unmetered and meditative, long expressive meend slides, gamak ornaments and pauses that let the sympathetic strings ring. No tabla, no tanpura. Only one sitar is playing. Dry, close-miked studio recording. Instrumental, free tempo around 50 BPM."
+        },
+        {
+          "title": "Jhala의 정점",
+          "goal": "치카리 현과 주선율 현을 번갈아 치는 고속 리듬이 시타르를 타악기처럼 만드는 순간을 듣는다.",
+          "style": "Solo sitar jhala, the fast climactic section of a raga performance, rapid strokes alternating between the melody string and the bright chikari drone strings, intense and driving, building to a thrilling peak. Only one sitar is playing. No tabla. Dry studio recording. Instrumental, 160 BPM."
+        },
+        {
+          "title": "Meend 집중 연구",
+          "goal": "한 번의 stroke로 여러 음을 넘나드는 meend의 폭과 속도를 집중해서 듣는다.",
+          "style": "Solo sitar study focused on meend: single plectrum strokes followed by very slow, wide sideways string pulls that glide up through three or four notes and back down, like a singer's voice. Sparse phrasing with silence between gestures. Only one sitar is playing. Close-miked, dry studio recording. Instrumental, 60 BPM."
+        },
+        {
+          "title": "1960년대 사이키델릭 riff",
+          "goal": "록 음악이 짧은 반복 riff와 drone으로 시타르의 이국적인 색채를 쓴 방식을 듣는다.",
+          "style": "Solo sitar playing a hypnotic 1960s psychedelic rock riff, short repeating melodic hook with drone strings ringing, buzzing bright tone, slightly raw. Only one sitar is playing. No guitar, no drums, no bass. Vintage dry studio recording. Instrumental, 110 BPM."
+        },
+        {
+          "title": "공명현의 잔향",
+          "goal": "연주자가 치지 않은 공명현이 따라 울리는 잔향만 분리해서 들어 본다.",
+          "style": "Solo sitar playing very slow, isolated single notes and short phrases, each left to decay completely so the shimmering halo of the sympathetic strings is clearly audible after the attack. Only one sitar is playing. Quiet, close-miked studio recording with natural room ambience. Instrumental, 50 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Indian Sitar",
+          "hint": "Logic 기본 라이브러리의 유일한 시타르 패치다. Articulation Set이 없는 단일 음색 악기라서 한 음을 칠 때의 버즈와 잔향은 샘플에 담겨 있지만, meend와 gamak은 연주자가 pitch bend로 직접 만들어야 한다. drone, 짧은 riff, 영화적 색채 용도로 쓰기 좋다."
+        }
+      ],
+      "tips": "Logic에는 시타르가 Indian Sitar 하나뿐이고 Articulation Set이 없다. 따라서 meend와 gamak은 pitch bend 휠로 직접 그려야 하며, 악기 플러그인 설정에서 pitch bend 범위를 위쪽으로 넓혀 두면(예: 5~7반음) 깊은 meend를 흉내 낼 수 있다. 피아노 롤에서 음을 길게 이어 붙이고 pitch bend automation을 천천히 곡선으로 그리면 사람이 줄을 당기는 느낌에 가까워진다. 실제 시타르 연주는 tanpura drone과 함께하므로, Logic에서 연습할 때 낮은 Sa와 Pa를 지속음 패드로 깔아 두면 라가의 음정 감각을 잡기 쉽다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "erhu",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "얼후",
+    "nameEn": "Erhu",
+    "aka": [
+      "二胡",
+      "Chinese two-string fiddle",
+      "Huqin"
+    ],
+    "summary": "중국의 2현 찰현악기(활로 켜는 악기)다. 작은 울림통에 씌운 뱀가죽이 만드는 비음 섞인 소리와 음과 음 사이를 쉼 없이 미끄러지는 표현 때문에, 사람의 흐느끼는 목소리에 가장 가까운 악기로 불린다.",
+    "mechanism": "육각형(또는 팔각형) 나무 울림통의 앞면에 비단뱀 가죽을 씌우고, 그 위에 작은 브리지를 세워 두 줄의 진동을 전한다. 가죽이 진동판 역할을 하기 때문에 나무 앞판을 쓰는 바이올린보다 비음이 강하고 가벼운 '징' 하는 질감이 섞인다. 두 줄은 보통 D4(안쪽 줄)와 A4(바깥쪽 줄)로 완전5도 간격으로 조율한다. 활의 털이 두 줄 사이에 끼워져 있어 활을 악기에서 분리할 수 없고, 털을 어느 줄 쪽으로 붙이느냐로 연주할 줄을 고른다. 지판(fingerboard)이 없어서 왼손 손가락은 줄을 목에 닿을 때까지 누르지 않고 공중에서 눌러 음높이를 정한다. 그래서 누르는 힘과 위치를 조금만 바꿔도 음높이가 연속적으로 변하고, 이것이 얼후 특유의 slide와 깊은 vibrato를 가능하게 한다.",
+    "range": {
+      "low": "D4",
+      "high": "A6",
+      "lowMidi": 62,
+      "highMidi": 93,
+      "sweetSpot": "D4–A5",
+      "sweetLowMidi": 62,
+      "sweetHighMidi": 81,
+      "notes": "이조 없음(실음 기보). 중국에서는 오선보보다 숫자 악보(简谱, jianpu)를 더 많이 쓴다. 표준 조율은 D4·A4이고 고음은 손을 브리지 쪽으로 내려 짚어 얻는다. 이론상 3옥타브(D7 근처)까지 가능하지만 최고음 부근은 가늘고 음정이 불안해 실용 독주 범위는 A6 정도다. 바이올린의 G3–C#4 구간은 표준 조율의 얼후에 없다. Logic Pro는 가온 C를 C3로 표기하므로 D4는 Logic 화면에서 D3로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "비음 섞인 nasal",
+        "흐느끼는 sobbing",
+        "목소리 같은 vocal",
+        "애절한 plaintive",
+        "가는 slender",
+        "떨리는 trembling"
+      ],
+      "low": "안쪽 줄(D4–A4)은 어둡고 목이 멘 듯한 비음으로, 슬픈 선율을 낮게 읊조릴 때 쓴다. 바이올린의 같은 음보다 몸통 울림이 작아 소리가 앞으로 좁게 모인다.",
+      "mid": "바깥 줄 개방현 A4부터 A5까지는 얼후가 가장 노래하는 구간이다. slide와 vibrato가 가장 자연스럽고, 사람의 높은 목소리와 가장 비슷하게 들린다.",
+      "high": "A5 이상은 손이 브리지 쪽으로 내려가 줄의 진동 길이가 짧아지는 구간이다. 소리가 가늘고 날카로워져 휘파람처럼 들리고, 말 울음 흉내 같은 묘사적 효과를 낼 때 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato (long bow)",
+        "ko": "활을 길게 쓰며 음과 음을 끊김 없이 잇는다. 얼후의 노래하는 음색과 활이 바뀌는 순간의 미세한 숨결을 가장 잘 들을 수 있다.",
+        "suno": "Play a slow, singing melody with long, smooth bow strokes, connecting the notes seamlessly like a human voice.",
+        "logic": "Standard"
+      },
+      {
+        "id": "slide-up",
+        "name": "Upward slide",
+        "ko": "아래 음에서 목표 음으로 손가락을 미끄러뜨려 올라간다(上滑音). 얼후 선율의 중요한 음 대부분에 붙는 기본 표정이다.",
+        "suno": "Play an expressive melody in which many notes are approached by a smooth upward slide from below, the finger gliding audibly into each target pitch.",
+        "logic": "Bend Up"
+      },
+      {
+        "id": "slide-down",
+        "name": "Downward slide",
+        "ko": "음을 낸 뒤 손가락을 미끄러뜨려 아래로 흘러내린다(下滑音). 구절 끝에서 한숨처럼 힘이 빠지는 느낌을 만든다.",
+        "suno": "Play a melancholic phrase where held notes sink downward with slow falling slides at the end, like a sigh.",
+        "logic": "Bend Down"
+      },
+      {
+        "id": "staccato",
+        "name": "Detached bowing (staccato)",
+        "ko": "활을 짧게 끊어 또렷하게 분리된 음을 낸다(顿弓). 경쾌한 민요나 춤곡에서 쓴다.",
+        "suno": "Play short, crisp, detached bow strokes with clear silence between the notes, a light and bouncy folk-dance rhythm."
+      },
+      {
+        "id": "fast-bow",
+        "name": "Fast bowing",
+        "ko": "활을 아주 빠르게 바꾸며 빠른 음을 연속으로 쏟아낸다(快弓). 기교적인 독주곡의 질주하는 부분에서 쓴다.",
+        "suno": "Play a fast, virtuosic passage of rapid continuous notes with quick, even bow changes, energetic and driving."
+      },
+      {
+        "id": "tremolo",
+        "name": "Bowed tremolo",
+        "ko": "활을 아주 짧고 빠르게 왕복시켜 떨리는 지속음을 만든다(抖弓). 긴장감이나 바람 소리 같은 묘사에 쓴다.",
+        "suno": "Play sustained notes with rapid bowed tremolo, the bow trembling back and forth very quickly to create a shivering, tense texture."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 낸다(颤音). 새소리 흉내나 화려한 장식에 쓴다.",
+        "suno": "Play long notes decorated with fast, bright trills between two adjacent pitches, like birdsong."
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato",
+        "ko": "활 대신 손가락으로 줄을 튕긴다(拨弦). 가죽 울림통 때문에 짧고 '톡' 하는 작은 북 같은 소리가 난다.",
+        "suno": "Play a short passage entirely pizzicato, plucking the strings with the fingers instead of bowing, producing small, dry, drum-like plucked notes."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "손가락을 줄에 살짝만 대어 배음을 울린다(泛音). 맑고 가늘며 먼 곳에서 들리는 듯한 고음이 난다.",
+        "suno": "Play delicate harmonics by lightly touching the strings, producing pure, thin, whistling high tones."
+      },
+      {
+        "id": "horse-whinny",
+        "name": "Horse whinny effect",
+        "ko": "고음에서 빠른 상행 slide와 trill, 하행 slide를 이어 붙여 말 울음소리를 흉내 낸다. 'Sai Ma(赛马)'로 유명해진 묘사적 주법이다.",
+        "suno": "Imitate a horse's neigh with a rapid upward slide into a high trill followed by a quick falling slide, then return to a galloping folk melody."
+      }
+    ],
+    "dynamics": {
+      "overview": "얼후는 울림통이 작아 ff에서도 음량이 바이올린만큼 커지지 않는다. 대신 활의 압력과 속도에 따라 음색이 크게 변해서, 여리게 켜면 숨소리 섞인 속삭임이 되고 세게 누르면 가죽의 거친 '징' 하는 질감이 드러난다. 감정 표현은 음량보다 vibrato의 깊이와 slide의 속도로 더 많이 한다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 활 하나로 아주 여리게 시작해 세게 키운 뒤 다시 줄인다. 셈여림에 따라 음색이 숨결에서 진한 비음으로 바뀌는 과정을 듣는다.",
+          "suno": "Play one long sustained note that starts as a breathy whisper, swells to a strong, intense tone, then fades away, repeated on several pitches."
+        },
+        {
+          "id": "rouxian",
+          "name": "Rouxian vibrato",
+          "ko": "왼손 손가락이 줄을 누르는 압력을 주기적으로 바꾸거나 손가락을 굴려 음높이를 흔든다(揉弦). 지판이 없어서 압력 vibrato가 매우 깊게 걸리며, vibrato 없이 시작해 점점 깊게 거는 것이 전형적인 표현이다.",
+          "suno": "Play long notes that begin completely straight and gradually develop a deep, slow, singing vibrato, the pitch swaying widely."
+        },
+        {
+          "id": "accent",
+          "name": "Accent (heavy bow)",
+          "ko": "특정 음에서 활을 순간적으로 세게 눌러 강세를 준다. 가죽 울림통이 거칠게 반응하는 소리를 듣는다.",
+          "suno": "Play a phrase with sudden heavy accents on certain notes, strong bow pressure biting into the string so the tone turns rough and buzzy."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "lament",
+        "name": "Lyrical lament melody",
+        "ko": "얼후의 가장 대표적인 역할로, 느리고 슬픈 선율을 사람의 목소리처럼 노래한다.",
+        "suno": "Play a slow, sorrowful lament melody with constant expressive slides and deep vibrato, like a voice singing alone at night, performed alone."
+      },
+      {
+        "id": "folk-lead",
+        "name": "Folk ensemble lead line",
+        "ko": "중국 전통 합주(예: 江南丝竹, 강남사죽)에서 다른 악기들을 이끄는 꾸밈음 많은 주선율을 혼자 연주한다.",
+        "suno": "Play a lively, ornamented folk melody of the kind that leads a traditional Chinese ensemble, full of grace notes and slides, but performed alone."
+      },
+      {
+        "id": "descriptive",
+        "name": "Programmatic virtuoso piece",
+        "ko": "말 달리기, 새소리 같은 장면을 빠른 활과 특수 주법으로 묘사하는 기교적인 독주다.",
+        "suno": "Play a fast, virtuosic descriptive piece depicting galloping horses, with rapid bowing, high trills and whinny-like slides, performed alone."
+      },
+      {
+        "id": "film-theme",
+        "name": "Film score melody",
+        "ko": "영화·드라마 음악에서 동양적 서정이나 비극적 장면을 한 줄의 선율로 표현한다.",
+        "suno": "Play a sweeping, emotional cinematic theme melody in the middle register, the kind of solo line that carries a tragic film scene, performed alone."
+      }
+    ],
+    "listenFor": [
+      "음이 시작될 때 아래에서 미끄러져 올라오는 slide가 중요한 음마다 붙어 있는지 확인한다. 바이올린보다 slide의 빈도가 훨씬 높다.",
+      "소리에 섞인 비음과 가죽 특유의 가벼운 '징' 하는 질감을 바이올린의 나무 울림과 비교해 듣는다.",
+      "vibrato가 손가락을 굴리는 것보다 누르는 압력으로 만들어져 음높이가 깊고 느리게 출렁이는지 들어 본다.",
+      "표준 조율에서는 D4 아래로 내려가지 않는다는 점을 확인한다. 그보다 낮은 음이 들리면 다른 악기일 가능성이 높다.",
+      "활이 바뀌는 순간과 줄을 바꾸는 순간에 들리는 미세한 끊김과 숨결 같은 소리를 찾아 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "haegeum",
+        "tip": "해금은 울림통 앞면이 가죽이 아닌 나무판이고 줄을 당기는 힘으로 음높이를 만들어, 얼후보다 소리가 거칠고 음정이 더 넓게 출렁인다. 얼후는 더 매끄럽고 다듬어진 단맛이 있고 vibrato가 규칙적이다. 구절 끝을 크게 꺾거나 아래로 흘러내리는(퇴성) 표현이 두드러지면 해금일 가능성이 높다."
+      },
+      {
+        "id": "violin",
+        "tip": "바이올린은 G3까지 내려가고 몸통 공명이 커서 소리가 둥글고 풍부하다. 얼후는 비음이 강하고 음역이 D4에서 시작하며, 음과 음 사이를 거의 항상 미끄러져 잇는다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Erquan Yingyue (二泉映月, The Moon Reflected on the Second Spring)",
+        "by": "Hua Yanjun (Abing, 阿炳)",
+        "why": "얼후 레퍼토리에서 가장 유명한 곡이다. 느린 선율 속의 깊은 vibrato와 slide, 안쪽 줄의 어두운 음색을 모두 들을 수 있다."
+      },
+      {
+        "title": "Sai Ma (赛马, Horse Racing)",
+        "by": "Huang Haihuai (黄海怀)",
+        "why": "빠른 활, Pizzicato, 말 울음 흉내 같은 기교적 주법이 모여 있는 대표적인 독주곡이다."
+      },
+      {
+        "title": "Liang Xiao (良宵, A Beautiful Night)",
+        "by": "Liu Tianhua (刘天华)",
+        "why": "근대 얼후 독주곡의 기틀을 세운 작곡가의 짧고 서정적인 작품으로, 중음역의 노래하는 음색을 듣기 좋다."
+      },
+      {
+        "title": "Guangming Xing (光明行, Marching Towards Brightness)",
+        "by": "Liu Tianhua (刘天华)",
+        "why": "행진곡풍의 밝고 힘찬 리듬으로, 얼후가 슬픈 음색만 내는 악기가 아니라는 것을 보여 준다."
+      }
+    ],
+    "suno": {
+      "noun": "erhu",
+      "descriptor": "plaintive, nasal two-string bowed tone with a vocal, sobbing quality and expressive slides between notes",
+      "loop": "repeating bowed melodic phrase with gentle slides between notes",
+      "excludeAdd": [
+        "guzheng",
+        "pipa",
+        "dizi",
+        "string section"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "Erquan Yingyue 풍의 밤 노래",
+          "goal": "안쪽 줄의 어두운 음색, 깊은 압력 vibrato, 느린 slide가 만드는 얼후 고유의 슬픔을 듣는다.",
+          "style": "Solo erhu lament in the style of a traditional Chinese night song, slow and sorrowful, dark tone on the inner string, deep pressure vibrato, slow expressive slides into and out of every important note. Only one erhu is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 58 BPM."
+        },
+        {
+          "title": "말 달리기 기교곡",
+          "goal": "빠른 활, Pizzicato, 말 울음 효과로 얼후의 기교적 한계를 듣는다.",
+          "style": "Solo erhu virtuoso showpiece depicting galloping horses on the grassland, fast spirited bowing, a pizzicato section, high trills and neighing slide effects. Only one erhu is playing. No percussion, no accompaniment. Dry studio recording. Instrumental, 150 BPM."
+        },
+        {
+          "title": "고음역의 가는 소리",
+          "goal": "손이 브리지 쪽으로 내려간 A5 이상에서 얼후가 어떻게 가늘고 휘파람처럼 변하는지 듣는다.",
+          "style": "Solo erhu melody played entirely in the very high register, thin, piercing, whistling tone, delicate trills and harmonics, floating and ethereal. Only one erhu is playing. Close-miked, dry studio recording. Instrumental, 72 BPM."
+        },
+        {
+          "title": "vibrato 없음에서 깊은 vibrato까지",
+          "goal": "vibrato의 유무와 깊이만으로 얼후의 표정이 얼마나 바뀌는지 비교한다.",
+          "style": "Solo erhu study of vibrato: each long note starts completely straight and slowly develops into a deep, wide, singing vibrato, then returns to a straight tone. Simple pentatonic melody. Only one erhu is playing. Dry, close-miked studio recording. Instrumental, 60 BPM."
+        },
+        {
+          "title": "강남사죽 민요 선율",
+          "goal": "꾸밈음과 짧은 slide가 촘촘한 밝은 민요 선율로 얼후의 경쾌한 면을 듣는다.",
+          "style": "Solo erhu playing a cheerful Jiangnan folk melody, bright and lilting, dense grace notes, short slides and light detached bowing. Only one erhu is playing. No dizi, no pipa, no other instruments. Natural, intimate room recording. Instrumental, 96 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Erhu",
+          "hint": "GarageBand와 공유하는 Sampler 악기 폴더의 얼후 패치다. Articulation Set이 없어 기본 음색 하나만 내므로, slide와 vibrato는 pitch bend automation으로 직접 그려야 한다. 단순한 선율을 빠르게 스케치하거나 음마다 bend 곡선을 자유롭게 설계할 때 쓴다."
+        },
+        {
+          "path": "World/Stringed/Chinese Erhu Violin",
+          "hint": "World 악기 라이브러리의 얼후 패치로 Standard·Bend Up·Bend Down 세 가지 Articulation Set을 가진다. 위아래 slide가 실제 연주 샘플로 들어 있어서, pitch bend로 흉내 낸 것보다 자연스러운 slide를 음마다 골라 붙일 수 있다."
+        }
+      ],
+      "tips": "Logic에는 이름만 다른 얼후 패치가 두 개 있다. 두 패치의 음색 차이는 이름만으로는 알 수 없으니 같은 선율을 두 패치로 번갈아 재생해 비교한다. 선율에 slide를 많이 넣을 때는 Chinese Erhu Violin을 고르고, 음마다 Articulation을 Standard·Bend Up·Bend Down으로 바꿔 지정한다. Erhu 패치는 Articulation이 없으므로 pitch bend 범위를 2반음 이상으로 넓히고 음과 음 사이에 bend 곡선을 직접 그린다. D4 아래 음은 실제 얼후로 연주할 수 없으므로 편곡할 때 피한다. 한국 해금 소리가 필요할 때도 이 두 패치가 가장 가까운 대체재다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "koto",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "고토",
+    "nameEn": "Koto",
+    "aka": [
+      "箏",
+      "Japanese zither"
+    ],
+    "summary": "일본의 13현 치터다. 줄마다 세운 기러기발(柱, ji)로 조율하고 손가락에 낀 손톱 pick(爪, tsume)으로 뜯어, 맑고 또렷한 attack과 빠르게 사라지는 정갈한 울림이 특징이다.",
+    "mechanism": "길이 약 180cm의 오동나무(桐) 울림통 위에 13줄을 걸고, 줄마다 움직일 수 있는 기러기발(ji)을 세워 진동 길이를 정한다. 기러기발의 위치를 옮겨 곡마다 조율을 바꾸며, 가장 기본적인 조율인 平調子(hirajōshi)는 반음을 포함한 일본 특유의 5음음계다. 오른손 엄지·검지·중지에 상아나 플라스틱으로 만든 손톱 pick(tsume)을 끼워 뜯기 때문에 attack이 단단하고 또렷하다. 왼손은 기러기발 왼쪽의 줄을 눌러 장력을 높여 음을 반음이나 온음 올리고(押し手, oshide), 반대로 줄을 기러기발 쪽으로 끌어 장력을 낮춰 음을 살짝 내리기도 한다. 줄은 전통적으로 명주실이었지만 지금은 합성섬유 줄을 많이 쓴다.",
+    "range": {
+      "low": "G3",
+      "high": "B5",
+      "lowMidi": 55,
+      "highMidi": 83,
+      "sweetSpot": "D4–G5",
+      "sweetLowMidi": 62,
+      "sweetHighMidi": 79,
+      "notes": "실음 기준의 대략적인 범위다. 平調子를 D 기준으로 잡으면 개방현은 대략 G3부터 A5까지 걸치고, 왼손 oshide로 최고음을 온음 더 올릴 수 있다. 곡마다 기러기발을 옮겨 조율하므로 실제 음은 곡에 따라 몇 음씩 달라지고, 저음 전용의 17현 고토(十七絃)는 훨씬 낮게 내려간다. 전통 악보는 줄 번호를 적는 일본식 세로 악보를 쓴다."
+    },
+    "timbre": {
+      "keywords": [
+        "맑은 clear",
+        "또렷한 crisp",
+        "정갈한 refined",
+        "빨리 사라지는 quick-decaying",
+        "단단한 firm",
+        "고요한 serene"
+      ],
+      "low": "낮은 줄(G3–D4 부근)은 줄이 길어 울림이 상대적으로 길고 둥글며, 손톱 pick의 '틱' 하는 attack 뒤에 부드러운 저음이 남는다.",
+      "mid": "D4–D5 부근은 고토가 가장 선명하게 노래하는 구간이다. attack이 또렷하고 왼손 oshide의 미세한 음높이 변화가 가장 잘 들린다.",
+      "high": "D5 이상은 줄이 짧아져 소리가 밝고 단단하며 빨리 사라진다. 물방울이 떨어지는 듯한 짧은 음으로 장식적인 음형에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "tsume-pluck",
+        "name": "Tsume pluck",
+        "ko": "손톱 pick(tsume)을 낀 손가락으로 줄을 뜯는 기본 주법이다. attack이 단단하고 또렷하며 음이 빨리 사라진다.",
+        "suno": "Play clear single notes plucked with ivory finger picks, a crisp, firm attack followed by a short, clean decay.",
+        "logic": "Main Picked"
+      },
+      {
+        "id": "oshide",
+        "name": "Oshide (pressed pitch)",
+        "ko": "왼손으로 기러기발 왼쪽의 줄을 미리 눌러 장력을 높인 상태에서 뜯어, 조율에 없는 음(반음이나 온음 위)을 만든다.",
+        "suno": "Play a melody that uses notes raised by pressing the string behind the bridge, so some pitches have a slightly tense, bent quality from the left-hand pressure."
+      },
+      {
+        "id": "atooshi",
+        "name": "Atooshi (bend after pluck)",
+        "ko": "줄을 뜯은 뒤에 왼손으로 눌러 음이 위로 휘어 올라가게 한다(後押し). attack 다음에 음높이가 올라가는 것이 들린다.",
+        "suno": "Play notes that are plucked first and then bent upward by pressing the string, so the pitch audibly rises after each attack."
+      },
+      {
+        "id": "hikiiro",
+        "name": "Hikiiro (pull-down)",
+        "ko": "뜯은 뒤 왼손으로 줄을 기러기발 쪽으로 끌어 장력을 낮춰, 음이 살짝 아래로 떨어지게 한다(引き色).",
+        "suno": "Play notes that dip slightly downward in pitch right after being plucked, a subtle sinking inflection."
+      },
+      {
+        "id": "yuriiro",
+        "name": "Yuriiro (vibrato)",
+        "ko": "뜯은 뒤 왼손으로 줄을 반복해서 눌렀다 풀어 음을 흔든다(揺り色). 짧은 음에서도 여운에 떨림을 준다.",
+        "suno": "Play sustained notes with a gentle left-hand vibrato, the pitch wavering softly in the ringing tail of each pluck."
+      },
+      {
+        "id": "awasezume",
+        "name": "Awasezume (octave double pluck)",
+        "ko": "엄지와 중지로 옥타브 떨어진 두 줄을 동시에 뜯는다(合せ爪). 선율에 무게와 강세를 줄 때 쓴다.",
+        "suno": "Play a melody accented with octave double plucks, two strings an octave apart struck together for a full, strong tone."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando (hikiren)",
+        "ko": "손톱 pick으로 여러 줄을 한 번에 쓸어 계단식 Glissando를 만든다(引き連). 고토의 5음음계가 한꺼번에 쏟아지는 소리가 난다.",
+        "suno": "Play sweeping glissandos dragged across many strings with the picks, a cascading pentatonic flourish leading into a strong note.",
+        "logic": "Glissando Picked"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "같은 줄을 손톱 pick으로 빠르게 반복해 뜯어 끊김 없는 지속음을 만든다. 근대 이후 작품에서 서정적인 긴 음에 쓴다.",
+        "suno": "Play sustained melody notes as rapid tremolo, the same string plucked very quickly and repeatedly with a finger pick to create a shimmering continuous tone.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "surizume",
+        "name": "Surizume (scrape)",
+        "ko": "손톱 pick의 옆면으로 줄을 길게 문질러 '쉬익' 하는 마찰음을 낸다(摺り爪). 바람이나 물결 같은 효과음에 쓴다.",
+        "suno": "Play a few dramatic scraping sounds by rubbing the edges of the finger picks along the strings, a whooshing, rasping effect, between plucked phrases."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "줄의 중간 지점에 손을 살짝 대고 뜯어 맑고 가는 배음을 낸다. 현대 작품에서 쓰는 주법이다.",
+        "suno": "Play delicate harmonics, lightly touching the strings at their midpoint while plucking, producing pure, bell-like high tones.",
+        "logic": "Harmonics"
+      }
+    ],
+    "dynamics": {
+      "overview": "고토는 뜯은 뒤 decay만 남는 악기라서 셈여림은 뜯는 힘과 손톱 pick의 각도로 만든다. 세게 뜯으면 손톱이 줄을 때리는 '딱' 하는 attack이 강해지고, 여리게 뜯으면 줄의 울림이 앞서는 부드러운 소리가 된다. 전통 음악에서는 음과 음 사이의 여백(間, ma)이 셈여림만큼 중요한 표현이다.",
+      "techniques": [
+        {
+          "id": "marcato",
+          "name": "Accent (marcato)",
+          "ko": "특정 음을 세게 뜯어 강세를 준다. 손톱 pick의 단단한 attack이 얼마나 날카로워지는지 듣는다.",
+          "suno": "Play a phrase where certain notes are plucked much harder than others, sharp marcato accents with a biting pick attack.",
+          "logic": "Marcato"
+        },
+        {
+          "id": "soft-to-strong",
+          "name": "Soft to strong",
+          "ko": "같은 음형을 아주 여리게 뜯다가 점점 세게 뜯는다. 여릴 때는 울림이, 셀 때는 attack이 앞서는 차이를 듣는다.",
+          "suno": "Play the same short pentatonic figure several times, starting very soft and delicate and growing to strong, bright plucks."
+        },
+        {
+          "id": "ma",
+          "name": "Ma (silence between notes)",
+          "ko": "음과 음 사이의 침묵을 길게 두어 앞 음의 여운이 완전히 사라지는 과정을 듣게 한다. 일본 음악에서 침묵은 소리만큼 중요한 표현이다.",
+          "suno": "Play sparse single notes separated by long, deliberate silences, letting each note decay completely before the next one."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "danmono",
+        "name": "Danmono variations",
+        "ko": "같은 길이의 단(段)을 이어 가며 점점 빨라지고 화려해지는 고토 독주 형식이다(예: Rokudan).",
+        "suno": "Play a traditional danmono-style piece, a series of sections of equal length that begin slow and stately and gradually grow faster and more ornamented, performed alone."
+      },
+      {
+        "id": "duet-accompaniment",
+        "name": "Accompaniment to a melody instrument",
+        "ko": "샤쿠하치나 노래를 받쳐 주는 arpeggio와 짧은 응답 음형이다. 여기서는 고토 반주만 혼자 연주한다.",
+        "suno": "Play a gentle accompaniment of arpeggios and short answering figures, as it would support a shakuhachi melody, but performed alone."
+      },
+      {
+        "id": "modern-lyrical",
+        "name": "Lyrical modern solo",
+        "ko": "Tremolo와 oshide로 노래하는 근대 이후의 서정적인 독주 선율이다.",
+        "suno": "Play a lyrical, modern-style koto melody with tremolo on long notes and expressive pitch bends, calm and flowing, performed alone."
+      },
+      {
+        "id": "pentatonic-texture",
+        "name": "Pentatonic arpeggio texture",
+        "ko": "영화·게임 음악에서 일본풍 분위기를 즉시 만드는 5음음계 arpeggio 배경이다.",
+        "suno": "Play a repeating hirajoshi-scale arpeggio pattern that creates a calm Japanese atmosphere, the kind of background texture used in film and game scores, performed alone."
+      }
+    ],
+    "listenFor": [
+      "attack에서 손톱 pick이 줄을 때리는 '틱' 하는 단단한 소리가 들리는지 확인한다. 손가락 살로 뜯는 가야금에는 이 소리가 없다.",
+      "음이 길게 남지 않고 빨리 사라지는지, 구정과 비교해 울림이 얼마나 짧은지 들어 본다.",
+      "선율에 반음이 섞인 일본 특유의 5음음계(平調子)가 들리는지 확인한다.",
+      "뜯은 뒤 음이 살짝 올라가거나(後押し) 내려가는(引き色) 미세한 움직임을 찾아 본다. 가야금의 농현보다 폭이 작고 절제되어 있다.",
+      "음과 음 사이의 침묵(間)을 어떻게 쓰는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "guzheng",
+        "tip": "구정은 줄이 21개라 음역이 넓고 강철심 줄이라 울림이 길고 화려하며, 크게 쓸어 내리는 Glissando와 Tremolo가 많다. 고토는 울림이 짧고 정갈하며 반음이 섞인 平調子의 어두운 5음음계를 쓴다. 장조처럼 밝은 5음음계와 폭포 같은 Glissando가 들리면 구정이다."
+      },
+      {
+        "id": "gayageum",
+        "tip": "가야금은 손톱 pick 없이 손가락 살로 뜯어 attack이 둥글고 부드러우며, 거의 모든 긴 음에 깊은 농현이 걸린다. 고토는 attack이 단단하고 또렷하며, 왼손의 음높이 변화가 짧고 절제되어 있다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Haru no Umi (春の海, The Sea in Spring)",
+        "by": "Michio Miyagi (宮城道雄)",
+        "why": "고토와 샤쿠하치를 위한 근대 일본 음악의 대표곡이다. 파도를 그리는 arpeggio와 Glissando로 고토의 화려한 면을 들을 수 있다."
+      },
+      {
+        "title": "Rokudan no Shirabe (六段の調)",
+        "by": "Yatsuhashi Kengyō (八橋検校, 전승)",
+        "why": "여섯 단으로 이루어진 고전 독주곡(danmono)으로, 平調子 음계와 oshide, 점점 빨라지는 구조를 모두 담고 있다."
+      },
+      {
+        "title": "Midare (乱)",
+        "by": "Yatsuhashi Kengyō (八橋検校, 전승)",
+        "why": "Rokudan과 같은 전통의 독주곡이지만 단의 길이가 고르지 않아 더 자유롭고 극적인 표현을 들을 수 있다."
+      },
+      {
+        "title": "Sakura Sakura (さくらさくら)",
+        "by": "일본 전통 민요",
+        "why": "고토 입문곡으로 가장 많이 연주되는 짧은 선율로, 반음이 섞인 5음음계의 정서를 가장 쉽게 느낄 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "koto",
+      "descriptor": "crisp, clear plucked zither tone with a firm finger-pick attack, quick decay and subtle left-hand pitch bends",
+      "loop": "repeating pentatonic arpeggio figure plucked with finger picks",
+      "excludeAdd": [
+        "shakuhachi",
+        "shamisen",
+        "guzheng"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "Rokudan 풍 danmono",
+          "goal": "느리게 시작해 점점 빨라지는 단 구조 속에서 平調子 음계와 oshide를 듣는다.",
+          "style": "Solo koto playing a traditional Japanese danmono piece in hirajoshi tuning, stately and slow at first, gradually becoming faster and more ornamented, with pressed-string pitch bends and octave double plucks. Only one koto is playing. No shakuhachi. Dry, close-miked studio recording. Instrumental, 70 BPM rising to 110 BPM."
+        },
+        {
+          "title": "봄 바다의 arpeggio",
+          "goal": "Glissando와 파도 같은 arpeggio로 고토의 화려한 근대 어법을 듣는다.",
+          "style": "Solo koto evoking the spring sea, flowing wave-like arpeggios, sweeping glissandos across the strings and bright tremolo on long notes, gentle and luminous. Only one koto is playing. No shakuhachi, no flute. Natural room ambience, intimate recording. Instrumental, 84 BPM."
+        },
+        {
+          "title": "왼손의 음높이 변화",
+          "goal": "oshide·atooshi·hikiiro·yuriiro처럼 뜯은 뒤 음높이를 바꾸는 왼손 주법만 집중해서 듣는다.",
+          "style": "Solo koto study of left-hand techniques: slow single plucked notes that bend upward after the attack, dip slightly downward, or waver with gentle vibrato, with silence between gestures. Only one koto is playing. Close-miked, dry studio recording. Instrumental, 56 BPM."
+        },
+        {
+          "title": "현대 고토의 특수 주법",
+          "goal": "Tremolo, Harmonics, 손톱 pick을 문지르는 마찰음 같은 현대적인 소리를 듣는다.",
+          "style": "Solo contemporary koto piece exploring extended techniques: shimmering tremolo, bell-like harmonics, scraping the finger picks along the strings, sudden glissandos and sharp accents. Only one koto is playing. Dry, close-miked studio recording. Instrumental, 90 BPM."
+        },
+        {
+          "title": "間: 침묵이 있는 명상",
+          "goal": "음과 음 사이의 침묵이 고토 소리의 짧은 decay를 어떻게 드러내는지 듣는다.",
+          "style": "Solo koto meditation in the hirajoshi scale, very sparse single notes and occasional octave double plucks, each note left to decay fully into long silences. Only one koto is playing. Quiet natural room ambience. Instrumental, 48 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Koto",
+          "hint": "가장 표현이 풍부한 고토 패치다. Main Picked·Main Plucked·Tremolo·Harmonics·Glissando Picked·Glissando Plucked 여섯 가지 Articulation Set이 있고, 고토 몸통의 울림을 담은 impulse response 파일을 함께 쓴다. Picked와 Plucked는 이름으로 보아 attack 방식이 다른 두 가지 기본 음색이니, 같은 선율로 번갈아 들어 보고 손톱 pick 소리가 더 또렷한 쪽을 기본으로 삼는다."
+        },
+        {
+          "path": "World/Stringed/Japanese Koto",
+          "hint": "World 악기 라이브러리의 고토 패치로 Standard와 Marcato 두 가지 Articulation Set만 있다. 구조가 단순해서 강세 있는 음과 보통 음을 구분하는 전통적인 선율을 쓰기 편하다."
+        },
+        {
+          "path": "Vintage Clav/Koto Clone",
+          "hint": "실제 고토 샘플이 아니라 Vintage Clav(클라비넷) 엔진으로 고토 느낌을 흉내 낸 패치다. 금속성의 짧은 pluck 소리라서 전자음악이나 레트로 신스팝에서 고토의 색채만 빌릴 때 쓴다."
+        }
+      ],
+      "tips": "전통적인 고토 소리가 필요하면 World/Stringed/Koto를 먼저 고르고, 선율은 Main Picked, 긴 음은 Tremolo, 구절 시작의 화려한 장식은 Glissando Picked로 지정한다. 강세 구분이 중요한 단순한 선율이면 Japanese Koto의 Standard·Marcato가 편하다. 두 패치 모두 왼손 oshide와 atooshi는 샘플로 들어 있지 않으므로, pitch bend 범위를 2반음으로 두고 짧은 상승 곡선을 직접 그린다. D 기준 平調子를 쓰려면 피아노 롤에서 D·Eb·G·A·Bb 다섯 음만 쓰면 된다. Koto Clone은 고토의 대체재가 아니라 신스 색채용이다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "guzheng",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "구정",
+    "nameEn": "Guzheng",
+    "aka": [
+      "古筝",
+      "Zheng",
+      "Chinese zither"
+    ],
+    "summary": "중국의 대표 치터다. 표준형은 21현이며, 손가락에 붙인 손톱 pick(义甲)으로 뜯어 밝고 화려하게 반짝이는 소리, 폭포처럼 쏟아지는 Glissando, 왼손으로 줄을 눌러 만드는 노래하는 듯한 bend가 특징이다.",
+    "mechanism": "길이 약 160cm의 오동나무 울림통 위에 21줄을 걸고 줄마다 움직이는 기러기발(码)을 세운다. 줄은 강철심에 나일론을 감은 것을 주로 써서, 명주실 줄을 쓰는 가야금이나 고토보다 울림이 길고 밝다. 표준 조율은 D장조 5음음계(D·E·F#·A·B)라서 개방현에는 반음이 없고, 이 덕분에 줄을 쓸어 내리기만 해도 어울리는 화려한 Glissando가 된다. 오른손은 엄지·검지·중지(때로 약지)에 테이프로 붙인 손톱 pick으로 뜯고, 왼손은 기러기발 왼쪽의 줄을 눌러 음을 올리거나(按音), 누른 상태에서 풀어 음을 내리거나, 반복해 눌러 vibrato(揉弦)를 만든다. 5음음계에 없는 G와 C#도 왼손으로 줄을 눌러 만든다.",
+    "range": {
+      "low": "D2",
+      "high": "D6",
+      "lowMidi": 38,
+      "highMidi": 86,
+      "sweetSpot": "D3–D5",
+      "sweetLowMidi": 50,
+      "sweetHighMidi": 74,
+      "notes": "실음 기준. 표준 21현 구정은 D장조 5음음계로 조율해 개방현이 D2부터 D6까지 정확히 4옥타브에 걸친다. 곡의 조성에 맞춰 기러기발을 옮겨 다른 5음음계로 바꾸기도 한다. 중국에서는 숫자 악보(简谱, jianpu)를 주로 쓴다. Logic Pro 표기로는 D1부터 D5까지다."
+    },
+    "timbre": {
+      "keywords": [
+        "화려한 brilliant",
+        "반짝이는 shimmering",
+        "울림이 긴 resonant",
+        "맑은 clear",
+        "흐르는 flowing",
+        "노래하는 singing"
+      ],
+      "low": "D2–D3 부근의 낮은 줄은 길고 굵어 하프의 저음처럼 깊고 길게 울린다. 화음의 바닥이나 극적인 강세에 쓴다.",
+      "mid": "D3–D5 부근은 구정이 가장 노래하는 구간이다. 왼손 bend와 vibrato가 가장 잘 걸리고 손톱 pick의 attack과 줄의 울림이 균형을 이룬다.",
+      "high": "D5 이상은 줄이 짧아 밝고 반짝이며 빨리 사라진다. 빠른 Tremolo나 Glissando 끝에서 물방울 같은 반짝임을 만든다."
+    },
+    "articulations": [
+      {
+        "id": "pluck",
+        "name": "Pluck (tuo, mo, gou)",
+        "ko": "엄지로 바깥쪽으로 뜯는 托(tuo), 검지로 안쪽으로 뜯는 抹(mo), 중지로 안쪽으로 뜯는 勾(gou)를 조합한 기본 주법이다. 손톱 pick 때문에 attack이 밝고 또렷하다.",
+        "suno": "Play clear single notes plucked with finger picks, alternating thumb and finger strokes, bright and ringing with a long natural decay.",
+        "logic": "Main Picked"
+      },
+      {
+        "id": "yaozhi",
+        "name": "Yaozhi tremolo",
+        "ko": "엄지(때로 검지)의 손톱 pick을 손목 회전으로 아주 빠르게 왕복시켜 한 줄을 끊김 없이 지속시킨다(摇指). 구정이 긴 선율을 노래하는 가장 대표적인 방법이다.",
+        "suno": "Play long melody notes as a rapid, seamless finger tremolo on a single string, the pick moving back and forth so fast the note sounds sustained and shimmering.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "guazou",
+        "name": "Glissando (guazou)",
+        "ko": "손톱 pick으로 여러 줄을 한 번에 쓸어 내리거나 올린다(刮奏). 5음음계로 조율되어 있어 어느 부분을 쓸어도 아름답게 어울린다.",
+        "suno": "Play sweeping, cascading glissandos across all the strings, like a waterfall of pentatonic notes, leading into strong melody notes.",
+        "logic": "Glissando Picked"
+      },
+      {
+        "id": "huazhi",
+        "name": "Huazhi (grace sweep)",
+        "ko": "목표 음 바로 앞에 짧고 빠른 Glissando를 붙여 장식한다(花指). 화려한 꾸밈음처럼 들린다.",
+        "suno": "Play a melody where many notes are preceded by a quick, short sweeping flourish across a few strings, like a sparkling grace note."
+      },
+      {
+        "id": "bend-up",
+        "name": "Pressed bend (anyin)",
+        "ko": "뜯은 뒤 왼손으로 기러기발 왼쪽의 줄을 눌러 음을 위로 밀어 올린다(按音·上滑音). 사람 목소리가 음을 끌어 올리는 듯한 표정을 만든다.",
+        "suno": "Play notes that are plucked and then bent smoothly upward by pressing the string behind the bridge, a vocal, sliding rise."
+      },
+      {
+        "id": "bend-down",
+        "name": "Falling slide",
+        "ko": "줄을 누른 상태로 뜯은 뒤 누름을 풀어 음이 아래로 흘러내리게 한다(下滑音). 구절 끝을 한숨처럼 마무리한다.",
+        "suno": "Play notes that start bent up and then slowly fall back down in pitch as the left hand releases the string, a sighing descent.",
+        "logic": "Bend Down"
+      },
+      {
+        "id": "rouxian",
+        "name": "Rouxian vibrato",
+        "ko": "왼손으로 줄을 리듬 있게 반복해서 눌렀다 풀어 여운을 흔든다(揉弦).",
+        "suno": "Play sustained notes with a gentle, singing vibrato made by repeatedly pressing the string behind the bridge as each note rings."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "줄의 중간 지점에 손을 살짝 대고 뜯어 맑은 종소리 같은 배음을 낸다(泛音).",
+        "suno": "Play delicate harmonics, lightly touching the strings at their midpoint while plucking, producing pure, bell-like high tones.",
+        "logic": "Harmonics"
+      },
+      {
+        "id": "octave-cuo",
+        "name": "Octave double pluck (dacuo)",
+        "ko": "엄지와 중지로 옥타브 떨어진 두 줄을 동시에 뜯는다(大撮). 선율의 중요한 음을 두텁게 강조한다.",
+        "suno": "Play a melody accented with octave double plucks, two strings an octave apart sounded together for a full, ringing tone."
+      }
+    ],
+    "dynamics": {
+      "overview": "구정은 울림통이 크고 강철심 줄이라 고토나 가야금보다 음량과 울림이 크다. 셈여림은 뜯는 힘과 Tremolo의 밀도로 만들며, 세게 뜯을수록 손톱 pick의 금속성 attack이 밝아진다. Glissando의 속도와 세기도 극적인 crescendo 역할을 한다.",
+      "techniques": [
+        {
+          "id": "tremolo-swell",
+          "name": "Tremolo crescendo",
+          "ko": "한 음을 Tremolo로 지속하면서 여리게 시작해 점점 세게 키운다. 구정에서 긴 음의 셈여림을 표현하는 가장 직접적인 방법이다.",
+          "suno": "Play long tremolo notes that start very soft and gradually swell to loud and intense, then fade back down."
+        },
+        {
+          "id": "accent",
+          "name": "Accent",
+          "ko": "특정 음을 세게 뜯거나 옥타브로 겹쳐 강조한다. 손톱 pick의 attack이 얼마나 날카로워지는지 듣는다.",
+          "suno": "Play a phrase with strong accents on important notes, hard plucks and octave doubles cutting through the softer notes around them."
+        },
+        {
+          "id": "glissando-climax",
+          "name": "Glissando climax",
+          "ko": "Glissando를 점점 빠르고 세게 반복해 폭풍 같은 정점을 만든다. 'Zhan Taifeng'에서 들을 수 있는 극적인 표현이다.",
+          "suno": "Build a dramatic climax with repeated glissandos that grow faster, louder and more forceful, like a storm gathering strength."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "lyrical-melody",
+        "name": "Lyrical pentatonic melody",
+        "ko": "왼손 bend와 vibrato로 노래하는 서정적인 5음음계 선율이다(예: Yuzhou Changwan).",
+        "suno": "Play a gentle, lyrical pentatonic melody with sliding bends, soft vibrato and occasional glissandos, evoking a fishing boat at dusk, performed alone."
+      },
+      {
+        "id": "virtuoso",
+        "name": "Virtuoso programmatic solo",
+        "ko": "빠른 Tremolo, 양손 교차, 강한 Glissando로 자연이나 사건을 묘사하는 기교적인 독주다.",
+        "suno": "Play a fast, dramatic virtuoso piece depicting a storm, with rapid tremolo, powerful glissandos and driving rhythmic patterns, performed alone."
+      },
+      {
+        "id": "accompaniment",
+        "name": "Arpeggio accompaniment",
+        "ko": "가요·영화음악에서 노래나 다른 악기를 받쳐 주는 arpeggio와 Glissando 반주다. 여기서는 반주만 혼자 연주한다.",
+        "suno": "Play a flowing accompaniment of arpeggios and gentle glissandos that would support a singer, but performed alone."
+      },
+      {
+        "id": "gufeng",
+        "name": "Modern gufeng pop line",
+        "ko": "중국 현대 대중음악의 古风(고풍) 장르처럼 전통 음색과 팝 화성을 섞은 선율이다.",
+        "suno": "Play a modern Chinese gufeng-style pop melody, catchy and romantic, with tremolo on long notes and sparkling glissando fills, performed alone."
+      }
+    ],
+    "listenFor": [
+      "줄을 쓸어 내리는 Glissando가 어느 구간을 쓸어도 반음 없이 맑게 어울리는지 들어 본다. 이것이 5음음계 조율의 효과다.",
+      "긴 음이 끊김 없이 이어질 때, 그것이 한 줄을 빠르게 반복해 뜯는 Tremolo인지 확인한다.",
+      "뜯은 뒤 음이 위로 휘어 올라가거나 아래로 흘러내리는 왼손 bend를 찾아 본다.",
+      "고토보다 울림이 길고 저음이 깊은지 비교한다.",
+      "attack에서 손톱 pick의 밝고 금속성인 소리가 들리는지, 가야금의 둥근 손가락 attack과 어떻게 다른지 비교한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "koto",
+        "tip": "고토는 13현이라 음역이 좁고, 울림이 짧고 정갈하며, 반음이 섞인 平調子 5음음계를 쓴다. 구정은 울림이 길고 화려하며 장조처럼 밝은 5음음계와 큰 Glissando가 많다."
+      },
+      {
+        "id": "gayageum",
+        "tip": "가야금은 손톱 pick 없이 손가락 살로 뜯어 attack이 둥글고 소리가 작으며, 긴 음마다 깊은 농현이 걸린다. 구정은 attack이 밝고 금속성이며 울림이 길고, 긴 음은 농현보다 Tremolo로 지속하는 경우가 많다."
+      },
+      {
+        "id": "harp",
+        "tip": "하프도 Glissando를 많이 쓰지만 왼손 bend가 없어 음높이가 휘지 않는다. 뜯긴 음이 위아래로 미끄러지면 구정이다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Yuzhou Changwan (渔舟唱晚, Fishing Boat Song at Dusk)",
+        "by": "중국 전통 구정곡 (1930년대 Lou Shuhua 娄树华 편곡으로 알려짐)",
+        "why": "가장 널리 알려진 구정 독주곡이다. 서정적인 5음음계 선율과 왼손 bend, 마지막 부분의 빨라지는 Glissando를 모두 들을 수 있다."
+      },
+      {
+        "title": "Gaoshan Liushui (高山流水, High Mountains and Flowing Water)",
+        "by": "중국 전통 (여러 유파의 구정 판본)",
+        "why": "같은 제목의 고금(古琴) 곡과는 다른 구정 전통곡으로, 물 흐르는 듯한 Glissando와 Tremolo가 특징이다."
+      },
+      {
+        "title": "Zhan Taifeng (战台风, Fighting the Typhoon)",
+        "by": "Wang Changyuan (王昌元)",
+        "why": "강한 Glissando, 빠른 Tremolo, 양손 교차 주법으로 태풍과 맞서는 장면을 묘사한 현대 구정의 대표적인 기교곡이다."
+      }
+    ],
+    "suno": {
+      "noun": "guzheng",
+      "descriptor": "bright, shimmering plucked zither tone with long ringing sustain, cascading glissandos and singing left-hand bends",
+      "loop": "repeating pentatonic arpeggio pattern with a short glissando flourish",
+      "excludeAdd": [
+        "erhu",
+        "pipa",
+        "dizi"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "저녁 어부의 노래",
+          "goal": "왼손 bend, vibrato, 부드러운 Glissando로 구정의 서정적인 면을 듣는다.",
+          "style": "Solo guzheng playing a gentle, lyrical traditional Chinese melody evoking fishing boats at dusk, pentatonic, with sliding bends, soft vibrato and graceful glissandos. Only one guzheng is playing. No erhu, no flute. Natural, intimate room recording. Instrumental, 68 BPM."
+        },
+        {
+          "title": "태풍과 맞서는 기교곡",
+          "goal": "강한 Glissando와 빠른 Tremolo가 만드는 구정의 극적인 한계를 듣는다.",
+          "style": "Solo guzheng virtuoso showpiece depicting a raging typhoon, powerful sweeping glissandos, rapid tremolo, driving rhythmic patterns with both hands, dramatic accents. Only one guzheng is playing. No percussion, no orchestra. Dry, close-miked studio recording. Instrumental, 140 BPM."
+        },
+        {
+          "title": "Tremolo로 노래하기",
+          "goal": "한 줄을 빠르게 반복해 뜯는 Tremolo가 긴 선율을 어떻게 지속시키는지 듣는다.",
+          "style": "Solo guzheng playing a slow, singing melody where every long note is sustained by rapid finger-pick tremolo, swelling and fading smoothly. Only one guzheng is playing. Close-miked, dry studio recording. Instrumental, 64 BPM."
+        },
+        {
+          "title": "bend와 slide 연구",
+          "goal": "왼손으로 음을 밀어 올리고 흘러내리게 하는 구정의 노래하는 표정만 집중해서 듣는다.",
+          "style": "Solo guzheng study of left-hand bends: slow plucked notes that rise smoothly by pressing the string, notes that fall back down as the pressure is released, and gentle vibrato in the ringing tails. Sparse phrasing. Only one guzheng is playing. Dry, close-miked studio recording. Instrumental, 60 BPM."
+        },
+        {
+          "title": "현대 고풍 팝",
+          "goal": "전통 음색이 현대 팝 화성 위에서 어떻게 쓰이는지 듣는다.",
+          "style": "Solo guzheng playing a romantic modern Chinese gufeng pop melody, catchy and emotional, tremolo on sustained notes, sparkling glissando fills and arpeggios. Only one guzheng is playing. No drums, no synths, no vocals. Clean studio recording. Instrumental, 84 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Guzheng",
+          "hint": "가장 표현이 풍부한 구정 패치다. Main Picked·Main Plucked·Tremolo·Harmonics·Glissando Picked·Glissando Plucked 여섯 가지 Articulation Set과 구정 몸통 impulse response를 쓴다. 摇指 Tremolo와 刮奏 Glissando가 실제 샘플로 들어 있어 전통 독주곡 스타일을 만들기 좋다."
+        },
+        {
+          "path": "World/Stringed/Chinese Guzheng Zither",
+          "hint": "World 악기 라이브러리의 구정 패치로 Standard·Bend Down·Glissando 세 가지 Articulation Set을 가진다. Bend Down 샘플이 있어 누른 음이 흘러내리는 下滑音을 자연스럽게 넣을 수 있는 것이 장점이다."
+        }
+      ],
+      "tips": "두 패치를 역할로 나눠 쓴다. Tremolo로 긴 음을 노래하거나 화려한 Glissando가 필요하면 Guzheng을, 구절 끝에 흘러내리는 bend가 필요하면 Chinese Guzheng Zither의 Bend Down을 고른다. 두 패치를 다른 트랙에 두고 구간마다 번갈아 쓰는 것도 방법이다. 위로 밀어 올리는 bend는 두 패치 모두 샘플이 없으므로 pitch bend로 그린다. Glissando를 직접 연주할 때는 D·E·F#·A·B 다섯 음만 빠르게 쓸어 올리면 실제 구정 조율과 같은 소리가 난다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "pipa",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "비파",
+    "nameEn": "Pipa",
+    "aka": [
+      "琵琶",
+      "Chinese lute"
+    ],
+    "summary": "중국의 배 모양 4현 발현 류트다. 다섯 손가락에 붙인 손톱 pick으로 줄을 연달아 굴리는 륜지(轮指) Tremolo, 날카롭고 탄력 있는 attack, 전쟁 장면을 묘사할 만큼 강렬한 타악적 주법이 특징이다.",
+    "mechanism": "배를 반으로 가른 듯한 나무 몸통에 짧은 목이 붙어 있고, 목과 앞판에 걸쳐 약 30개의 프렛(목 위의 높은 相과 앞판 위의 品)이 반음 단위로 놓여 있다. 줄은 4개이며 보통 A2·D3·E3·A3로 조율한다. 연주자는 악기를 무릎 위에 세워 들고, 오른손 다섯 손가락에 테이프로 붙인 손톱 pick으로 줄을 뜯는다. 검지로 바깥쪽으로 뜯는 弹(tan)과 엄지로 안쪽으로 뜯는 挑(tiao)가 기본 동작이고, 다섯 손가락을 차례로 빠르게 굴려 끊김 없는 지속음을 만드는 轮指(lunzhi)가 비파의 대표 소리다. 프렛이 높아서 왼손으로 줄을 옆으로 밀거나 당기면 음높이를 올릴 수 있다.",
+    "range": {
+      "low": "A2",
+      "high": "D6",
+      "lowMidi": 45,
+      "highMidi": 86,
+      "sweetSpot": "A3–A5",
+      "sweetLowMidi": 57,
+      "sweetHighMidi": 81,
+      "notes": "실음 기준. 표준 조율은 A2·D3·E3·A3이고, 가장 높은 줄의 앞판 프렛을 끝까지 쓰면 D6 근처까지 올라간다. 중국에서는 숫자 악보(简谱, jianpu)를 주로 쓴다. Logic Pro 표기로는 A1부터 D5까지다."
+    },
+    "timbre": {
+      "keywords": [
+        "날카로운 sharp",
+        "탄력 있는 springy",
+        "밝은 bright",
+        "타악적인 percussive",
+        "떨리는 trembling",
+        "화려한 brilliant"
+      ],
+      "low": "낮은 두 줄(A2–E3 부근)은 굵고 묵직하며, 강하게 쓸어 치면 북소리 같은 타격감이 난다. 전투 장면 묘사에서 위력을 낸다.",
+      "mid": "A3–A4 부근은 비파가 가장 탄력 있게 노래하는 구간이다. 륜지 Tremolo가 가장 고르고 풍성하게 들리며, attack의 탄력과 여운이 균형을 이룬다.",
+      "high": "A4 이상, 특히 앞판 프렛 구간은 소리가 가늘고 밝으며 빨리 사라진다. 빠른 음형과 맑은 Harmonics에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "tan-tiao",
+        "name": "Tan-tiao (alternating pluck)",
+        "ko": "검지로 바깥쪽으로 뜯는 弹과 엄지로 안쪽으로 뜯는 挑를 번갈아 쓰는 기본 주법이다. attack이 또렷하고 탄력 있으며 '팅' 하고 튀는 느낌이 난다.",
+        "suno": "Play clear single notes with alternating index-finger and thumb plucks, crisp, springy and bright with a quick decay."
+      },
+      {
+        "id": "lunzhi",
+        "name": "Lunzhi tremolo",
+        "ko": "다섯 손가락의 손톱 pick을 차례로 빠르게 굴려 한 음을 끊김 없이 지속시킨다(轮指). 기타 Tremolo보다 촘촘하고 부드럽게 들리며 비파의 상징 같은 소리다.",
+        "suno": "Play long singing melody notes sustained by a rapid rolling tremolo of all five fingers, so dense and even that each note sounds like a continuous shimmering line."
+      },
+      {
+        "id": "sao-fu",
+        "name": "Sao / Fu (strum)",
+        "ko": "네 줄을 한 번에 쓸어 치는 주법이다(扫·拂). 쓸어 치는 방향을 섞어 북처럼 강렬한 리듬과 화음을 만든다.",
+        "suno": "Play forceful strums across all four strings, striking chords in sharp, percussive rhythms like a war drum."
+      },
+      {
+        "id": "tui-la",
+        "name": "Tui-la (bend)",
+        "ko": "왼손으로 줄을 프렛 위에서 옆으로 밀거나 당겨 음높이를 올린다(推·拉). 뜯은 음이 위로 휘어 올라가 사람 목소리 같은 표정을 낸다.",
+        "suno": "Play notes that are plucked and then bent upward by pushing the string sideways across the fret, a vocal, sliding inflection."
+      },
+      {
+        "id": "vibrato",
+        "name": "Vibrato (yin / rou)",
+        "ko": "왼손으로 줄을 좌우로 흔들어 음높이를 떨게 한다(吟·揉). Tremolo로 지속하는 긴 음에 걸리면 노래하는 듯한 효과가 커진다.",
+        "suno": "Play sustained tremolo notes with a gentle wavering vibrato from the left hand, making the long notes sing."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "왼손으로 줄을 살짝만 대고 뜯어 맑고 가는 배음을 낸다(泛音).",
+        "suno": "Play delicate, bell-like harmonics, lightly touching the strings while plucking, pure and glassy."
+      },
+      {
+        "id": "jiaoxian",
+        "name": "Jiaoxian (crossed strings)",
+        "ko": "왼손으로 두 줄을 꼬아 겹쳐 잡은 채 뜯어, 줄끼리 부딪히며 금속성 잡음이 나게 한다(绞弦). 'Shimian Maifu'에서 칼과 창이 부딪히는 전투 장면을 묘사한다.",
+        "suno": "Play a few harsh, rattling, noise-like strums made with two strings pinched together so they clash, imitating swords striking in battle, between rhythmic passages."
+      }
+    ],
+    "dynamics": {
+      "overview": "비파는 손톱 pick과 탄력 있는 줄 때문에 셈여림의 폭이 크다. 여리게 뜯으면 맑고 섬세하지만, 세게 쓸어 치면 북에 가까운 타격음으로 변한다. 긴 음의 셈여림은 륜지 Tremolo의 세기와 밀도로 조절한다.",
+      "techniques": [
+        {
+          "id": "lunzhi-swell",
+          "name": "Lunzhi crescendo",
+          "ko": "륜지 Tremolo로 한 음을 지속하면서 아주 여리게 시작해 점점 세게 키운다.",
+          "suno": "Play long rolling-tremolo notes that start very soft and delicate and swell to loud, intense and bright, then fade away."
+        },
+        {
+          "id": "martial-fortissimo",
+          "name": "Martial fortissimo strums",
+          "ko": "세고 빠른 쓸어 치기와 강세로 전쟁 장면 같은 극적인 강렬함을 만든 뒤 여린 단음 선율로 돌아온다.",
+          "suno": "Play a sudden fortissimo passage of fierce, rapid strums and accented chords, aggressive and martial, then drop back to a soft single-note line."
+        },
+        {
+          "id": "delicate-pianissimo",
+          "name": "Delicate pianissimo",
+          "ko": "아주 여린 뜯기와 Harmonics로 고요한 밤이나 물가 풍경을 그린다. 여린 소리에서 비파의 맑은 음색이 드러난다.",
+          "suno": "Play a very quiet, delicate passage of soft single plucks and harmonics, calm and intimate like moonlight on water."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "martial-solo",
+        "name": "Martial (wu) solo",
+        "ko": "비파 독주곡은 크게 무곡(武曲)과 문곡(文曲)으로 나뉜다. 무곡은 쓸어 치기와 특수 주법으로 전쟁 같은 극적인 장면을 묘사한다.",
+        "suno": "Play a dramatic martial pipa solo depicting an ancient battle, with fierce strums, rapid tremolo and clashing string effects, performed alone."
+      },
+      {
+        "id": "lyrical-solo",
+        "name": "Lyrical (wen) solo",
+        "ko": "문곡은 륜지 Tremolo와 vibrato로 서정적인 풍경과 감정을 그린다.",
+        "suno": "Play a lyrical, elegant pipa solo depicting a moonlit river at evening, with long tremolo melodies, gentle vibrato and harmonics, performed alone."
+      },
+      {
+        "id": "ensemble-lead",
+        "name": "Ensemble melodic lead",
+        "ko": "중국 전통 합주나 현대 민족관현악에서 선율과 리듬을 동시에 이끄는 역할이다. 여기서는 비파 파트만 혼자 연주한다.",
+        "suno": "Play a bright, rhythmic folk-dance melody of the kind that leads a Chinese traditional ensemble, with crisp plucks and tremolo, but performed alone."
+      },
+      {
+        "id": "cinematic-tension",
+        "name": "Cinematic tension line",
+        "ko": "영화·게임 음악에서 무협 장면의 긴장감을 만드는 빠른 반복 음형과 날카로운 강세다.",
+        "suno": "Play a tense, fast repeating ostinato with sharp accents and sudden tremolo bursts, the kind of line used in martial-arts film scores, performed alone."
+      }
+    ],
+    "listenFor": [
+      "긴 음이 기타 Tremolo보다 훨씬 촘촘하고 고르게 굴러가는지 듣는다. 다섯 손가락을 차례로 쓰는 륜지의 소리다.",
+      "attack이 날카롭고 '팅' 하고 튀는 탄력이 있는지, 우드나 기타의 둥근 attack과 비교한다.",
+      "강하게 쓸어 치는 화음이 북소리처럼 들리는 순간을 찾아 본다.",
+      "뜯은 음이 위로 휘어 올라가는 bend와 긴 음 위의 vibrato를 들어 본다.",
+      "전투 묘사 곡이라면 줄끼리 부딪히는 잡음 같은 효과음이 섞이는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "oud",
+        "tip": "우드는 프렛이 없고 긴 pick 하나로 쳐서 attack이 둥글고 어두우며, 음 사이를 손가락으로 미끄러진다. 비파는 프렛이 있어 음이 또렷하고, 다섯 손가락의 손톱 pick으로 더 밝고 날카로운 attack과 촘촘한 Tremolo를 낸다."
+      },
+      {
+        "id": "balalaika",
+        "tip": "발랄라이카도 빠른 Tremolo를 쓰지만 검지 하나를 왕복시키는 방식이라 결이 더 거칠고 소리가 가볍다. 비파의 륜지는 더 촘촘하고 매끄러우며, 음역이 낮아 무게감이 있다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Shimian Maifu (十面埋伏, Ambush from Ten Sides)",
+        "by": "중국 전통 비파곡",
+        "why": "기원전 202년 해하(垓下) 전투를 묘사한 대표적인 무곡이다. 쓸어 치기, 줄 꼬아 치기, 빠른 Tremolo 같은 비파의 강렬한 주법이 모두 나온다."
+      },
+      {
+        "title": "Bawang Xie Jia (霸王卸甲, The Conqueror Unarmoured)",
+        "by": "중국 전통 비파곡",
+        "why": "같은 전투를 패배한 항우의 시점에서 그린 곡으로, 무곡이면서도 비극적이고 서정적인 표현을 함께 들을 수 있다."
+      },
+      {
+        "title": "Xiyang Xiaogu (夕阳箫鼓, Flute and Drum at Sunset)",
+        "by": "중국 전통 비파곡",
+        "why": "저녁 강변 풍경을 그린 대표적인 문곡으로, 륜지 Tremolo와 Harmonics의 섬세한 소리를 듣기 좋다. 이 곡을 합주로 편곡한 것이 'Chunjiang Huayue Ye(春江花月夜)'다."
+      },
+      {
+        "title": "Yizu Wuqu (彝族舞曲, Dance of the Yi People)",
+        "by": "Wang Huiran (王惠然)",
+        "why": "20세기에 작곡된 비파 독주곡으로, 서정적인 선율과 춤곡 리듬을 오가며 현대 비파의 표현력을 보여 준다."
+      }
+    ],
+    "suno": {
+      "noun": "pipa",
+      "descriptor": "bright, crisp plucked Chinese lute tone with sharp, springy attacks, dense rolling tremolo and percussive strums",
+      "loop": "repeating plucked melodic figure with short bursts of rolling tremolo",
+      "excludeAdd": [
+        "erhu",
+        "guzheng",
+        "dizi"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "십면매복: 전투 묘사",
+          "goal": "쓸어 치기, 줄 꼬아 치기, 빠른 Tremolo로 비파가 전쟁 장면을 그리는 방식을 듣는다.",
+          "style": "Solo pipa martial piece depicting an ancient battle, fierce percussive strums, rapid rolling tremolo, clashing string noise effects, sudden accents and galloping rhythms. Only one pipa is playing. No drums, no orchestra. Dry, close-miked studio recording. Instrumental, 150 BPM."
+        },
+        {
+          "title": "저녁 강의 문곡",
+          "goal": "륜지 Tremolo와 Harmonics로 그리는 비파의 서정적이고 섬세한 면을 듣는다.",
+          "style": "Solo pipa lyrical piece depicting a calm river at sunset, long melodies sustained by smooth rolling tremolo, gentle vibrato, delicate harmonics and soft single plucks. Only one pipa is playing. No flute, no other instruments. Natural room ambience, intimate recording. Instrumental, 66 BPM."
+        },
+        {
+          "title": "륜지 Tremolo 연구",
+          "goal": "다섯 손가락이 만드는 륜지 Tremolo의 밀도와 셈여림 변화만 집중해서 듣는다.",
+          "style": "Solo pipa study of five-finger rolling tremolo: long sustained notes on each string, swelling from very soft to loud and back, slow melodic movement so the texture of the tremolo is clearly audible. Only one pipa is playing. Close-miked, dry studio recording. Instrumental, 60 BPM."
+        },
+        {
+          "title": "이족 춤곡",
+          "goal": "또렷한 뜯기와 춤곡 리듬으로 비파의 경쾌한 면을 듣는다.",
+          "style": "Solo pipa playing a bright folk-dance piece in the style of southwestern China, crisp alternating plucks, lively rhythms, short tremolo phrases and expressive bends. Only one pipa is playing. No percussion. Dry studio recording. Instrumental, 112 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Pipa",
+          "hint": "Logic의 유일한 비파 패치로, GarageBand와 공유하는 Sampler 악기다. Articulation Set이 없어서 기본 뜯기 음색만 내므로 륜지 Tremolo와 bend는 직접 만들어야 한다."
+        },
+        {
+          "path": "World/Stringed/Chinese Ruan Moon Guitar",
+          "hint": "비교·보완용 패치. 완(阮)은 비파와 같은 중국 발현 류트 계열이지만 둥근 몸통과 긴 목을 가져 소리가 더 낮고 둥글다. Tremolo Articulation Set이 있어서, 비파 패치로 만들기 어려운 지속 Tremolo가 필요할 때 대안이 된다."
+        },
+        {
+          "path": "Synthesizer/Soundscape/Pipa Spider Drone",
+          "hint": "비파 Apple Loop를 Alchemy로 가공해 만든 Soundscape 패치다. 비파 연주가 아니라 비파 음색이 섞인 drone 질감이므로, 영화음악의 배경이나 긴장감 있는 분위기 레이어에 쓴다."
+        }
+      ],
+      "tips": "선율은 Pipa 패치로 쓰되, Articulation이 없으므로 륜지 Tremolo는 Logic의 MIDI FX인 Note Repeater로 같은 음을 빠르게 반복시키거나, 짧은 음을 직접 촘촘히 찍고 velocity를 조금씩 다르게 주어 흉내 낸다. 매끄러운 지속 Tremolo가 꼭 필요하면 Chinese Ruan Moon Guitar의 Tremolo로 대신하되, 소리가 더 낮고 둥글다는 점을 감안한다. bend는 pitch bend 범위를 2반음으로 두고 짧은 상승 곡선을 그린다. Pipa Spider Drone은 연주용이 아니라 분위기 레이어용이다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "oud",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "우드",
+    "nameEn": "Oud",
+    "aka": [
+      "ʿŪd",
+      "عود",
+      "Arabic lute"
+    ],
+    "summary": "중동·북아프리카·터키 음악의 중심 발현악기다. 프렛이 없는 짧은 목과 깊은 배 모양 몸통에서 따뜻하고 둥근 저음이 울리고, 프렛이 없기 때문에 마캄(maqam)의 미분음과 음 사이의 미끄러짐을 자유롭게 표현한다.",
+    "mechanism": "얇은 나무 띠를 이어 붙인 깊은 배 모양 몸통에 둥근 장식 구멍(rosette)이 뚫린 앞판을 대고, 짧은 목 끝의 줄감개 머리는 뒤로 크게 꺾여 있다. 줄은 보통 같은 음 두 줄을 한 쌍(course)으로 묶은 5쌍에 가장 낮은 단일 줄 하나를 더해 모두 11줄이다. 목에 프렛이 없어서 손가락을 놓는 위치를 연속적으로 정할 수 있고, 이 덕분에 피아노 건반 사이의 음, 즉 미분음을 정확히 짚을 수 있다. 오른손은 risha(아랍어로 '깃털')라 부르는 길고 유연한 pick으로 친다. 예전에는 실제 깃털을 썼고 지금은 플라스틱을 주로 쓴다. 마캄은 아랍·터키 음악의 선법 체계로, 어떤 음들을 쓰는지뿐 아니라 어느 음에 머물고 어떻게 오르내리는지까지 정한 규칙이다. 예를 들어 마캄 Rast의 3음은 서양 장3도(E)와 단3도(Eb)의 중간쯤에 있는데, 이런 음을 흔히 '4분음(quarter tone)'이라 부른다. 터키 음악은 이보다 더 잘게 나눈 음정 체계를 쓴다.",
+    "range": {
+      "low": "C2",
+      "high": "F5",
+      "lowMidi": 36,
+      "highMidi": 77,
+      "sweetSpot": "A2–C5",
+      "sweetLowMidi": 45,
+      "sweetHighMidi": 72,
+      "notes": "실음 기준의 대략적인 범위다. 아랍식 우드는 흔히 낮은 줄부터 C2·F2·A2·D3·G3·C4로 조율하지만, 가장 낮은 단일 줄은 곡과 연주자에 따라 다르게 조율한다. 터키식 우드는 몸통이 약간 작고 소리가 밝으며 보통 아랍식보다 조금 높게 조율한다. 프렛이 없어 평균율 반음 사이의 음을 자유롭게 짚으므로, 오선보에 쓸 때는 반음보다 작은 변화를 나타내는 별도 기호(예: half-flat)를 쓴다."
+    },
+    "timbre": {
+      "keywords": [
+        "따뜻한 warm",
+        "둥근 round",
+        "깊은 deep",
+        "나무 질감의 woody",
+        "흙내음 나는 earthy",
+        "미끄러지는 gliding"
+      ],
+      "low": "C2–A2 부근의 낮은 줄은 깊은 배 모양 몸통이 크게 울려 묵직하고 둥근 '둥' 소리가 난다. 리듬의 바닥과 drone에 쓴다.",
+      "mid": "D3–G4 부근은 우드가 가장 많이 노래하는 구간이다. 미분음과 slide, 꾸밈음이 가장 또렷하고, 복현이 만드는 은은한 합창 효과가 따뜻함을 더한다.",
+      "high": "C4 이상은 손이 앞판 쪽으로 내려가 소리가 가볍고 날카로워지며, 빠른 장식과 taqsim의 정점에서 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "risha-strokes",
+        "name": "Risha strokes",
+        "ko": "긴 pick(risha)으로 줄을 내려치고 올려치며 음을 낸다. attack이 둥글면서도 '탁' 하는 나무 질감이 있다.",
+        "suno": "Play clear single notes with a long, flexible plectrum, alternating down and up strokes, a warm, round attack with a woody thump.",
+        "logic": "Standard"
+      },
+      {
+        "id": "tremolo",
+        "name": "Risha tremolo",
+        "ko": "pick을 빠르게 왕복시켜 긴 음을 지속시킨다. 프렛 없는 악기라서 Tremolo로 지속하는 음 위에서 음높이를 미끄러뜨릴 수 있다.",
+        "suno": "Play long notes sustained by fast plectrum tremolo, the rapid strokes creating a trembling, continuous tone."
+      },
+      {
+        "id": "grace-notes",
+        "name": "Grace notes",
+        "ko": "주된 음 바로 앞에 아주 짧은 꾸밈음을 붙인다. 아랍 음악 선율의 기본 장식이다.",
+        "suno": "Play a melody decorated with quick grace notes just before the main notes, light flicks that ornament every important pitch.",
+        "logic": "Grace Note"
+      },
+      {
+        "id": "fretless-slide",
+        "name": "Fretless slide",
+        "ko": "손가락을 지판 위에서 미끄러뜨려 음과 음을 연속적으로 잇는다. 프렛이 없어서 기타 slide보다 매끄럽고 음 사이의 모든 높이가 들린다.",
+        "suno": "Play an expressive phrase with smooth fretless slides, the finger gliding continuously between notes so every pitch in between is heard."
+      },
+      {
+        "id": "microtonal",
+        "name": "Microtonal intonation",
+        "ko": "마캄에 맞춰 평균율 반음 사이의 음(예: 마캄 Rast의 3음과 7음)을 짚는다. 서양 귀에는 장조도 단조도 아닌 중립적인 색으로 들린다.",
+        "suno": "Play a melody in maqam Rast with its characteristic neutral third and neutral seventh, notes placed between the piano keys, clearly microtonal."
+      },
+      {
+        "id": "vibrato",
+        "name": "Finger vibrato",
+        "ko": "왼손 손가락을 지판 위에서 흔들어 음을 떨게 한다. 프렛이 없어서 바이올린처럼 자연스러운 vibrato가 걸린다.",
+        "suno": "Play held notes with a warm finger vibrato, the pitch gently wavering as on a fretless string instrument."
+      },
+      {
+        "id": "hammer-pull",
+        "name": "Hammer-on and pull-off",
+        "ko": "오른손으로 한 번 친 뒤 왼손 손가락으로 줄을 두드리거나 뜯어 여러 음을 연달아 낸다. 빠른 장식 음형을 부드럽게 잇는다.",
+        "suno": "Play quick ornamental runs where one plectrum stroke is followed by left-hand hammer-ons and pull-offs, smooth and flowing."
+      },
+      {
+        "id": "drone-strokes",
+        "name": "Open-string drone strokes",
+        "ko": "선율 사이사이에 낮은 개방현을 쳐서 중심음을 계속 상기시킨다. 마캄의 중심음을 귀에 붙잡아 두는 역할이다.",
+        "suno": "Play a melody punctuated by strokes on a low open string, a ringing drone on the tonic that anchors the maqam."
+      }
+    ],
+    "dynamics": {
+      "overview": "우드는 몸통이 깊어 음량보다 울림의 깊이가 강점이다. risha를 세게 치면 '탁' 하는 나무 attack과 복현이 부딪히는 거친 질감이 커지고, 여리게 치면 따뜻하고 속삭이는 소리가 된다. taqsim에서는 셈여림보다 음과 음 사이의 여백과 slide의 속도로 감정을 표현한다.",
+      "techniques": [
+        {
+          "id": "stroke-dynamics",
+          "name": "Soft vs. strong strokes",
+          "ko": "같은 구절을 여린 stroke에서 강한 stroke로 바꿔 친다. 강해질수록 나무 attack과 복현의 거친 질감이 커지는 것을 듣는다.",
+          "suno": "Play the same phrase several times, beginning with soft, gentle plectrum strokes and growing to strong, percussive strokes with a woody bite."
+        },
+        {
+          "id": "tremolo-swell",
+          "name": "Tremolo swell",
+          "ko": "Tremolo로 지속하는 음을 여리게 시작해 점점 세게 키운 뒤 줄인다.",
+          "suno": "Play long tremolo notes that begin very softly and swell to an intense, full sound before fading."
+        },
+        {
+          "id": "taqsim-arc",
+          "name": "Taqsim arc",
+          "ko": "즉흥 taqsim에서 낮은 음역의 조용한 탐색으로 시작해 높은 음역의 강렬한 정점에 이른 뒤 다시 중심음으로 내려와 쉬는 큰 흐름이다.",
+          "suno": "Begin quietly in the low register, gradually climb to an intense, high, impassioned peak, then descend and come to rest calmly on the tonic."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "taqsim",
+        "name": "Taqsim (improvised prelude)",
+        "ko": "박자 없이 마캄의 음들을 하나씩 탐색하며 즉흥으로 펼치는 독주다. 우드 연주의 정수가 담겨 있다.",
+        "suno": "Play a free, unmetered taqsim improvisation exploring maqam Hijaz, with slides, grace notes and dramatic pauses, performed alone."
+      },
+      {
+        "id": "song-accompaniment",
+        "name": "Song accompaniment",
+        "ko": "아랍 노래에서 가수의 선율을 따라가며 사이사이 응답 구절을 넣는 반주다. 여기서는 우드만 혼자 연주한다.",
+        "suno": "Play a melodic accompaniment that follows and answers an imagined singer's phrases, with fills between lines, as in classical Arabic song, but performed alone."
+      },
+      {
+        "id": "dance-melody",
+        "name": "Rhythmic dance melody",
+        "ko": "중동의 춤곡 리듬(예: maqsum)에 맞춰 선율과 리듬을 동시에 연주한다. 원래 타악기와 함께하지만 여기서는 우드만 듣는다.",
+        "suno": "Play a lively Middle Eastern dance melody with strong rhythmic strokes in a maqsum groove, as it would be played with a darbuka, but performed alone."
+      },
+      {
+        "id": "jazz-chamber",
+        "name": "Jazz chamber lead",
+        "ko": "Anouar Brahem처럼 우드를 재즈·실내악과 결합해 조용하고 사색적인 선율을 연주한다.",
+        "suno": "Play a quiet, contemplative melody blending Arabic maqam phrasing with modern jazz chamber music, spacious and introspective, performed alone."
+      }
+    ],
+    "listenFor": [
+      "음과 음 사이를 손가락으로 미끄러질 때 프렛에 걸리는 계단 없이 모든 높이가 연속적으로 들리는지 확인한다.",
+      "피아노 건반에 없는, 장조도 단조도 아닌 중간 높이의 음(미분음)이 선율에 섞이는지 들어 본다.",
+      "attack에서 긴 pick이 만드는 '탁' 하는 나무 질감과 그 뒤의 둥근 저음 울림을 듣는다.",
+      "같은 음 두 줄이 동시에 울려 생기는 은은한 합창 효과를 찾아 본다.",
+      "taqsim이라면 낮은 음역에서 시작해 높은 정점으로 올라갔다가 중심음으로 돌아오는 흐름을 따라간다."
+    ],
+    "confusedWith": [
+      {
+        "id": "classical-guitar",
+        "tip": "클래식 기타는 프렛이 있어 음이 반음 단위로 또렷하게 끊기고, 손가락으로 뜯어 attack이 부드럽다. 우드는 pick으로 쳐서 '탁' 하는 attack이 있고, 음 사이를 미끄러지며 미분음을 쓴다. 저음 울림도 우드 쪽이 더 깊고 둥글다."
+      },
+      {
+        "id": "bouzouki",
+        "tip": "부주키는 금속 줄이라 소리가 밝고 쨍하며 프렛 때문에 음정이 고정되어 있다. 우드는 소리가 어둡고 따뜻하며 음 사이를 미끄러진다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Barzakh",
+        "by": "Anouar Brahem",
+        "why": "튀니지 우드 연주자의 1991년 ECM 음반으로, 마캄에 바탕을 둔 독주와 소편성 연주에서 우드의 섬세한 음색을 들을 수 있다."
+      },
+      {
+        "title": "Thimar",
+        "by": "Anouar Brahem, John Surman, Dave Holland",
+        "why": "우드·색소폰(베이스 클라리넷)·더블베이스의 1998년 트리오 음반으로, 우드가 재즈와 만날 때 어떤 역할을 하는지 보여 준다."
+      },
+      {
+        "title": "Le Pas du Chat Noir",
+        "by": "Anouar Brahem",
+        "why": "우드·피아노·아코디언 트리오의 2002년 음반으로, 조용하고 사색적인 우드 선율의 대표적인 예다."
+      },
+      {
+        "title": "Blue Camel",
+        "by": "Rabih Abou-Khalil",
+        "why": "레바논 출신 우드 연주자가 재즈 연주자들과 함께한 1992년 음반으로, 아랍 리듬과 재즈 즉흥이 섞인 활기찬 우드 연주를 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "oud",
+      "descriptor": "warm, deep, woody fretless lute tone with a round plectrum attack, sliding ornaments and microtonal maqam inflections",
+      "loop": "repeating plucked maqam phrase with grace notes and a low open-string drone",
+      "excludeAdd": [
+        "darbuka",
+        "riq",
+        "qanun",
+        "ney",
+        "violin"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "Taqsim: 마캄 Hijaz의 즉흥",
+          "goal": "박자 없는 즉흥 속에서 미끄러짐, 꾸밈음, 여백이 만드는 우드의 정수를 듣는다.",
+          "style": "Solo oud taqsim, a free unmetered improvisation in maqam Hijaz, slow and searching, fretless slides, grace notes, dramatic pauses, gradually rising to an impassioned peak before resolving. Only one oud is playing. No percussion, no qanun. Dry, close-miked studio recording. Instrumental, free tempo around 60 BPM."
+        },
+        {
+          "title": "마캄 Rast의 미분음",
+          "goal": "평균율에 없는 중립 3도와 7도가 선율 속에서 어떻게 들리는지 집중해서 듣는다.",
+          "style": "Solo oud melody in maqam Rast, clearly featuring its neutral third and neutral seventh, notes deliberately placed between the piano keys, calm and singing, with occasional open-string drones. Only one oud is playing. Close-miked, dry studio recording. Instrumental, 72 BPM."
+        },
+        {
+          "title": "춤곡 리듬",
+          "goal": "강한 stroke로 리듬을 함께 연주하는 우드의 활기찬 면을 듣는다.",
+          "style": "Solo oud playing a lively Middle Eastern dance tune in a maqsum rhythm, strong rhythmic plectrum strokes, quick ornaments and bass-string accents carrying the groove by itself. Only one oud is playing. No darbuka, no percussion. Dry studio recording. Instrumental, 108 BPM."
+        },
+        {
+          "title": "재즈 실내악 우드",
+          "goal": "ECM 스타일의 조용하고 사색적인 공간 속에서 우드의 따뜻한 음색을 듣는다.",
+          "style": "Solo oud in a quiet, contemplative jazz chamber style, spacious modal melody blending maqam phrasing with modern harmony, warm intimate tone, long pauses. Only one oud is playing. No piano, no bass. Natural room ambience, pristine recording. Instrumental, 66 BPM."
+        },
+        {
+          "title": "Tremolo와 slide",
+          "goal": "Tremolo로 지속하는 음 위에서 프렛 없이 음높이를 미끄러뜨리는 우드만의 표현을 듣는다.",
+          "style": "Solo oud study of fast plectrum tremolo on long notes, with the pitch sliding smoothly between notes while the tremolo continues, swelling and fading. Only one oud is playing. Dry, close-miked studio recording. Instrumental, 64 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Turkish Oud Lute",
+          "hint": "Logic의 유일한 우드 패치로, 이름처럼 터키식 우드를 샘플링했다. Standard와 Grace Note 두 가지 Articulation Set이 있어 아랍·터키 선율의 기본인 꾸밈음을 실제 샘플로 붙일 수 있다."
+        },
+        {
+          "path": "World/Stringed/Medieval Lute",
+          "hint": "비교용 패치. 유럽 류트는 우드에서 갈라져 나온 후손 악기다. 같은 선율을 두 패치로 들어 보면 같은 뿌리의 악기가 프렛과 몸통의 차이로 어떻게 다른 음색이 되었는지 비교할 수 있다."
+        }
+      ],
+      "tips": "우드 선율은 Turkish Oud Lute 하나로 쓰고, 주요 음 앞에 Grace Note Articulation을 붙여 장식한다. Logic은 기본적으로 평균율이라 마캄의 미분음이 나오지 않는다. 미분음이 필요하면 File > Project Settings > Tuning에서 사용자 정의 음률을 만들어 특정 음(예: 마캄 Rast를 C에서 쓸 때 E와 B)을 약 50 cent 낮추거나, 해당 음에만 pitch bend를 걸어 낮춘다. 프렛 없는 slide는 pitch bend 범위를 넓혀 곡선으로 그린다. Medieval Lute는 우드의 대체재가 아니라 같은 계보의 음색 비교용이다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "bouzouki",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "부주키",
+    "nameEn": "Bouzouki",
+    "aka": [
+      "Μπουζούκι",
+      "Irish bouzouki"
+    ],
+    "summary": "그리스의 긴 목 류트로, 같은 음이나 옥타브로 짝지은 금속 복현을 pick으로 쳐서 밝고 쨍한 금속성 소리와 빠른 Tremolo가 특징이다. 1960년대 말부터 아일랜드 포크 음악이 평평한 등판의 아이리시 부주키로 개량해 화음 반주 악기로 정착시켰다.",
+    "mechanism": "그리스 부주키는 얇은 나무 띠를 이어 붙인 둥근 배 모양 등판에 긴 목을 달고, 금속 줄을 두 줄씩 묶은 복현(course)을 프렛 위에 건다. 1950년대에 Manolis Chiotis가 대중화한 4복현형(tetrachordo)은 C3·F3·A3·D4로 조율하며, 낮은 두 복현에는 한 옥타브 높은 줄을 짝지어 넣어 반짝이는 배음을 더한다. 그 이전의 3복현형(trichordo)은 D·A·D로 조율한다. 아이리시 부주키는 등판이 평평하거나 살짝 볼록하고 몸통이 넓으며, 흔히 G2·D3·A3·D4(GDAD)로 조율해 개방현 drone이 많은 화음 반주에 맞춘다. 두 종류 모두 pick으로 치고, 복현의 두 줄이 미세하게 어긋나 울리면서 합창 같은 반짝임이 생긴다.",
+    "range": {
+      "low": "G2",
+      "high": "A5",
+      "lowMidi": 43,
+      "highMidi": 81,
+      "sweetSpot": "D3–D5",
+      "sweetLowMidi": 50,
+      "sweetHighMidi": 74,
+      "notes": "실음 기준. 최저음 G2는 아이리시 부주키 GDAD 조율 기준이고, 그리스 4복현형의 최저음은 C3다(그 위에 옥타브 줄 C4가 함께 울린다). 최고음은 그리스식 독주에서 쓰는 실용 범위다. Logic의 부주키 패치는 아이리시 부주키를 샘플링한 것이다."
+    },
+    "timbre": {
+      "keywords": [
+        "밝은 bright",
+        "쨍한 jangling",
+        "금속성 metallic",
+        "반짝이는 shimmering",
+        "날렵한 agile",
+        "흥겨운 festive"
+      ],
+      "low": "낮은 복현(G2–C3 부근)은 옥타브 줄이 함께 울려 굵은 저음 위에 반짝이는 고음이 겹친다. 아이리시 스타일에서 drone과 화음의 바닥이 된다.",
+      "mid": "D3–D5 부근은 부주키가 가장 많이 쓰는 선율 구간이다. pick attack이 또렷하고 Tremolo가 가장 고르게 들린다.",
+      "high": "D5 이상은 소리가 가늘고 날카로워지며, 그리스 대중음악의 화려한 독주와 즉흥 도입부의 정점에서 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "single-note",
+        "name": "Single-note picking",
+        "ko": "pick으로 한 음씩 또렷하게 쳐서 선율을 연주한다. 금속 복현의 쨍한 attack이 가장 잘 들린다.",
+        "suno": "Play a clear melody with crisp single-note pick strokes, bright and metallic, each note ringing from the paired steel strings.",
+        "logic": "Standard"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo picking",
+        "ko": "pick을 빠르게 왕복시켜 긴 음을 지속시킨다. 그리스 대중음악의 느린 선율에서 가장 대표적인 소리다.",
+        "suno": "Play long melody notes sustained by fast, even tremolo picking, a shimmering, trembling metallic line.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "strum",
+        "name": "Chord strumming",
+        "ko": "여러 복현을 한 번에 쳐서 화음과 리듬을 만든다. 아이리시 부주키에서는 개방현을 울리는 drone 화음이 핵심이다.",
+        "suno": "Play rhythmic strummed chords with ringing open-string drones, a full, jangling accompaniment texture."
+      },
+      {
+        "id": "double-stops",
+        "name": "Double stops",
+        "ko": "두 복현을 동시에 쳐서 3도나 6도로 겹친 선율을 연주한다. 그리스 대중음악에서 선율을 화려하게 만드는 방법이다.",
+        "suno": "Play a melody harmonized in parallel thirds and sixths, two strings struck together for a rich, festive sound."
+      },
+      {
+        "id": "hammer-pull",
+        "name": "Hammer-ons and pull-offs",
+        "ko": "왼손으로 줄을 두드리거나 뜯어 빠른 꾸밈음을 넣는다. 그리스 선율의 동양적인 장식과 아일랜드 춤곡의 꾸밈음 모두에 쓴다.",
+        "suno": "Play a fast melody full of quick hammer-on and pull-off ornaments, light and fluid."
+      },
+      {
+        "id": "slides",
+        "name": "Slides",
+        "ko": "왼손 손가락을 프렛 위로 미끄러뜨려 음을 잇는다. 레베티코의 애수 어린 표정을 만든다.",
+        "suno": "Play an expressive melody with audible finger slides along the frets between notes, wistful and bluesy."
+      }
+    ],
+    "dynamics": {
+      "overview": "부주키는 금속 복현과 pick 때문에 소리가 앞으로 강하게 튀어나오는 악기다. 셈여림은 pick의 세기와 Tremolo의 밀도로 만들며, 세게 칠수록 금속성 배음이 거칠어진다. 그리스 춤곡에서는 셈여림보다 빠르기가 점점 빨라지는 흐름이 더 큰 고조를 만든다.",
+      "techniques": [
+        {
+          "id": "tremolo-swell",
+          "name": "Tremolo swell",
+          "ko": "Tremolo로 지속하는 긴 음을 여리게 시작해 점점 세게 키운 뒤 줄인다.",
+          "suno": "Play long tremolo notes that begin softly and swell to a loud, bright, intense shimmer, then fade."
+        },
+        {
+          "id": "accent-strum",
+          "name": "Accented strums",
+          "ko": "화음 리듬에서 특정 박을 세게 쳐서 춤곡의 강세를 만든다.",
+          "suno": "Play strummed chords with strong accents on certain beats, a punchy, dancing rhythmic pattern with clear dynamic contrast."
+        },
+        {
+          "id": "sirtaki-accelerando",
+          "name": "Sirtaki accelerando",
+          "ko": "느린 선율로 시작해 춤이 진행되며 점점 빨라지는 그리스 춤곡의 고조다. 'Zorba's Dance'가 대표적이다.",
+          "suno": "Start with a slow, stately melody and gradually accelerate, faster and faster, into a wild, exhilarating Greek dance."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "rebetiko-lead",
+        "name": "Rebetiko / laïko lead",
+        "ko": "레베티코(20세기 초 그리스 도시 서민의 노래)와 라이코(그 뒤를 이은 대중가요)에서 부주키는 노래 사이사이를 채우는 주선율 악기다.",
+        "suno": "Play a soulful Greek rebetiko melody with tremolo, slides and ornaments, as it would lead a small taverna band, but performed alone."
+      },
+      {
+        "id": "taximi",
+        "name": "Taximi (improvised prelude)",
+        "ko": "곡을 시작하기 전 박자 없이 선법을 탐색하는 즉흥 도입부다. 아랍의 taqsim과 뿌리가 같다.",
+        "suno": "Play a free, unmetered improvised taximi prelude, exploring an Eastern-sounding Greek mode with slides, ornaments and tremolo, performed alone."
+      },
+      {
+        "id": "irish-accompaniment",
+        "name": "Irish chordal accompaniment",
+        "ko": "아일랜드 춤곡(jig, reel)에서 개방현 drone을 섞은 화음과 리듬으로 선율 악기를 받쳐 준다.",
+        "suno": "Play a driving rhythmic chordal accompaniment for an Irish jig in six-eight time, with ringing open drone strings, as it would back a fiddle tune, but performed alone."
+      },
+      {
+        "id": "irish-countermelody",
+        "name": "Irish countermelody",
+        "ko": "아일랜드 포크에서 노래나 선율 악기 사이로 짧은 대선율을 엮어 넣는다.",
+        "suno": "Play a flowing Irish folk countermelody mixing single notes and open-string drones, weaving gently as if around a song, performed alone."
+      }
+    ],
+    "listenFor": [
+      "attack이 밝고 쨍하며, 같은 음 두 줄이 미세하게 어긋나 생기는 합창 같은 반짝임이 들리는지 확인한다.",
+      "긴 음을 빠른 Tremolo로 지속하는지 듣는다. 기타보다 Tremolo가 훨씬 자주 나온다.",
+      "낮은 음에 한 옥타브 위 음이 겹쳐 들리는지 찾아 본다. 옥타브 줄을 짝지은 복현의 소리다.",
+      "Tremolo와 꾸밈음이 많은 그리스 스타일인지, 개방현 drone과 화음 반주가 중심인 아일랜드 스타일인지 구분해 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "acoustic-guitar",
+        "tip": "어쿠스틱 기타는 단현이라 소리가 더 굵고 단순하며 저음이 깊다. 부주키는 복현의 합창 같은 반짝임, 더 가늘고 쨍한 고음, 잦은 Tremolo가 특징이다."
+      },
+      {
+        "id": "balalaika",
+        "tip": "발랄라이카는 손가락으로 쳐서 소리가 가볍고 부드러우며 음역이 높고 좁다. 부주키는 pick으로 쳐서 attack이 더 날카롭고 금속성이 강하며 저음까지 넓게 쓴다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Zorba's Dance (Sirtaki)",
+        "by": "Mikis Theodorakis",
+        "why": "영화 'Zorba the Greek'(1964)의 테마로, 느리게 시작해 점점 빨라지는 부주키 선율이 그리스 음악의 상징이 되었다."
+      },
+      {
+        "title": "Ta Paidia tou Peiraia (Never on Sunday)",
+        "by": "Manos Hadjidakis",
+        "why": "영화 'Never on Sunday'(1960)의 주제곡으로, 경쾌한 부주키 선율이 그리스 대중음악의 색채를 보여 준다."
+      },
+      {
+        "title": "Synnefiasmeni Kyriaki (Cloudy Sunday)",
+        "by": "Vassilis Tsitsanis",
+        "why": "레베티코의 대표곡으로, 부주키의 애수 어린 선율과 꾸밈음을 들을 수 있다."
+      },
+      {
+        "title": "Planxty",
+        "by": "Planxty",
+        "why": "Andy Irvine와 Dónal Lunny가 속한 밴드의 1973년 데뷔 음반으로, 아이리시 부주키의 개방현 drone과 화음 반주를 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "bouzouki",
+      "descriptor": "bright, metallic, jangling plucked tone from paired steel strings, with a crisp pick attack and shimmering tremolo",
+      "loop": "repeating picked melodic figure with short tremolo notes",
+      "excludeAdd": [
+        "mandolin",
+        "acoustic guitar",
+        "baglama"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "레베티코의 애수",
+          "goal": "Tremolo, slide, 꾸밈음이 어우러지는 그리스 부주키 본연의 선율을 듣는다.",
+          "style": "Solo Greek bouzouki playing a melancholic rebetiko melody, slow and soulful, tremolo on long notes, finger slides and Eastern-sounding ornaments, bright metallic tone. Only one bouzouki is playing. No guitar, no baglamas. Dry, close-miked studio recording. Instrumental, 72 BPM."
+        },
+        {
+          "title": "점점 빨라지는 시르타키",
+          "goal": "느리게 시작해 질주하는 그리스 춤곡의 고조를 부주키 하나로 듣는다.",
+          "style": "Solo Greek bouzouki sirtaki dance that begins slow and stately and steadily accelerates into a wild, exhilarating finale, crisp picking and festive double stops. Only one bouzouki is playing. No other instruments. Dry studio recording. Instrumental, starting at 80 BPM and accelerating to 160 BPM."
+        },
+        {
+          "title": "Taximi 즉흥",
+          "goal": "박자 없는 즉흥에서 부주키의 동양적인 선법과 꾸밈음을 듣는다.",
+          "style": "Solo bouzouki taximi, a free unmetered improvised prelude in an Eastern-sounding Greek mode, searching phrases, slides, ornaments and tremolo, dramatic pauses. Only one bouzouki is playing. Close-miked, dry studio recording. Instrumental, free tempo around 60 BPM."
+        },
+        {
+          "title": "아이리시 drone 반주",
+          "goal": "개방현 drone과 화음으로 리듬을 끌고 가는 아이리시 부주키의 역할을 듣는다.",
+          "style": "Solo Irish bouzouki playing driving chordal accompaniment for a reel, ringing open drone strings, rhythmic strumming with a lilting pulse, warm and jangly. Only one bouzouki is playing. No fiddle, no guitar, no bodhran. Natural room ambience. Instrumental, 112 BPM."
+        },
+        {
+          "title": "옥타브 복현의 반짝임",
+          "goal": "복현과 옥타브 줄이 만드는 합창 같은 반짝임만 따로 들어 본다.",
+          "style": "Solo bouzouki playing slow arpeggios and single notes on the low octave-paired courses, each note left to ring so the shimmering chorus of the paired steel strings is clearly audible. Only one bouzouki is playing. Dry, close-miked studio recording. Instrumental, 60 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Irish Bouzouki",
+          "hint": "Logic의 유일한 부주키 패치로, 아이리시 부주키를 샘플링했다. Standard와 Tremolo Articulation Set이 있어 한 음씩 치는 소리와 Tremolo 지속음을 구분해 쓸 수 있다. 아일랜드 포크의 화음 반주에 가장 잘 맞는다."
+        },
+        {
+          "path": "World/Stringed/Turkish Saz Zither",
+          "hint": "비교·대체용 패치. 이름에 Zither가 붙어 있지만 터키의 긴 목 류트 saz(bağlama)로 보이며, 부주키와 같은 계열의 악기다. 그리스 부주키의 동양적인 레베티코 색채를 낼 때 Irish Bouzouki보다 가까울 수 있으니 같은 선율로 비교해 본다."
+        }
+      ],
+      "tips": "Logic에는 그리스 부주키가 없고 아이리시 부주키만 있다. 아이리시 포크 반주는 Irish Bouzouki의 Standard로 화음을 치고, 그리스풍 선율은 같은 패치의 Tremolo로 긴 음을 지속시키며 D3 이상의 음역에서 연주하면 비슷한 느낌이 난다. 레베티코 특유의 동양적인 색채가 더 필요하면 Turkish Saz Zither와 번갈아 비교해 본다. 화음을 직접 찍을 때는 음들을 수 밀리초씩 어긋나게 배치하면 pick이 줄을 긁는 strum 느낌에 가까워진다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "balalaika",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "발랄라이카",
+    "nameEn": "Balalaika",
+    "aka": [
+      "Балалайка"
+    ],
+    "summary": "러시아의 삼각형 몸통 3현 발현악기다. 손가락으로 줄을 빠르게 긁는 Tremolo와 경쾌한 strum으로, 러시아 춤곡의 활기와 로망스의 애수를 함께 표현한다.",
+    "mechanism": "삼각형 나무 몸통에 프렛이 있는 목을 달고 줄 3개를 건다. 가장 흔한 프리마(prima) 발랄라이카는 E4·E4·A4로 조율해 두 줄이 같은 음이고, 이 덕분에 화음을 간단히 잡을 수 있으며 개방현 E가 선율 아래에서 drone처럼 울린다. pick 대신 오른손 검지로 줄을 위아래로 긁어 치는 것이 기본이고, 여러 손가락을 차례로 펼쳐 치는 롤 strum과 엄지나 손가락으로 한 줄씩 뜯는 주법도 쓴다. 19세기 말 Vasily Andreyev가 악기를 개량해 피콜로부터 콘트라베이스까지 크기별 가족을 만들었고, 큰 발랄라이카는 가죽 pick으로 친다.",
+    "range": {
+      "low": "E4",
+      "high": "A6",
+      "lowMidi": 64,
+      "highMidi": 93,
+      "sweetSpot": "A4–A5",
+      "sweetLowMidi": 69,
+      "sweetHighMidi": 81,
+      "notes": "실음 기준이며 프리마 발랄라이카 기준이다. 프리마는 E4·E4·A4로 조율하고, 높은 프렛을 쓰면 A6 근처까지 올라간다. 세쿤다·알토·베이스·콘트라베이스 발랄라이카는 훨씬 낮게 조율해 발랄라이카 합주의 화음과 저음을 맡는다. Logic Pro 표기로 E4는 E3로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "밝은 bright",
+        "가벼운 light",
+        "찰랑이는 ringing",
+        "경쾌한 lively",
+        "떨리는 trembling",
+        "애수 어린 wistful"
+      ],
+      "low": "개방현 E4–A4 부근은 두 E 줄이 함께 울려 화음이 두텁고 밝게 찰랑인다. strum 반주와 drone의 바탕이 된다.",
+      "mid": "A4–A5 부근은 선율 대부분이 놓이는 구간으로, Tremolo가 가장 노래하듯 들리고 로망스의 애수가 잘 드러난다.",
+      "high": "A5 이상은 소리가 가늘고 날카로워지며 빨리 사라진다. 빠른 춤곡의 화려한 음형과 Harmonics에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "single-pluck",
+        "name": "Single-note pluck",
+        "ko": "손가락으로 한 줄씩 쳐서 선율을 또렷하게 연주한다.",
+        "suno": "Play a clear melody of single plucked notes with the index finger, bright and light with a short ringing decay.",
+        "logic": "Standard"
+      },
+      {
+        "id": "strum",
+        "name": "Index-finger strum",
+        "ko": "오른손 검지로 세 줄을 위아래로 긁어 화음과 리듬을 만든다. 발랄라이카 반주의 가장 기본적인 소리다.",
+        "suno": "Play rhythmic chords strummed up and down with a single finger across all three strings, bright, light and dancing."
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "검지를 아주 빠르게 위아래로 흔들어 긴 음을 끊김 없이 지속시킨다. 러시아 로망스의 애절한 선율에서 핵심이 되는 소리다.",
+        "suno": "Play a slow, wistful melody where every long note is sustained by rapid finger tremolo across the strings, trembling and singing.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "drob",
+        "name": "Drob' (rolled strum)",
+        "ko": "여러 손가락을 차례로 펼쳐 치며 북을 굴리듯 촘촘한 롤 strum을 만든다(дробь). 춤곡의 강세와 화려한 리듬 장식에 쓴다.",
+        "suno": "Play energetic rolled strums, several fingers striking the strings in rapid succession like a drum roll, as flashy accents in a dance rhythm."
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato",
+        "ko": "엄지나 다른 손가락으로 줄을 하나씩 뜯어 짧고 동그란 음을 낸다. 가볍고 장난스러운 대목에 쓴다.",
+        "suno": "Play a light, playful passage of short plucked notes, each string plucked individually with the thumb, delicate and bouncy."
+      },
+      {
+        "id": "harmonics",
+        "name": "Natural harmonics",
+        "ko": "줄을 살짝만 대고 쳐서 맑은 종소리 같은 배음을 낸다.",
+        "suno": "Play delicate, bell-like natural harmonics, lightly touching the strings while striking them, pure and glassy."
+      }
+    ],
+    "dynamics": {
+      "overview": "발랄라이카는 몸통이 작고 소리가 가벼워 음량의 폭은 크지 않다. 대신 Tremolo의 세기, strum의 강세, 빠르기 변화로 극적인 효과를 만든다. 러시아 민속 춤곡은 느리게 시작해 점점 빨라지고 세지는 구조가 많다.",
+      "techniques": [
+        {
+          "id": "tremolo-swell",
+          "name": "Tremolo crescendo",
+          "ko": "Tremolo로 지속하는 음을 아주 여리게 시작해 세게 키운 뒤 다시 줄인다.",
+          "suno": "Play long tremolo notes that start barely audible, swell to a loud, intense shimmer, then fade away."
+        },
+        {
+          "id": "accelerando",
+          "name": "Accelerando",
+          "ko": "느린 선율로 시작해 점점 빨라지며 춤곡으로 치닫는 러시아 민속 음악의 전형적인 고조다.",
+          "suno": "Start with a slow, wistful melody and gradually accelerate, faster and faster, into a wild, stomping Russian folk dance."
+        },
+        {
+          "id": "accented-strums",
+          "name": "Accented strums",
+          "ko": "strum의 특정 박을 세게 쳐서 춤곡의 강세와 생동감을 만든다.",
+          "suno": "Play strummed chords with sharp, strong accents on chosen beats, a lively stomping rhythm with clear dynamic contrast."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "folk-dance",
+        "name": "Folk dance",
+        "ko": "러시아 민속 춤곡에서 화음 strum과 선율을 동시에 연주한다.",
+        "suno": "Play a lively Russian folk dance with bright strummed chords and a catchy melody, getting faster and wilder, performed alone."
+      },
+      {
+        "id": "romance",
+        "name": "Russian romance melody",
+        "ko": "러시아 로망스(서정적인 노래)의 애절한 선율을 Tremolo로 노래한다.",
+        "suno": "Play a wistful Russian romance melody in a minor key, every long note sustained by trembling tremolo, slow and heartfelt, performed alone."
+      },
+      {
+        "id": "strummed-accompaniment",
+        "name": "Strummed accompaniment",
+        "ko": "노래를 받쳐 주는 리듬 화음 반주다. 여기서는 반주만 혼자 연주한다.",
+        "suno": "Play a steady strummed chord accompaniment in a folk-song rhythm, as it would support a singer, but performed alone."
+      },
+      {
+        "id": "film-color",
+        "name": "Film color",
+        "ko": "영화음악에서 러시아의 설원이나 향수를 즉시 떠올리게 하는 Tremolo 선율이다.",
+        "suno": "Play a nostalgic, sweeping waltz melody with tremolo on the long notes, evoking snowy Russian landscapes in a film score, performed alone."
+      }
+    ],
+    "listenFor": [
+      "긴 음이 손가락 하나를 빠르게 흔드는 Tremolo로 지속되는지 듣는다. pick을 쓰는 부주키보다 결이 부드럽고 가볍다.",
+      "두 E 줄이 같은 음으로 겹쳐 울리는 밝은 화음과 개방현 drone을 찾아 본다.",
+      "strum에 롤처럼 촘촘히 퍼지는 drob' 강세가 섞이는지 확인한다.",
+      "곡이 느리게 시작해 점점 빨라지는 흐름이 있는지 따라간다.",
+      "음역이 높고 저음이 거의 없다는 점을 확인한다. 깊은 저음이 들리면 큰 발랄라이카이거나 다른 악기다."
+    ],
+    "confusedWith": [
+      {
+        "id": "bouzouki",
+        "tip": "부주키는 pick으로 치는 금속 복현이라 attack이 날카롭고 저음까지 넓게 쓴다. 발랄라이카는 손가락으로 쳐서 소리가 가볍고 부드러우며 음역이 E4 위로 좁다."
+      },
+      {
+        "id": "pipa",
+        "tip": "비파의 륜지 Tremolo는 다섯 손가락을 차례로 굴려 더 촘촘하고 매끄러우며, 음역이 낮아 무게감이 있다. 발랄라이카의 Tremolo는 검지 하나의 왕복이라 결이 들리고 소리가 밝고 가볍다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Lara's Theme (Somewhere My Love)",
+        "by": "Maurice Jarre",
+        "why": "영화 'Doctor Zhivago'(1965)의 테마로, 발랄라이카 Tremolo가 러시아적 향수를 상징하는 대표적인 예다."
+      },
+      {
+        "title": "Kalinka",
+        "by": "Ivan Larionov",
+        "why": "1860년에 작곡된 민요풍 노래로, 느리게 시작해 점점 빨라지는 발랄라이카 춤곡 연주의 단골 레퍼토리다."
+      },
+      {
+        "title": "Ochi Chyornye (Dark Eyes)",
+        "by": "러시아 로망스 (Yevhen Hrebinka 작시)",
+        "why": "발랄라이카 Tremolo로 자주 연주되는 대표적인 로망스로, 애절한 선율과 점점 빨라지는 춤곡 부분을 함께 들을 수 있다."
+      },
+      {
+        "title": "Korobeiniki",
+        "by": "러시아 민요 (Nikolay Nekrasov 작시)",
+        "why": "경쾌한 단조 춤곡으로, 발랄라이카의 strum과 빠른 선율 연주를 듣기 좋다."
+      }
+    ],
+    "suno": {
+      "noun": "balalaika",
+      "descriptor": "bright, light, ringing three-string plucked tone with rapid finger tremolo and lively strums",
+      "loop": "repeating strummed folk-dance figure with a short tremolo melody",
+      "excludeAdd": [
+        "accordion",
+        "domra",
+        "mandolin"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "로망스 Tremolo",
+          "goal": "검지 Tremolo로 지속하는 애절한 러시아 로망스 선율을 듣는다.",
+          "style": "Solo balalaika playing a slow, wistful Russian romance in a minor key, every long note sustained by trembling finger tremolo, expressive rubato. Only one balalaika is playing. No accordion, no guitar. Dry, close-miked studio recording. Instrumental, 66 BPM."
+        },
+        {
+          "title": "점점 빨라지는 춤곡",
+          "goal": "느리게 시작해 질주하는 러시아 민속 춤곡의 고조를 듣는다.",
+          "style": "Solo balalaika Russian folk dance that starts slow and stately and accelerates into a wild, stomping finale, bright strums, rolled strum accents and fast melodic runs. Only one balalaika is playing. No other instruments. Dry studio recording. Instrumental, starting at 70 BPM and accelerating to 170 BPM."
+        },
+        {
+          "title": "Harmonics와 Pizzicato",
+          "goal": "Tremolo와 strum 밖의 섬세한 소리, 즉 배음과 손가락 뜯기를 듣는다.",
+          "style": "Solo balalaika delicate concert piece featuring bell-like natural harmonics and light, playful thumb-plucked pizzicato passages, gentle and transparent. Only one balalaika is playing. Close-miked, dry studio recording. Instrumental, 88 BPM."
+        },
+        {
+          "title": "설원의 왈츠",
+          "goal": "영화음악처럼 향수 어린 왈츠 선율에서 발랄라이카의 색채를 듣는다.",
+          "style": "Solo balalaika playing a nostalgic, sweeping waltz evoking snowy Russian landscapes, tremolo on long notes, gentle strummed chords on the downbeats. Only one balalaika is playing. No orchestra, no strings. Natural room ambience. Instrumental, 96 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Russian Balalaika",
+          "hint": "Logic의 유일한 발랄라이카 패치로 Standard와 Tremolo Articulation Set이 있다. 한 음씩 치는 선율은 Standard, 로망스 선율의 긴 음은 Tremolo로 지정한다."
+        }
+      ],
+      "tips": "선율의 긴 음은 Tremolo, 짧은 음과 strum은 Standard로 구분해 Articulation을 지정하면 발랄라이카다운 표현이 된다. 패치에 strum 전용 샘플은 없으므로 화음은 세 음을 수 밀리초씩 어긋나게 찍어 손가락이 줄을 긁는 느낌을 낸다. 프리마의 실제 음역은 E4 위이므로 그보다 낮은 음은 피하고, 저음이 필요하면 베이스 발랄라이카의 역할을 다른 베이스 악기로 맡긴다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "santoor",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "산투르",
+    "nameEn": "Santoor",
+    "aka": [
+      "Santur",
+      "سنتور",
+      "Persian santur",
+      "Indian santoor"
+    ],
+    "summary": "이란(페르시아)과 인도 카슈미르에서 쓰는 사다리꼴 해머드 덜시머다. 아주 가벼운 나무 채(mezrab)로 금속 줄을 두드려, 물방울처럼 맑게 반짝이며 길게 울리는 잔향과 빠른 Tremolo가 특징이다.",
+    "mechanism": "사다리꼴 나무 상자 위에 금속 줄을 수평으로 걸고, 같은 음 줄 네 개를 한 묶음으로 움직이는 브리지 위에 올린다. 페르시아 산투르는 보통 72줄(4줄씩 18묶음)이며 브리지가 좌우 두 줄로 놓여 있다. 연주자는 손가락 사이에 끼운 아주 가벼운 호두나무 채(mezrab)로 줄을 두드리며, 채 끝에 펠트를 붙여 부드러운 소리를 내기도 한다. 댐퍼(소리를 멈추는 장치)가 없어서 친 음이 오래 울리며 겹쳐 쌓이고, 이 겹침이 산투르 특유의 반짝이는 잔향이 된다. 브리지를 움직여 조율하므로 페르시아 고전음악의 선법 체계인 다스트가(dastgah)에 필요한 미분음, 즉 반음보다 조금 낮은 koron과 조금 높은 sori를 그대로 맞출 수 있다. 인도 산투르는 카슈미르의 수피 음악에서 출발했으며, 줄과 브리지 수가 더 많고 채가 휘어 있다.",
+    "range": {
+      "low": "E3",
+      "high": "F6",
+      "lowMidi": 52,
+      "highMidi": 89,
+      "sweetSpot": "A3–A5",
+      "sweetLowMidi": 57,
+      "sweetHighMidi": 81,
+      "notes": "실음 기준의 대략적인 범위이며 페르시아 산투르 기준이다. 브리지를 옮겨 다스트가에 맞게 조율하므로 곡마다 실제 음이 달라지고, 인도 산투르는 이보다 음역이 조금 넓다. 오선보로 쓸 때는 미분음을 나타내는 koron·sori 기호를 덧붙인다."
+    },
+    "timbre": {
+      "keywords": [
+        "맑은 crystalline",
+        "반짝이는 shimmering",
+        "울림이 긴 ringing",
+        "물방울 같은 droplet-like",
+        "섬세한 delicate",
+        "몽환적인 dreamy"
+      ],
+      "low": "낮은 음역은 따뜻하고 둥근 울림이 길게 남아, 위에서 연주하는 선율 아래로 은은한 바탕을 깐다.",
+      "mid": "가운데 음역은 산투르가 가장 노래하는 구간으로, Tremolo로 지속하는 선율이 가장 풍성하고 맑게 들린다.",
+      "high": "높은 음역은 물방울이 떨어지듯 짧고 투명하게 반짝이며, 빠른 장식과 리듬 음형에 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "single-strokes",
+        "name": "Single mezrab strokes",
+        "ko": "가벼운 나무 채로 줄을 한 번씩 두드린다. attack은 맑고 또렷하며 뒤에 긴 울림이 남는다.",
+        "suno": "Play clear single notes struck with very light wooden hammers, a crystalline attack followed by a long, ringing decay.",
+        "logic": "Standard"
+      },
+      {
+        "id": "riz",
+        "name": "Riz (long tremolo)",
+        "ko": "두 채로 같은 음을 아주 빠르게 번갈아 두드려 긴 음을 지속시킨다. 페르시아 음악에서는 이를 riz라 부르며, 선율을 노래하게 만드는 핵심 주법이다.",
+        "suno": "Play long melody notes sustained by rapid alternating hammer tremolo, a smooth, shimmering roll that makes each note sing.",
+        "logic": "Long Tremolo"
+      },
+      {
+        "id": "short-roll",
+        "name": "Short tremolo",
+        "ko": "두세 번 짧게 굴리는 Tremolo로 음에 장식적인 떨림을 준다.",
+        "suno": "Play a melody decorated with short, quick hammer rolls on chosen notes, brief sparkling flourishes.",
+        "logic": "Short Tremolo"
+      },
+      {
+        "id": "octave-strokes",
+        "name": "Octave strokes",
+        "ko": "양손 채로 옥타브 떨어진 두 음을 동시에 또는 번갈아 쳐서 선율을 두텁게 만든다.",
+        "suno": "Play a melody doubled in octaves, both hammers striking notes an octave apart for a full, ringing sound."
+      },
+      {
+        "id": "sweep",
+        "name": "Sweeping glide",
+        "ko": "채를 여러 줄 위로 빠르게 미끄러뜨려 음들이 연이어 쏟아지는 효과를 낸다. 음과 음 사이를 화려하게 잇는 장식으로 쓴다.",
+        "suno": "Play quick sweeping glides where the hammers brush rapidly across many strings, a cascade of shimmering notes connecting the melody."
+      },
+      {
+        "id": "soft-strokes",
+        "name": "Soft (felt) strokes",
+        "ko": "펠트를 붙인 채 끝으로 부드럽게 쳐서 attack을 둥글게 만든다. 고요하고 내밀한 대목에 쓴다.",
+        "suno": "Play a quiet passage with soft, felt-covered hammers, a round, muted, gentle attack and a warm ringing tail."
+      }
+    ],
+    "dynamics": {
+      "overview": "산투르는 댐퍼가 없어 음이 계속 쌓이기 때문에, 셈여림은 채의 세기뿐 아니라 울림을 얼마나 쌓느냐로도 결정된다. 세게 치면 금속성의 날카로운 attack이 커지고 잔향이 두꺼워지며, 여리게 치면 투명하고 섬세한 소리가 된다. 긴 음의 셈여림은 Tremolo의 세기로 조절한다.",
+      "techniques": [
+        {
+          "id": "tremolo-swell",
+          "name": "Tremolo crescendo",
+          "ko": "riz로 지속하는 음을 아주 여리게 시작해 점점 세게 키운 뒤 줄인다.",
+          "suno": "Play long hammer-tremolo notes that start barely audible, swell to a loud, brilliant shimmer, then fade away."
+        },
+        {
+          "id": "stroke-weight",
+          "name": "Light vs. strong strokes",
+          "ko": "같은 음형을 아주 가볍게 치다가 점점 세게 친다. 셀수록 금속성 attack과 잔향의 두께가 늘어나는 것을 듣는다.",
+          "suno": "Play the same short figure several times, starting with feather-light hammer strokes and growing to strong, ringing strokes."
+        },
+        {
+          "id": "resonance-build",
+          "name": "Resonance build-up",
+          "ko": "울림을 멈추지 않고 빠른 음형을 계속 쌓아 소리 구름처럼 겹치는 잔향을 만든다.",
+          "suno": "Play continuous fast repeating figures without any damping so the ringing notes pile up into a dense, shimmering cloud of resonance."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "avaz",
+        "name": "Free-rhythm dastgah improvisation",
+        "ko": "페르시아 고전음악에서 박자 없이 다스트가의 선율을 펼치는 즉흥 부분이다. 노래에 응답하듯 riz와 꾸밈음으로 선율을 노래한다.",
+        "suno": "Play a free-rhythm Persian classical improvisation in dastgah Shur, slow and contemplative, long tremolo notes and delicate ornaments, performed alone."
+      },
+      {
+        "id": "chahar-mezrab",
+        "name": "Chahar mezrab (rhythmic showpiece)",
+        "ko": "같은 음을 반복하는 지속음(페달)을 바탕으로 빠른 리듬 음형을 연주하는 페르시아 기교곡 형식이다.",
+        "suno": "Play a fast, virtuosic Persian chahar mezrab, a rhythmic showpiece with a repeated pedal note under quick, driving melodic figures, performed alone."
+      },
+      {
+        "id": "indian-raga",
+        "name": "Indian raga",
+        "ko": "인도 산투르로 라가를 연주한다. 느린 도입에서 빠른 정점으로 고조되는 구조다.",
+        "suno": "Play an Indian raga on santoor, starting with a slow, spacious unmetered opening of single notes and tremolo and building to a fast, rhythmic climax, performed alone."
+      },
+      {
+        "id": "ambient-shimmer",
+        "name": "Ambient shimmer",
+        "ko": "영화·뉴에이지 음악에서 반짝이는 arpeggio로 몽환적인 배경을 만든다.",
+        "suno": "Play gentle, repeating shimmering arpeggios that ring and overlap, creating a dreamy, luminous atmosphere for a film scene, performed alone."
+      }
+    ],
+    "listenFor": [
+      "음이 멈추지 않고 겹쳐 쌓이며 반짝이는 잔향을 만드는지 듣는다. 댐퍼가 없는 해머 덜시머 계열의 특징이다.",
+      "긴 음이 두 채를 빠르게 번갈아 치는 Tremolo로 지속되는지 확인한다.",
+      "피아노 건반 사이의 미분음이 선율에 섞이는지 들어 본다. 페르시아 음악이라면 koron 음이 자주 나온다.",
+      "attack이 아주 가볍고 투명한지, 해머드 덜시머보다 더 섬세한지 비교한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "hammered-dulcimer",
+        "tip": "해머드 덜시머는 채가 더 무겁고 소리가 굵고 밝으며, 아일랜드·미국 포크의 춤곡 리듬과 평균율 음계를 쓴다. 산투르는 채가 아주 가벼워 attack이 섬세하고 투명하며, 페르시아·인도 선법의 미분음과 riz Tremolo가 특징이다."
+      },
+      {
+        "id": "guzheng",
+        "tip": "구정은 손톱 pick으로 뜯는 소리라 attack에 튕기는 질감이 있고 왼손 bend로 음이 휜다. 산투르는 두드리는 소리라 음높이가 휘지 않고, 친 음들이 겹쳐 울린다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Call of the Valley",
+        "by": "Shivkumar Sharma, Hariprasad Chaurasia, Brij Bhushan Kabra",
+        "why": "1967년 음반으로, 인도 산투르를 고전음악 악기로 널리 알린 Shivkumar Sharma의 연주를 반수리·기타와 함께 들을 수 있다."
+      },
+      {
+        "title": "Bidad",
+        "by": "Mohammad-Reza Shajarian, Parviz Meshkatian",
+        "why": "산투르 연주자이자 작곡가인 Parviz Meshkatian이 참여한 페르시아 고전음악 음반으로, 다스트가 Homayoun의 정서와 산투르가 노래와 어울리는 방식을 들을 수 있다."
+      },
+      {
+        "title": "Silsila (영화 음악)",
+        "by": "Shiv–Hari (Shivkumar Sharma, Hariprasad Chaurasia)",
+        "why": "산투르 거장과 반수리 거장이 함께 작곡한 1981년 인도 영화 음악으로, 대중음악 편곡 속 산투르의 색채를 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "santoor",
+      "descriptor": "crystalline, shimmering hammered metal-string tone struck with feather-light mallets, with long ringing sustain and rapid tremolo rolls",
+      "loop": "repeating hammered arpeggio figure with ringing, overlapping notes",
+      "excludeAdd": [
+        "tabla",
+        "tombak",
+        "harp"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "다스트가 Shur의 즉흥",
+          "goal": "박자 없이 riz와 꾸밈음으로 노래하는 페르시아 산투르의 서정을 듣는다.",
+          "style": "Solo Persian santoor improvising in dastgah Shur, free rhythm, slow and contemplative, long notes sustained by smooth hammer tremolo, delicate ornaments and microtonal inflections, ringing overlapping resonance. Only one santoor is playing. No tombak, no vocals. Dry, close-miked studio recording. Instrumental, free tempo around 60 BPM."
+        },
+        {
+          "title": "Chahar mezrab 기교곡",
+          "goal": "반복 페달음 위의 빠른 리듬 음형으로 산투르의 기교적인 면을 듣는다.",
+          "style": "Solo Persian santoor chahar mezrab, a fast virtuosic rhythmic showpiece, repeated pedal notes under driving melodic figures, crisp light hammer strokes, brilliant and energetic. Only one santoor is playing. No percussion. Dry studio recording. Instrumental, 150 BPM."
+        },
+        {
+          "title": "인도 라가 산투르",
+          "goal": "인도 산투르가 라가를 느린 도입에서 빠른 정점으로 이끄는 방식을 듣는다.",
+          "style": "Solo Indian santoor playing a raga, beginning with a slow, spacious unmetered opening of single strokes and tremolo, then building to a fast, rhythmic climax of rapid hammered patterns. Only one santoor is playing. No tabla, no tanpura. Close-miked studio recording. Instrumental, 70 BPM rising to 160 BPM."
+        },
+        {
+          "title": "잔향이 쌓이는 소리 구름",
+          "goal": "댐퍼 없는 금속 줄의 울림이 겹쳐 쌓이는 산투르 특유의 잔향을 집중해서 듣는다.",
+          "style": "Solo santoor playing slow, gentle repeating arpeggios with no damping, each note left to ring so the overlapping metallic resonance builds into a shimmering cloud. Only one santoor is playing. Quiet natural room ambience. Instrumental, 56 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Persian Santoor",
+          "hint": "Logic의 유일한 산투르 샘플 패치로 Standard·Short Tremolo·Long Tremolo 세 가지 Articulation Set이 있다. 페르시아 산투르의 핵심인 riz를 Long Tremolo로 바로 쓸 수 있어 긴 선율도 자연스럽다."
+        },
+        {
+          "path": "Synthesizer/Plucked/Real Fake Santur",
+          "hint": "실제 산투르 샘플이 아니라 신시사이저로 산투르의 금속성 울림을 흉내 낸 패치다. 이름처럼 '진짜 같은 가짜'라서 전자음악이나 앰비언트 트랙에 산투르 색채를 섞을 때 쓴다."
+        }
+      ],
+      "tips": "선율은 Persian Santoor로 쓰고, 짧은 음은 Standard, 긴 음은 Long Tremolo, 꾸밈이 필요한 음은 Short Tremolo로 지정한다. 실제 산투르처럼 음이 겹쳐 울리게 하려면 서스테인 페달(CC64)을 길게 밟아 둔다. Logic은 평균율이라 koron 같은 미분음이 나오지 않으므로, File > Project Settings > Tuning에서 사용자 정의 음률로 해당 음을 대략 4분음(약 50 cent) 안팎으로 낮추거나 pitch bend로 조정한다. Real Fake Santur는 대체재가 아니라 신스 색채용이다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "hammered-dulcimer",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "해머드 덜시머",
+    "nameEn": "Hammered Dulcimer",
+    "aka": [
+      "Dulcimer"
+    ],
+    "summary": "사다리꼴 울림통 위에 금속 줄을 걸고 작은 나무 망치(hammer)로 두드리는 치터다. 종소리처럼 맑은 attack 뒤에 댐퍼 없는 줄이 길게 울려 음이 겹쳐 반짝이며, 아일랜드·스코틀랜드·미국 포크 음악의 춤곡과 선율에 많이 쓴다.",
+    "mechanism": "사다리꼴 나무 상자 위에 같은 음 2~4줄을 한 묶음(course)으로 걸고, 고음 브리지와 저음 브리지 두 줄의 브리지로 받친다. 고음 브리지는 줄을 대략 2:3 비율로 나눠서, 브리지 양쪽을 치면 완전5도 차이 나는 두 음을 얻는다. 망치는 손가락 사이에 가볍게 쥐는 나무 채이고, 한쪽 면에 가죽이나 펠트를 붙여 부드러운 소리를 내기도 한다. 댐퍼가 없어서 친 음들이 겹쳐 오래 울리고, 묶음 안의 줄들이 미세하게 어긋나 울리며 반짝이는 합창 효과가 생긴다. 같은 계열의 악기로 페르시아·인도의 산투르, 헝가리의 침발롬(cimbalom, 페달 댐퍼가 있는 대형 연주회용 악기), 중국의 양금(yangqin)이 있다. 이름이 비슷한 애팔래치안 덜시머(mountain dulcimer)는 무릎 위에 놓고 뜯는 전혀 다른 발현악기다.",
+    "range": {
+      "low": "D3",
+      "high": "D6",
+      "lowMidi": 50,
+      "highMidi": 86,
+      "sweetSpot": "G3–G5",
+      "sweetLowMidi": 55,
+      "sweetHighMidi": 79,
+      "notes": "실음 기준의 대략적인 범위이며 흔한 중형 악기를 기준으로 했다. 악기 크기에 따라 저음이 더 내려가거나 고음이 더 올라가며, 헝가리 침발롬은 4옥타브 이상을 쓴다. 고음 브리지 양쪽이 완전5도 관계로 배치되어 있어 같은 음형을 손 모양 그대로 옮겨 칠 수 있다."
+    },
+    "timbre": {
+      "keywords": [
+        "종소리 같은 bell-like",
+        "반짝이는 shimmering",
+        "맑은 bright",
+        "울림이 긴 ringing",
+        "흥겨운 lively",
+        "몽환적인 dreamy"
+      ],
+      "low": "저음 브리지의 낮은 음들은 굵고 따뜻하게 오래 울려 화음의 바닥과 drone이 된다.",
+      "mid": "G3–G5 부근은 춤곡 선율이 가장 많이 놓이는 구간으로, attack이 또렷하고 겹쳐 울리는 잔향이 반짝인다.",
+      "high": "고음 브리지 왼쪽의 높은 음들은 짧고 날카롭게 빛나며, 빠른 꾸밈음과 trill에서 종소리처럼 들린다."
+    },
+    "articulations": [
+      {
+        "id": "single-strokes",
+        "name": "Single hammer strokes",
+        "ko": "망치로 한 음씩 두드려 선율을 연주한다. attack이 맑고 또렷하며 음이 길게 남아 겹친다.",
+        "suno": "Play a clear melody of single hammer strokes, bright bell-like attacks with long ringing, overlapping sustain.",
+        "logic": "Standard"
+      },
+      {
+        "id": "hammer-rolls",
+        "name": "Hammer rolls",
+        "ko": "두 망치로 같은 음을 빠르게 번갈아 쳐서 긴 음을 지속시킨다.",
+        "suno": "Play long notes sustained by fast alternating hammer rolls, a smooth, shimmering tremolo."
+      },
+      {
+        "id": "trills",
+        "name": "Trills",
+        "ko": "인접한 두 음을 빠르게 번갈아 쳐서 반짝이는 장식을 만든다.",
+        "suno": "Play a lively melody decorated with quick, sparkling trills between adjacent notes.",
+        "logic": "Trills"
+      },
+      {
+        "id": "celtic-ornaments",
+        "name": "Celtic ornaments",
+        "ko": "아일랜드·스코틀랜드 춤곡 특유의 짧은 꾸밈음과 굴림을 선율에 붙인다.",
+        "suno": "Play a Celtic dance tune decorated with quick grace notes, cuts and little rolled ornaments on the main notes.",
+        "logic": "Ornamentation"
+      },
+      {
+        "id": "padded-side",
+        "name": "Padded hammer side",
+        "ko": "망치의 가죽이나 펠트를 붙인 면으로 쳐서 attack을 둥글고 부드럽게 만든다. 하프처럼 은은한 소리가 난다.",
+        "suno": "Play a gentle passage with padded, soft-faced hammers, a round, mellow, harp-like attack with a warm ringing tail."
+      },
+      {
+        "id": "arpeggios",
+        "name": "Broken-chord arpeggios",
+        "ko": "화음을 한 음씩 펼쳐 쳐서 울림이 겹치는 화성 배경을 만든다.",
+        "suno": "Play flowing broken-chord arpeggios, the notes ringing into each other to form a shimmering harmonic wash."
+      },
+      {
+        "id": "hand-damping",
+        "name": "Hand damping",
+        "ko": "손바닥이나 손가락으로 줄을 눌러 울림을 멈춘다. 댐퍼가 없는 악기라서 리듬을 또렷하게 만들고 싶을 때 손으로 직접 막는다.",
+        "suno": "Play a rhythmic passage where notes are cut short by damping the strings with the hand, crisp and staccato, contrasting with ringing notes."
+      }
+    ],
+    "dynamics": {
+      "overview": "해머드 덜시머는 댐퍼가 없어 음이 계속 쌓이므로, 셈여림은 망치의 세기뿐 아니라 울림을 얼마나 겹치게 두느냐로도 결정된다. 세게 치면 금속성의 날카로운 attack과 배음이 강해지고, 망치의 부드러운 면으로 여리게 치면 하프 같은 은은한 소리가 된다.",
+      "techniques": [
+        {
+          "id": "stroke-weight",
+          "name": "Light vs. strong strokes",
+          "ko": "같은 음형을 아주 가볍게 치다가 점점 세게 친다. 세질수록 attack이 날카로워지고 겹친 잔향이 두꺼워지는 것을 듣는다.",
+          "suno": "Play the same short phrase several times, starting with very light hammer strokes and growing to strong, ringing strokes."
+        },
+        {
+          "id": "roll-swell",
+          "name": "Roll crescendo",
+          "ko": "망치 굴림으로 지속하는 음을 여리게 시작해 세게 키운 뒤 줄인다.",
+          "suno": "Play long hammer-roll notes that start very soft, swell to a bright, loud shimmer, then fade away."
+        },
+        {
+          "id": "hard-vs-padded",
+          "name": "Hard vs. padded hammers",
+          "ko": "같은 선율을 망치의 딱딱한 면과 부드러운 면으로 번갈아 쳐서 음색이 얼마나 바뀌는지 비교한다.",
+          "suno": "Play the same melody twice, first with hard bare wooden hammers for a bright metallic attack, then with soft padded hammers for a mellow, round tone."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "celtic-dance",
+        "name": "Celtic dance tune",
+        "ko": "아일랜드·스코틀랜드의 jig와 reel 같은 빠른 춤곡 선율을 연주한다.",
+        "suno": "Play a lively Irish reel melody with bright hammer strokes and quick ornaments, as it would be played in a pub session, but performed alone."
+      },
+      {
+        "id": "old-time",
+        "name": "American old-time melody",
+        "ko": "미국 애팔래치아 지역의 old-time 음악처럼 소박하고 흥겨운 선율이다.",
+        "suno": "Play a cheerful American old-time fiddle tune melody on hammered dulcimer, bouncy and rustic, performed alone."
+      },
+      {
+        "id": "arpeggio-accompaniment",
+        "name": "Arpeggio accompaniment",
+        "ko": "노래나 다른 선율 악기를 받쳐 주는 펼친 화음 반주다.",
+        "suno": "Play a flowing accompaniment of ringing broken chords that would support a folk singer, but performed alone."
+      },
+      {
+        "id": "cinematic-suspense",
+        "name": "Cinematic suspense color",
+        "ko": "영화음악에서 침발롬처럼 긴장감 있는 반복 음형과 떨리는 굴림으로 첩보물이나 동유럽 분위기를 만든다.",
+        "suno": "Play a tense, mysterious repeating figure with trembling hammer rolls, evoking an Eastern European spy thriller, performed alone."
+      }
+    ],
+    "listenFor": [
+      "친 음이 멈추지 않고 겹쳐 쌓이는지 듣는다. 댐퍼가 있는 피아노와 가장 크게 다른 점이다.",
+      "같은 음 여러 줄이 미세하게 어긋나 생기는 합창 같은 반짝임을 찾아 본다.",
+      "attack이 두드린 소리인지 뜯은 소리인지 구분해 본다. 두드린 소리는 음높이가 휘지 않는다.",
+      "춤곡 선율에 붙는 trill과 짧은 꾸밈음을 따라가 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "santoor",
+        "tip": "산투르는 채가 아주 가벼워 attack이 더 섬세하고 투명하며, 페르시아·인도 선법의 미분음과 긴 Tremolo가 많다. 해머드 덜시머는 소리가 굵고 밝으며 평균율 장조 선율과 춤곡 리듬이 중심이다."
+      },
+      {
+        "id": "piano",
+        "tip": "피아노는 펠트 해머로 쳐서 attack이 둥글고 댐퍼가 음을 멈춰 음 사이가 깨끗하다. 해머드 덜시머는 attack이 금속성이고 음들이 계속 겹쳐 울리며, 같은 음 여러 줄의 미세한 어긋남이 들린다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Háry János Suite",
+        "by": "Zoltán Kodály",
+        "why": "헝가리 침발롬이 오케스트라 속에서 독주처럼 등장하는 대표적인 작품이다. 같은 계열 악기가 연주회용으로 커졌을 때의 소리를 들을 수 있다."
+      },
+      {
+        "title": "Renard",
+        "by": "Igor Stravinsky",
+        "why": "침발롬을 소편성 앙상블의 핵심 음색으로 쓴 작품으로, 두드리는 금속 줄의 타악적인 면을 들을 수 있다."
+      },
+      {
+        "title": "The Ipcress File (영화 음악)",
+        "by": "John Barry",
+        "why": "1965년 첩보 영화의 테마에서 침발롬이 긴장감 있는 주선율을 맡는다. 영화음악에서 이 계열 악기가 만드는 서스펜스 색채의 대표적인 예다."
+      }
+    ],
+    "suno": {
+      "noun": "hammered dulcimer",
+      "descriptor": "bright, bell-like hammered metal-string tone with shimmering, overlapping sustain",
+      "loop": "repeating hammered arpeggio pattern with ringing, overlapping notes",
+      "excludeAdd": [
+        "fiddle",
+        "guitar",
+        "harp",
+        "bodhran"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "아이리시 reel",
+          "goal": "빠른 춤곡 선율과 꾸밈음 속에서 해머드 덜시머의 경쾌한 attack을 듣는다.",
+          "style": "Solo hammered dulcimer playing a fast, lively Irish reel, bright bell-like hammer strokes, quick trills and Celtic ornaments, ringing overlapping sustain. Only one hammered dulcimer is playing. No fiddle, no guitar, no bodhran. Dry, close-miked studio recording. Instrumental, 116 BPM."
+        },
+        {
+          "title": "부드러운 망치의 자장가",
+          "goal": "펠트를 붙인 망치 면이 만드는 하프 같은 은은한 소리를 듣는다.",
+          "style": "Solo hammered dulcimer lullaby played with soft padded hammers, gentle broken-chord arpeggios and a simple melody, mellow and warm, notes ringing softly into each other. Only one hammered dulcimer is playing. Natural room ambience, intimate recording. Instrumental, 66 BPM."
+        },
+        {
+          "title": "잔향이 겹치는 arpeggio",
+          "goal": "댐퍼 없는 금속 줄의 울림이 겹쳐 반짝이는 소리 구름을 집중해서 듣는다.",
+          "style": "Solo hammered dulcimer playing slow, flowing arpeggios with no damping, every note left to ring so the overlapping resonance builds into a shimmering wash. Only one hammered dulcimer is playing. Quiet, close-miked recording with natural room ambience. Instrumental, 60 BPM."
+        },
+        {
+          "title": "침발롬풍 첩보 서스펜스",
+          "goal": "떨리는 망치 굴림과 반복 음형으로 동유럽 영화음악의 긴장감을 만드는 소리를 듣는다.",
+          "style": "Solo hammered dulcimer in the style of a cimbalom spy-film theme, mysterious minor-key melody, trembling hammer rolls, tense repeating figures and sudden accents. Only one hammered dulcimer is playing. No orchestra, no strings. Dry studio recording. Instrumental, 92 BPM."
+        },
+        {
+          "title": "애팔래치아 old-time",
+          "goal": "소박하고 흥겨운 미국 포크 선율에서 해머드 덜시머의 역할을 듣는다.",
+          "style": "Solo hammered dulcimer playing a cheerful American old-time tune, bouncy rhythm, bright strokes and simple double stops, rustic and warm. Only one hammered dulcimer is playing. No banjo, no fiddle. Natural room recording. Instrumental, 104 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Celtic Hammered Dulcimer",
+          "hint": "Logic의 해머드 덜시머 샘플 패치로 Standard·Trills·Ornamentation 세 가지 Articulation Set이 있다. 켈트 춤곡의 trill과 꾸밈음이 실제 샘플로 들어 있어 아이리시·스코틀랜드 선율을 바로 만들 수 있다."
+        },
+        {
+          "path": "Synthesizer/Soundscape/Modeled Dulcimer",
+          "hint": "Soundscape 폴더의 신시사이저 패치로, 이름으로 보아 덜시머의 금속성 울림을 합성음으로 흉내 낸 것이다. 실제 악기의 대체보다는 앰비언트나 영화음악의 배경 질감에 쓴다."
+        }
+      ],
+      "tips": "선율은 Celtic Hammered Dulcimer로 쓰고, 춤곡의 장식이 필요한 음에 Trills나 Ornamentation을 지정한다. 실제 덜시머처럼 음이 겹쳐 울리게 하려면 서스테인 페달(CC64)을 길게 밟아 두고, 리듬을 또렷하게 할 구간에서만 페달을 뗀다. 망치 굴림(roll)은 패치에 별도 샘플이 없으므로 같은 음을 빠르게 반복해 찍는다. Modeled Dulcimer는 대체재가 아니라 신스 색채용이다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "gayageum",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "가야금",
+    "nameEn": "Gayageum",
+    "aka": [
+      "伽倻琴",
+      "Kayagum",
+      "Korean zither"
+    ],
+    "summary": "한국을 대표하는 현악기로, 기러기발 모양의 안족(雁足) 위에 명주실 줄을 걸어 손가락 살로 직접 뜯는 치터다. 둥글고 부드러운 attack 뒤에 왼손의 농현이 음 하나하나를 노래하듯 굽이치게 만드는 것이 정체성이다.",
+    "mechanism": "오동나무 울림통 위에 명주실 줄 12개를 걸고, 줄마다 움직일 수 있는 안족(기러기발처럼 생긴 받침)을 세워 음높이를 조율한다. 고토·구정과 가장 큰 차이는 손톱 pick을 쓰지 않는다는 점이다. 오른손 손가락 끝의 살로 줄을 뜯거나 튕기기 때문에 attack이 둥글고 부드러우며, 명주실 줄은 금속 줄보다 울림이 짧고 따뜻하다. 왼손은 안족 왼쪽의 줄을 누르거나 흔들어 농현을 만든다. 농현(弄絃)은 '줄을 희롱한다'는 뜻으로, 음을 흔드는 요성, 밀어 올리는 추성, 흘러내리는 퇴성 같은 왼손 표현 전체를 가리킨다. 서양 음악에서 vibrato가 음에 덧붙이는 장식에 가깝다면, 국악에서 농현은 선법마다 어느 음을 떨고 어느 음을 꺾을지가 정해져 있는 선율의 일부다. 정악에 쓰는 큰 정악가야금(풍류가야금), 산조와 민요에 쓰는 작고 줄 간격이 좁은 산조가야금, 그리고 18현·25현 같은 개량 가야금이 있다.",
+    "range": {
+      "low": "D3",
+      "high": "A5",
+      "lowMidi": 50,
+      "highMidi": 81,
+      "sweetSpot": "G3–D5",
+      "sweetLowMidi": 55,
+      "sweetHighMidi": 74,
+      "notes": "12현 산조가야금 기준의 대략적인 실용 범위다. 안족을 옮겨 곡과 유파에 맞게 조율하므로 정확한 음은 달라지며, 왼손으로 줄을 눌러 개방현보다 한두 음 높은 음까지 만든다. 25현 개량 가야금은 음역이 훨씬 넓다. 악보는 국악의 정간보나 오선보를 쓴다. Logic Pro는 가온 C를 C3로 표기하므로 D3는 Logic 화면에서 D2로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "부드러운 soft",
+        "따뜻한 warm",
+        "둥근 round",
+        "굽이치는 undulating",
+        "소박한 earthy",
+        "애틋한 wistful"
+      ],
+      "low": "낮은 줄은 굵고 둥근 '둥' 소리가 나며, 산조의 느린 진양조에서 깊은 농현과 함께 무게 있는 바탕을 만든다.",
+      "mid": "가운데 줄들은 가야금이 가장 노래하는 구간이다. 농현의 굽이침이 가장 크고 선명하게 들리며, 사람 목소리의 시김새와 가장 닮았다.",
+      "high": "높은 줄은 줄이 짧아 소리가 맑고 가볍게 튀며, 빠른 장단에서 경쾌한 잔가락(짧고 빠른 장식 음형)을 연주할 때 쓴다."
+    },
+    "articulations": [
+      {
+        "id": "finger-pluck",
+        "name": "Bare-finger pluck",
+        "ko": "손톱 pick 없이 손가락 살로 줄을 뜯거나 튕긴다. 살이 줄에 닿기 때문에 attack이 둥글고 부드러우며, 이것이 고토·구정과 구별되는 첫 번째 특징이다.",
+        "suno": "Play clear single notes plucked with the bare flesh of the fingers, no picks, a soft, round, warm attack with a short silk-string decay."
+      },
+      {
+        "id": "yoseong",
+        "name": "Nonghyeon: yoseong (vibrato)",
+        "ko": "요성(搖聲)은 왼손으로 안족 왼쪽의 줄을 반복해서 눌렀다 풀어 음을 흔드는 농현이다. 서양 vibrato보다 폭이 넓고 느리며, 음이 울리는 동안 흔들림이 점점 깊어지기도 한다.",
+        "suno": "Play long plucked notes with deep, slow, wide Korean-style vibrato made by pressing the string behind the bridge, the wavering growing deeper as each note rings."
+      },
+      {
+        "id": "chuseong",
+        "name": "Chuseong (rising bend)",
+        "ko": "추성(推聲)은 '밀어 올리는 소리'다. 줄을 뜯은 뒤 왼손으로 눌러 음높이를 위로 밀어 올린다.",
+        "suno": "Play notes that are plucked and then pushed upward in pitch by pressing the string, a smooth rising inflection after each attack."
+      },
+      {
+        "id": "toeseong",
+        "name": "Toeseong (falling bend)",
+        "ko": "퇴성(退聲)은 '물러나는 소리'다. 왼손으로 줄을 미리 눌러 음을 높인 상태에서 뜯은 뒤 누름을 풀어 음이 아래로 흘러내리게 한다. 구절 끝에서 한숨처럼 힘이 빠지는 마무리다.",
+        "suno": "Play notes that start pressed and bent up, then slowly fall back down in pitch as the pressure is released, a sighing descent at the end of each phrase.",
+        "logic": "Bend Down"
+      },
+      {
+        "id": "kkeokneun-eum",
+        "name": "Kkeokneun-eum (breaking tone)",
+        "ko": "음을 살짝 밀어 올렸다가 꺾듯이 툭 떨어뜨리는 표현이다. 슬픈 느낌의 국악 선법인 계면조에서 정해진 음에 쓰여 흐느끼는 듯한 표정을 만든다.",
+        "suno": "Play a sorrowful melody in which certain notes are pushed slightly upward and then abruptly break and drop to the lower note, a sobbing, catching inflection."
+      },
+      {
+        "id": "plain-tone",
+        "name": "Plain tone",
+        "ko": "농현을 걸지 않고 곧게 내는 음이다. 계면조에서는 떠는 음, 꺾는 음, 평으로 내는 음이 나뉘어 있어서, 농현이 있는 음과 없는 음의 대비가 선율의 성격을 만든다.",
+        "suno": "Play a melody that clearly contrasts plain, straight plucked notes with notes that are deeply vibrated or bent, so the difference between them is obvious."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando",
+        "ko": "손가락으로 여러 줄을 한 번에 쓸어 연속적인 음의 흐름을 만든다. 산조의 빠른 장단이나 현대 창작곡에서 화려한 연결구로 쓴다.",
+        "suno": "Play quick sweeping glissandos across the strings with the fingers, soft and rippling, used as flourishes between phrases.",
+        "logic": "Glissando"
+      }
+    ],
+    "dynamics": {
+      "overview": "가야금은 명주실 줄과 손가락 살 때문에 음량이 크지 않고 셈여림의 폭도 좁은 편이다. 대신 뜯는 힘, 농현의 깊이, 장단이 빨라지며 생기는 밀도 변화로 강약을 표현한다. 산조는 느린 진양조에서 빠른 자진모리로 장단이 바뀌며 곡 전체가 하나의 커다란 고조 곡선을 그린다.",
+      "techniques": [
+        {
+          "id": "pluck-weight",
+          "name": "Soft vs. strong plucks",
+          "ko": "같은 음형을 여리게 뜯다가 점점 세게 뜯는다. 세게 뜯을수록 attack이 단단해지고 소리가 앞으로 튀어나오는 것을 듣는다.",
+          "suno": "Play the same short phrase several times, starting with very soft, gentle finger plucks and growing to strong, forceful plucks."
+        },
+        {
+          "id": "nonghyeon-depth",
+          "name": "Nonghyeon depth change",
+          "ko": "농현 없이 곧게 뜯은 음에서 시작해 점점 깊고 넓게 흔든다. 같은 음도 농현의 깊이에 따라 담담한 표정에서 통곡에 가까운 표정으로 변한다.",
+          "suno": "Play long plucked notes that begin perfectly straight and gradually develop an extremely deep, wide, wavering vibrato from the left hand."
+        },
+        {
+          "id": "sanjo-acceleration",
+          "name": "Sanjo acceleration",
+          "ko": "산조의 장단이 진양조에서 중모리, 중중모리, 자진모리로 넘어가며 빨라질 때 음의 밀도와 힘이 함께 커지는 흐름이다.",
+          "suno": "Start extremely slow and spacious with deep vibrato, then move through progressively faster rhythmic sections until the playing becomes rapid, dense and exhilarating."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "sanjo",
+        "name": "Sanjo solo",
+        "ko": "산조(散調)는 느린 장단에서 시작해 점점 빠른 장단으로 넘어가며 즉흥적인 느낌으로 연주하는 독주 형식이다. 본래 장구 반주가 붙지만 여기서는 가야금만 듣는다.",
+        "suno": "Play a Korean sanjo-style solo that starts very slow and free with deep vibrato and falling bends, then gradually accelerates into faster, rhythmic, virtuosic sections, performed alone without drum accompaniment."
+      },
+      {
+        "id": "jeongak",
+        "name": "Jeongak (court and literati music)",
+        "ko": "정악은 궁중과 선비 계층이 즐기던 느리고 절제된 음악이다. 정악가야금으로 큰 농현 없이 담담하고 품위 있게 연주한다.",
+        "suno": "Play a very slow, dignified, restrained Korean court-music melody with sparse plucks and subtle, controlled vibrato, calm and meditative, performed alone."
+      },
+      {
+        "id": "minyo",
+        "name": "Folk song melody",
+        "ko": "아리랑 같은 민요 선율을 농현과 시김새를 살려 노래하듯 연주한다.",
+        "suno": "Play a Korean folk-song melody in a gentle, lilting triple meter, singing and expressive with vibrato and falling bends, performed alone."
+      },
+      {
+        "id": "modern-arpeggio",
+        "name": "Modern fusion accompaniment",
+        "ko": "25현 개량 가야금처럼 화음과 arpeggio로 현대 음악이나 팝을 반주하는 역할이다.",
+        "suno": "Play flowing arpeggios and broken chords in a modern fusion style, the kind of accompaniment a Korean zither plays under a pop melody, performed alone."
+      }
+    ],
+    "listenFor": [
+      "attack에 손톱 pick의 '틱' 소리가 없고 둥글고 부드러운지 확인한다. 고토·구정과 가장 먼저 구분되는 지점이다.",
+      "긴 음마다 왼손 농현이 걸려 음이 굽이치는지, 그리고 그 흔들림이 음마다 다르게 걸리는지 듣는다.",
+      "구절 끝에서 음이 아래로 흘러내리는 퇴성을 찾아 본다.",
+      "같은 선율 안에서 농현을 거는 음과 곧게 내는 음이 어떻게 나뉘는지 들어 본다.",
+      "산조라면 느린 진양조에서 빠른 자진모리까지 장단이 바뀌며 빨라지는 흐름을 따라간다."
+    ],
+    "confusedWith": [
+      {
+        "id": "koto",
+        "tip": "고토는 손톱 pick으로 뜯어 attack이 단단하고 또렷하며, 왼손 음높이 변화가 짧고 절제되어 있다. 가야금은 attack이 둥글고, 긴 음마다 깊은 농현이 걸린다. 반음이 섞인 平調子 선율에 단단한 attack이면 고토다."
+      },
+      {
+        "id": "guzheng",
+        "tip": "구정은 강철심 줄과 손톱 pick 때문에 소리가 밝고 크며 울림이 길고, 긴 음을 Tremolo로 지속하며 큰 Glissando를 자주 쓴다. 가야금은 소리가 작고 따뜻하며, 긴 음을 Tremolo가 아니라 농현으로 살린다."
+      }
+    ],
+    "references": [
+      {
+        "title": "가야금산조 (김죽파류)",
+        "by": "김죽파 (Kim Juk-pa)",
+        "why": "널리 연주되는 대표적인 가야금산조 유파다. 느린 진양조부터 빠른 장단까지 이어지는 긴 구성 속에서 농현·추성·퇴성과 장단의 고조를 모두 들을 수 있다."
+      },
+      {
+        "title": "가야금산조 (성금연류)",
+        "by": "성금연 (Seong Geum-yeon)",
+        "why": "김죽파류와 다른 선율과 시김새를 비교할 수 있는 대표적인 산조 유파다."
+      },
+      {
+        "title": "침향무 (沈香舞)",
+        "by": "황병기 (Hwang Byung-ki)",
+        "why": "1974년에 발표된 가야금 창작곡의 고전이다. 전통 농현에 새로운 음계와 주법을 더해 가야금의 현대적인 표현을 보여 준다."
+      },
+      {
+        "title": "숲",
+        "by": "황병기 (Hwang Byung-ki)",
+        "why": "황병기의 첫 가야금 창작곡으로 알려진 작품으로, 전통 어법으로 자연의 풍경을 그리는 서정적인 가야금 독주를 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "gayageum",
+      "descriptor": "warm, soft Korean silk-string zither tone plucked with bare fingers, with deep, wavering left-hand vibrato and falling pitch bends",
+      "loop": "repeating plucked Korean folk phrase with wavering vibrato on the long notes",
+      "excludeAdd": [
+        "janggu",
+        "koto",
+        "guzheng"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "진양조 산조",
+          "goal": "가장 느린 장단에서 음 하나하나에 실리는 농현·추성·퇴성을 듣는다.",
+          "style": "Solo gayageum, Korean twelve-string silk zither, playing the slow opening of a sanjo, very slow free rhythm, bare-finger plucks with deep wavering vibrato, notes pushed upward and falling away at phrase ends. Only one gayageum is playing. No janggu drum. Dry, close-miked studio recording. Instrumental, 40 BPM."
+        },
+        {
+          "title": "자진모리의 질주",
+          "goal": "빠른 장단에서 가야금이 리듬 악기처럼 뜯는 소리와 짧은 장식을 듣는다.",
+          "style": "Solo gayageum, Korean silk-string zither, playing the fast final section of a sanjo, rapid rhythmic finger plucks in a lively compound meter, quick glissando flourishes and short bends, exhilarating and virtuosic. Only one gayageum is playing. No drums. Dry studio recording. Instrumental, 140 BPM."
+        },
+        {
+          "title": "정악의 절제",
+          "goal": "큰 농현 없이 담담하게 흐르는 정악 가야금의 품위 있는 소리를 듣는다.",
+          "style": "Solo gayageum playing slow, dignified Korean court music, sparse plucks with restrained, subtle vibrato, long resonant pauses, calm and noble. Only one gayageum is playing. No other instruments. Natural room ambience, intimate recording. Instrumental, 42 BPM."
+        },
+        {
+          "title": "아리랑 민요",
+          "goal": "익숙한 민요 선율에서 농현과 시김새가 어떻게 들어가는지 듣는다.",
+          "style": "Solo gayageum playing a Korean folk song in the style of Arirang, lilting triple meter, warm bare-finger plucks, wavering vibrato on long notes and gentle falling bends. Only one gayageum is playing. No vocals, no drums. Close-miked, dry studio recording. Instrumental, 84 BPM."
+        },
+        {
+          "title": "25현 현대 퓨전",
+          "goal": "개량 가야금이 화음과 arpeggio로 현대 음악을 연주하는 방식을 듣는다.",
+          "style": "Solo modern 25-string gayageum playing a contemporary fusion piece, flowing arpeggios and broken chords with a lyrical melody on top, occasional vibrato and glissandos, warm and intimate. Only one gayageum is playing. No piano, no strings. Clean studio recording. Instrumental, 76 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Koto",
+          "hint": "가야금 대체 1순위. 같은 동아시아 치터로 줄 수와 음역이 가장 비슷하고 울림이 짧아 가야금의 소박한 decay에 가깝다. Main Plucked는 이름으로 보아 Main Picked와 attack 방식이 다른 음색이니, 둘을 비교해 더 둥글게 들리는 쪽을 고른다."
+        },
+        {
+          "path": "World/Stringed/Guzheng",
+          "hint": "가야금 대체 2순위. 울림이 길고 밝아 가야금보다 화려하지만, Glissando와 Harmonics 샘플이 있어 현대 창작곡이나 25현 가야금 스타일을 흉내 낼 때 쓸 만하다."
+        },
+        {
+          "path": "World/Stringed/Chinese Guzheng Zither",
+          "hint": "퇴성 흉내용 대체 패치. Bend Down Articulation Set으로 누른 음이 흘러내리는 소리를 샘플로 낼 수 있어, 구절 끝의 퇴성을 표현할 때 가장 가깝다."
+        },
+        {
+          "path": "World/Stringed/Japanese Koto",
+          "hint": "단순한 대체 패치. Standard와 Marcato만 있어서 정악처럼 담담하고 강세 구분이 분명한 선율을 스케치할 때 쓴다."
+        }
+      ],
+      "tips": "Logic에는 가야금 패치가 없으므로 위의 네 패치는 모두 고토와 구정으로 대신하는 대체재다. 이 패치들은 손톱 pick으로 뜯은 악기를 샘플링한 것이라 손가락 살로 뜯는 가야금의 둥글고 부드러운 attack이 없고, 명주실 줄의 따뜻하고 짧은 울림도 다르다. 가장 큰 차이는 농현이다. 패치에는 요성·추성 샘플이 없고 퇴성도 Chinese Guzheng Zither의 Bend Down 하나뿐이므로, pitch bend 범위를 2반음 이상으로 넓힌 뒤 긴 음마다 느리고 불규칙한 bend 곡선을 직접 그려야 한다. 또한 산조의 장단(진양조·중모리·자진모리 등)에 따른 호흡과 시김새(음을 꾸미고 굴리는 국악의 장식 전반)는 패치가 대신해 주지 않는다. 실제 가야금 소리는 Suno와 음반으로 익히고, Logic에서는 선율과 음역을 설계하는 스케치 용도로 쓴다. attack을 둥글게 만들려면 velocity를 낮게 두고 Koto 패치의 Main Plucked부터 시도해 본다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "haegeum",
+    "family": "world",
+    "subgroup": "현악기",
+    "nameKo": "해금",
+    "nameEn": "Haegeum",
+    "aka": [
+      "奚琴",
+      "깡깡이",
+      "Korean two-string fiddle"
+    ],
+    "summary": "한국의 2현 찰현악기다. 얼후와 같은 계열이지만 울림통 앞면이 나무판이고 줄을 당기는 힘으로 음높이를 만들기 때문에, 더 거칠고 비음 섞인 울부짖는 듯한 소리와 크게 출렁이는 농현이 특징이다.",
+    "mechanism": "대나무 뿌리 등으로 만든 둥근 울림통의 앞면에 얇은 오동나무 판(복판)을 대고, 그 위의 작은 브리지(원산)로 두 줄의 진동을 전한다. 줄은 명주실을 꼬아 만들며, 굵은 안쪽 줄을 중현, 가는 바깥쪽 줄을 유현이라 하고 완전5도 간격으로 조율한다. 활의 말총이 두 줄 사이에 끼워져 있어서 털을 어느 줄에 붙이느냐로 줄을 고른다. 해금에는 지판이 없고, 왼손은 줄을 위에서 짚는 대신 손가락으로 줄을 감아 쥐듯 잡고 당기거나 누르는 힘으로 줄의 장력을 바꿔 음높이를 만든다. 그래서 같은 위치를 잡아도 당기는 힘에 따라 음높이가 달라지고, 음정이 평균율에 고정되지 않고 늘 유동적이다. 이 구조가 농현의 깊은 흔들림과 추성·퇴성 같은 미끄러지는 표현을 자연스럽게 만든다. 해금은 쇠·돌·실·대나무·박·흙·가죽·나무의 여덟 가지 재료(팔음)를 모두 갖춘 악기로도 알려져 있다.",
+    "range": {
+      "low": "Eb4",
+      "high": "Eb6",
+      "lowMidi": 63,
+      "highMidi": 87,
+      "sweetSpot": "Ab4–Bb5",
+      "sweetLowMidi": 68,
+      "sweetHighMidi": 82,
+      "notes": "실음 기준의 대략적인 실용 범위다. 두 줄은 완전5도 간격으로 조율하지만 기준음은 정악과 민속악, 곡과 연주자에 따라 조금씩 다르다. 현대 창작곡에서는 이보다 높이 올라가기도 한다. 줄을 당겨 음을 만드는 구조라 음정이 평균율에 고정되지 않으며, 악보는 국악의 정간보나 오선보를 쓴다. Logic Pro는 가온 C를 C3로 표기하므로 Eb4는 Logic 화면에서 Eb3로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "거친 raw",
+        "비음 섞인 nasal",
+        "울부짖는 wailing",
+        "애절한 plaintive",
+        "긁는 듯한 scratchy",
+        "목소리 같은 vocal"
+      ],
+      "low": "중현의 낮은 구간은 굵고 탁하며 목이 쉰 듯한 소리가 난다. 활 압력에 따라 긁는 소리가 섞여 소박하고 투박한 질감이 두드러진다.",
+      "mid": "중현 위쪽부터 유현 개방현 부근까지가 해금이 가장 노래하는 구간이다. 농현이 가장 깊고 자연스럽게 걸리며, 민요를 부르는 사람의 목소리와 가장 비슷하다.",
+      "high": "유현의 높은 구간은 줄을 많이 당겨야 해서 소리가 가늘고 날카로워지며 쥐어짜듯 애절하게 들린다. 음정이 흔들리기 쉬워 고음의 긴장감이 크다."
+    },
+    "articulations": [
+      {
+        "id": "long-bow",
+        "name": "Long bow sustain",
+        "ko": "활을 길고 고르게 써서 한 음을 오래 지속한다. 해금은 관악 합주에서 관악기처럼 긴 음을 유지하는 역할을 하므로 이 지속음이 기본 소리다.",
+        "suno": "Play long, steady sustained notes with smooth, even bowing, a raw and nasal tone held like a wind instrument.",
+        "logic": "Standard"
+      },
+      {
+        "id": "nonghyeon",
+        "name": "Nonghyeon (vibrato)",
+        "ko": "농현(弄絃)은 '줄을 희롱한다'는 뜻으로, 왼손으로 줄을 당겼다 풀었다 하며 음을 흔들거나 밀어 올리고 내리는 국악 현악기의 왼손 표현 전체를 가리킨다. 그중 음을 주기적으로 흔드는 것을 요성(搖聲)이라 하는데, 서양 vibrato보다 폭이 넓고 느리며 음마다 흔드는 정도가 다르다.",
+        "suno": "Play long notes with deep, slow, wide Korean-style vibrato, the pitch swelling and wavering like a folk singer's voice, the depth changing from note to note."
+      },
+      {
+        "id": "chuseong",
+        "name": "Chuseong (rising bend)",
+        "ko": "추성(推聲)은 '밀어 올리는 소리'라는 뜻이다. 음을 낸 뒤 줄을 더 당겨 음높이를 위로 밀어 올린다. 음이 끝으로 갈수록 올라가며 힘이 실리는 표정이 된다.",
+        "suno": "Play notes that start on pitch and then bend smoothly upward by about a half step to a whole step, a pushing, rising inflection at the end of each note.",
+        "logic": "Bend Up"
+      },
+      {
+        "id": "toeseong",
+        "name": "Toeseong (falling bend)",
+        "ko": "퇴성(退聲)은 '물러나는 소리'라는 뜻이다. 음을 낸 뒤 당기던 줄을 서서히 풀어 음높이를 아래로 흘러내리게 한다. 구절 끝에서 한숨처럼 힘이 빠지는 국악 특유의 마무리다.",
+        "suno": "Play phrases whose final notes slowly sink and fall away downward in pitch, like a sigh trailing off at the end of each phrase.",
+        "logic": "Bend Down"
+      },
+      {
+        "id": "kkeokneun-eum",
+        "name": "Kkeokneun-eum (breaking tone)",
+        "ko": "꺾는 음은 음을 살짝 밀어 올렸다가 꺾듯이 툭 떨어뜨려 아래 음으로 넘어가는 표현이다. 슬픈 느낌의 국악 선법인 계면조 선율에서 흐느끼는 듯한 표정을 만든다.",
+        "suno": "Play a sorrowful melody where certain notes are pushed slightly upward and then abruptly break and drop to the lower note, a sobbing, catching inflection."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando",
+        "ko": "왼손을 줄을 따라 미끄러뜨려 먼 음 사이를 연속적으로 잇는다. 해금은 손의 힘으로 음높이를 만들기 때문에 미끄러짐의 폭이 매우 넓고 자유롭다.",
+        "suno": "Play wide, expressive glissandos that slide continuously between distant notes, swooping up and down."
+      },
+      {
+        "id": "detached",
+        "name": "Detached bowing",
+        "ko": "활을 짧게 끊어 리듬이 또렷한 음을 낸다. 빠른 장단의 산조나 민요 반주에서 쓴다.",
+        "suno": "Play short, rhythmic, detached bow strokes with clear separation between notes, a lively and crisp folk-dance pattern."
+      }
+    ],
+    "dynamics": {
+      "overview": "해금은 울림통이 작아 음량의 폭이 넓지 않지만, 활 압력에 따라 음색이 극적으로 바뀐다. 활을 가볍게 쓰면 숨결 같은 부드러운 소리가 나고 세게 누르면 긁는 듯 거친 소리가 나며, 이 거친 질감 자체가 감정 표현으로 쓰인다. 국악에서는 셈여림보다 농현의 깊이와 '맺고 푸는' 긴장·이완의 흐름으로 표현의 크기를 조절한다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 활 한 번으로 여리게 시작해 세게 키운 뒤 줄인다. 셈여림이 커질 때 활이 긁는 소리가 어떻게 섞여 드는지 듣는다.",
+          "suno": "Play one long sustained note that starts soft and breathy, swells to a strong, raw, scratchy tone, then fades away, repeated on several pitches."
+        },
+        {
+          "id": "nonghyeon-depth",
+          "name": "Nonghyeon depth change",
+          "ko": "농현 없이 곧게 낸 음에서 시작해 점점 깊고 넓은 농현으로 바꾼다. 같은 음이라도 농현의 깊이에 따라 담담한 표정에서 통곡에 가까운 표정까지 변한다.",
+          "suno": "Play long notes that begin perfectly straight and gradually develop an extremely deep, wide, wavering vibrato, from calm to wailing."
+        },
+        {
+          "id": "tension-release",
+          "name": "Tension and release",
+          "ko": "국악에서 '맺고 푼다'고 하는 긴장과 이완의 흐름이다. 음을 세게 밀어 긴장을 쌓은 뒤 퇴성으로 풀어 내리는 패턴을 반복한다.",
+          "suno": "Play phrases that build tension with strong, pushed, rising notes and then release it with soft, falling, relaxed endings, repeated like a breathing cycle."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "court-sustain",
+        "name": "Court wind-ensemble sustained line",
+        "ko": "정악 관악 합주(예: 수제천)에서 해금은 현악기이면서도 관악기처럼 긴 음을 끊김 없이 이어 선율을 받쳐 준다.",
+        "suno": "Play a very slow, stately sustained melodic line with long held notes and subtle vibrato, as it would sustain the melody inside a Korean court wind ensemble, but performed alone."
+      },
+      {
+        "id": "sanjo",
+        "name": "Sanjo solo",
+        "ko": "산조(散調)는 한 악기가 느린 장단에서 시작해 점점 빠른 장단(진양조, 중모리, 중중모리, 자진모리)으로 넘어가며 즉흥적인 느낌으로 연주하는 독주 형식이다. 본래 장구 반주가 붙지만 여기서는 해금만 듣는다.",
+        "suno": "Play a Korean sanjo-style solo that starts extremely slow and free with deep vibrato and falling bends, then gradually accelerates into faster, more rhythmic sections, performed alone without drum accompaniment."
+      },
+      {
+        "id": "folk-song",
+        "name": "Folk song accompaniment line",
+        "ko": "민요 반주에서 노래 선율을 그림자처럼 따라가며 꾸며 주는 선율이다.",
+        "suno": "Play a lilting Korean folk-song melody line that shadows and ornaments an imagined singer, with slides and expressive vibrato, performed alone."
+      },
+      {
+        "id": "drama-theme",
+        "name": "Modern drama theme",
+        "ko": "드라마·영화 음악에서 한국적인 애절함을 한 줄의 선율로 전달하는 주선율이다.",
+        "suno": "Play a slow, heart-wrenching modern drama theme melody with a raw, nasal tone, deep vibrato and falling bends, performed alone."
+      }
+    ],
+    "listenFor": [
+      "얼후보다 소리가 거칠고 긁는 질감이 많은지 비교한다. 이 차이는 가죽 대신 나무판을 쓰는 울림통에서 온다.",
+      "긴 음 위에 걸리는 농현이 일정한 vibrato가 아니라 음마다 깊이와 속도가 다르게 출렁이는지 듣는다.",
+      "구절 끝에서 음이 아래로 흘러내리는 퇴성과 위로 밀려 올라가는 추성을 찾아 본다.",
+      "음정이 피아노 건반처럼 고정되어 있지 않고, 같은 음도 매번 미세하게 다른 높이로 들리는지 확인한다.",
+      "산조라면 느린 도입부에서 점점 빠른 장단으로 넘어가는 흐름을 따라가 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "erhu",
+        "tip": "얼후는 뱀가죽 울림통 덕분에 소리가 더 매끄럽고 달콤하며 vibrato가 규칙적이다. 해금은 더 거칠고 탁하며, 농현의 폭이 음마다 크게 달라지고 퇴성으로 흘러내리는 구절 끝이 두드러진다. 중국풍 5음 선율에 매끄러운 slide가 많으면 얼후, 계면조의 꺾는 음과 깊은 농현이 많으면 해금이다."
+      },
+      {
+        "id": "violin",
+        "tip": "바이올린은 몸통이 크고 지판이 있어 음정이 안정적이고 소리가 둥글고 풍부하며 깊은 저음까지 내려간다. 해금은 비음이 강하고 음정이 유동적이며, 바이올린 같은 깊은 저음이 없다."
+      }
+    ],
+    "references": [
+      {
+        "title": "해금산조 (지영희류)",
+        "by": "지영희 (Ji Yeong-hui)",
+        "why": "대표적인 해금산조 유파다. 느린 진양조부터 빠른 장단까지 농현·추성·퇴성이 모두 들어 있어 해금 표현의 교과서 역할을 한다."
+      },
+      {
+        "title": "해금산조 (한범수류)",
+        "by": "한범수 (Han Beom-su)",
+        "why": "지영희류와 다른 선율 구성과 시김새(음을 꾸미고 굴리는 국악의 장식 전반)를 비교하며, 같은 악기에서도 유파마다 표정이 달라지는 것을 들을 수 있다."
+      },
+      {
+        "title": "수제천 (壽齊天)",
+        "by": "궁중음악 (작자 미상)",
+        "why": "피리·대금·해금 등이 함께하는 정악 관악 합주로, 해금이 관악기처럼 긴 음을 지속하며 선율을 받쳐 주는 역할을 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "haegeum",
+      "descriptor": "raw, nasal Korean two-string fiddle tone with deep, wavering vibrato and expressive falling pitch bends",
+      "loop": "repeating bowed Korean folk phrase with wavering vibrato and falling bends",
+      "excludeAdd": [
+        "erhu",
+        "janggu",
+        "gayageum",
+        "daegeum"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "진양조 산조의 느린 시작",
+          "goal": "가장 느린 장단에서 농현·추성·퇴성이 한 음 한 음에 어떻게 실리는지 듣는다.",
+          "style": "Solo haegeum, Korean traditional two-string fiddle, playing the slow opening of a sanjo in a very slow, free rhythm. Deep, wide, wavering vibrato, notes pushed upward then falling away at phrase ends, raw nasal tone. Only one haegeum is playing. No janggu drum. Dry, close-miked studio recording. Instrumental, 40 BPM."
+        },
+        {
+          "title": "빠른 장단의 활",
+          "goal": "빠른 장단에서 해금이 리듬 악기처럼 활을 쓰는 방식을 듣는다.",
+          "style": "Solo haegeum, Korean traditional fiddle, playing a fast, energetic folk-style passage in a lively compound rhythm, crisp detached bowing, short slides and accents. Only one haegeum is playing. No drums, no other instruments. Dry studio recording. Instrumental, 130 BPM."
+        },
+        {
+          "title": "궁중 관악 합주 속 지속음",
+          "goal": "정악에서 해금이 관악기처럼 긴 음을 끌며 숨 쉬듯 흔드는 소리를 듣는다.",
+          "style": "Solo haegeum playing a stately Korean court music melody, extremely slow, long sustained notes with subtle, slow vibrato and gentle bends, solemn and meditative. Only one haegeum is playing. No winds, no percussion. Natural room ambience, intimate recording. Instrumental, 36 BPM."
+        },
+        {
+          "title": "현대 드라마 OST",
+          "goal": "해금의 거친 비음이 현대적인 서정 선율에서 어떻게 들리는지 듣는다.",
+          "style": "Solo haegeum playing a slow, heart-wrenching modern Korean drama theme, emotional lyrical melody, raw nasal tone, deep vibrato and falling bends at phrase endings. Only one haegeum is playing. No piano, no strings. Close-miked, dry studio recording. Instrumental, 70 BPM."
+        },
+        {
+          "title": "꺾는 음과 퇴성 연구",
+          "goal": "계면조의 꺾는 음과 퇴성만 따로 떼어 집중해서 듣는다.",
+          "style": "Solo haegeum study of Korean ornaments: sorrowful melody in a Korean minor-like mode, notes pushed slightly up then abruptly breaking downward, long falling bends at every phrase end. Sparse, with silence between phrases. Only one haegeum is playing. Dry, close-miked studio recording. Instrumental, 54 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Stringed/Chinese Erhu Violin",
+          "hint": "해금 대체 1순위. 얼후 패치이지만 Bend Up·Bend Down Articulation Set이 실제 slide 샘플로 들어 있어 추성(Bend Up)과 퇴성(Bend Down)을 음마다 흉내 낼 수 있다. 소리는 해금보다 매끄럽고 달다."
+        },
+        {
+          "path": "World/Stringed/Erhu",
+          "hint": "해금 대체 2순위. Articulation Set이 없는 기본 얼후 음색이라 농현과 퇴성은 pitch bend로 직접 그려야 한다. 음마다 bend 곡선을 자유롭게 설계하고 싶을 때 쓴다."
+        }
+      ],
+      "tips": "Logic에는 해금 패치가 없으므로 위의 두 패치는 모두 얼후로 대신하는 대체재다. 얼후 샘플은 뱀가죽 울림통의 매끄러운 음색이라 해금 특유의 거칠고 긁는 질감이 없고, 음정이 평균율에 고정되어 줄을 당겨 만드는 해금의 유동적인 음높이도 재현되지 않는다. 가장 큰 차이는 농현이다. 실제 해금의 농현은 음마다 깊이와 속도가 다르므로, pitch bend 범위를 2반음 이상으로 넓히고 automation으로 느리고 불규칙한 곡선을 직접 그려야 비슷해진다. 산조의 장단 흐름과 시김새(음을 꾸미고 굴리는 국악의 장식 전반)는 패치가 대신해 주지 않으므로, 실제 해금 소리는 Suno와 음반으로 익히고 Logic에서는 선율 설계와 음역 확인 용도로 쓴다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  }
+]

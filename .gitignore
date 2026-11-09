@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# 개인 학습 라이브러리 — 오디오·자료는 용량이 커서 git에 넣지 않는다.
+# 기록(lab.json, notes.md, logic-notes.json, evaluations.csv)만 추적하고 싶으면 아래 규칙을 조정한다.
+library/**/*.mp3
+library/**/*.wav
+library/**/*.m4a
+library/**/*.aif
+library/**/*.aiff
+library/**/*.flac
+library/**/*.ogg
+library/**/*.caf
+library/**/*.aac
+library/**/*.mid
+library/**/*.midi
+library/**/*.pdf
+library/.trash/
+library/.uploads/

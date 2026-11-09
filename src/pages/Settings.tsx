@@ -1,0 +1,103 @@
+import { useEffect, useState } from 'react';
+import type { Settings } from '../../shared/schema';
+import { Section } from '../components/ui';
+import { api } from '../lib/api';
+import { useStore } from '../lib/store';
+
+export function SettingsPage() {
+  const { settings, setSettings, overview, logic, loadLogic, refreshOverview } = useStore();
+  const [s, setS] = useState<Settings>(settings);
+  const [msg, setMsg] = useState('');
+  const [scanning, setScanning] = useState(false);
+  useEffect(() => setS(settings), [settings]);
+  useEffect(() => {
+    void loadLogic().catch(() => undefined);
+  }, [loadLogic]);
+
+  const num = (k: 'defaultBpm' | 'monthlyGenerationBudget' | 'monthlyDownloadBudget', v: string) => {
+    const n = Number(v);
+    if (Number.isFinite(n) && n > 0) setS({ ...s, [k]: Math.round(n) });
+  };
+
+  return (
+    <div className="page narrow">
+      <header className="fam-hero">
+        <h1>설정</h1>
+      </header>
+      <Section title="실험 기본값" sub="모든 악기 페이지의 프롬프트 생성기와 월간 예산 표시에 쓰인다.">
+        <div className="grid-2">
+          <label>
+            기본 BPM
+            <input type="number" value={s.defaultBpm} onChange={(e) => num('defaultBpm', e.target.value)} />
+          </label>
+          <label>
+            Suno 모델 표기 (생성 기록 기본값)
+            <input value={s.sunoModel} onChange={(e) => setS({ ...s, sunoModel: e.target.value })} />
+          </label>
+          <label>
+            월간 생성 작업 예산
+            <input type="number" value={s.monthlyGenerationBudget} onChange={(e) => num('monthlyGenerationBudget', e.target.value)} />
+          </label>
+          <label>
+            월간 다운로드 한도
+            <input type="number" value={s.monthlyDownloadBudget} onChange={(e) => num('monthlyDownloadBudget', e.target.value)} />
+          </label>
+        </div>
+        <label className="inline">
+          <input type="checkbox" checked={s.dry} onChange={(e) => setS({ ...s, dry: e.target.checked })} /> 건조한 녹음 · 반주 없는 독주를 기본으로
+        </label>
+        <div className="row gap">
+          <button
+            className="btn primary"
+            onClick={async () => {
+              const saved = await api.saveSettings(s);
+              setSettings(saved);
+              refreshOverview();
+              setMsg('저장됨');
+            }}
+          >
+            저장
+          </button>
+          <span className="muted small">{msg}</span>
+        </div>
+        <p className="muted small">
+          설계안의 초기 운영안: 월 4종 × 테스트 5종 × 최대 2회 = 생성 작업 40회. 한 번의 생성에서 여러 후보가 반환되고 모드마다 크레딧이 달라서, 작업 횟수를 크레딧 소모량과 같다고 보면 안 된다. Pro의 Auto Split은 50크레딧, Split from Mix는 대상·보완 트랙에 각각 10크레딧이 든다. 독주가 처음부터 잘 나왔다면 Stem 추출은 생략한다.
+        </p>
+      </Section>
+
+      <Section title="Logic Pro" sub="패치 목록은 Logic 앱 번들에서 읽은 스냅샷(catalog/logic-patches.json)이다. Sound Library Manager로 라이브러리를 더 받으면 다시 스캔한다.">
+        {logic && (
+          <p className="small">
+            {logic.found ? logic.logicApp : 'Logic Pro 앱을 찾지 못함'} · 버전 {logic.logicVersion} · 스캔 {logic.scannedAt.slice(0, 19).replace('T', ' ')} · 설치 {logic.patches.filter((p) => p.installed).length}/
+            {logic.patches.length}
+          </p>
+        )}
+        <button
+          className="btn"
+          disabled={scanning}
+          onClick={async () => {
+            setScanning(true);
+            try {
+              const r = await api.rescanLogic();
+              await loadLogic(true);
+              setMsg(`패치 ${r.patches}개 다시 스캔함`);
+            } catch (e) {
+              setMsg(e instanceof Error ? e.message : '스캔 실패');
+            } finally {
+              setScanning(false);
+            }
+          }}
+        >
+          {scanning ? '스캔 중…' : 'Logic 패치 다시 스캔'}
+        </button>
+      </Section>
+
+      <Section title="라이브러리 폴더" sub="다운로드한 Suno 결과, 내 녹음, 스터디 자료가 저장되는 곳.">
+        <p className="small mono">{overview?.libraryDir}</p>
+        <button className="btn" onClick={() => void api.open()}>
+          Finder에서 열기
+        </button>
+      </Section>
+    </div>
+  );
+}

@@ -1,0 +1,129 @@
+import { useEffect, useRef, useState } from 'react';
+import { href, useRoute } from './lib/router';
+import { StoreProvider, useStore } from './lib/store';
+import { cx } from './lib/util';
+import { Home } from './pages/Home';
+import { FamilyPage } from './pages/FamilyPage';
+import { InstrumentPage } from './pages/instrument/InstrumentPage';
+import { Compare, Curriculum } from './pages/Curriculum';
+import { Atlas } from './pages/Atlas';
+import { Quiz } from './pages/Quiz';
+import { Evaluations } from './pages/Evaluations';
+import { SettingsPage } from './pages/Settings';
+
+const NAV = [
+  { id: '', label: '대시보드' },
+  { id: 'curriculum', label: '커리큘럼' },
+  { id: 'atlas', label: 'Logic 아틀라스' },
+  { id: 'quiz', label: '블라인드 테스트' },
+  { id: 'evals', label: '평가 기록' },
+  { id: 'settings', label: '설정' },
+];
+
+export function App() {
+  return (
+    <StoreProvider>
+      <Shell />
+    </StoreProvider>
+  );
+}
+
+function Shell() {
+  const parts = useRoute();
+  const [head = '', a = '', b = ''] = parts;
+  return (
+    <>
+      <header className="topbar">
+        <a className="brand" href={href()}>
+          🎻 Instrument Lab
+        </a>
+        <nav>
+          {NAV.map((n) => (
+            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') ? 'on' : '')}>
+              {n.label}
+            </a>
+          ))}
+        </nav>
+        <Search />
+      </header>
+      {head === 'i' ? (
+        <InstrumentPage key={a} id={a} tab={b || 'overview'} />
+      ) : head === 'family' ? (
+        <FamilyPage id={a} />
+      ) : head === 'curriculum' ? (
+        <Curriculum />
+      ) : head === 'compare' ? (
+        <Compare stage={Number(a)} />
+      ) : head === 'atlas' ? (
+        <Atlas />
+      ) : head === 'quiz' ? (
+        <Quiz />
+      ) : head === 'evals' ? (
+        <Evaluations />
+      ) : head === 'settings' ? (
+        <SettingsPage />
+      ) : (
+        <Home />
+      )}
+    </>
+  );
+}
+
+/** ⌘K 로 악기 빠르게 찾기 */
+function Search() {
+  const { catalog } = useStore();
+  const [q, setQ] = useState('');
+  const [open, setOpen] = useState(false);
+  const input = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault();
+        input.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  }, []);
+  const needle = q.trim().toLowerCase();
+  const hits = needle
+    ? catalog.instruments.filter((i) => [i.nameKo, i.nameEn, i.id, ...i.aka].some((s) => s.toLowerCase().includes(needle))).slice(0, 8)
+    : [];
+  const go = (id: string) => {
+    window.location.hash = href('i', id);
+    setQ('');
+    setOpen(false);
+    input.current?.blur();
+  };
+  return (
+    <div className="search">
+      <input
+        ref={input}
+        placeholder="악기 찾기 ⌘K"
+        value={q}
+        onChange={(e) => {
+          setQ(e.target.value);
+          setOpen(true);
+        }}
+        onFocus={() => setOpen(true)}
+        onBlur={() => setTimeout(() => setOpen(false), 150)}
+        onKeyDown={(e) => {
+          const first = hits[0];
+          if (e.key === 'Enter' && first) go(first.id);
+          if (e.key === 'Escape') e.currentTarget.blur();
+        }}
+      />
+      {open && hits.length > 0 && (
+        <ul className="search-hits">
+          {hits.map((i) => (
+            <li key={i.id}>
+              <button onMouseDown={() => go(i.id)}>
+                {i.nameKo} <span className="muted small">{i.nameEn}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}

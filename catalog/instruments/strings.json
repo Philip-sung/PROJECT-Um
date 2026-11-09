@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "viola",
+    "family": "strings",
+    "nameKo": "비올라",
+    "nameEn": "Viola",
+    "aka": ["Alto", "Bratsche"],
+    "summary": "바이올린보다 완전5도 낮게 조율된 현악기의 알토. 어둡고 따뜻하며 살짝 베일에 싸인 듯한 비음 섞인 소리가 정체성이다.",
+    "mechanism": "활의 털이 현을 잡아끌었다 놓는 마찰 진동(stick-slip)으로 소리를 지속시킨다. 몸통 길이(약 40~43cm)가 음역에 비해 음향학적으로 '작은' 편이라 저음의 몸통 공명이 충분히 받쳐주지 못하고, 이것이 비올라 특유의 가려진(veiled) 음색을 만든다. 개방현은 C3·G3·D4·A4.",
+    "range": {
+      "low": "C3",
+      "high": "E6",
+      "lowMidi": 48,
+      "highMidi": 88,
+      "sweetSpot": "D3–E5",
+      "sweetLowMidi": 50,
+      "sweetHighMidi": 76,
+      "notes": "이조 없음(실음 기보). 알토 음자리표(alto clef)가 기본이고 고음역은 높은음자리표로 바꿔 쓴다. Logic Pro는 가온 C를 C3로 표기하므로 비올라 최저음 C3(MIDI 48)는 Logic 화면에서 C2로 보인다."
+    },
+    "timbre": {
+      "keywords": ["어두운 dark", "따뜻한 warm", "베일에 싸인 veiled", "비음 섞인 nasal", "쉰 듯한 husky", "애절한 plaintive"],
+      "low": "C현(C3–G3)은 굵고 거칠며 목이 쉰 듯한 질감이다. 첼로의 같은 음보다 가볍고 몸통 울림이 얕아서 오히려 긴장감 있게 들린다.",
+      "mid": "G현·D현(G3–A4)은 가장 따뜻하게 노래하는 구간으로, 사람의 알토 목소리에 가장 가깝다. 비올라를 '비올라답게' 만드는 음역이다.",
+      "high": "A현(A4 이상)은 바이올린의 같은 음보다 덜 반짝이고 더 팽팽하며 비음이 섞인다. 화려하기보다 애절하게 들린다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "활을 끊지 않고 음과 음을 매끄럽게 잇는다. 비올라의 노래하는 알토 음색이 가장 잘 드러난다.",
+        "suno": "Play a slow, singing melody with smooth legato bowing, long connected notes and no gaps between them.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "활을 현에 붙인 채 짧게 끊어 연주한다. 또렷하지만 스피카토보다 무겁다.",
+        "suno": "Play short, detached staccato notes with the bow staying on the string, crisp and clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "spiccato",
+        "name": "Spiccato",
+        "ko": "활을 현 위에서 튀겨 가볍고 통통 튀는 짧은 음을 만든다. 빠른 리듬 반주에 많이 쓴다.",
+        "suno": "Play fast, light spiccato with the bow bouncing off the string, a crisp rhythmic pattern of short bouncing notes.",
+        "logic": "Spiccato"
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato",
+        "ko": "활 대신 손가락으로 현을 뜯는다. 바이올린보다 둥글고 묵직한 '퉁' 소리가 난다.",
+        "suno": "Play the entire phrase pizzicato, plucking the strings with the fingers, round and percussive with a short decay, no bowing at all.",
+        "logic": "Pizzicato"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "활을 아주 빠르게 왕복시켜 떨리는 지속음을 만든다. 긴장감과 서스펜스를 만드는 대표 주법이다.",
+        "suno": "Play sustained notes with rapid bowed tremolo, the bow moving back and forth very quickly to create a shimmering, tense texture.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 친다. 반음 트릴과 온음 트릴의 긴장감이 다르다.",
+        "suno": "Play long notes decorated with fast trills between two adjacent pitches, alternating half-step and whole-step trills.",
+        "logic": "Trill Semi"
+      },
+      {
+        "id": "sul-ponticello",
+        "name": "Sul ponticello",
+        "ko": "활을 브리지 가까이에 대고 켜서 배음이 강조된 유리 같고 금속성인 소리를 낸다. 현대음악·공포 장면에서 자주 쓴다.",
+        "suno": "Play eerie, glassy sul ponticello bowing very close to the bridge, emphasizing thin metallic overtones."
+      },
+      {
+        "id": "sul-tasto",
+        "name": "Sul tasto (Flautando)",
+        "ko": "활을 지판 위쪽에 대고 가볍게 켜서 배음을 줄인 부드럽고 숨결 같은 소리를 낸다.",
+        "suno": "Play soft, airy sul tasto bowing over the fingerboard, a breathy, flute-like flautando tone with very few overtones."
+      },
+      {
+        "id": "harmonics",
+        "name": "Natural Harmonics",
+        "ko": "현을 살짝만 짚어 배음만 울리게 한다. 휘파람처럼 맑고 가는 고음이 난다.",
+        "suno": "Play delicate natural harmonics, lightly touching the strings to produce pure, whistling, glassy high tones."
+      },
+      {
+        "id": "col-legno",
+        "name": "Col legno",
+        "ko": "활대의 나무 부분으로 현을 두드린다. 음높이가 있는 딸깍거리는 타악기 소리가 난다.",
+        "suno": "Play col legno, tapping the strings with the wooden stick of the bow, producing dry, clicking, pitched percussive notes."
+      },
+      {
+        "id": "con-sordino",
+        "name": "Con sordino",
+        "ko": "브리지에 약음기(mute)를 끼워 배음을 줄인다. 멀리서 들리는 듯한 흐릿하고 아련한 소리가 된다.",
+        "suno": "Play a slow melody con sordino, with a mute on the bridge, giving a veiled, distant, intimate muted tone."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando / Portamento",
+        "ko": "손가락을 현 위에서 미끄러뜨려 음과 음 사이를 연속적으로 잇는다. 감정적인 '흐느낌'을 만든다.",
+        "suno": "Play an expressive melody with audible portamento slides, the finger gliding smoothly between notes like a sigh.",
+        "logic": "Glissando Up"
+      }
+    ],
+    "dynamics": {
+      "overview": "비올라는 바이올린·첼로보다 투사력(projection)이 약해서 ff에서도 앙상블을 뚫고 나오기보다 두텁게 섞인다. 반대로 pp에서는 매우 내밀하고 속삭이는 듯한 음색을 낸다. 셈여림이 커질수록 C현의 거친 질감이 강해지는 것을 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "같은 음을 아주 여리게 시작해 점점 세게 키운 뒤 다시 줄인다. 셈여림에 따라 음색이 어떻게 밝아지는지 듣는다.",
+          "suno": "Play one long sustained note that starts pianissimo, swells to fortissimo, then fades back to silence, repeated on several pitches.",
+          "logic": "Crescendo Slow"
+        },
+        {
+          "id": "fortepiano",
+          "name": "Fortepiano (fp)",
+          "ko": "세게 시작한 직후 바로 여리게 떨어뜨린다. 어택의 강조와 그 뒤의 여운을 구분해 들을 수 있다.",
+          "suno": "Play sustained notes with fortepiano accents, a strong attack that immediately drops to a quiet held tone.",
+          "logic": "Fortepiano Fast"
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 활의 압력과 속도가 순간적으로 커지는 소리를 듣는다.",
+          "suno": "Play a phrase with sudden sforzando accents on certain notes, heavy bow pressure biting into the string.",
+          "logic": "Accented Sustain"
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "비브라토 없이(non vibrato) 시작해 점점 넓고 강한 비브라토(molto vibrato)로 바꾼다. 비올라의 비브라토는 바이올린보다 넓고 느린 편이다.",
+          "suno": "Play long notes that begin completely without vibrato and gradually develop a wide, intense, expressive vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "inner-voice",
+        "name": "Inner harmony voice",
+        "ko": "현악 4중주·오케스트라에서 바이올린과 첼로 사이의 화성을 채우는 내성부. 비올라의 가장 일반적인 역할이다.",
+        "suno": "Play a gentle repeated inner-voice accompaniment figure in the middle register, the kind of sustained harmony part a viola plays beneath a melody, but performed alone."
+      },
+      {
+        "id": "countermelody",
+        "name": "Countermelody",
+        "ko": "주선율과 다른 리듬으로 움직이는 대선율. 중음역에서 주선율을 감싸 안는다.",
+        "suno": "Play a flowing countermelody in the middle register, with independent rhythm and long arching lines, as if answering an imagined main melody."
+      },
+      {
+        "id": "lyrical-solo",
+        "name": "Lyrical solo melody",
+        "ko": "비올라가 주인공이 되는 서정적 독주. 알토 음색 특유의 애수가 드러난다.",
+        "suno": "Play a slow, melancholic lyrical solo melody in the warm middle register, like an alto voice singing a lament."
+      },
+      {
+        "id": "rhythmic-ostinato",
+        "name": "Rhythmic ostinato",
+        "ko": "짧은 음형을 반복해 곡의 추진력을 만든다. 영화음악에서 스피카토 오스티나토로 자주 쓴다.",
+        "suno": "Play a driving rhythmic ostinato of repeated short spiccato notes in the low register, steady and propulsive like a film score pulse."
+      }
+    ],
+    "listenFor": [
+      "C현 저음(C3–G3)에서 들리는 쉰 듯하고 거친 질감은 비올라만의 지문이다. 바이올린은 이 음역을 낼 수 없다.",
+      "A현 고음에서 바이올린보다 덜 반짝이고 비음이 섞이는지 확인한다.",
+      "비브라토의 폭과 속도가 바이올린보다 넓고 느린지 들어 본다.",
+      "활이 현을 긁는 소리(bow noise)와 송진 질감이 바이올린보다 더 잘 들리는지 확인한다.",
+      "피치카토가 바이올린보다 둥글고 묵직한지, 첼로보다는 짧고 가벼운지 비교한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "violin",
+        "tip": "A4 이상 같은 음에서 비교하면 바이올린은 밝고 개방적으로 빛나고, 비올라는 코가 막힌 듯 어둡다. 음형이 G3 아래로 내려가면 바이올린은 불가능하므로 비올라나 첼로다."
+      },
+      {
+        "id": "cello",
+        "tip": "C3 근처 같은 음에서 첼로는 몸통 공명이 깊고 둥글며 여유가 있다. 같은 음이 비올라에게는 최저음 근처라 거칠고 긴장되게 들린다."
+      }
+    ],
+    "references": [
+      { "title": "Viola Concerto, Sz. 120", "by": "Béla Bartók", "why": "C현의 어두운 음색과 민속적 리듬 주법을 모두 들을 수 있다." },
+      { "title": "Harold en Italie, Op. 16", "by": "Hector Berlioz", "why": "오케스트라 속에서 비올라 독주가 어떻게 들리고 섞이는지 보여 준다." },
+      { "title": "Viola Sonatas, Op. 120", "by": "Johannes Brahms", "why": "중음역의 따뜻하고 서정적인 알토 음색의 교과서." },
+      { "title": "Sinfonia Concertante, K. 364", "by": "W. A. Mozart", "why": "바이올린과 비올라가 같은 선율을 주고받아 두 악기의 음색 차이를 직접 비교할 수 있다." }
+    ],
+    "suno": {
+      "noun": "viola",
+      "descriptor": "warm, dusky alto string tone with a slightly veiled, nasal color",
+      "loop": "repeating bowed arpeggio figure across the middle strings",
+      "excludeAdd": [],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "C현의 어두운 독백",
+          "goal": "비올라만 낼 수 있는 C현 저음의 쉰 듯한 질감을 집중적으로 듣는다.",
+          "style": "Solo viola lament played almost entirely on the low C and G strings, slow and dark, heavy bow pressure with a raw, husky tone, wide slow vibrato. Only one viola is playing. Dry, close-miked chamber recording, no accompaniment. Instrumental, 60 BPM."
+        },
+        {
+          "title": "Ponticello와 Tasto의 대비",
+          "goal": "활의 접촉점 위치만으로 음색이 얼마나 극단적으로 바뀌는지 비교한다.",
+          "style": "Solo viola contemporary classical study alternating between eerie, glassy sul ponticello tremolo and soft, breathy flautando sul tasto phrases. Only one viola is playing. Close-miked, dry, no other instruments. Instrumental, slow and free tempo."
+        },
+        {
+          "title": "Bartók 스타일 리듬 피치카토",
+          "goal": "비올라를 타악기처럼 쓰는 피치카토·스냅 피치카토·스트럼 주법을 듣는다.",
+          "style": "Solo viola folk dance in the style of Bartók, driving rhythmic pizzicato with snap pizzicato accents and strummed chords, energetic and earthy. Only one viola is playing. Dry studio recording, no other instruments. Instrumental, 120 BPM."
+        },
+        {
+          "title": "바로크 무반주 모음곡",
+          "goal": "현을 가로지르는 아르페지오와 더블스톱으로 독주 비올라가 화성을 혼자 만드는 방식을 듣는다.",
+          "style": "Unaccompanied solo viola baroque suite movement, flowing sixteenth-note arpeggios crossing all four strings, occasional double stops, warm natural tone, intimate room sound. Only one viola is playing. Instrumental, 90 BPM."
+        },
+        {
+          "title": "약음기를 낀 자장가",
+          "goal": "con sordino가 비올라의 음색을 얼마나 아련하게 바꾸는지 듣는다.",
+          "style": "Solo viola lullaby played con sordino, muted, veiled and distant tone, gentle legato phrasing in the middle register, soft dynamics throughout. Only one viola is playing. Close-miked, dry, no accompaniment. Instrumental, 66 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Strings/Studio Violas",
+          "hint": "Studio Strings 엔진의 비올라 섹션. 18가지 Articulation Set(Sustain·Spiccato·Pizzicato·Tremolo·Trill·Fall·Scoop 등)을 지원하며 가장 현대적이고 건조한 소리."
+        },
+        {
+          "path": "Orchestral/Strings/Violas",
+          "hint": "구형 EXS 오케스트라 비올라 섹션. Legato·Staccato·Pizzicato·Tremolo·Trill로 단순하고, 홀 잔향이 묻은 부드러운 소리."
+        },
+        {
+          "path": "Studio Strings/z01 Section Instruments/Kensington",
+          "hint": "Studio Strings의 섹션 앙상블 패치(Disco Strings 샘플 기반). 바이올린부터 베이스까지 합쳐진 합주 안에서 비올라 음역이 어디에 묻히는지 비교할 때 쓴다."
+        }
+      ],
+      "tips": "Logic 기본 라이브러리에는 솔로 비올라가 없고 섹션 패치만 있다. 따라서 솔로 음색은 Suno와 실제 녹음으로 익히고, Logic에서는 섹션 비올라를 하나의 앙상블 음색으로 익힌다. 내성부 화음은 Studio Violas의 Sustain, 리듬 반주는 Spiccato, 긴장감 장면은 Tremolo가 기본 선택이다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "violin",
+    "family": "strings",
+    "nameKo": "바이올린",
+    "nameEn": "Violin",
+    "aka": ["Fiddle", "Violino"],
+    "summary": "현악기 가족에서 가장 작고 가장 높은 소리를 내는 소프라노. 밝고 화려하며 사람의 목소리처럼 노래하는 음색으로, 오케스트라와 대중음악 모두에서 주선율을 맡는다.",
+    "mechanism": "활의 털이 현을 잡아끌었다 놓는 마찰 진동(stick-slip)이 현을 계속 흔들고, 브리지가 그 진동을 앞판으로 전달해 몸통 전체가 울린다. 몸통 길이가 약 35.5cm로 작아서 고음역의 배음을 효율적으로 방사하며, 이것이 바이올린의 밝고 멀리 뻗는 음색을 만든다. 네 현은 완전5도 간격으로 G3·D4·A4·E5에 조율되고, 가장 높은 E현은 강철 단선이라 특히 반짝이는 소리를 낸다.",
+    "range": {
+      "low": "G3",
+      "high": "E7",
+      "lowMidi": 55,
+      "highMidi": 100,
+      "sweetSpot": "D4–E6",
+      "sweetLowMidi": 62,
+      "sweetHighMidi": 88,
+      "notes": "이조 없음(실음 기보). 높은음자리표로 적고, 아주 높은 음은 8va 기호로 적는다. 독주자는 E7보다 더 올라가기도 하지만 실용 최고음은 E7 정도로 본다. Logic Pro는 가온 C를 C3로 표기하므로 바이올린 최저음 G3(MIDI 55)는 Logic 화면에서 G2로 보인다."
+    },
+    "timbre": {
+      "keywords": ["밝은 bright", "화려한 brilliant", "노래하는 singing", "달콤한 sweet", "찌르는 듯한 piercing", "서정적인 lyrical"],
+      "low": "G현(G3–D4)은 바이올린에서 가장 어둡고 굵은 구간이다. 진하고 관능적인 음색이 나서, 선율 전체를 G현 하나로만 연주하라는 'sul G' 지시가 따로 있을 정도다.",
+      "mid": "D현·A현(D4–E5)은 따뜻함과 밝음이 균형을 이루는 구간으로, 서정적인 주선율이 가장 자연스럽게 노래한다.",
+      "high": "E현(E5 이상)은 강철 현 특유의 반짝이고 찌르는 듯한 광채가 있다. 아주 높은 음역에서는 가늘고 긴장된 소리가 되어 오케스트라 전체를 뚫고 나온다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "활을 끊지 않고 음과 음을 매끄럽게 잇는다. 한 활 안에 여러 음을 묶는 슬러(slur)로 노래하는 선율을 만든다.",
+        "suno": "Play a slow, singing melody with smooth legato bowing, several notes slurred in each bow stroke and no gaps between them.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "detache",
+        "name": "Détaché",
+        "ko": "음마다 활 방향을 바꿔 하나씩 켠다. 음 사이를 끊지는 않지만 음마다 또렷한 윤곽이 생겨서, 빠른 음계와 바로크 음악에서 기본이 되는 주법이다.",
+        "suno": "Play a running passage in détaché bowing, one separate bow stroke per note, smooth but clearly articulated with even bow changes."
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "활을 현에 붙인 채 짧게 끊어 연주한다. 음과 음 사이에 짧은 침묵이 생긴다.",
+        "suno": "Play short, detached staccato notes with the bow staying on the string, crisp and clearly separated by silence.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "spiccato",
+        "name": "Spiccato",
+        "ko": "활을 현 위에서 튀겨 가볍고 통통 튀는 짧은 음을 만든다. 바이올린의 스피카토는 저음 현악기보다 가볍고 반짝인다.",
+        "suno": "Play fast, light spiccato with the bow bouncing off the string, a sparkling rhythmic pattern of short bouncing notes.",
+        "logic": "Spiccato"
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato",
+        "ko": "활 대신 손가락으로 현을 뜯는다. 비올라·첼로보다 짧고 가벼운 '톡' 소리가 나며 감쇠가 매우 빠르다.",
+        "suno": "Play the entire phrase pizzicato, plucking the strings with the fingers, light and percussive with a very short decay, no bowing at all.",
+        "logic": "Pizzicato"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "활을 아주 빠르게 왕복시켜 떨리는 지속음을 만든다. 고음역 트레몰로는 반짝이는 긴장감을, 저음역 트레몰로는 불안한 웅성거림을 만든다.",
+        "suno": "Play sustained notes with rapid bowed tremolo, the bow moving back and forth very quickly to create a shimmering, nervous texture.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 왼손 손가락으로 빠르게 번갈아 친다. 바이올린의 트릴은 가볍고 새소리처럼 반짝인다.",
+        "suno": "Play long notes decorated with fast, bright trills between two adjacent pitches, alternating half-step and whole-step trills.",
+        "logic": "Trill Semi"
+      },
+      {
+        "id": "double-stops",
+        "name": "Double stops",
+        "ko": "두 현을 동시에 켜서 화음을 만든다. 3도·6도 화음은 달콤하게 들리고, 5도·옥타브는 단단하고 민속적으로 들린다.",
+        "suno": "Play a passage of double stops, bowing two strings at once to sound rich parallel thirds, sixths and open fifths."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "현을 살짝만 짚어 배음만 울리게 한다. 휘파람이나 피리처럼 가늘고 투명한 초고음이 난다. 한 손가락으로 현을 누르고 다른 손가락을 살짝 대는 인공 하모닉스(artificial harmonics)로는 원하는 음을 골라 낼 수 있다.",
+        "suno": "Play delicate natural and artificial harmonics, lightly touching the strings to produce pure, whistling, glassy high tones."
+      },
+      {
+        "id": "sul-ponticello",
+        "name": "Sul ponticello",
+        "ko": "활을 브리지 바로 옆에 대고 켜서 기음은 약해지고 높은 배음만 강조되게 한다. 유리를 긁는 듯한 차갑고 금속성인 소리가 나서 공포·서스펜스 장면에 자주 쓴다.",
+        "suno": "Play eerie, glassy sul ponticello bowing very close to the bridge, the fundamental fading and thin metallic overtones taking over."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando / Portamento",
+        "ko": "손가락을 현 위에서 미끄러뜨려 음과 음 사이를 연속적으로 잇는다. 집시 음악이나 탱고에서 흐느끼는 듯한 표현을 만든다.",
+        "suno": "Play an expressive melody with audible portamento slides, the finger gliding between notes like a sob, in a romantic gypsy style.",
+        "logic": "Glissando Up"
+      }
+    ],
+    "dynamics": {
+      "overview": "바이올린은 투사력(projection)이 커서 pp의 속삭임부터 ff의 날카로운 외침까지 셈여림 폭이 넓다. 셈여림은 활의 속도, 활의 압력, 활이 현에 닿는 위치(브리지와 지판 사이)의 세 가지 조합으로 정해진다. 세게 연주할수록 고배음이 늘어나 소리가 밝아지며, E현 고음에서는 날카로움이 급격히 커지는 것을 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "한 음을 아주 여리게 시작해 점점 세게 키운 뒤 다시 줄인다. 셈여림이 커질수록 소리가 밝아지고 비브라토가 넓어지는 변화를 듣는다.",
+          "suno": "Play one long sustained note that starts pianissimo, swells to a brilliant fortissimo, then fades back to silence, repeated on several pitches.",
+          "logic": "Crescendo Slow"
+        },
+        {
+          "id": "fortepiano",
+          "name": "Fortepiano (fp)",
+          "ko": "세게 시작한 직후 바로 여리게 떨어뜨린다. 활이 현을 처음 무는 어택과 그 뒤의 지속음이 분리되어 들린다.",
+          "suno": "Play sustained notes with fortepiano accents, a strong bite at the start that immediately drops to a quiet held tone.",
+          "logic": "Fortepiano Fast"
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 활의 압력과 속도가 순간적으로 커져 현을 물어뜯는 듯한 어택이 생긴다.",
+          "suno": "Play a phrase with sudden sforzando accents on certain notes, the bow biting hard into the string.",
+          "logic": "Accented Sustain"
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "비브라토 없이(non vibrato) 시작해 점점 빠르고 강한 비브라토로 바꾼다. 바이올린의 비브라토는 비올라·첼로보다 빠르고 폭이 좁아 반짝이는 느낌을 준다.",
+          "suno": "Play long notes that begin completely without vibrato and gradually develop a fast, intense, shimmering vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "lead-melody",
+        "name": "Lead melody",
+        "ko": "오케스트라와 대중음악에서 가장 높은 주선율을 맡는다. 사람의 소프라노 목소리처럼 노래하는 것이 바이올린의 기본 역할이다.",
+        "suno": "Play a soaring, emotional lead melody in the upper middle register, phrased like a soprano singer carrying the main tune, but performed alone."
+      },
+      {
+        "id": "virtuoso-passage",
+        "name": "Virtuoso passagework",
+        "ko": "빠른 음계·아르페지오·큰 도약으로 기교를 과시하는 협주곡풍 패시지. 바이올린이 가장 화려하게 빛나는 역할이다.",
+        "suno": "Play a dazzling virtuoso concerto passage with rapid scales, wide leaps and arpeggios across all four strings."
+      },
+      {
+        "id": "fiddle-tune",
+        "name": "Fiddle tune",
+        "ko": "같은 악기를 민속음악에서는 피들(fiddle)이라고 부른다. 아일랜드 릴(reel)이나 컨트리 음악처럼 리듬감 있는 활 놀림과 장식음으로 춤곡을 이끈다.",
+        "suno": "Play a lively Irish reel in fiddle style with driving rhythmic bowing, quick ornaments and grace notes, as it would lead a dance, but performed alone."
+      },
+      {
+        "id": "sustained-line",
+        "name": "Sustained high line",
+        "ko": "팝 발라드나 영화음악의 후렴에서 높은 음을 길게 끌며 곡을 띄워 올리는 선율. 노래 위에 얹는 오블리가토(obbligato) 대선율로 자주 쓴다.",
+        "suno": "Play long, held high notes forming a slow sustained countermelody, the kind of soaring obbligato line that lifts a pop ballad chorus, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "E현 고음(E5 이상)의 강철 같은 반짝임은 바이올린만의 지문이다. 비올라는 같은 음을 내더라도 이 광채가 없다.",
+      "선율이 G3 아래로는 내려가지 않는지 확인한다. G3보다 낮은 음이 들리면 바이올린이 아니라 비올라나 첼로다.",
+      "비브라토의 속도가 비올라·첼로보다 빠르고 폭이 좁은지 들어 본다.",
+      "피치카토가 아주 짧고 가벼운 '톡' 소리로 끝나는지 확인한다. 저음 현악기의 피치카토는 여운이 더 길다.",
+      "활을 바꾸는 순간(bow change)과 활이 현을 긁는 소리가 녹음에서 얼마나 들리는지 확인한다. 솔로 녹음에서는 이 숨결 같은 소음이 생동감을 만든다."
+    ],
+    "confusedWith": [
+      {
+        "id": "viola",
+        "tip": "A4–E5 같은 음에서 비교하면 바이올린은 밝고 개방적으로 빛나고, 비올라는 코가 막힌 듯 어둡다. 음형이 G3 아래로 내려가면 바이올린일 수 없다."
+      },
+      {
+        "id": "erhu",
+        "tip": "얼후는 지판이 없는 두 줄 악기라 거의 모든 음 사이에 미끄러지는 포르타멘토가 붙고, 소리가 더 가늘고 비음이 강하다. 바이올린은 음이 계단처럼 또렷하게 바뀌고 음색이 더 밝고 풍성하다."
+      }
+    ],
+    "references": [
+      { "title": "Partita No. 2 in D minor, BWV 1004 (Chaconne)", "by": "J. S. Bach", "why": "무반주 바이올린 한 대가 더블스톱과 화음으로 선율과 화성을 동시에 만들어 내는 방식을 들을 수 있다." },
+      { "title": "Violin Concerto in E minor, Op. 64", "by": "Felix Mendelssohn", "why": "서정적인 주선율과 화려한 기교 패시지가 한 곡 안에 모두 들어 있는 바이올린 협주곡의 표준." },
+      { "title": "24 Caprices, Op. 1", "by": "Niccolò Paganini", "why": "스피카토·더블스톱·왼손 피치카토 등 바이올린 기교를 모아 놓은 백과사전 같은 곡집." },
+      { "title": "Theme from Schindler's List", "by": "John Williams (violin: Itzhak Perlman)", "why": "느린 단조 선율에서 솔로 바이올린의 애절한 음색과 비브라토가 영화의 감정을 어떻게 이끄는지 보여 준다." }
+    ],
+    "suno": {
+      "noun": "violin",
+      "descriptor": "bright, singing soprano string tone with a brilliant, silvery top",
+      "loop": "repeating spiccato arpeggio figure across the upper strings",
+      "excludeAdd": ["string section", "string quartet", "orchestra"],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "무반주 바흐 스타일 샤콘",
+          "goal": "더블스톱과 현 넘기기(string crossing)로 바이올린 혼자서 선율과 화성을 동시에 만드는 방식을 듣는다.",
+          "style": "Unaccompanied solo violin baroque chaconne in D minor, solemn and grand, rich double and triple stops, chords broken across the strings, flowing arpeggios between them. Only one violin is playing. Warm, intimate church acoustic, close-miked. Instrumental, 60 BPM."
+        },
+        {
+          "title": "E현의 비르투오소 카프리스",
+          "goal": "고음역 E현에서 스피카토·도약·빠른 음계가 얼마나 반짝이는지 듣는다.",
+          "style": "Solo violin virtuoso caprice, blazing fast scales and arpeggios high on the E string, bouncing spiccato, wide leaps, left-hand pizzicato flourishes and harmonics. Only one violin is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 140 BPM."
+        },
+        {
+          "title": "아일랜드 피들 릴",
+          "goal": "같은 악기가 민속음악에서 리듬 중심의 피들로 어떻게 달라지는지 듣는다.",
+          "style": "Solo Irish fiddle reel, lively driving bowing with rhythmic accents, cuts and rolls ornamenting the tune, bright and earthy tone with little vibrato. Only one violin is playing. Dry, close-miked session recording, no accompaniment, no bodhran. Instrumental, 112 BPM."
+        },
+        {
+          "title": "차르다시의 흐느낌과 질주",
+          "goal": "포르타멘토와 넓은 비브라토로 감정을 과장하는 낭만적 표현과 빠른 질주의 대비를 듣는다.",
+          "style": "Solo violin passionate gypsy-style czardas, a slow lament with wide intense vibrato and sobbing portamento slides, dramatic rubato, then a fiery fast dance with sudden runs. Only one violin is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 70 BPM rising to 150 BPM."
+        },
+        {
+          "title": "Sul ponticello와 하모닉스 텍스처",
+          "goal": "현대음악 주법으로 바이올린이 얼마나 차갑고 낯선 소리를 낼 수 있는지 듣는다.",
+          "style": "Solo violin contemporary experimental piece, icy sul ponticello tremolo, whistling harmonics, col legno taps and slow eerie glissandi, sparse and suspenseful. Only one violin is playing. Close-miked, dry, no other instruments. Instrumental, slow free tempo around 50 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Strings/Studio Violins 1",
+          "hint": "Studio Strings 엔진의 제1바이올린 섹션. Sustain·Spiccato·Pizzicato·Tremolo·Trill·Glissando·Fall·Scoop 등 18가지 Articulation Set을 지원하며, 가장 현대적이고 건조한 소리라 팝과 영화음악 모두에 바로 쓸 수 있다."
+        },
+        {
+          "path": "Studio Strings/Studio Violins 2",
+          "hint": "같은 엔진의 제2바이올린 섹션. 제1바이올린 아래에서 화음과 대선율을 맡는 두 번째 성부를 별도 트랙으로 연주할 때 쓴다."
+        },
+        {
+          "path": "Orchestral/Strings/Violins 1",
+          "hint": "구형 EXS 오케스트라의 제1바이올린 섹션. Legato·Staccato·Pizzicato·Tremolo·Trill로 단순하고, 홀 잔향이 묻은 부드러운 소리."
+        },
+        {
+          "path": "Orchestral/Strings/Violins 2",
+          "hint": "구형 EXS 오케스트라의 제2바이올린 섹션. Violins 1과 짝을 이뤄 두 성부를 나눠 쓴다."
+        }
+      ],
+      "tips": "Logic 기본 라이브러리에는 솔로 바이올린 샘플이 없고 섹션 패치만 있다. 따라서 솔로 음색은 Suno와 실제 녹음으로 익히고, Logic에서는 바이올린 섹션을 하나의 합주 음색으로 익힌다. 주선율은 Studio Violins 1의 Sustain, 리듬 반주는 Spiccato, 긴장감 장면은 Tremolo가 기본 선택이며, 두 성부를 나누려면 Violins 1과 Violins 2를 각각 다른 트랙에 둔다. 지속음의 크레셴도는 건반 velocity만으로 표현하기 어려우므로, Mod Wheel(CC1)이나 Expression(CC11)을 움직여 패치가 어떻게 반응하는지 먼저 확인한 뒤 녹음한다. 1960~70년대 록의 빈티지 바이올린 질감이 필요하면 현악 합주 항목의 Vintage Mellotron/3 Violins를 함께 들어 본다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "cello",
+    "family": "strings",
+    "nameKo": "첼로",
+    "nameEn": "Cello",
+    "aka": ["Violoncello"],
+    "summary": "비올라보다 한 옥타브 낮게 조율된 현악기의 테너이자 베이스. 깊고 따뜻하며 사람의 남성 목소리에 가장 가깝다는 평을 듣는 풍부한 음색이 정체성이다.",
+    "mechanism": "활의 마찰 진동(stick-slip)이 현을 흔들고 브리지와 몸통이 그 진동을 증폭하는 원리는 바이올린과 같다. 몸통 길이가 약 75~76cm로 음역에 걸맞게 충분히 커서 저음까지 몸통 공명이 깊게 받쳐 주고, 이것이 첼로 특유의 둥글고 풍부한 울림을 만든다. 연주자는 앉아서 악기를 무릎 사이에 세우고 엔드핀(endpin)으로 바닥을 짚는다. 개방현은 완전5도 간격의 C2·G2·D3·A3이다.",
+    "range": {
+      "low": "C2",
+      "high": "A5",
+      "lowMidi": 36,
+      "highMidi": 81,
+      "sweetSpot": "C3–E5",
+      "sweetLowMidi": 48,
+      "sweetHighMidi": 76,
+      "notes": "이조 없음(실음 기보). 낮은음자리표가 기본이고, 음이 높아지면 테너 음자리표(tenor clef)와 높은음자리표로 바꿔 쓴다. 고음역은 엄지손가락을 지판 위에 올려 짚는 엄지 포지션(thumb position)으로 연주하며, 독주곡에서는 A5보다 더 올라가기도 한다. Logic Pro 표기로는 최저음 C2(MIDI 36)가 C1로 보인다."
+    },
+    "timbre": {
+      "keywords": ["깊은 deep", "따뜻한 warm", "풍부한 rich", "노래하는 singing", "벨벳 같은 velvety", "고귀한 noble"],
+      "low": "C현·G현(C2–D3)은 깊고 묵직하며 몸통 전체가 울리는 공명이 느껴진다. 기음이 단단해서 합주의 베이스 성부를 혼자서도 받칠 수 있다.",
+      "mid": "D현(D3–A3)은 부드럽고 따뜻한 바리톤 음색이다. 반주 성부나 대선율에서 다른 악기를 감싸 안는 구간이다.",
+      "high": "A현(A3 이상)은 첼로가 가장 열정적으로 노래하는 테너 음역이다. 높아질수록 긴장감과 호소력이 커지며, 엄지 포지션 음역에서는 바이올린과 다른 진하고 애절한 고음이 난다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "활을 끊지 않고 음과 음을 매끄럽게 잇는다. 첼로의 긴 활과 넓은 음역이 만드는 노래하는 선율의 기본 주법이다.",
+        "suno": "Play a slow, singing melody with smooth legato bowing, long connected notes and generous, unhurried bow strokes.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "활을 현에 붙인 채 짧게 끊어 연주한다. 첼로의 스타카토는 바이올린보다 무겁고 단단하다.",
+        "suno": "Play short, detached staccato notes with the bow staying on the string, firm and clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "spiccato",
+        "name": "Spiccato",
+        "ko": "활을 현 위에서 튀겨 짧은 음을 만든다. 저음역 스피카토는 영화음악에서 추진력 있는 리듬의 엔진이 된다.",
+        "suno": "Play fast spiccato with the bow bouncing off the string, a driving rhythmic pattern of short bouncing notes in the low register.",
+        "logic": "Spiccato"
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato",
+        "ko": "활 대신 손가락으로 현을 뜯는다. 현이 굵고 길어서 바이올린·비올라보다 여운이 길고 둥글게 울리는 '둥' 소리가 난다.",
+        "suno": "Play the entire phrase pizzicato, plucking the strings with the fingers, deep and resonant with a round, ringing decay, no bowing at all.",
+        "logic": "Pizzicato"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "활을 아주 빠르게 왕복시켜 떨리는 지속음을 만든다. 저음역 트레몰로는 폭풍 전야 같은 어두운 웅성거림을 만든다.",
+        "suno": "Play sustained notes with rapid bowed tremolo, the bow moving back and forth very quickly to create a dark, rumbling, tense texture.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 친다. 첼로의 트릴은 바이올린보다 굵고 무게감이 있다.",
+        "suno": "Play long notes decorated with fast trills between two adjacent pitches, alternating half-step and whole-step trills.",
+        "logic": "Trill Semi"
+      },
+      {
+        "id": "double-stops",
+        "name": "Double stops",
+        "ko": "두 현을 동시에 켜서 화음을 만든다. 첼로의 더블스톱은 음역이 낮아서 오르간처럼 풍성한 화음을 낸다.",
+        "suno": "Play a passage of double stops, bowing two strings at once to sound rich, resonant sixths, fifths and octaves."
+      },
+      {
+        "id": "harmonics",
+        "name": "Natural Harmonics",
+        "ko": "현을 살짝만 짚어 배음만 울리게 한다. 낮은 악기임에도 플루트 같은 맑은 고음이 나서 뜻밖의 색채를 준다.",
+        "suno": "Play delicate natural harmonics, lightly touching the strings to produce pure, flute-like, glassy high tones."
+      },
+      {
+        "id": "sul-ponticello",
+        "name": "Sul ponticello",
+        "ko": "활을 브리지 가까이에 대고 켜서 높은 배음이 강조된 차갑고 거친 소리를 낸다.",
+        "suno": "Play eerie sul ponticello bowing very close to the bridge, emphasizing raspy, metallic overtones over the low fundamental."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando / Portamento",
+        "ko": "손가락을 현 위에서 미끄러뜨려 음과 음 사이를 연속적으로 잇는다. 첼로의 긴 현에서는 미끄러지는 폭이 넓어 감정 표현이 크게 들린다.",
+        "suno": "Play an expressive melody with audible portamento slides, the finger gliding slowly between notes like a deep sigh.",
+        "logic": "Glissando Up"
+      }
+    ],
+    "dynamics": {
+      "overview": "첼로는 저음역에서도 몸통 공명이 충분해 pp에서도 소리가 흐려지지 않고, ff에서는 오케스트라를 뚫고 나오는 힘이 있다. 셈여림은 활의 속도·압력·접촉점으로 조절하며, 세게 켤수록 C현·G현의 거친 배음이 드러난다. A현 고음에서 크레셴도할 때 음색이 얼마나 뜨겁게 달아오르는지 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "한 음을 아주 여리게 시작해 점점 세게 키운 뒤 다시 줄인다. 저음과 고음에서 각각 해 보며 셈여림에 따른 음색 변화를 비교한다.",
+          "suno": "Play one long sustained note that starts pianissimo, swells to a full, rich fortissimo, then fades back to silence, repeated in the low and high registers.",
+          "logic": "Crescendo Slow"
+        },
+        {
+          "id": "fortepiano",
+          "name": "Fortepiano (fp)",
+          "ko": "세게 시작한 직후 바로 여리게 떨어뜨린다. 묵직한 어택 뒤에 남는 부드러운 지속음을 구분해 듣는다.",
+          "suno": "Play sustained notes with fortepiano accents, a heavy attack that immediately drops to a soft, held tone.",
+          "logic": "Fortepiano Fast"
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 저음역 sforzando는 합주 전체를 흔드는 무게감이 있다.",
+          "suno": "Play a phrase with sudden sforzando accents on certain notes, heavy bow pressure digging into the low strings.",
+          "logic": "Accented Sustain"
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "비브라토 없이 시작해 점점 넓고 따뜻한 비브라토로 바꾼다. 첼로의 비브라토는 바이올린보다 느리고 넓어서 깊은 숨결처럼 들린다.",
+          "suno": "Play long notes that begin completely without vibrato and gradually develop a wide, warm, singing vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "bass-line",
+        "name": "Bass line",
+        "ko": "현악 4중주와 소규모 합주에서 가장 낮은 성부를 맡아 화성의 뿌리를 받친다. 오케스트라에서는 더블베이스가 한 옥타브 아래에서 같은 선을 겹친다.",
+        "suno": "Play a steady, supportive bass line of long and short notes in the low register, the kind of harmonic foundation a cello gives a string quartet, but performed alone."
+      },
+      {
+        "id": "lyrical-solo",
+        "name": "Lyrical tenor melody",
+        "ko": "A현의 테너 음역에서 서정적인 주선율을 노래한다. 첼로가 가장 사랑받는 역할이다.",
+        "suno": "Play a slow, heartfelt lyrical melody high on the A string, like a tenor voice singing a romantic aria."
+      },
+      {
+        "id": "countermelody",
+        "name": "Countermelody",
+        "ko": "주선율 아래에서 독립된 선율로 움직이며 화성을 채운다. 팝 발라드의 2절 이후에 자주 등장한다.",
+        "suno": "Play a warm, flowing countermelody in the middle register with long arching phrases, as if answering an imagined vocal line."
+      },
+      {
+        "id": "driving-ostinato",
+        "name": "Driving ostinato",
+        "ko": "짧은 음형을 반복해 곡의 추진력을 만든다. 영화음악과 록 편곡에서는 첼로의 스피카토·악센트 오스티나토를 리듬 기타처럼 쓴다.",
+        "suno": "Play a driving, aggressive ostinato of repeated short spiccato and accented notes in the low register, steady and propulsive like a rock rhythm part."
+      }
+    ],
+    "listenFor": [
+      "C2 근처 최저음에서 몸통 전체가 울리는 깊은 공명이 들리는지 확인한다. 비올라는 이 음역을 낼 수 없다.",
+      "A현 고음역의 테너 음색이 바이올린의 같은 음보다 진하고 무겁게 들리는지 비교한다.",
+      "피치카토의 여운이 바이올린보다 길게 울리는지 들어 본다.",
+      "비브라토가 느리고 넓어서 노래하는 사람의 목소리처럼 들리는지 확인한다.",
+      "활을 바꾸는 순간 굵은 현이 다시 떨리기 시작하며 내는 짧고 거친 소리가 들리는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "viola",
+        "tip": "C3–G3 같은 음에서 첼로는 여유 있고 둥글게 울리지만, 비올라에게 이 음역은 최저음 근처라 거칠고 긴장되게 들린다. 선율이 C3 아래로 내려가면 비올라일 수 없다."
+      },
+      {
+        "id": "double-bass",
+        "tip": "같은 저음 선을 비교하면 첼로는 음의 윤곽이 또렷하고 어택이 빠르다. 더블베이스는 소리가 한순간 늦게 피어나고, 기음보다 웅웅거리는 울림이 더 크게 들린다. 선율이 C2 아래로 내려가면 더블베이스다."
+      }
+    ],
+    "references": [
+      { "title": "Cello Suite No. 1 in G major, BWV 1007", "by": "J. S. Bach", "why": "무반주 첼로 한 대가 아르페지오만으로 화성과 선율을 모두 만드는 방식의 교과서. 프렐류드의 현 넘기기를 들어 본다." },
+      { "title": "Cello Concerto in E minor, Op. 85", "by": "Edward Elgar", "why": "첼로의 깊은 저음과 애절한 고음을 오케스트라 속에서 들을 수 있다. 자클린 뒤 프레(Jacqueline du Pré)의 녹음이 유명하다." },
+      { "title": "Le Cygne (The Swan), from Le Carnaval des animaux", "by": "Camille Saint-Saëns", "why": "A현과 D현 음역에서 느리고 서정적인 레가토 선율이 어떻게 노래하는지 보여 주는 대표곡." },
+      { "title": "Cello Concerto in B minor, Op. 104", "by": "Antonín Dvořák", "why": "영웅적인 ff와 서정적인 pp를 오가는 첼로의 넓은 셈여림 폭을 확인할 수 있다." }
+    ],
+    "suno": {
+      "noun": "cello",
+      "descriptor": "deep, warm, rich tenor-baritone string tone with a resonant, woody body",
+      "loop": "repeating bowed arpeggio figure across the low strings",
+      "excludeAdd": ["string section", "orchestra"],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "무반주 바흐 프렐류드",
+          "goal": "현을 가로지르는 아르페지오로 첼로 한 대가 화성을 만드는 방식을 듣는다.",
+          "style": "Unaccompanied solo cello baroque prelude, continuous flowing sixteenth-note arpeggios crossing all four strings, resonant open strings ringing, warm natural tone. Only one cello is playing. Intimate close-miked recording in a small wooden hall. Instrumental, 72 BPM."
+        },
+        {
+          "title": "A현의 서정적 아리아",
+          "goal": "첼로가 테너 음역에서 사람의 목소리처럼 노래하는 순간을 듣는다.",
+          "style": "Solo cello romantic aria, slow heartfelt legato melody high on the A string, wide warm vibrato, expressive portamento between phrases, swelling dynamics. Only one cello is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 58 BPM."
+        },
+        {
+          "title": "록 첼로 오스티나토",
+          "goal": "첼로를 리듬 악기처럼 공격적으로 쓰는 현대적 주법을 듣는다.",
+          "style": "Solo cello in a rock style, aggressive driving spiccato ostinato with heavy accents, chopped double stops like power chords, gritty bow noise, energetic and percussive. Only one cello is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 128 BPM."
+        },
+        {
+          "title": "피치카토 워킹 라인",
+          "goal": "활을 쓰지 않는 첼로의 피치카토가 얼마나 깊고 길게 울리는지 듣는다.",
+          "style": "Solo cello pizzicato study, a walking line of plucked notes in the low and middle registers with occasional strummed chords, round resonant decay, relaxed jazzy feel. Only one cello is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 96 BPM."
+        },
+        {
+          "title": "어둠 속의 트레몰로와 하모닉스",
+          "goal": "저음 트레몰로의 웅성거림과 하모닉스의 맑은 고음 사이의 극단적인 대비를 듣는다.",
+          "style": "Solo cello dark cinematic piece, low rumbling bowed tremolo on the C string, sudden sul ponticello swells, then fragile floating harmonics high above, suspenseful and sparse. Only one cello is playing. Close-miked, dry, no other instruments. Instrumental, slow free tempo around 50 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Strings/Studio Cellos",
+          "hint": "Studio Strings 엔진의 첼로 섹션. Sustain·Spiccato·Pizzicato·Tremolo·Trill·Glissando·Fall·Scoop 등 18가지 Articulation Set을 지원하며, 가장 현대적이고 건조한 소리라 팝 발라드부터 영화음악까지 바로 쓸 수 있다."
+        },
+        {
+          "path": "Orchestral/Strings/Cellos",
+          "hint": "구형 EXS 오케스트라의 첼로 섹션. Legato·Staccato·Pizzicato·Tremolo·Trill로 단순하고, 홀 잔향이 묻은 부드러운 소리."
+        },
+        {
+          "path": "Vintage Mellotron/Cello",
+          "hint": "멜로트론 테이프에 녹음된 첼로 소리. 테이프 재생 특유의 음정 흔들림과 빈티지한 질감이 있어, 1960~70년대 록 편곡의 첼로 색채가 필요할 때 고른다."
+        },
+        {
+          "path": "Synthesizer/Strings/Solo Cello",
+          "hint": "이름에 Solo가 붙어 있지만 Synthesizer 카테고리에 들어 있는 합성·가공 계열 패치다. 실제 솔로 첼로를 대신하기보다는 신스 편곡에서 첼로 느낌의 리드 음색이 필요할 때 직접 들어 보고 고른다."
+        }
+      ],
+      "tips": "Logic 기본 라이브러리의 첼로 샘플은 섹션 패치뿐이고 솔로 첼로 샘플은 없다. 솔로 음색은 Suno와 실제 녹음으로 익히고, Logic에서는 첼로 섹션을 하나의 합주 음색으로 익힌다. 서정적인 대선율은 Studio Cellos의 Sustain, 영화음악식 리듬 오스티나토는 Spiccato, 팝 편곡의 가벼운 저음 반주는 Pizzicato가 기본 선택이다. 저음 선을 더 두껍게 만들고 싶으면 Studio Double Basses를 한 옥타브 아래에 겹친다. 지속음의 셈여림은 velocity보다 Mod Wheel(CC1)이나 Expression(CC11)을 움직여 패치가 어떻게 반응하는지 먼저 확인한 뒤 그린다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "double-bass",
+    "family": "strings",
+    "nameKo": "더블베이스",
+    "nameEn": "Double Bass",
+    "aka": ["Contrabass", "String Bass", "Kontrabass"],
+    "summary": "현악기 가족에서 가장 크고 낮은 소리를 내는 악기. 이 항목은 오케스트라에서 활로 켜는 arco 어법에 집중하며, 귀로 듣기보다 몸으로 느껴지는 깊고 묵직한 울림으로 화성 전체의 바닥을 까는 것이 정체성이다.",
+    "mechanism": "활의 마찰 진동(stick-slip)으로 소리를 낸다는 점은 바이올린 계열과 같다. 다만 비올(viol) 계열의 흔적이 남아 있어 어깨가 비스듬히 처진 모양이 많고, 네 현을 5도가 아닌 완전4도 간격의 E1·A1·D2·G2로 조율한다. 현이 굵고 길어서 활이 현을 움직이기 시작하는 데 시간이 걸리고, 그래서 음이 한순간 늦게 피어나는(slow speaking) 특성이 있다. 최저음 근처의 기음은 몸통이 충분히 방사하지 못할 만큼 낮기 때문에, 우리는 주로 그 위의 배음을 통해 음높이를 듣는다. 활은 손등을 위로 잡는 프렌치 활(French bow)과 손바닥을 위로 잡는 저먼 활(German bow) 두 가지가 쓰인다.",
+    "range": {
+      "low": "E1",
+      "high": "D4",
+      "lowMidi": 28,
+      "highMidi": 62,
+      "sweetSpot": "E1–D3",
+      "sweetLowMidi": 28,
+      "sweetHighMidi": 50,
+      "notes": "기보음보다 한 옥타브 낮게 소리 나는 옥타브 이조 악기다. 낮은음자리표로 적고, 높은 음은 테너 음자리표와 높은음자리표를 쓴다. 표의 음역은 실음 기준이며, 오케스트라 악기 중에는 최저현 아래로 C1(MIDI 24)까지 내려가는 C 익스텐션(C extension)을 단 것도 많다. 독주자는 엄지 포지션과 하모닉스로 표의 최고음보다 훨씬 높이 올라간다. Logic Pro 표기로는 최저음 E1(MIDI 28)이 E0으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["깊은 deep", "묵직한 heavy", "어두운 dark", "웅웅거리는 rumbling", "거친 gritty", "엄숙한 solemn"],
+      "low": "E현·A현(E1–C2)은 귀로 듣는 음높이보다 몸으로 느끼는 압력에 가깝다. 활 소리와 현의 거친 떨림이 함께 들리고, 다른 악기와 겹치면 화성 전체의 바닥이 된다.",
+      "mid": "D현·G현(D2–D3)은 음높이가 가장 또렷하게 들리면서도 깊이가 유지되는 구간이다. 오케스트라의 베이스 선율과 피치카토가 가장 선명하게 들린다.",
+      "high": "D3 이상의 엄지 포지션 음역은 첼로보다 가늘고 비음이 섞인, 쉰 목소리 같은 독특한 고음이다. 오케스트라에서는 드물게 쓰이고 독주곡에서 주로 들린다."
+    },
+    "articulations": [
+      {
+        "id": "arco-sustain",
+        "name": "Arco Sustain (Legato)",
+        "ko": "활로 긴 음을 끊지 않고 켠다. 화성의 바닥을 길게 깔아 주는 더블베이스의 가장 기본적인 주법이다.",
+        "suno": "Play long, sustained bowed notes and slow legato lines in the low register, full and resonant, with smooth bow changes.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "활을 현에 붙인 채 짧게 끊는다. 굵은 현 때문에 짧은 음에도 묵직한 꼬리가 남는다.",
+        "suno": "Play short, heavy staccato notes with the bow on the string, each note clearly separated with a weighty attack.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "spiccato",
+        "name": "Spiccato",
+        "ko": "활을 현에서 튀겨 짧은 음을 만든다. 낮은 음역의 스피카토는 영화음악에서 심장 박동 같은 저음 리듬이 된다.",
+        "suno": "Play a fast spiccato pattern with the bow bouncing on the low strings, short punchy notes like a pulsing heartbeat.",
+        "logic": "Spiccato"
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato (Orchestral)",
+        "ko": "손가락으로 현을 뜯는다. 오케스트라 피치카토는 재즈보다 여운이 긴 '둥' 소리로, 왈츠의 첫 박이나 화성의 강박을 찍는다.",
+        "suno": "Play orchestral pizzicato, plucking single deep notes on the strong beats with a round, booming, slowly decaying resonance, no bowing at all.",
+        "logic": "Pizzicato"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "활을 아주 빠르게 왕복시켜 떨리는 지속음을 만든다. 저음 트레몰로는 천둥이나 지진처럼 불길한 웅성거림을 만든다.",
+        "suno": "Play low sustained notes with rapid bowed tremolo, the bow shaking quickly to create an ominous, rumbling, thunder-like texture.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 친다. 저음 트릴은 또렷한 두 음보다 진동하는 소리 덩어리처럼 들린다.",
+        "suno": "Play long low notes decorated with slow, heavy trills between two adjacent pitches, alternating half-step and whole-step trills.",
+        "logic": "Trill Semi"
+      },
+      {
+        "id": "sul-ponticello",
+        "name": "Sul ponticello",
+        "ko": "활을 브리지 가까이에 대고 켜서 기음 대신 거친 배음이 드러나게 한다. 으르렁거리는 듯한 금속성 소음이 공포 장면에 쓰인다.",
+        "suno": "Play growling sul ponticello bowing close to the bridge, the deep fundamental replaced by raspy, metallic overtones and noise."
+      },
+      {
+        "id": "harmonics",
+        "name": "Natural Harmonics",
+        "ko": "현을 살짝만 짚어 배음만 울리게 한다. 가장 낮은 현악기에서 뜻밖에 맑고 플루트 같은 고음이 나온다.",
+        "suno": "Play natural harmonics, lightly touching the strings to produce surprisingly pure, hollow, flute-like high tones."
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando",
+        "ko": "손가락을 긴 현 위에서 미끄러뜨려 음을 연속적으로 잇는다. 아래로 떨어지는 글리산도는 무겁게 가라앉는 느낌을 준다.",
+        "suno": "Play slow bowed glissandi, the finger sliding along the long string so the pitch sinks and rises like a heavy groan."
+      }
+    ],
+    "dynamics": {
+      "overview": "더블베이스는 소리가 피어나는 데 시간이 걸려서, 갑작스러운 강세보다 서서히 커지는 셈여림에서 진가가 드러난다. pp에서는 거의 들리지 않는 낮은 압력으로 공간을 채우고, ff에서는 활이 현을 긁는 소음과 함께 합주 전체를 아래에서 밀어 올린다. 혼자 들을 때보다 다른 악기 밑에 깔렸을 때 셈여림의 효과가 더 크게 느껴진다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "낮은 음 하나를 아주 여리게 시작해 점점 세게 키운 뒤 다시 줄인다. 셈여림이 커질수록 웅웅거리는 기음 위에 거친 배음이 얹히는 변화를 듣는다.",
+          "suno": "Play one long, low sustained note that starts pianissimo, swells to a powerful fortissimo, then fades back to silence, repeated on several pitches."
+        },
+        {
+          "id": "fortepiano",
+          "name": "Fortepiano (fp)",
+          "ko": "세게 시작한 직후 바로 여리게 떨어뜨린다. 무거운 어택 뒤에 낮은 울림만 남아 긴장감을 만든다.",
+          "suno": "Play low sustained notes with fortepiano accents, a heavy attack that immediately drops to a quiet, rumbling held tone.",
+          "logic": "Fortepiano Slow"
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 활을 굵은 현에 강하게 물려 시작하는 거친 어택을 듣는다.",
+          "suno": "Play a phrase of low notes with sudden sforzando accents, the bow digging hard into the thick strings.",
+          "logic": "Accented Sustain"
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "orchestral-foundation",
+        "name": "Orchestral bass foundation",
+        "ko": "오케스트라 화성의 가장 낮은 성부. 첼로와 같은 선을 한 옥타브 아래에서 겹쳐 무게를 더한다.",
+        "suno": "Play a slow, solemn bowed bass line of long notes, the deep harmonic foundation that would normally sit beneath a full symphonic texture, but performed alone."
+      },
+      {
+        "id": "pedal-point",
+        "name": "Pedal point",
+        "ko": "같은 저음을 길게 유지해서, 그 위의 화성이 바뀌어도 바닥을 고정한다. 긴장과 기대감을 쌓는 오케스트라 기법이다.",
+        "suno": "Hold one deep pedal note for a long time with slow, even bow changes, then move to a new pedal note, creating a dark, steady drone, but performed alone."
+      },
+      {
+        "id": "menacing-ostinato",
+        "name": "Menacing ostinato",
+        "ko": "낮은 두 음이나 짧은 음형을 반복해 다가오는 위협을 표현한다. 영화음악의 서스펜스 장면에서 자주 쓴다.",
+        "suno": "Play a menacing low ostinato of two alternating notes that slowly accelerates and grows louder, like an approaching threat in a film score."
+      },
+      {
+        "id": "pizzicato-bass",
+        "name": "Pizzicato bass",
+        "ko": "왈츠·행진곡·발레 음악에서 강박마다 피치카토로 베이스음을 찍는다. 재즈의 워킹 베이스와 달리 박 사이 공간을 비워 둔다.",
+        "suno": "Play orchestral pizzicato bass notes on the downbeats of a slow waltz, deep and round, leaving space between them, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "E1 근처 최저음에서 음높이보다 진동과 압력이 먼저 느껴지는지 확인한다. 헤드폰보다 스피커로 들을 때 차이가 크다.",
+      "활이 현을 움직이기 시작할 때 음이 한순간 늦게 피어나는 느낌(slow speaking)을 첼로와 비교해 들어 본다.",
+      "같은 선율을 첼로와 비교하면 더블베이스 쪽이 윤곽은 흐리지만 바닥이 더 넓게 깔리는지 들어 본다.",
+      "오케스트라 피치카토의 긴 '둥' 여운이 재즈 업라이트 베이스의 짧고 퍼커시브한 피치카토와 어떻게 다른지 구분한다.",
+      "ff에서 활이 굵은 현을 긁는 거친 소음(bow noise)이 음색의 일부로 들리는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "cello",
+        "tip": "선율이 C2 아래로 내려가면 첼로가 아니라 더블베이스다. 같은 음역에서는 첼로 쪽의 어택이 빠르고 음의 윤곽이 또렷하며, 더블베이스는 소리가 늦게 피어나고 웅웅거리는 울림이 크다."
+      },
+      {
+        "id": "upright-bass",
+        "tip": "물리적으로 같은 악기다. 활로 길게 켜는 arco 지속음과 오케스트라 잔향이 중심이면 이 더블베이스 항목이고, 손가락으로 짧게 뜯는 피치카토가 박마다 걷듯이 움직이며 재즈·팝 리듬을 만들면 업라이트 베이스 항목이다."
+      },
+      {
+        "id": "tuba",
+        "tip": "길게 끄는 저음에서 튜바는 숨이 만드는 부드럽고 둥근 어택과 매끈한 지속음을 가진다. 더블베이스는 활 소리와 현의 거친 떨림이 섞이고, 활을 바꿀 때 미세한 끊김이 들린다."
+      }
+    ],
+    "references": [
+      { "title": "Symphony No. 1 in D major, 3rd movement", "by": "Gustav Mahler", "why": "솔로 더블베이스가 'Frère Jacques' 선율을 단조로 바꿔 연주하며 시작해, 솔로 더블베이스의 쓸쓸하고 쉰 듯한 음색을 들을 수 있다." },
+      { "title": "L'Éléphant, from Le Carnaval des animaux", "by": "Camille Saint-Saëns", "why": "더블베이스가 주인공인 짧은 곡으로, 무거운 저음 선율을 익살스럽게 다루는 방식을 보여 준다." },
+      { "title": "Double Bass Concerto in F-sharp minor, Op. 3", "by": "Serge Koussevitzky", "why": "더블베이스가 독주 악기로 노래할 때의 서정적인 고음과 깊은 저음을 모두 들을 수 있다." },
+      { "title": "Symphony No. 5 in C minor, Op. 67, 3rd movement (Trio)", "by": "Ludwig van Beethoven", "why": "트리오에서 첼로와 더블베이스가 빠른 푸가풍 패시지를 이끌어, 저음 현악기가 민첩하게 움직일 때의 소리를 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "double bass",
+      "descriptor": "deep, dark, resonant bowed bass tone with a rough, woody grain",
+      "loop": "repeating low bowed ostinato of two alternating notes",
+      "excludeAdd": ["string section", "cello", "electric bass"],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "말러풍 단조 독백",
+          "goal": "솔로 더블베이스가 단순한 민요 선율을 연주할 때의 쓸쓸하고 쉰 듯한 음색을 듣는다.",
+          "style": "Solo double bass funeral-march lament, a simple folk melody in a minor key played arco in the upper register, thin, hoarse and melancholy, gentle vibrato. Only one double bass is playing. Close-miked, dry concert recording, no accompaniment. Instrumental, 56 BPM."
+        },
+        {
+          "title": "지하에서 울리는 Arco 지속음",
+          "goal": "가장 낮은 E현의 지속음이 음높이보다 압력으로 느껴지는 순간을 듣는다.",
+          "style": "Solo double bass playing very slow, long arco notes on the lowest E and A strings, deep subterranean drones with slow crescendos and diminuendos, audible bow grain and rosin texture. Only one double bass is playing. Dry, close-miked studio recording, no other instruments. Instrumental, 50 BPM."
+        },
+        {
+          "title": "영화음악 서스펜스 오스티나토",
+          "goal": "저음 스피카토와 트레몰로가 긴장감을 쌓는 방식을 듣는다.",
+          "style": "Solo double bass cinematic suspense cue, a menacing two-note low ostinato played with heavy spiccato, gradually accelerating, then dark rumbling tremolo and growling sul ponticello swells. Only one double bass is playing. Dry, close-miked studio recording, no orchestra, no percussion. Instrumental, 90 BPM."
+        },
+        {
+          "title": "낭만주의 협주곡 카덴차",
+          "goal": "더블베이스가 독주 악기로서 보여 주는 고음의 서정성과 하모닉스를 듣는다.",
+          "style": "Solo double bass romantic concerto cadenza, singing lyrical melody high in thumb position, sweeping runs from the lowest string to the top, flute-like harmonics, expressive vibrato. Only one double bass is playing. Close-miked concert hall recording, no accompaniment. Instrumental, free tempo around 66 BPM."
+        },
+        {
+          "title": "오케스트라 피치카토 왈츠",
+          "goal": "오케스트라식 피치카토의 길고 둥근 여운을 재즈 피치카토와 비교해 듣는다.",
+          "style": "Solo double bass playing orchestral pizzicato in a slow waltz, one deep booming plucked note on each downbeat, round and long decay, occasional plucked melodic fills. Only one double bass is playing. Natural concert hall ambience, no other instruments. Instrumental, 84 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Strings/Studio Double Basses",
+          "hint": "Studio Strings 엔진의 더블베이스 섹션. Sustain·Staccato·Spiccato·Pizzicato·Tremolo·Trill·Accented Sustain·Fortepiano의 10가지 Articulation Set을 지원한다. 다른 Studio Strings 패치와 달리 Glissando·Fall·Scoop·Crescendo 주법은 없다."
+        },
+        {
+          "path": "Orchestral/Strings/Basses",
+          "hint": "구형 EXS 오케스트라의 더블베이스 섹션. Legato·Staccato·Pizzicato·Tremolo·Trill로 단순하고, 홀 잔향이 묻은 부드러운 저음."
+        }
+      ],
+      "tips": "Logic의 더블베이스는 섹션 패치뿐이고 솔로 arco 더블베이스는 없다. 오케스트라 저음의 바닥은 Studio Double Basses의 Sustain을 Studio Cellos와 한 옥타브 간격으로 겹쳐 만들고, 리듬 저음은 Spiccato, 긴장감은 Tremolo가 기본 선택이다. 재즈·팝식 손가락 피치카토는 이 패치들의 Pizzicato보다 업라이트 베이스 항목의 Upright Studio Bass가 훨씬 자연스럽다. 더블베이스는 기보음보다 한 옥타브 낮게 소리 나지만 Logic의 MIDI 노트는 실음 기준이므로, 악보를 보고 입력할 때는 적힌 음보다 한 옥타브 내려 친다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "string-ensemble",
+    "family": "strings",
+    "nameKo": "현악 합주",
+    "nameEn": "String Ensemble",
+    "aka": ["String Section", "String Orchestra", "Strings"],
+    "summary": "바이올린·비올라·첼로·더블베이스를 여러 명씩 모은 현악 합주를 하나의 소리로 다루는 항목. 수많은 연주자의 미세한 음정·타이밍·비브라토 차이가 겹쳐 만드는 매끈하고 넓은 '섹션 사운드'가 정체성이다.",
+    "mechanism": "연주자 한 사람 한 사람의 발음 원리는 활의 마찰 진동(stick-slip)이지만, 여러 명이 같은 음을 켜면 각자의 음정과 비브라토가 조금씩 어긋난 채 겹친다. 이 어긋남이 코러스(chorus) 효과처럼 작용해서 개별 악기의 거친 활 소음과 비브라토의 흔들림은 평균화되어 사라지고, 두텁고 매끈하며 공간을 감싸는 소리가 남는다. 대편성 오케스트라는 보통 제1바이올린·제2바이올린·비올라·첼로·더블베이스의 5성부를 16·14·12·10·8명 정도로 편성하고, 팝 세션 스트링은 그보다 훨씬 적은 인원으로 녹음한다.",
+    "range": {
+      "low": "E1",
+      "high": "C7",
+      "lowMidi": 28,
+      "highMidi": 96,
+      "sweetSpot": "G2–C6",
+      "sweetLowMidi": 43,
+      "sweetHighMidi": 84,
+      "notes": "표의 음역은 실음 기준으로, 더블베이스의 최저음(E1)부터 바이올린 섹션의 실용 최고음까지다. C 익스텐션을 단 더블베이스는 C1까지 내려간다. 바이올린·비올라·첼로는 실음으로 기보하고 더블베이스만 한 옥타브 높게 적는다. 합주 패치는 대부분 건반 한 대로 전체 음역을 연주하도록 만들어져 있어서, 낮은 건반에서는 저음 현악기의 소리가, 높은 건반에서는 바이올린의 소리가 중심이 된다."
+    },
+    "timbre": {
+      "keywords": ["풍성한 lush", "매끈한 smooth", "넓은 wide", "감싸는 enveloping", "웅장한 grand", "따뜻한 warm"],
+      "low": "첼로와 더블베이스가 맡는 저음역(E1–C3)은 화성의 바닥을 깔며 합주 전체에 무게와 깊이를 준다. 혼자 들으면 어둡고 묵직한 웅성거림처럼 들린다.",
+      "mid": "비올라·제2바이올린·첼로 고음이 겹치는 중음역(C3–C5)은 합주의 몸통이다. 화음을 깔았을 때 가장 따뜻하고 두텁게 울리는 구간이다.",
+      "high": "제1바이올린이 모이는 고음역(C5 이상)은 반짝이며 공기 위에 떠 있는 소리다. 여러 명의 비브라토가 겹쳐 솔로 바이올린보다 날카로움이 덜하고 은빛으로 빛난다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato / Sustain",
+        "ko": "모든 성부가 활을 끊지 않고 화음과 선율을 길게 잇는다. 패드처럼 깔리는 현악 합주의 가장 기본적인 소리다.",
+        "suno": "Play slow, lush sustained chords and long legato lines across all string sections, smooth bow changes with no gaps.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "모든 성부가 짧게 끊어 연주한다. 합주의 스타카토는 정확히 맞물린 리듬 덩어리로 들린다.",
+        "suno": "Play short, tight staccato chords with the whole section perfectly together, crisp and clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "spiccato",
+        "name": "Spiccato",
+        "ko": "활을 튀겨 짧고 가벼운 음을 반복한다. 영화음악 오스티나토와 팝 리듬 반주의 핵심 주법이다.",
+        "suno": "Play a fast, driving spiccato ostinato with bouncing bows, short rhythmic notes in tight unison.",
+        "logic": "Spiccato"
+      },
+      {
+        "id": "pizzicato",
+        "name": "Pizzicato",
+        "ko": "모든 성부가 손가락으로 현을 뜯는다. 여러 명의 피치카토가 겹쳐 가볍고 경쾌한 점묘 같은 질감이 생긴다.",
+        "suno": "Play a playful pizzicato passage with the whole section plucking the strings, light, bouncy and percussive, no bowing at all.",
+        "logic": "Pizzicato"
+      },
+      {
+        "id": "tremolo",
+        "name": "Tremolo",
+        "ko": "모든 성부가 활을 빠르게 떨어 지속음을 만든다. 합주 트레몰로는 반짝이는 긴장감이나 폭풍 같은 격렬함을 만든다.",
+        "suno": "Play sustained chords with rapid bowed tremolo across the whole section, a shimmering, tense, trembling texture.",
+        "logic": "Tremolo"
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "여러 명이 동시에 트릴을 하면 개별 음보다 반짝이며 떨리는 표면처럼 들린다.",
+        "suno": "Play long chords with the upper strings trilling between two adjacent pitches, a glittering, fluttering surface.",
+        "logic": "Trill Semi"
+      },
+      {
+        "id": "fall",
+        "name": "Fall",
+        "ko": "음을 낸 뒤 손가락을 미끄러뜨려 음높이를 아래로 떨어뜨린다. 디스코·팝 스트링의 극적인 마무리에 자주 쓴다.",
+        "suno": "Play strong held chords that end with dramatic downward falls, the pitch sliding down at the end of each phrase like disco strings.",
+        "logic": "Fall Long"
+      },
+      {
+        "id": "scoop",
+        "name": "Scoop",
+        "ko": "목표음보다 조금 낮은 곳에서 미끄러져 올라가며 음을 시작한다. 팝 발라드에서 감정을 실은 진입을 만든다.",
+        "suno": "Play a pop string line where many notes begin with a quick upward scoop, sliding up into the pitch with emotion.",
+        "logic": "Scoop Fast"
+      },
+      {
+        "id": "sul-tasto",
+        "name": "Sul tasto (Flautando)",
+        "ko": "합주 전체가 활을 지판 위쪽에 대고 가볍게 켜서 배음을 줄인다. 숨결처럼 부드럽고 흐릿한 화음이 공간을 채운다.",
+        "suno": "Play soft, airy sul tasto chords with the whole section bowing lightly over the fingerboard, a breathy, misty, flute-like texture."
+      }
+    ],
+    "dynamics": {
+      "overview": "현악 합주는 연주자 수가 많아서 거의 들리지 않는 ppp의 속삭임부터 압도적인 fff의 벽까지 셈여림 폭이 가장 넓은 악기군이다. 셈여림이 커지면 음량만 커지는 것이 아니라 고음역이 밝아지고 활 소리의 질감이 살아난다. 편곡에서는 연주하는 성부의 수를 늘리고 음역을 넓히는 것만으로도 크레셴도 효과를 만들 수 있다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "화음을 아주 여리게 시작해 점점 세게 키운 뒤 다시 줄인다. 영화음악에서 장면 전환 직전에 긴장을 끌어올리는 대표 기법이다.",
+          "suno": "Play a sustained chord that starts at a barely audible pianissimo, swells to a huge fortissimo, then fades back to silence, repeated on several chords.",
+          "logic": "Crescendo Slow"
+        },
+        {
+          "id": "fortepiano",
+          "name": "Fortepiano (fp)",
+          "ko": "세게 시작한 직후 바로 여리게 떨어뜨린다. 합주 전체가 동시에 하면 펀치감 있는 어택 뒤에 긴장된 지속음이 남는다.",
+          "suno": "Play sustained chords with fortepiano accents, a punchy attack from the whole section that immediately drops to a quiet, tense held tone.",
+          "logic": "Fortepiano Fast"
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 화음에 갑작스러운 강세를 준다. 합주의 sforzando는 극적인 충격 효과를 낸다.",
+          "suno": "Play a phrase of chords with sudden sforzando stabs on certain beats, the whole section biting hard into the strings.",
+          "logic": "Accented Sustain"
+        },
+        {
+          "id": "layered-build",
+          "name": "Layered build",
+          "ko": "더블베이스 하나에서 시작해 첼로·비올라·바이올린을 차례로 더하며 음역과 두께를 쌓는다. 셈여림 기호 없이도 소리가 점점 커지고 넓어지는 편곡 기법이다.",
+          "suno": "Begin with a single low bass line, then add one string section at a time from cellos to violas to violins, building from thin and dark to a full, wide, soaring sound."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "pad",
+        "name": "Harmonic pad",
+        "ko": "화음을 길게 깔아 노래나 다른 악기 아래에 따뜻한 바닥을 만든다. 팝 발라드와 영화음악에서 가장 흔한 역할이다.",
+        "suno": "Play slow, warm sustained chords that change every bar, a soft harmonic bed that would sit beneath a singer, but performed alone."
+      },
+      {
+        "id": "soaring-melody",
+        "name": "Soaring unison melody",
+        "ko": "바이올린 전체가 위에서, 첼로가 아래에서 옥타브 유니슨으로 주선율을 크게 노래한다. 후렴이나 영화의 클라이맥스를 들어 올리는 역할이다.",
+        "suno": "Play a big, soaring melody in octave unison with violins on top and cellos below, an emotional climax line, but performed alone."
+      },
+      {
+        "id": "disco-stabs",
+        "name": "Disco stabs and runs",
+        "ko": "짧은 화음 찌르기(stab), 빠른 상행 음계, 끝을 떨어뜨리는 Fall로 디스코·펑크(funk)의 리듬을 장식한다.",
+        "suno": "Play rhythmic disco-style string stabs, fast upward scale runs and dramatic falls, tight and punchy, as they would decorate a dance groove, but performed alone."
+      },
+      {
+        "id": "cinematic-ostinato",
+        "name": "Cinematic ostinato",
+        "ko": "저음 현이 스피카토 오스티나토로 박동을 만들고, 위 성부가 긴 화음으로 긴장을 쌓는다. 현대 영화·게임 음악의 표준 텍스처다.",
+        "suno": "Play a driving cinematic texture: low strings pulse with a relentless spiccato ostinato while high strings hold tense sustained chords above."
+      }
+    ],
+    "listenFor": [
+      "솔로 바이올린과 달리 개별 비브라토가 들리지 않고, 여러 소리가 겹쳐 생기는 매끈한 일렁임(chorus effect)이 들리는지 확인한다.",
+      "같은 화음 안에서 더블베이스·첼로의 바닥, 비올라의 몸통, 바이올린의 꼭대기를 각각 따로 따라가며 들어 본다.",
+      "합주 피치카토에서 여러 손가락의 타이밍이 미세하게 어긋나 생기는 흩뿌려진 질감을 들어 본다.",
+      "실제 현악 합주와 신스 스트링·멜로트론을 비교하며, 실제 합주에서는 활을 바꾸는 순간과 음의 시작에 미세한 활 소리가 섞이는지 확인한다.",
+      "크레셴도에서 음량뿐 아니라 고음 배음과 활 질감이 함께 살아나는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "synth-pad",
+        "tip": "신스 스트링 패드는 모든 음이 같은 모양으로 시작하고 끝나며, 활 소리와 음 사이의 미끄러짐이 없다. 실제 합주는 음마다 어택이 조금씩 다르고, 활을 바꾸는 순간의 미세한 질감과 성부별 움직임이 들린다."
+      },
+      {
+        "id": "mellotron",
+        "tip": "멜로트론 스트링은 테이프 재생이라 음정이 살짝 흔들리고(wow·flutter) 고음이 둔하며 잡음이 섞인다. 또 실제 멜로트론은 테이프 길이 때문에 한 음이 약 8초 이상 지속되지 않는다. 실제 합주는 음정이 안정적이고 고음이 맑으며 음을 원하는 만큼 끌 수 있다."
+      }
+    ],
+    "references": [
+      { "title": "Adagio for Strings, Op. 11", "by": "Samuel Barber", "why": "현악 합주만으로 긴 레가토와 거대한 크레셴도 클라이맥스를 만드는 방식의 교과서." },
+      { "title": "Serenade for Strings in C major, Op. 48", "by": "Pyotr Ilyich Tchaikovsky", "why": "두꺼운 화음의 서주부터 우아한 왈츠까지 현악 합주의 다양한 질감을 한 곡에서 들을 수 있다." },
+      { "title": "Psycho (film score)", "by": "Bernard Herrmann", "why": "현악 합주만으로 편성된 영화음악으로, 날카로운 스타카토 찌르기와 불안한 오스티나토가 공포를 만드는 방식을 보여 준다." },
+      { "title": "Eleanor Rigby", "by": "The Beatles (string arrangement: George Martin)", "why": "드럼과 기타 없이 현악 8중주가 반주 전체를 맡아, 팝에서 현악기가 리듬과 화성을 모두 담당하는 방식을 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "string ensemble",
+      "descriptor": "lush, warm, wide string section sound with smoothly blended vibrato",
+      "loop": "repeating spiccato ostinato under sustained chords",
+      "excludeAdd": ["brass", "woodwinds", "choir", "harp"],
+      "excludeRemove": ["ensemble", "layered instrumentation"],
+      "explore": [
+        {
+          "title": "아다지오의 거대한 클라이맥스",
+          "goal": "현악 합주가 긴 레가토만으로 거대한 클라이맥스를 쌓는 방식을 듣는다.",
+          "style": "String orchestra elegy, slow sustained legato chords and long aching melodic lines passed between violins, violas and cellos, building gradually to an intense high fortissimo climax, then sudden silence. Only one string ensemble is playing, strings only. Natural concert hall ambience. Instrumental, 52 BPM."
+        },
+        {
+          "title": "디스코 스트링",
+          "goal": "Fall·스탭·빠른 상행 음계 같은 팝 현악 편곡의 어법을 듣는다.",
+          "style": "1970s disco string section, punchy staccato stabs, fast upward scale runs, dramatic long falls and soaring octave-unison lines, bright and glamorous. Only one string ensemble is playing, no drums, no bass guitar, no other instruments. Dry, close-miked studio recording. Instrumental, 118 BPM."
+        },
+        {
+          "title": "공포 영화의 비명 같은 스타카토",
+          "goal": "합주의 날카로운 스타카토와 불협화음이 만드는 공포 효과를 듣는다.",
+          "style": "String ensemble horror cue, shrieking high violin stabs, dissonant clusters, a nervous low ostinato in cellos and basses, sul ponticello tremolo and sudden silences. Only one string ensemble is playing, strings only. Dry, close-miked studio recording. Instrumental, 100 BPM."
+        },
+        {
+          "title": "현대 영화음악 오스티나토",
+          "goal": "스피카토 오스티나토 위에 긴 화음이 쌓이는 현대 영화음악의 표준 텍스처를 듣는다.",
+          "style": "Epic cinematic string ensemble, relentless low spiccato ostinato in cellos and basses, violas adding syncopated rhythms, violins holding tense sustained chords that rise and swell, driving and heroic. Only one string ensemble is playing, no percussion, no brass. Dry scoring stage sound. Instrumental, 140 BPM."
+        },
+        {
+          "title": "피치카토 세레나데",
+          "goal": "합주 피치카토만으로 만드는 경쾌한 점묘 질감을 듣는다.",
+          "style": "Playful string ensemble pizzicato serenade, the whole section plucking light, bouncy chords and melodies, call and response between violins and cellos, delicate and witty. Only one string ensemble is playing, no bowing, strings only. Natural chamber hall ambience. Instrumental, 108 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Strings/z01 Section Instruments/Kensington",
+          "hint": "Studio Strings 엔진의 섹션 앙상블 패치로 Disco Strings 샘플을 쓴다. Sustain·Spiccato·Pizzicato·Tremolo에 Fall·Scoop까지 16가지 Articulation Set이 있어 디스코·팝 현악 편곡에 바로 쓸 수 있다."
+        },
+        {
+          "path": "Studio Strings/z01 Section Instruments/Abbey Wood",
+          "hint": "Kensington과 같은 Disco Strings 샘플을 쓰는 섹션 앙상블 패치. 같은 샘플에 다른 설정을 적용한 변형이므로 Kensington과 번갈아 들어 보고 음색 차이를 메모한다."
+        },
+        {
+          "path": "Studio Strings/z01 Section Instruments/Bloomsbury",
+          "hint": "Singer Songwriter 섹션 샘플을 쓰는 앙상블 패치. 이름처럼 싱어송라이터 편곡에 어울리는 작고 친밀한 현악 소리인지 확인하며 들어 본다."
+        },
+        {
+          "path": "Studio Strings/z01 Section Instruments/Eden Park",
+          "hint": "Small Section 샘플을 쓰는 앙상블 패치. 인원이 적은 합주라 대편성보다 가볍고 개별 활 소리가 더 잘 들리는 편이다."
+        },
+        {
+          "path": "Studio Strings/z01 Section Instruments/King's Cross",
+          "hint": "String Ensemble 섹션 샘플을 쓰는 앙상블 패치. Fall·Scoop·Crescendo 없이 Sustain·Staccato·Spiccato·Pizzicato·Tremolo·Trill 중심의 10가지 Articulation Set을 갖는다."
+        },
+        {
+          "path": "Orchestral/Strings/Full Strings",
+          "hint": "구형 EXS 오케스트라의 전체 현악 합주(Full Strings+ 샘플). Legato·Staccato·Pizzicato·Tremolo·Trill을 지원하며, 홀 잔향이 묻은 클래식한 오케스트라 소리."
+        },
+        {
+          "path": "Orchestral/Strings/Cinema Strings",
+          "hint": "Full Strings와 같은 Full Strings+ 샘플에 다른 이펙트와 설정을 적용한 변형. 이름처럼 영화음악용으로 다듬은 소리이므로 Full Strings와 번갈아 들어 보며 잔향과 밝기 차이를 메모한다."
+        },
+        {
+          "path": "Orchestral/Strings/Modern Strings",
+          "hint": "Full Strings+ 샘플을 쓰는 변형 패치. Full Strings를 기준으로 밝기와 잔향이 어떻게 다른지 비교해 들어 본다."
+        },
+        {
+          "path": "Orchestral/Strings/Pop Strings",
+          "hint": "Full Strings+ 샘플을 쓰는 변형 패치. 이름처럼 팝 믹스 안에서 쓰기 좋게 다듬은 소리인지 Full Strings와 비교해 들어 본다."
+        },
+        {
+          "path": "Orchestral/Strings/Romance Strings",
+          "hint": "Full Strings+ 샘플을 쓰는 변형 패치. 이름처럼 서정적인 발라드용으로 부드럽게 다듬은 소리인지 비교해 들어 본다."
+        },
+        {
+          "path": "Orchestral/Strings/Session Strings",
+          "hint": "Full Strings+ 샘플을 쓰는 변형 패치. 세션 녹음처럼 가까이서 들리는 소리인지 Full Strings와 비교해 들어 본다."
+        },
+        {
+          "path": "Orchestral/Strings/Studio Strings",
+          "hint": "Full Strings+ 샘플을 쓰는 구형 오케스트라 패치다. 이름은 같지만 Studio Strings 폴더의 새 엔진 패치와는 다른 샘플이므로 혼동하지 않는다."
+        },
+        {
+          "path": "Orchestral/Strings/Smart Strings",
+          "hint": "1st Violin·2nd Violin·Viola·Cello·Bass 성부별로 Legato·Staccato·Pizzicato를 Articulation Set에서 골라 쓰는 패치. 한 트랙 안에서 성부별 소리를 따로 확인할 때 유용하다."
+        },
+        {
+          "path": "Orchestral/Strings/String Ensemble",
+          "hint": "Articulation Set이 없는 단순한 구형 합주 패치. 화음을 가볍게 깔아 둘 때 쓴다."
+        },
+        {
+          "path": "Vintage Mellotron/3 Violins",
+          "hint": "멜로트론 테이프에 녹음된 바이올린 3대 합주. 테이프 재생 특유의 음정 흔들림과 둔한 고음이 있어, 1960~70년대 프로그레시브 록풍의 빈티지 현악이 필요할 때 고른다."
+        },
+        {
+          "path": "Vintage Mellotron/Strings & Flute",
+          "hint": "이름처럼 멜로트론의 현악과 플루트 소리를 섞은 패치. 실제 현악 합주라기보다 빈티지 질감의 패드로 쓴다."
+        }
+      ],
+      "tips": "현대적인 팝·영화음악 편곡에는 Studio Strings 폴더의 섹션 패치(Kensington·Abbey Wood·Bloomsbury·Eden Park·King's Cross)가 가장 쓰기 쉽고, Articulation Set으로 한 트랙 안에서 Sustain과 Spiccato를 바꿔 가며 쓸 수 있다. 성부를 제대로 나눠 쓰고 싶다면 합주 패치 하나보다 Studio Violins 1·2, Studio Violas, Studio Cellos, Studio Double Basses를 각각 다른 트랙에 두는 편이 실제 오케스트라에 가깝다. Orchestral 폴더의 Full Strings 계열은 같은 샘플에 이펙트만 다른 변형이 많으므로, 하나를 기준으로 정하고 나머지는 잔향과 밝기 차이만 비교한다. 이름이 같은 Orchestral/Strings/Studio Strings와 Studio Strings 폴더는 서로 다른 샘플이다. 빈티지 록의 질감이 필요할 때만 멜로트론 패치를 고른다."
+    },
+    "midi": { "kind": "pitched" }
+  }
+]

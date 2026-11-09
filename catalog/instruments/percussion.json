@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "drum-kit",
+    "family": "percussion",
+    "nameKo": "드럼 키트",
+    "nameEn": "Drum Kit",
+    "aka": ["Drum Set", "Drums", "Trap Kit"],
+    "summary": "킥·스네어·하이햇·탐·심벌을 한 사람이 두 손과 두 발로 동시에 연주하는 타악기 세트. 킥이 저역, 스네어와 탐이 중역, 하이햇과 심벌이 고역을 나눠 맡아 대중음악 리듬의 뼈대를 만든다.",
+    "mechanism": "킥 드럼(베이스 드럼)은 발로 밟는 페달 비터로, 스네어와 탐은 스틱으로 막(drum head)을 때린다. 막의 장력과 지름, 통(shell)의 깊이가 음높이 느낌과 잔향 길이를 정한다. 스네어는 아래쪽 막에 닿은 금속 스네어 줄(snare wires)이 함께 떨려 '착' 하는 잡음 성분을 더한다. 하이햇은 왼발 페달로 심벌 두 장을 여닫아 짧은 소리와 긴 소리를 오가고, 크래시·라이드 심벌은 청동 원판이 비배음적(inharmonic) 금속성 잔향을 길게 낸다. 같은 북이라도 때리는 위치와 세기에 따라 음색이 크게 바뀐다.",
+    "range": {
+      "low": "B1",
+      "high": "A5",
+      "lowMidi": 35,
+      "highMidi": 81,
+      "sweetSpot": "C2–D#3",
+      "sweetLowMidi": 36,
+      "sweetHighMidi": 51,
+      "notes": "음높이가 아니라 GM(General MIDI) 드럼 맵의 건반 배치다. 35·36번은 킥, 37번은 사이드 스틱, 38번은 스네어, 42번은 닫힌 하이햇, 44번은 페달 하이햇, 46번은 열린 하이햇, 41~50번은 낮은 탐부터 높은 탐, 49·57번은 크래시, 51번은 라이드다. 기본 키트 조각이 36~51번에 모여 있어서 이 구간을 sweet spot으로 잡았다. Drum Kit Designer도 이 GM 배치를 따르고, 35보다 낮은 건반(예: 33·34번)에도 추가 주법 샘플을 두어 Drummer가 만든 MIDI에는 이 건반이 자주 나온다. Logic Pro는 가온 C를 C3로 표기하므로 킥 36번은 Logic 화면에서 C1으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["펀치감 있는 punchy", "타격감 있는 percussive", "두툼한 fat", "탄력 있는 snappy", "반짝이는 shimmering", "공간감 있는 roomy"],
+      "low": "킥 드럼과 플로어 탐은 몸으로 느끼는 저역의 펀치를 만든다. 비터가 막을 때리는 '탁' 하는 어택과 그 뒤에 이어지는 '둥' 하는 몸통 울림을 나눠서 들어 보면 키트마다 두 성분의 비율이 다르다.",
+      "mid": "스네어와 랙 탐이 중역을 채운다. 2박과 4박에 오는 스네어의 '착' 소리(백비트)가 곡의 리듬 중심을 잡고, 스네어 줄 잡음의 꼬리 길이가 키트의 시대감을 크게 좌우한다.",
+      "high": "하이햇·라이드·크래시 심벌이 고역을 덮는다. 하이햇은 짧은 '칫' 소리로 박을 잘게 쪼개고, 라이드는 '팅' 하는 고른 금속음으로 시간을 유지하며, 크래시는 '촤아' 하는 긴 잔향으로 새 구간의 시작을 알린다."
+    },
+    "articulations": [
+      {
+        "id": "rimshot",
+        "name": "Rimshot",
+        "ko": "스틱으로 스네어 막과 금속 테(rim)를 동시에 때린다. '빡' 하고 귀를 찌르는 큰 소리가 나서 록 백비트의 기본 타법으로 쓴다.",
+        "suno": "Play the snare drum with loud rimshots, the stick hitting the head and the rim at the same time for a cracking, cutting backbeat."
+      },
+      {
+        "id": "cross-stick",
+        "name": "Cross-stick (Side stick)",
+        "ko": "스틱을 스네어 막 위에 눕혀 놓고 손잡이 쪽 끝으로 테만 친다. 나무 블록 같은 작은 '딱' 소리가 나서 발라드와 보사노바에서 많이 쓴다.",
+        "suno": "Play a gentle groove with cross-stick on the snare drum, the stick laid across the head clicking against the rim, a soft woody click instead of a full snare hit."
+      },
+      {
+        "id": "ghost-notes",
+        "name": "Ghost notes",
+        "ko": "백비트 사이사이에 스네어를 아주 작게 쳐서 들릴락 말락 한 음을 채운다. 펑크와 R&B 그루브의 탄력이 이 작은 음들에서 나온다.",
+        "suno": "Play a groove filled with very quiet ghost notes on the snare drum between loud backbeats, subtle and bouncy."
+      },
+      {
+        "id": "hihat-open-close",
+        "name": "Open / Closed hi-hat",
+        "ko": "왼발 페달로 하이햇 두 장을 여닫는다. 닫힌 하이햇은 짧은 '칫' 소리를, 열린 하이햇은 '치이' 하고 길게 끄는 소리를 내며, 열었다가 다시 닫는 순간이 그루브의 강세가 된다.",
+        "suno": "Play a hi-hat pattern that alternates tight closed hi-hat notes with open hi-hat accents that are closed again by the foot pedal."
+      },
+      {
+        "id": "ride-bell",
+        "name": "Ride cymbal: bow and bell",
+        "ko": "라이드 심벌의 넓은 면(bow)을 치면 '팅' 하는 고른 금속음이 나고, 가운데 볼록한 종(bell)을 치면 '땡' 하고 뚫고 나오는 종소리가 난다.",
+        "suno": "Play a steady ride cymbal pattern, first on the bow of the cymbal for a smooth ping, then on the bell for a bright, cutting bell tone."
+      },
+      {
+        "id": "flam",
+        "name": "Flam",
+        "ko": "두 스틱을 거의 동시에 떨어뜨리되 한쪽이 아주 조금 먼저 닿게 친다. 한 번의 타격이 두툼하고 번진 듯한 소리가 된다.",
+        "suno": "Play snare drum flams, two strokes landing almost together with a tiny gap, giving each hit a thick, smeared attack."
+      },
+      {
+        "id": "buzz-roll",
+        "name": "Buzz roll",
+        "ko": "스틱을 막에 눌러 여러 번 튕기게 하면서 양손을 번갈아 끊김 없는 '쉬이' 소리를 만든다. 곡의 시작이나 전환에서 긴장을 쌓는 데 쓴다.",
+        "suno": "Play long buzz rolls on the snare drum, the sticks pressed into the head for a continuous sizzling roll that swells and resolves."
+      },
+      {
+        "id": "brushes",
+        "name": "Brushes",
+        "ko": "가는 철사 묶음으로 된 브러시(wire brush)로 스네어 막을 둥글게 쓸고 가볍게 친다. '샤아' 하는 마찰음이 깔려 재즈 발라드와 어쿠스틱 곡에 부드러운 리듬을 준다.",
+        "suno": "Play the drum kit with wire brushes, sweeping circles on the snare head for a soft swishing sound with light brush taps on the beats."
+      },
+      {
+        "id": "tom-fill",
+        "name": "Tom fill",
+        "ko": "높은 랙 탐에서 시작해 낮은 플로어 탐까지 내려오며 빠르게 쳐서 구간 전환을 알린다. 탐마다 음높이가 달라 짧은 선율처럼 들린다.",
+        "suno": "Play descending drum fills across the toms, from the high rack tom down to the floor tom, ending on a crash cymbal."
+      },
+      {
+        "id": "cymbal-choke",
+        "name": "Cymbal choke",
+        "ko": "크래시 심벌을 친 직후 손으로 움켜쥐어 잔향을 끊는다. 소리가 갑자기 멈추는 효과로 브레이크나 강조에 쓴다.",
+        "suno": "Play loud crash cymbal hits that are immediately grabbed and choked by hand, cutting the ring off abruptly."
+      }
+    ],
+    "dynamics": {
+      "overview": "드럼은 세게 칠수록 음량만 커지는 것이 아니라 막과 심벌의 고배음이 늘어 음색이 밝고 공격적으로 바뀐다. Drum Kit Designer도 velocity에 따라 다른 샘플 층을 재생하므로 이 변화를 MIDI로 그대로 재현할 수 있다. 그루브의 생동감은 큰 소리 자체보다 강한 음과 약한 음(ghost note)의 대비에서 나온다.",
+      "techniques": [
+        {
+          "id": "roll-crescendo",
+          "name": "Roll crescendo",
+          "ko": "스네어 롤을 아주 여리게 시작해 점점 키운 뒤 크래시 심벌로 터뜨린다. 셈여림이 커질수록 스네어 줄 잡음이 어떻게 두꺼워지는지 듣는다.",
+          "suno": "Play a snare drum roll that begins pianissimo, builds steadily to fortissimo and explodes into a crash cymbal hit."
+        },
+        {
+          "id": "accent-groove",
+          "name": "Accents vs ghost notes",
+          "ko": "같은 16분음표 패턴 안에서 강세 음과 고스트 노트의 크기 차이를 극단적으로 벌린다. 강약 대비만으로 그루브가 얼마나 살아나는지 듣는다.",
+          "suno": "Play a sixteenth-note groove with strongly accented hits contrasting against barely audible ghost notes, emphasizing dynamic contrast."
+        },
+        {
+          "id": "verse-chorus",
+          "name": "Verse to chorus build",
+          "ko": "사이드 스틱과 닫힌 하이햇으로 조용한 벌스를 치다가 필인을 거쳐 림숏·열린 하이햇·크래시의 큰 후렴으로 넘어간다. 같은 키트가 내는 에너지의 폭을 듣는다.",
+          "suno": "Play a quiet verse groove with cross-stick and closed hi-hat, then a short fill into a loud chorus with rimshots, open hi-hat and crash cymbals."
+        },
+        {
+          "id": "cymbal-swell",
+          "name": "Mallet cymbal swell",
+          "ko": "부드러운 말렛으로 심벌을 빠르게 굴려 '쉬이익' 하고 부풀어 오르는 소리를 만든다. 발라드의 도입부나 클라이맥스 직전에 쓴다.",
+          "suno": "Play a cymbal swell with soft mallets, rolling on a ride or crash cymbal from silence to a roaring shimmer."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "rock-backbeat",
+        "name": "Rock backbeat",
+        "ko": "킥이 1·3박, 스네어가 2·4박, 하이햇이 8분음표를 맡는 대중음악의 기본 리듬이다.",
+        "suno": "Play a steady rock backbeat groove with kick drum on beats one and three, snare on two and four and eighth-note hi-hats, as it would drive a band, but performed alone."
+      },
+      {
+        "id": "fills-transitions",
+        "name": "Fills and transitions",
+        "ko": "4마디나 8마디의 끝에 필인을 넣어 다음 구간이 시작됨을 알린다. 편곡의 구조를 귀로 표시하는 역할이다.",
+        "suno": "Play four bars of a steady groove and end every fourth bar with a tom fill that lands on a crash cymbal, marking section changes, performed alone."
+      },
+      {
+        "id": "swing-time",
+        "name": "Jazz swing time",
+        "ko": "라이드 심벌의 스윙 리듬과 2·4박의 하이햇 페달로 재즈 앙상블의 시간을 유지한다.",
+        "suno": "Play a jazz swing time feel on the ride cymbal with the hi-hat pedal on beats two and four and light feathered bass drum, as it would support a jazz combo, but performed alone."
+      },
+      {
+        "id": "funk-groove",
+        "name": "Funk sixteenth groove",
+        "ko": "당김음 킥, 고스트 노트, 16분음표 하이햇으로 몸을 움직이게 하는 펑크 그루브를 만든다. 베이스와 맞물리는 역할이다.",
+        "suno": "Play a tight sixteenth-note funk groove with syncopated kick drum, crisp snare backbeats, ghost notes and small open hi-hat accents, as it would lock in with a bass player, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "킥의 비터 어택('탁')과 몸통 울림('둥')이 어떤 비율로 섞였는지 들어 본다. 현대 록 키트는 어택이 앞서고, 빈티지 소울 키트는 둔탁한 몸통 울림이 앞선다.",
+      "스네어 줄 잡음의 꼬리가 얼마나 길게 남는지 확인한다. 이 꼬리 길이가 키트의 시대감과 장르감을 크게 좌우한다.",
+      "하이햇이 닫힌 소리와 열린 소리 사이를 얼마나 섬세하게 오가는지, 그리고 박을 8분음표로 쪼개는지 16분음표로 쪼개는지 듣는다.",
+      "고스트 노트처럼 아주 작게 친 스네어가 큰 백비트 사이를 어떻게 채우는지 확인한다.",
+      "룸 마이크 잔향이 많은 키트와 건조한 키트를 비교하면 같은 패턴도 크기와 거리감이 완전히 다르게 들린다."
+    ],
+    "confusedWith": [
+      {
+        "id": "drum-machine",
+        "tip": "드럼 머신은 같은 음을 반복해도 매번 똑같은 샘플이 나오고 박이 격자에 딱 맞는다. 실제 드럼 키트는 칠 때마다 어택과 음색이 미세하게 달라지고, 심벌 잔향이 다음 타격과 자연스럽게 겹친다."
+      },
+      {
+        "id": "cajon",
+        "tip": "카혼은 킥 역할의 저음과 스네어 역할의 고음을 나무 상자 하나로 내므로 하이햇이나 심벌 같은 금속성 고역이 없다. 금속 잔향이 들리면 드럼 키트다."
+      }
+    ],
+    "references": [
+      { "title": "When the Levee Breaks", "by": "Led Zeppelin", "why": "계단 공간에서 녹음한 John Bonham의 거대한 룸 드럼 사운드의 교과서다." },
+      { "title": "Rosanna", "by": "Toto", "why": "Jeff Porcaro의 하프타임 셔플로, 고스트 노트가 그루브를 어떻게 채우는지 들을 수 있다." },
+      { "title": "Funky Drummer", "by": "James Brown", "why": "Clyde Stubblefield의 드럼 브레이크로, 16분음표 고스트 노트 펑크 그루브의 원형이다." },
+      { "title": "Take Five", "by": "The Dave Brubeck Quartet", "why": "Joe Morello가 5/4박 위에서 브러시·스틱·솔로를 오가며 재즈 드럼의 표현 폭을 보여 준다." }
+    ],
+    "suno": {
+      "noun": "drum kit",
+      "descriptor": "punchy acoustic drum kit with a deep kick, crisp snare and bright hi-hats and cymbals",
+      "loop": "steady two-bar backbeat groove with eighth-note hi-hats",
+      "excludeAdd": ["bass guitar", "guitar", "drum machine"],
+      "excludeRemove": ["drums", "percussion"],
+      "registerOverride": "Play each part of the kit one at a time, clearly separated, from the lowest to the highest: kick drum, floor tom, rack toms, snare drum, then closed hi-hat, ride cymbal and crash cymbal.",
+      "explore": [
+        {
+          "title": "1970년대 룸 사운드 록",
+          "goal": "큰 공간에서 녹음한 킥·스네어의 거대한 울림이 그루브의 무게를 어떻게 바꾸는지 듣는다.",
+          "style": "Solo drum kit playing a slow, heavy 1970s hard rock groove, booming kick drum, huge snare backbeat and washy crash cymbals, the whole kit ringing in a large stone room. Only one drum kit is playing. Recorded with distant room microphones, no other instruments. Instrumental, 72 BPM."
+        },
+        {
+          "title": "고스트 노트 펑크",
+          "goal": "작게 친 고스트 노트와 큰 백비트의 대비가 만드는 탄력을 집중해서 듣는다.",
+          "style": "Solo drum kit tight funk groove with syncopated kick drum, crisp snare backbeats surrounded by many quiet ghost notes, sixteenth-note hi-hats with small open accents. Only one drum kit is playing. Dry, close-miked studio recording, no bass, no guitar. Instrumental, 98 BPM."
+        },
+        {
+          "title": "브러시 재즈 발라드",
+          "goal": "스틱 대신 브러시로 쓸고 칠 때 드럼 키트가 얼마나 부드러워지는지 듣는다.",
+          "style": "Solo drum kit jazz ballad played with wire brushes, slow circular sweeps on the snare head, soft feathered bass drum and gentle hi-hat on two and four. Only one drum kit is playing. Warm, intimate small-room recording, no piano, no bass. Instrumental, 60 BPM."
+        },
+        {
+          "title": "하프타임 셔플",
+          "goal": "셋잇단 고스트 노트와 3박 백비트가 만드는 느긋하면서 튀는 셔플 감각을 익힌다.",
+          "style": "Solo drum kit half-time shuffle groove, triplet ghost notes on the snare, shuffled hi-hat pattern and a heavy backbeat on beat three, relaxed and deep in the pocket. Only one drum kit is playing. Dry, close-miked studio recording. Instrumental, 86 BPM."
+        },
+        {
+          "title": "메탈 더블 베이스",
+          "goal": "두 개의 킥 페달로 만드는 빠른 저역 연타와 공격적인 심벌 강세로 드럼 키트의 극단적인 에너지를 듣는다.",
+          "style": "Solo drum kit modern metal performance, fast double bass drum sixteenth notes, powerful snare hits, china cymbal accents and rapid tom fills, tight and aggressive. Only one drum kit is playing. Punchy, close-miked studio recording, no guitars. Instrumental, 180 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Drum Kit/SoCal",
+          "hint": "Logic Drummer의 팝 록 드러머 Kyle이 쓰는 키트다. 깨끗하고 펀치 있는 현대 팝·록 사운드라서 어떤 곡에서도 무난한 출발점이 된다."
+        },
+        {
+          "path": "Drum Kit/Brooklyn",
+          "hint": "인디 록 드러머 Gavin이 쓰는 키트다. 다듬어진 팝 록 키트보다 날것에 가까운 질감이라 인디·개러지 계열 곡에 어울린다."
+        },
+        {
+          "path": "Drum Kit/Portland",
+          "hint": "얼터너티브·인디 록 드러머 Aidan이 쓰는 키트다. SoCal보다 어둡고 거친 질감이라 밴드 사운드에 묵직하게 섞인다."
+        },
+        {
+          "path": "Drum Kit/Heavy",
+          "hint": "하드 록 드러머 Anders가 쓰는 키트다. 큰 킥과 두꺼운 스네어, 넓은 룸 울림으로 하드 록과 메탈의 무게감을 낸다."
+        },
+        {
+          "path": "Drum Kit/Motown Revisited",
+          "hint": "드러머 Benny가 쓰는 1960년대 모타운 소울 풍 키트다. 막을 뮤트한 듯 둔탁하고 짧은 빈티지 소리라 소울·R&B 리듬에 어울린다."
+        },
+        {
+          "path": "Drum Kit/Retro Rock",
+          "hint": "드러머 Logan이 쓰는 1970년대 클래식 록 풍 키트다. 큰 탐과 넓은 룸 울림으로 그 시대 록의 크기를 낸다."
+        },
+        {
+          "path": "Drum Kit/Liverpool",
+          "hint": "드러머 Parker가 쓰는 1960년대 브리티시 비트 풍 키트다. 작고 둔탁한 빈티지 소리라 비틀스 시대 팝의 질감을 낸다."
+        },
+        {
+          "path": "Drum Kit/East Bay",
+          "hint": "펑크 록 드러머 Max가 쓰는 키트다. 밝고 공격적인 소리로 빠른 8비트 펑크에 어울린다."
+        },
+        {
+          "path": "Drum Kit/Neo Soul",
+          "hint": "드러머 Curtis가 쓰는 네오 소울 키트다. 건조하고 따뜻한 소리라 힙합·R&B 계열의 느긋한 그루브에 어울린다."
+        },
+        {
+          "path": "Drum Kit/Four on the Floor",
+          "hint": "드러머 Nikki가 쓰는 댄스 록·디스코 풍 키트다. 매 박 킥을 밟는 four on the floor 패턴에 맞춘 타이트한 소리다."
+        },
+        {
+          "path": "Drum Kit/Speakeasy",
+          "hint": "재즈 드러머 Tyrell이 쓰는 키트다. 라이드 심벌이 시간을 이끄는 재즈 클럽 풍 곡에 쓴다."
+        },
+        {
+          "path": "Drum Kit/z01 Producer Kits/SoCal+",
+          "hint": "SoCal의 Producer Kit 버전이다. 킥·스네어·탐·오버헤드·룸 마이크를 각각 별도 채널로 나눠 믹싱을 세밀하게 조절할 수 있고, 다른 키트의 조각으로 교체할 수도 있다."
+        },
+        {
+          "path": "Drum Kit/z01 Producer Kits/Unmixed+",
+          "hint": "이펙트 처리를 거의 하지 않은 Producer Kit이다. 가공되지 않은 원음에 가까워서 각 키트 조각 자체의 음색을 공부하거나 처음부터 직접 믹싱할 때 쓴다."
+        }
+      ],
+      "tips": "먼저 SoCal로 기본 음색을 익힌 뒤, 같은 MIDI 패턴을 Brooklyn·Portland·Heavy·Motown Revisited로 바꿔 가며 들으면 키트마다 시대감과 장르감이 어떻게 달라지는지 바로 비교할 수 있다. 패턴을 직접 찍지 않으려면 Drummer 트랙을 만들고 드러머(연주 스타일)와 키트를 따로 고른다. 믹스에서 킥·스네어·룸 소리를 따로 다듬어야 하면 이름 끝에 +가 붙은 Producer Kit을 쓴다. 전자음 드럼은 이 항목이 아니라 drum-machine 항목에서 다룬다."
+    },
+    "midi": { "kind": "drumkit", "note": 38 }
+  },
+  {
+    "id": "timpani",
+    "family": "percussion",
+    "nameKo": "팀파니",
+    "nameEn": "Timpani",
+    "aka": ["Kettledrums", "Pauken"],
+    "summary": "구리 솥(kettle) 위에 막을 씌운, 음높이가 있는 북. 페달로 막의 장력을 바꿔 음을 조율하며, 오케스트라에서 으르렁거리는 저음 롤과 결정적인 강타로 화성의 뿌리와 극적인 긴장을 함께 만든다.",
+    "mechanism": "펠트로 감싼 말렛으로 막을 치면 막이 진동하고, 반구형 케틀 안의 공기가 막의 여러 진동 모드를 거의 배음 관계로 끌어당겨 북인데도 뚜렷한 음높이가 들린다. 페달로 막의 장력을 높이면 음이 올라가므로 연주 중에도 음을 바꾸거나 미끄러뜨릴 수 있다. 막의 가장자리에서 손바닥 너비쯤 안쪽이 표준 타점이며, 정중앙을 치면 음높이가 흐려지고 둔한 소리가 난다. 보통 크기가 다른 4대(대략 32·29·26·23인치)를 한 연주자가 맡는다.",
+    "range": {
+      "low": "D2",
+      "high": "C4",
+      "lowMidi": 38,
+      "highMidi": 60,
+      "sweetSpot": "F2–F3",
+      "sweetLowMidi": 41,
+      "sweetHighMidi": 53,
+      "notes": "이조 없음(실음 기보), 낮은음자리표. 표준 4대의 대략적 음역은 32인치 D2–A2, 29인치 F2–C3, 26인치 Bb2–F3, 23인치 D3–A3이고, C4까지 올리려면 20인치 안팎의 작은 피콜로 팀파니가 필요하다. 각 북은 자기 음역의 가운데에서 가장 잘 울리고, 양 끝에서는 막이 너무 느슨하거나 팽팽해 소리가 탁해진다. Logic Pro는 가온 C를 C3로 표기하므로 최저음 D2(MIDI 38)는 Logic 화면에서 D1으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["울리는 resonant", "둥근 round", "천둥 같은 thunderous", "깊은 deep", "극적인 dramatic", "무게감 있는 weighty"],
+      "low": "D2–A2(가장 큰 북)는 '두웅' 하고 바닥을 울리는 깊은 저음이다. 롤로 치면 멀리서 천둥이 우르릉거리는 느낌이 나고, 음높이보다 무게감이 먼저 들린다.",
+      "mid": "A2–D3는 음높이가 가장 또렷하고 둥글게 울리는 구간이다. 오케스트라에서 으뜸음과 딸림음을 번갈아 치는 고전적인 역할이 대부분 여기서 이뤄진다.",
+      "high": "E3 이상은 막이 팽팽해져 어택이 단단하고 잔향이 짧아진다. 음높이는 더 분명하지만 큰 북 특유의 깊은 울림은 줄어든다."
+    },
+    "articulations": [
+      {
+        "id": "single-stroke",
+        "name": "Single stroke",
+        "ko": "표준 타점을 펠트 말렛으로 한 번 치고 울림이 사라질 때까지 둔다. 팀파니의 둥근 음높이와 긴 감쇠를 그대로 들을 수 있다.",
+        "suno": "Play single, well-spaced timpani strokes at the normal playing spot, letting each note ring and decay completely before the next."
+      },
+      {
+        "id": "roll",
+        "name": "Roll",
+        "ko": "양손으로 빠르게 번갈아 쳐서 한 음을 지속시킨다. 스네어처럼 스틱을 튕기는 버즈 롤이 아니라 한 번씩 또박또박 치는 single-stroke 롤이어서 '우르르' 하는 둥근 지속음이 된다.",
+        "suno": "Play long sustained timpani rolls with rapid alternating single strokes, a smooth, continuous rumble on one pitch."
+      },
+      {
+        "id": "pedal-glissando",
+        "name": "Pedal glissando",
+        "ko": "롤을 하면서 페달을 밟아 막의 장력을 바꾸면 음높이가 '우웅' 하고 미끄러진다. 20세기 이후 작품에서 극적인 효과로 쓴다.",
+        "suno": "Play a timpani roll while moving the pedal so the pitch slides smoothly up and then back down, a dramatic swooping glissando."
+      },
+      {
+        "id": "secco",
+        "name": "Secco (damped)",
+        "ko": "치자마자 손가락이나 손바닥으로 막을 눌러 울림을 끊는다. 짧고 단단한 '퉁' 소리만 남는다.",
+        "suno": "Play short damped timpani notes, each stroke immediately muffled by the hand on the head, dry and punchy with no ring."
+      },
+      {
+        "id": "wooden-sticks",
+        "name": "Wooden sticks",
+        "ko": "펠트 대신 나무 머리 말렛으로 친다. 어택이 '딱' 하고 날카로워져 바로크·고전 음악의 또렷한 리듬에 어울린다.",
+        "suno": "Play crisp, articulate rhythms with hard wooden timpani sticks, sharp attacks and clear pitch, in a baroque style."
+      },
+      {
+        "id": "two-drums",
+        "name": "Two drums together",
+        "ko": "두 대의 북을 양손으로 동시에 쳐서 옥타브나 5도 화음을 만든다. 한 연주자가 화음을 낼 수 있는 몇 안 되는 방법이다.",
+        "suno": "Play strong strokes on two timpani at once, sounding octaves and fifths together as booming double notes."
+      },
+      {
+        "id": "center-strike",
+        "name": "Center strike",
+        "ko": "막의 정중앙을 친다. 음높이를 만드는 진동 모드가 제대로 울리지 않아 둔한 '퍽' 소리가 나므로, 표준 타점과 비교해 팀파니의 음높이가 어디서 오는지 확인하는 데 좋다.",
+        "suno": "Play strokes at the very center of the timpani head for a dead, thudding sound with little pitch, alternating with strokes at the normal playing spot."
+      }
+    ],
+    "dynamics": {
+      "overview": "팀파니는 거의 들리지 않는 ppp 롤부터 오케스트라 전체를 뚫는 fff 강타까지 셈여림 폭이 가장 넓은 악기 중 하나다. 여리게 칠수록 음높이와 둥근 울림이, 세게 칠수록 '쾅' 하는 어택과 막의 잡음 성분이 앞에 선다. 말렛의 경도(부드러운 펠트, 단단한 펠트, 나무)가 셈여림만큼이나 음색을 바꾼다.",
+      "techniques": [
+        {
+          "id": "roll-crescendo",
+          "name": "Roll crescendo",
+          "ko": "거의 들리지 않는 롤에서 시작해 천둥 같은 fff까지 키운 뒤 한 번의 강타로 끝낸다. 셈여림이 커질수록 음높이보다 어택 잡음이 앞서는 변화를 듣는다.",
+          "suno": "Play a timpani roll that begins at a barely audible pianissimo rumble and grows into a thunderous fortissimo, ending with one heavy stroke."
+        },
+        {
+          "id": "fp-roll",
+          "name": "Fortepiano roll (fp)",
+          "ko": "세게 친 첫 타격 직후 바로 여린 롤로 떨어뜨렸다가 다시 키운다. 어택과 그 뒤의 지속음을 나눠 들을 수 있다.",
+          "suno": "Strike a loud accent, then immediately drop into a quiet sustained timpani roll, and crescendo again to the end."
+        },
+        {
+          "id": "mallet-hardness",
+          "name": "Mallet hardness",
+          "ko": "같은 음형을 부드러운 펠트, 단단한 펠트, 나무 말렛 순서로 바꿔 친다. 말렛이 단단해질수록 어택이 또렷해지고 울림은 짧게 느껴진다.",
+          "suno": "Play the same phrase first with soft felt timpani mallets for a round, blooming tone, then with hard felt and finally wooden sticks for an increasingly sharp attack."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "tonic-dominant",
+        "name": "Tonic–dominant bass",
+        "ko": "으뜸음과 딸림음 두 음을 번갈아 쳐서 종지와 화성의 뿌리를 강조한다. 고전파 교향곡에서 가장 흔한 팀파니 역할이다.",
+        "suno": "Play a classical timpani part alternating between the tonic and the dominant a fourth apart, reinforcing cadences with strong strokes, as it would support an orchestra, but performed alone."
+      },
+      {
+        "id": "climax-swell",
+        "name": "Dramatic swell to climax",
+        "ko": "긴 롤로 긴장을 쌓아 클라이맥스에서 결정적인 한 방으로 터뜨린다. 영화음악에서 장면의 정점을 표시한다.",
+        "suno": "Play a long timpani roll that swells into a climax and ends with a decisive final stroke, as if building tension at the peak of a film score, but performed alone."
+      },
+      {
+        "id": "ostinato",
+        "name": "Rhythmic ostinato",
+        "ko": "두세 개의 음으로 같은 리듬을 반복해 행진하는 듯한 불길한 추진력을 만든다.",
+        "suno": "Play a repeating rhythmic ostinato on two or three tuned timpani, steady and ominous like a march in a film score, but performed alone."
+      },
+      {
+        "id": "melodic-solo",
+        "name": "Melodic timpani passage",
+        "ko": "네 대의 북과 페달 조율을 이용해 짧은 선율을 연주한다. 팀파니가 리듬 악기를 넘어 선율 악기로 쓰이는 순간이다.",
+        "suno": "Play a short melodic phrase across four tuned timpani with pedal changes between phrases, as in a timpani solo passage."
+      }
+    ],
+    "listenFor": [
+      "롤에서도 특정 음이름을 흥얼거릴 수 있을 만큼 음높이가 또렷한지 확인한다. 음높이 없이 '우르르'만 들리면 오케스트라 베이스 드럼이다.",
+      "한 번 친 뒤 울림이 길게 이어지며 서서히 사라지는지 듣고, 손으로 막을 눌러 끊은 secco와 비교한다.",
+      "페달 글리산도에서 음이 '우웅' 하고 미끄러지는 소리는 팀파니만의 특징이다.",
+      "펠트 말렛과 나무 말렛의 어택 차이를 비교한다. 나무 말렛은 '딱' 하는 접촉음이 먼저 들리고 울림이 짧게 느껴진다.",
+      "fff 강타에서는 막의 잡음 성분이 섞이고 ppp 롤에서는 거의 순수한 저음 울림만 남는 대비를 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "orchestral-percussion",
+        "tip": "오케스트라 베이스 드럼(gran cassa)은 지름이 더 크고 음높이가 불분명한 '쿵'을 낸다. 롤을 들었을 때 음이름을 흥얼거릴 수 있으면 팀파니다."
+      },
+      {
+        "id": "taiko",
+        "tip": "타이코는 두꺼운 나무 채로 쳐서 '딱' 하는 어택이 훨씬 날카롭게 앞선다. 팀파니처럼 음이 미끄러지거나 특정 음으로 조율된 선율을 연주하지 않는다."
+      }
+    ],
+    "references": [
+      { "title": "Also sprach Zarathustra, Op. 30", "by": "Richard Strauss", "why": "도입부에서 팀파니가 으뜸음과 딸림음을 번갈아 내려찍는 장면은 팀파니 역할의 상징이다." },
+      { "title": "Symphony No. 9 in D minor, Op. 125", "by": "Ludwig van Beethoven", "why": "스케르초 악장에서 옥타브로 조율한 팀파니가 주제를 독주처럼 연주한다." },
+      { "title": "Symphonie fantastique, Op. 14", "by": "Hector Berlioz", "why": "'들판의 풍경' 끝에서 여러 팀파니가 화음 롤로 먼 천둥을 그린다." },
+      { "title": "Music for Strings, Percussion and Celesta, Sz. 106", "by": "Béla Bartók", "why": "페달 글리산도를 본격적으로 쓴 대표 작품이다." }
+    ],
+    "suno": {
+      "noun": "timpani",
+      "descriptor": "deep, resonant orchestral timpani with round felt-mallet strokes and booming rolls",
+      "loop": "repeating two-note tonic and dominant timpani figure",
+      "excludeAdd": ["string section", "brass section", "snare drum", "cymbals"],
+      "excludeRemove": ["drums", "percussion"],
+      "explore": [
+        {
+          "title": "으뜸음·딸림음 강타 팡파르",
+          "goal": "단단한 펠트 말렛으로 두 음을 번갈아 내려찍을 때 팀파니가 화성의 뿌리를 어떻게 세우는지 듣는다.",
+          "style": "Solo timpani dramatic fanfare rhythm, pounding alternating tonic and dominant notes, C and G, with powerful hard-felt strokes ringing in a large concert hall. Only one timpani player is playing. Concert hall recording, no orchestra. Instrumental, 60 BPM."
+        },
+        {
+          "title": "페달 글리산도 탐구",
+          "goal": "페달로 음이 미끄러지는 롤과 일반 롤을 비교해 팀파니만의 음높이 움직임을 익힌다.",
+          "style": "Solo timpani contemporary study exploring pedal glissandi, long rolls sliding slowly up and down in pitch, then sudden accents and quiet sustained rolls. Only one timpani player is playing. Close-miked, dry studio recording. Instrumental, slow free tempo around 60 BPM."
+        },
+        {
+          "title": "바로크 나무 말렛",
+          "goal": "나무 말렛의 날카로운 어택이 바로크 음악의 또렷한 리듬을 어떻게 만드는지 듣는다.",
+          "style": "Solo baroque timpani in the style of a festive court piece, crisp hard wooden sticks, rhythmic dotted figures on two drums tuned D and A. Only one timpani player is playing. Natural church acoustics, no trumpets. Instrumental, 100 BPM."
+        },
+        {
+          "title": "ppp 롤에서 fff 클라이맥스까지",
+          "goal": "하나의 긴 크레셴도 안에서 음높이 중심의 소리가 어택 중심의 소리로 바뀌는 과정을 따라간다.",
+          "style": "Solo timpani roll that starts at a barely audible whisper and grows over a long crescendo into a thunderous fortissimo climax, followed by several heavy single strokes. Only one timpani player is playing. Concert hall recording, no orchestra. Instrumental, 70 BPM."
+        },
+        {
+          "title": "네 대의 북으로 부르는 선율",
+          "goal": "부드러운 말렛과 페달 조율로 팀파니가 선율 악기처럼 노래하는 모습을 듣는다.",
+          "style": "Solo timpani melodic passage across four tuned drums, a short lyrical tune with soft felt mallets and pedal pitch changes between phrases, gentle and singing. Only one timpani player is playing. Close-miked, warm studio recording. Instrumental, 80 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Percussion/Timpani",
+          "hint": "구형 Orchestral 라이브러리의 팀파니 샘플 악기다. 건반마다 조율된 음이 놓여 있어 선율 악기처럼 음을 골라 치면 되고, velocity가 클수록 단단한 어택의 샘플이 나온다."
+        }
+      ],
+      "tips": "Logic 기본 라이브러리의 팀파니는 이 패치 하나뿐이고 Articulation Set이 없다. 따라서 롤은 같은 음을 32분음표로 빠르게 반복 입력하고 velocity를 조금씩 흔들어 만들고, 글리산도는 Pitch Bend로 그린다. 실제 연주자는 한 곡 안에서 보통 4~5개 음만 미리 조율해 두므로, 한 구간에 쓰는 음을 4개 이내로 제한하면 실제로 연주 가능한 팀파니 파트가 된다."
+    },
+    "midi": { "kind": "pitched" }
+  },
+  {
+    "id": "orchestral-percussion",
+    "family": "percussion",
+    "nameKo": "오케스트라 타악기",
+    "nameEn": "Orchestral Percussion",
+    "aka": ["Concert Percussion", "Snare Drum", "Concert Bass Drum (Gran Cassa)", "Crash Cymbals (Piatti)"],
+    "summary": "오케스트라 타악기 주자가 맡는 음높이 없는 타악기 묶음. 이 항목은 스네어 드럼(작은북), 콘서트 베이스 드럼(큰북), 크래시·서스펜디드 심벌을 중심으로 하며, 행진의 리듬부터 클라이맥스의 폭발까지 오케스트라의 타격과 광채를 담당한다.",
+    "mechanism": "콘서트 스네어 드럼은 아래쪽 막에 닿은 스네어 줄이 함께 떨려 건조하고 날카로운 '착' 소리를 내고, 레버로 줄을 떼면(snares off) 탐처럼 둔한 소리가 된다. 콘서트 베이스 드럼은 지름 80~100cm 안팎의 큰 막을 부드러운 말렛으로 쳐서 음높이 없는 깊은 저음 울림을 만든다. 크래시 심벌(piatti)은 청동 원판 두 장을 맞부딪치고, 서스펜디드 심벌은 한 장을 매달아 스틱이나 말렛으로 친다. 심벌의 진동은 배음이 정수배로 정렬되지 않은 비배음(inharmonic) 구조라 음높이 대신 금속성 광채가 길게 남는다.",
+    "range": {
+      "low": "B1",
+      "high": "A5",
+      "lowMidi": 35,
+      "highMidi": 81,
+      "sweetSpot": "B1–A3",
+      "sweetLowMidi": 35,
+      "sweetHighMidi": 57,
+      "notes": "음높이가 아니라 GM 드럼 맵 기준의 건반 배치다. 35번(B1)은 베이스 드럼, 38번(D2)은 스네어, 49번(C#3)과 57번(A3)은 크래시 심벌, 52번(E3)은 차이나 심벌, 55번(G3)은 스플래시, 80·81번(G#5·A5)은 트라이앵글이다. 이 항목의 핵심 악기가 35~57번에 모여 있어 그 구간을 sweet spot으로 잡았다. 오케스트라용 샘플 악기는 패치마다 배치가 다를 수 있으므로 Logic Orchestral Kit은 건반을 하나씩 눌러 실제 배치를 확인한다. Logic Pro는 가온 C를 C3로 표기하므로 38번 스네어는 Logic 화면에서 D1으로 보인다."
+    },
+    "timbre": {
+      "keywords": ["건조한 dry", "날카로운 crisp", "깊은 deep", "폭발적인 explosive", "반짝이는 shimmering", "장엄한 majestic"],
+      "low": "콘서트 베이스 드럼은 음높이 없이 공기를 미는 듯한 '둥' 소리를 낸다. 여리게 롤로 치면 멀리서 천둥이 치는 듯하고, 세게 한 번 치면 홀 전체가 흔들린다.",
+      "mid": "스네어 드럼은 스네어 줄 잡음이 섞인 건조하고 또렷한 소리로 행진 리듬과 롤을 담당한다. 드럼 키트의 스네어보다 높게 조율하고 줄이 촘촘해 더 날카롭고 짧게 들린다.",
+      "high": "크래시·서스펜디드 심벌이 고역의 광채를 만든다. 크래시 심벌을 맞부딪치면 '촤앙' 하는 폭발 뒤에 긴 금속성 잔향이 남고, 서스펜디드 심벌 롤은 점점 부풀어 오르는 파도 같은 소리를 낸다."
+    },
+    "articulations": [
+      {
+        "id": "snare-roll",
+        "name": "Snare roll (closed / buzz roll)",
+        "ko": "스틱을 막에 눌러 여러 번 튕기게 하는 buzz 롤을 양손으로 이어 끊김 없는 '쉬이' 소리를 만든다. 오케스트라 스네어의 가장 대표적인 소리다.",
+        "suno": "Play long, smooth concert snare drum buzz rolls, a continuous sizzling sound with no audible individual strokes."
+      },
+      {
+        "id": "rudiments",
+        "name": "Rudiments (flam, drag, paradiddle)",
+        "ko": "flam(두 타가 거의 겹침), drag(짧은 두 꾸밈타 뒤의 주타), paradiddle(오른손·왼손 순서를 섞는 기본 패턴) 같은 군악 기본 타법이다. 행진 리듬의 정확함과 박력이 여기서 나온다.",
+        "suno": "Play military-style concert snare drum rudiments, crisp flams, drags and paradiddles, precise and clearly articulated."
+      },
+      {
+        "id": "snares-off",
+        "name": "Snares off",
+        "ko": "레버로 스네어 줄을 떼고 친다. '착' 하는 잡음이 사라지고 탐처럼 속이 빈 '통' 소리가 되어, 장송 행진이나 어두운 장면에서 쓴다.",
+        "suno": "Play the snare drum with the snares disengaged, a hollow, tom-like tone without the sizzling buzz, slow and solemn."
+      },
+      {
+        "id": "bass-drum-stroke",
+        "name": "Bass drum single stroke",
+        "ko": "큰 콘서트 베이스 드럼을 부드러운 말렛으로 한 번씩 친다. 음높이 없는 깊은 '둥'이 길게 울리다 사라진다.",
+        "suno": "Play single strokes on a large concert bass drum with a soft beater, deep booming hits that ring and slowly fade."
+      },
+      {
+        "id": "bass-drum-roll",
+        "name": "Bass drum roll",
+        "ko": "말렛 두 개로 베이스 드럼을 빠르게 번갈아 쳐서 낮게 웅웅거리는 지속음을 만든다. 먼 천둥이나 불길한 예감을 그린다.",
+        "suno": "Play a rumbling roll on the concert bass drum with two soft mallets, like distant thunder."
+      },
+      {
+        "id": "crash-cymbals",
+        "name": "Crash cymbals (a due)",
+        "ko": "손에 든 오케스트라 크래시 심벌 두 장을 맞부딪친다. 폭발적인 첫 소리 뒤에 몇 초 동안 금속성 잔향이 이어진다.",
+        "suno": "Play loud clashes of a pair of hand-held orchestral crash cymbals, each clash ringing out with a long shimmering decay."
+      },
+      {
+        "id": "choked-cymbals",
+        "name": "Choked cymbals (secco)",
+        "ko": "크래시 심벌을 맞부딪친 직후 가슴에 대어 잔향을 끊는다. 짧고 건조한 '착' 소리만 남아 리듬 강조에 쓴다.",
+        "suno": "Play crash cymbal clashes that are immediately choked against the body, a short, dry splash with no ring."
+      }
+    ],
+    "dynamics": {
+      "overview": "오케스트라 타악기는 같은 악기로 ppp의 속삭이는 롤부터 fff의 폭발까지 매우 넓은 셈여림을 낸다. 스네어 롤과 서스펜디드 심벌 롤은 끊기지 않는 소리이므로 크레셴도로 긴장을 쌓는 데 쓰이고, 베이스 드럼과 크래시 심벌의 동시 강타는 그 긴장을 터뜨리는 정점이 된다.",
+      "techniques": [
+        {
+          "id": "snare-crescendo",
+          "name": "Snare roll crescendo",
+          "ko": "스네어 buzz 롤을 pp로 시작해 여러 마디에 걸쳐 ff까지 키우고 날카로운 강세 한 타로 끝낸다.",
+          "suno": "Play a concert snare drum buzz roll that begins pianissimo, swells to fortissimo over several bars, and ends with one sharp accented stroke."
+        },
+        {
+          "id": "cymbal-swell",
+          "name": "Suspended cymbal swell",
+          "ko": "매단 심벌을 털실 말렛으로 굴려 무음에서 굉음까지 부풀린다. 낮은 웅웅거림이 높은 '쉬이익'으로 넓어지는 변화를 듣는다.",
+          "suno": "Play a suspended cymbal roll with soft yarn mallets that swells from silence to a roaring shimmer, then let it ring out."
+        },
+        {
+          "id": "climax-hit",
+          "name": "Climax hit (bass drum + cymbals)",
+          "ko": "베이스 드럼 강타와 크래시 심벌을 함께 터뜨린 뒤 울림이 완전히 사라질 때까지 둔다. 오케스트라 클라이맥스의 정점이 되는 소리다.",
+          "suno": "Play a fortissimo climax, a concert bass drum stroke together with a crash cymbal clash, then let the sound ring and fade completely."
+        },
+        {
+          "id": "march-accents",
+          "name": "Accented march pattern",
+          "ko": "스네어로 행진 리듬을 치면서 특정 박에만 강한 강세를 주고 나머지는 작게 친다. 강세의 위치가 리듬의 성격을 정한다.",
+          "suno": "Play a march rhythm on the concert snare drum with strong accents on certain beats and soft unaccented notes in between."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "military-march",
+        "name": "Military march cadence",
+        "ko": "롤과 flam을 섞은 스네어 리듬으로 행진의 발걸음을 이끈다.",
+        "suno": "Play a crisp military march cadence on the concert snare drum with rolls and flams, as it would drive a marching band, but performed alone."
+      },
+      {
+        "id": "orchestral-climax",
+        "name": "Orchestral climax",
+        "ko": "서스펜디드 심벌과 베이스 드럼 롤로 긴장을 쌓아 거대한 크래시와 베이스 드럼 강타로 터뜨린다.",
+        "suno": "Play the percussion part of an orchestral climax, a long suspended cymbal and bass drum roll that crescendos into a massive crash cymbal and bass drum hit, as it would crown a full orchestra, but performed alone."
+      },
+      {
+        "id": "snare-ostinato",
+        "name": "Snare ostinato",
+        "ko": "작은 소리로 같은 리듬을 처음부터 끝까지 정확하게 반복해 곡 전체의 긴장을 붙잡는다.",
+        "suno": "Play a quiet, steady snare drum ostinato rhythm repeated over and over with absolute precision, like the snare part of a famous orchestral crescendo piece, but performed alone."
+      },
+      {
+        "id": "film-tension",
+        "name": "Film tension hits",
+        "ko": "드문드문 치는 베이스 드럼과 작은 심벌 스웰로 장면의 불안감을 만든다.",
+        "suno": "Play sparse, tense hits on the concert bass drum with occasional soft suspended cymbal swells, creating suspense like a film score, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "스네어 롤이 개별 타격 없이 '쉬이' 하는 연속음으로 이어지는지 확인한다. 개별 타격이 하나씩 들리면 스틱을 두 번씩 튕기는 open 롤이다.",
+      "콘서트 베이스 드럼은 드럼 키트의 킥보다 어택이 부드럽고 울림이 훨씬 길다. 비터 소리보다 공기가 밀려오는 울림이 먼저 들리는지 듣는다.",
+      "크래시 심벌을 맞부딪친 순간의 폭발과 그 뒤 몇 초간 이어지는 잔향을 나눠 듣고, 손으로 즉시 막은 choke와 비교한다.",
+      "서스펜디드 심벌 롤이 커질수록 낮은 웅웅거림에서 높은 '쉬이익'으로 배음이 넓어지는 과정을 따라간다.",
+      "스네어 줄을 뗀 소리와 붙인 소리를 비교해 스네어 줄이 음색에 더하는 잡음 성분을 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "drum-kit",
+        "tip": "드럼 키트의 스네어는 더 낮게 조율하고 룸 마이크로 두툼하게 녹음하는 반면, 콘서트 스네어는 높고 건조하게 '착' 소리를 낸다. 하이햇이 박을 쪼개는 소리가 들리면 드럼 키트다."
+      },
+      {
+        "id": "timpani",
+        "tip": "팀파니는 롤에서도 음높이가 또렷하다. 음이름을 흥얼거릴 수 없는 '우르르'라면 콘서트 베이스 드럼이다."
+      },
+      {
+        "id": "taiko",
+        "tip": "타이코는 두꺼운 나무 채로 쳐서 '딱' 하는 단단한 어택이 앞선다. 콘서트 베이스 드럼은 부드러운 말렛으로 쳐서 어택이 둥글고 울림만 깊게 남는다."
+      }
+    ],
+    "references": [
+      { "title": "Boléro", "by": "Maurice Ravel", "why": "스네어 드럼이 같은 리듬을 처음부터 끝까지 반복하며 거대한 크레셴도를 이끈다." },
+      { "title": "Symphony No. 7 in C major, Op. 60 \"Leningrad\"", "by": "Dmitri Shostakovich", "why": "1악장의 '침략' 주제에서 스네어 오스티나토가 점점 커지며 공포를 쌓는다." },
+      { "title": "Messa da Requiem: Dies irae", "by": "Giuseppe Verdi", "why": "엇박으로 내리치는 베이스 드럼 강타가 오케스트라 큰북의 위력을 보여 준다." },
+      { "title": "Lieutenant Kijé Suite, Op. 60", "by": "Sergei Prokofiev", "why": "멀리서 들리는 군악 스네어로 시작하고 끝나 콘서트 스네어의 음색을 또렷하게 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "orchestral percussion",
+      "descriptor": "crisp concert snare drum, deep concert bass drum and shimmering orchestral cymbals",
+      "loop": "steady military snare drum cadence with flams and short rolls",
+      "excludeAdd": ["drum kit", "timpani", "string section", "brass section"],
+      "excludeRemove": ["drums", "percussion"],
+      "registerOverride": "Play the instruments one at a time from lowest to highest, clearly separated: deep concert bass drum strokes, then concert snare drum strokes and a short roll, then a suspended cymbal, and finally a pair of crash cymbals clashing.",
+      "explore": [
+        {
+          "title": "스네어 오스티나토 크레셴도",
+          "goal": "같은 스네어 리듬이 아주 작은 소리에서 큰 소리로 자랄 때 스네어 줄 잡음이 어떻게 변하는지 듣는다.",
+          "style": "Solo concert snare drum playing a steady, precise ostinato rhythm in triple meter, starting extremely softly and growing very gradually louder over the whole piece. Only one snare drum is playing. Concert hall recording, no orchestra. Instrumental, 72 BPM."
+        },
+        {
+          "title": "군악 루디먼트",
+          "goal": "flam·drag·롤 같은 군악 기본 타법이 만드는 날카로운 정확함을 익힌다.",
+          "style": "Solo concert snare drum military cadence, crisp flams, drags, paradiddles and short closed rolls, sharp accents and precise marching rhythm. Only one snare drum is playing. Dry, close-miked studio recording. Instrumental, 116 BPM."
+        },
+        {
+          "title": "심벌 스웰과 큰북 롤",
+          "goal": "영화음악의 긴장감이 서스펜디드 심벌과 베이스 드럼 롤만으로 어떻게 만들어지는지 듣는다.",
+          "style": "Solo orchestral percussion film tension cue, slow suspended cymbal swells with soft mallets over a low rumbling concert bass drum roll, rising to a huge crash cymbal and bass drum hit. Only one percussionist is playing. Large hall recording, no orchestra. Instrumental, 60 BPM."
+        },
+        {
+          "title": "레퀴엠 풍 큰북 강타",
+          "goal": "엇박으로 내리치는 콘서트 베이스 드럼의 충격과 긴 울림을 집중해서 듣는다.",
+          "style": "Solo concert bass drum performance with violent offbeat fortissimo strokes, each hit leaving a long, deep boom in the hall, alternating with quiet rumbling rolls. Only one bass drum is playing. Concert hall recording, no choir, no orchestra. Instrumental, 80 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Percussion/Orchestral Kit",
+          "hint": "구형 Orchestral 라이브러리의 오케스트라 타악기 키트다. 콘서트 스네어·베이스 드럼·심벌 같은 음높이 없는 오케스트라 타악기를 한 패치에 건반별로 모아 두었다."
+        },
+        {
+          "path": "Synthesizer/Sound Effects/Cymbal Swell",
+          "hint": "신시사이저로 만든 심벌 스웰 효과음이다. 실제 서스펜디드 심벌 롤이 아니라 장면 전환용으로 가공된 소리라서 실제 악기와 비교하는 용도로 들어 본다."
+        }
+      ],
+      "tips": "Logic 기본 라이브러리의 오케스트라 타악기는 Orchestral Kit 하나에 모여 있고 Articulation Set이 없다. 스네어 롤은 같은 건반을 32분음표로 빠르게 반복 입력하고 velocity를 조금씩 흔들어 만든다. 서스펜디드 심벌 스웰은 심벌 롤을 같은 방식으로 입력한 뒤 velocity를 점점 키우거나 볼륨 오토메이션으로 크레셴도를 그린다. 영화음악식 효과가 필요할 때만 Cymbal Swell을 보조로 쓴다."
+    },
+    "midi": { "kind": "unpitched", "note": 38 }
+  },
+  {
+    "id": "congas-bongos",
+    "family": "percussion",
+    "nameKo": "콩가·봉고",
+    "nameEn": "Congas & Bongos",
+    "aka": ["Tumbadoras", "Conga drums", "Bongó"],
+    "summary": "아프로쿠바 음악의 손 타악기. 키가 큰 통에 가죽 막을 씌운 콩가와, 작은 북 두 개를 붙여 무릎 사이에 끼우는 봉고를 손바닥과 손가락으로 쳐서 따뜻하고 탄력 있는 리듬을 만든다.",
+    "mechanism": "맨손으로 막을 치기 때문에 손의 어느 부분으로 막의 어디를 치느냐가 음색을 정한다. 손가락 쪽 손바닥으로 막의 가장자리를 치고 바로 떼면 음높이가 들리는 open tone이, 손을 막에 남겨 두면 짧은 muted tone이, 손가락을 모아 채찍처럼 때리면 '착' 하는 slap이, 손바닥 아랫부분으로 가운데를 치면 낮은 bass tone이 난다. 콩가는 보통 크기가 다른 2~3대(큰 순서로 tumba, conga, quinto)를, 봉고는 큰 북(hembra)과 작은 북(macho) 한 쌍을 쓴다.",
+    "range": {
+      "low": "C4",
+      "high": "E4",
+      "lowMidi": 60,
+      "highMidi": 64,
+      "sweetSpot": "C4–E4",
+      "sweetLowMidi": 60,
+      "sweetHighMidi": 64,
+      "notes": "음높이가 아니라 건반 배치다. Logic Percussion 키트(Studio·Latin·Coffee Shop과 각 Producer Kit)는 60번(C4) Bongo High, 61번 Bongo Low, 62번 Conga High, 63번 Conga Low에 둔다. GM 표준은 60·61번 봉고, 62번 Mute Hi Conga, 63번 Open Hi Conga, 64번 Low Conga다. Performance 패치(Conga Performance·Bongos Performance)는 한 악기의 여러 타법을 넓은 건반 구간에 나눠 담아 배치가 다르므로 건반을 하나씩 눌러 open·slap·mute 위치를 확인한다. Logic Pro는 가온 C를 C3로 표기하므로 60번은 Logic 화면에서 C3로 보인다."
+    },
+    "timbre": {
+      "keywords": ["따뜻한 warm", "통통 튀는 bouncy", "나무 울림의 woody", "흙냄새 나는 earthy", "날카로운 snappy (slap)", "노래하는 singing (open tone)"],
+      "low": "가장 큰 콩가(tumba)의 open tone과 손바닥으로 친 bass tone은 '둥' 하고 낮게 울리며 리듬의 바닥을 받친다.",
+      "mid": "가운데 콩가의 open tone은 음높이가 분명한 '통' 소리로 tumbao 리듬의 선율 같은 골격을 만든다. 같은 북의 slap은 '착' 하고 높게 튀어 오른다.",
+      "high": "봉고는 콩가보다 훨씬 작고 팽팽해 '딱' 하고 높고 짧게 울린다. 작은 북(macho)을 손가락으로 빠르게 치는 martillo 리듬이 봉고 소리의 기본형이다."
+    },
+    "articulations": [
+      {
+        "id": "open-tone",
+        "name": "Open tone",
+        "ko": "손가락 쪽 손바닥으로 막의 가장자리를 치고 곧바로 떼서 막이 자유롭게 울리게 한다. 음높이가 '통' 하고 노래하듯 남는다.",
+        "suno": "Play clear, ringing open tones on the congas, the hand bouncing off the edge of the head so each note sings with a definite pitch."
+      },
+      {
+        "id": "slap",
+        "name": "Slap",
+        "ko": "손가락을 살짝 오므려 채찍처럼 막을 때린다. '착' 하는 높고 날카로운 소리로 리듬의 강세를 찍는다.",
+        "suno": "Play sharp, cracking conga slaps, a high, popping sound that cuts through like a whip, mixed with a few open tones."
+      },
+      {
+        "id": "muted-tone",
+        "name": "Muted tone",
+        "ko": "치고 나서 손가락을 막에 그대로 눌러 둔다. 음높이가 짧게 끊긴 '톡' 소리가 된다.",
+        "suno": "Play short muted tones on the conga, the fingers staying pressed on the head so each note is dry and clipped."
+      },
+      {
+        "id": "bass-tone",
+        "name": "Bass tone",
+        "ko": "손바닥 전체나 아랫부분으로 막의 가운데를 친다. 낮고 둥근 '둥' 소리가 리듬의 바닥을 받친다.",
+        "suno": "Play deep bass tones on the large conga, the full palm striking the center of the head for a low, round thump."
+      },
+      {
+        "id": "heel-toe",
+        "name": "Heel-toe (Manoteo)",
+        "ko": "손바닥 아랫부분(heel)과 손가락 끝(toe)을 시소처럼 번갈아 막에 대며 작게 친다. tumbao 리듬의 빈 박을 채우는 작은 소리다.",
+        "suno": "Play quiet heel-toe strokes on the conga, rocking the hand between the heel of the palm and the fingertips to fill the gaps of the rhythm."
+      },
+      {
+        "id": "martillo",
+        "name": "Martillo (bongo)",
+        "ko": "봉고에서 검지로 작은 북과 큰 북을 번갈아 치며 끊임없는 8분음표를 이어 가는 기본 패턴이다. martillo는 스페인어로 '망치'라는 뜻이다.",
+        "suno": "Play the steady bongo martillo pattern, continuous eighth notes hammered with the index fingers on the small and large bongo drums."
+      },
+      {
+        "id": "bongo-sticks",
+        "name": "Bongos with sticks",
+        "ko": "손 대신 가는 스틱으로 봉고를 친다. 어택이 '딱' 하고 더 밝고 날카로워 디스코와 팝 퍼커션에서 쓴다.",
+        "suno": "Play the bongos with thin sticks instead of hands, a sharper, brighter, clicking attack in a tight disco-style pattern."
+      }
+    ],
+    "dynamics": {
+      "overview": "손 타악기는 velocity만큼이나 어떤 타법으로 치느냐가 셈여림을 만든다. 같은 세기로 쳐도 slap은 귀에 강하게 꽂히고 muted tone은 작게 들리므로, 실제 연주자는 강한 음(open·slap)과 약한 음(heel-toe·muted)을 섞어 그루브의 강약을 짠다.",
+      "techniques": [
+        {
+          "id": "accent-contrast",
+          "name": "Accent contrast",
+          "ko": "큰 open tone과 slap이 아주 작은 heel-toe 위로 튀어나오게 친다. 강약 대비가 tumbao의 '노래'를 어떻게 만드는지 듣는다.",
+          "suno": "Play a conga groove where loud open tones and slaps stand out against very soft heel-toe and muted strokes."
+        },
+        {
+          "id": "roll-crescendo",
+          "name": "Hand roll crescendo",
+          "ko": "콩가를 양손으로 빠르게 번갈아 치는 롤을 아주 작게 시작해 강렬한 클라이맥스까지 키운다.",
+          "suno": "Play a fast hand roll on the congas that starts very soft and builds to a loud, intense climax ending with a slap."
+        },
+        {
+          "id": "solo-build",
+          "name": "Solo build",
+          "ko": "드문드문 작게 시작한 솔로가 점점 촘촘해지고 slap이 많아지며 커진다.",
+          "suno": "Play a conga solo that starts sparse and quiet, then gradually becomes denser and louder with more slaps and fast flurries."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "tumbao",
+        "name": "Tumbao groove",
+        "ko": "콩가의 기본 반주 리듬이다. heel-toe와 slap으로 앞부분을 채우고, 마디 끝의 두 open tone이 그루브의 노래를 만든다.",
+        "suno": "Play the classic conga tumbao pattern with heel-toe strokes, a slap on beat two and two open tones at the end of the bar, steady and swinging, as it would drive a salsa band, but performed alone."
+      },
+      {
+        "id": "bongo-martillo",
+        "name": "Bongo martillo groove",
+        "ko": "봉고의 martillo로 son과 살사 밴드의 박을 촘촘하게 채운다.",
+        "suno": "Play the steady bongo martillo pattern with small accents and short fills at phrase ends, as it would support a son cubano group, but performed alone."
+      },
+      {
+        "id": "pop-layer",
+        "name": "Pop and soul percussion layer",
+        "ko": "드럼 키트 아래에 깔리는 단순한 콩가 패턴으로 곡에 따뜻한 움직임을 더한다.",
+        "suno": "Play a relaxed, simple conga groove that would sit underneath a soul or pop song, supportive and steady, but performed alone."
+      },
+      {
+        "id": "quinto-solo",
+        "name": "Improvised solo (quinto)",
+        "ko": "가장 높은 콩가(quinto)로 slap과 빠른 연타를 섞어 즉흥 솔로를 친다. 룸바에서 춤꾼과 대화하는 역할이다.",
+        "suno": "Play an improvised conga solo on the high quinto drum with rapid slaps, rolls and syncopated phrases, as in a Cuban rumba, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "open tone은 음높이가 '통' 하고 남고 muted tone은 바로 끊기는지 비교한다.",
+      "slap이 open tone보다 높고 날카로운지 확인한다. slap이 또렷하게 튈수록 숙련된 연주로 들린다.",
+      "낮고 둥근 콩가와 높고 짧은 봉고를 음역으로 구분해 본다.",
+      "tumbao에서 마디 끝의 두 open tone이 그루브의 선율처럼 들리는지 듣는다.",
+      "손으로 친 봉고와 스틱으로 친 봉고의 어택 차이를 비교한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "cajon",
+        "tip": "카혼은 나무 상자를 쳐서 건조한 나무 소리가 나고 음높이 변화가 거의 없다. 콩가는 가죽 막이라 open tone에서 음높이가 노래하듯 남는다."
+      },
+      {
+        "id": "drum-kit",
+        "tip": "드럼 키트의 탐도 음높이가 있지만 스틱으로 쳐서 어택이 단단하고 균일하다. 손바닥이 막에 닿는 '찰싹' 소리와 손가락의 작은 소리가 섞이면 콩가·봉고다."
+      }
+    ],
+    "references": [
+      { "title": "Manteca", "by": "Dizzy Gillespie (with Chano Pozo)", "why": "Chano Pozo의 콩가가 재즈 빅밴드와 만나 아프로쿠바 재즈를 연 곡이다." },
+      { "title": "Afro Blue", "by": "Mongo Santamaría", "why": "콩가 연주자가 작곡하고 이끈 곡으로, 6/8 위에서 콩가가 노래하는 방식을 들을 수 있다." },
+      { "title": "Bongo Rock", "by": "Preston Epps", "why": "봉고가 주인공인 히트곡으로 봉고의 높고 짧은 음색이 또렷하다." },
+      { "title": "Sympathy for the Devil", "by": "The Rolling Stones", "why": "록 곡 전체를 콩가 그루브가 이끌어 팝·록 안의 콩가 역할을 보여 준다." }
+    ],
+    "suno": {
+      "noun": "conga and bongo set",
+      "descriptor": "warm, earthy Afro-Cuban hand drums with singing open tones and sharp slaps",
+      "loop": "repeating conga tumbao pattern with open tones and slaps",
+      "excludeAdd": ["drum kit", "timbales", "bass guitar", "horns"],
+      "excludeRemove": ["drums", "percussion"],
+      "registerOverride": "Play from the deepest to the highest sounds, one at a time and clearly separated: bass tones and open tones on the large tumba conga, then open tones and slaps on the middle conga, then the high quinto, and finally the large and small bongo drums.",
+      "explore": [
+        {
+          "title": "살사 tumbao",
+          "goal": "heel-toe·slap·open tone이 한 마디 안에서 어떻게 맞물려 그루브를 만드는지 듣는다.",
+          "style": "Solo congas playing a classic salsa tumbao on two drums, heel-toe strokes, crisp slaps and singing open tones, steady and swinging. Only one conga player is playing. Dry, close-miked studio recording, no band, no piano. Instrumental, 96 BPM."
+        },
+        {
+          "title": "룸바 quinto 즉흥",
+          "goal": "가장 높은 콩가가 즉흥으로 대화하듯 연주하는 룸바의 표현을 듣는다.",
+          "style": "Solo conga rumba guaguancó improvisation on three congas, the low drums holding the pattern while the high quinto improvises rapid slaps, rolls and syncopated calls. Only one conga player is playing. Natural room recording, no vocals, no clave. Instrumental, 110 BPM."
+        },
+        {
+          "title": "봉고 martillo와 연타",
+          "goal": "봉고의 높고 짧은 음색과 손가락 연타의 빠른 질감을 집중해서 듣는다.",
+          "style": "Solo bongos performance, steady martillo pattern with rapid finger rolls, sharp slaps on the small drum and open tones on the large drum, lively son cubano feel. Only one bongo player is playing. Dry, close-miked studio recording. Instrumental, 104 BPM."
+        },
+        {
+          "title": "1970년대 디스코 퍼커션",
+          "goal": "스틱 봉고와 콩가가 디스코 리듬에 밝은 움직임을 더하는 방식을 듣는다.",
+          "style": "Solo 1970s disco percussion on congas and stick-played bongos, tight syncopated patterns with bright clicking bongo accents and driving conga tones. Only one percussionist is playing. Dry, punchy studio recording, no drum kit, no bass. Instrumental, 120 BPM."
+        },
+        {
+          "title": "손기술 클로즈업",
+          "goal": "작은 heel-toe와 muted tone처럼 묻히기 쉬운 손 소리를 가까이에서 듣는다.",
+          "style": "Close-miked solo conga study focusing on soft heel-toe strokes, muted tones, ghost touches and occasional open tones, intimate and detailed. Only one conga player is playing. Very dry studio recording. Instrumental, 84 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Percussion/z02 Performance Patches/Conga Performance",
+          "hint": "콩가 하나를 여러 타법으로 녹음해 건반에 나눠 담은 Performance 패치다. open·slap·mute 같은 손 타법별 음색을 익히기에 가장 좋다."
+        },
+        {
+          "path": "Percussion/z02 Performance Patches/Conga Bright Performance",
+          "hint": "Conga Performance보다 밝고 날카로운 콩가다. 믹스 위로 또렷하게 떠야 할 때 고른다."
+        },
+        {
+          "path": "Percussion/z02 Performance Patches/Bongos Performance",
+          "hint": "손으로 친 봉고를 여러 타법으로 담은 Performance 패치다."
+        },
+        {
+          "path": "Percussion/z02 Performance Patches/Bongos Stick Performance",
+          "hint": "스틱으로 친 봉고다. '딱' 하는 밝은 어택이 디스코·팝 퍼커션에 어울린다."
+        },
+        {
+          "path": "Percussion/Latin",
+          "hint": "라틴 타악기를 한 키트에 모은 패치로, Logic Drummer의 라틴 퍼커셔니스트 Isabela가 이 키트를 쓴다. 60~63번에 봉고와 콩가가 있다."
+        },
+        {
+          "path": "Percussion/z01 Producer Kits/Latin+",
+          "hint": "Latin의 Producer Kit 버전이다. 밝은 콩가·봉고·팀발레스·카바사 등이 조각별 채널로 나뉘어 있어 하나씩 소리를 다듬을 수 있다."
+        },
+        {
+          "path": "World/Percussion/Latin Kit",
+          "hint": "World 라이브러리의 라틴 타악기 키트다. Percussion 폴더의 키트와 녹음이 달라 질감을 비교하는 용도로 들어 본다."
+        }
+      ],
+      "tips": "손 타법 하나하나를 익히는 데는 Conga Performance와 Bongos Performance가 가장 좋다. 곡 안에서 여러 라틴 타악기를 한 트랙에 빠르게 찍을 때는 Percussion/Latin이나 Latin+를 쓴다. 패턴을 직접 만들기 어렵다면 Drummer 트랙에서 퍼커셔니스트 Isabela(라틴)나 Quincy(팝)를 고르면 콩가·봉고 패턴을 자동으로 연주시킬 수 있다."
+    },
+    "midi": { "kind": "unpitched", "note": 62 }
+  },
+  {
+    "id": "cajon",
+    "family": "percussion",
+    "nameKo": "카혼",
+    "nameEn": "Cajón",
+    "aka": ["Cajon", "Box drum"],
+    "summary": "페루에서 생겨난 나무 상자 북. 연주자가 상자 위에 걸터앉아 앞판을 손으로 쳐서, 가운데의 낮은 '둥'과 모서리의 높은 '딱'으로 킥과 스네어 역할을 한 악기로 해낸다.",
+    "mechanism": "얇은 합판 앞판(tapa)을 손으로 치면 앞판이 진동하고, 상자 안 공기와 뒤판의 소리 구멍이 저음을 키운다. 빈 병 입구에 입김을 불면 '부웅' 하고 울리는 것과 같은 원리로, 이를 Helmholtz 공명이라고 한다. 가운데를 손바닥으로 치면 낮은 bass tone이, 위쪽 모서리를 손가락으로 치면 높은 slap tone이 난다. 현대 카혼은 앞판 안쪽에 스네어 줄이나 기타 줄을 대어 slap에 '치익' 하는 버즈를 더한 것이 많고, 전통 페루식 카혼에는 이 장치가 없다.",
+    "range": {
+      "low": "F#5",
+      "high": "G5",
+      "lowMidi": 78,
+      "highMidi": 79,
+      "sweetSpot": "F#5–G5",
+      "sweetLowMidi": 78,
+      "sweetHighMidi": 79,
+      "notes": "음높이가 아니라 Logic Percussion 키트(Studio·Latin·Coffee Shop과 각 Producer Kit)의 건반 배치다. 78번(F#5)이 Cajon Bass, 79번(G5)이 Cajon Snare(slap)다. GM 표준에는 카혼이 없어서 다른 음원으로 옮길 때는 bass를 킥 자리(36번)에, slap을 스네어 자리(38번)에 놓아 흉내 내기도 한다. Cajon Performance 패치는 여러 타법을 넓은 건반 구간에 나눠 담아 배치가 다르므로 건반을 눌러 확인한다. Logic Pro 표기로는 78번이 F#4로 보인다."
+    },
+    "timbre": {
+      "keywords": ["나무 울림의 woody", "건조한 dry", "탄력 있는 snappy", "따뜻한 warm", "어쿠스틱한 acoustic", "버즈 섞인 buzzy"],
+      "low": "앞판 가운데의 bass tone은 '둥' 하고 짧고 둥근 저음이다. 드럼 킥보다 가볍고 나무 질감이 강하다.",
+      "mid": "앞판 중간을 손바닥 전체로 치면 bass와 slap 사이의 '통' 소리가 나서 리듬의 중간 강세를 채운다.",
+      "high": "위쪽 모서리의 slap은 '딱' 하는 높고 날카로운 소리이며, 스네어 줄이 있는 카혼은 여기에 '치익' 하는 버즈가 붙어 스네어 드럼처럼 들린다."
+    },
+    "articulations": [
+      {
+        "id": "bass-tone",
+        "name": "Bass tone",
+        "ko": "손바닥으로 앞판 가운데를 친다. 낮고 둥근 '둥' 소리가 킥 드럼 역할을 한다.",
+        "suno": "Play deep bass tones on the cajon, the palm striking the center of the front plate for a round, low thump."
+      },
+      {
+        "id": "slap",
+        "name": "Slap (snare tone)",
+        "ko": "손가락으로 앞판 위쪽 모서리를 때린다. '딱' 하는 높은 소리에 스네어 줄의 버즈가 붙어 스네어 드럼 역할을 한다.",
+        "suno": "Play sharp cajon slaps at the top corners of the front plate, a crisp snare-like crack with buzzing snare wires."
+      },
+      {
+        "id": "ghost-notes",
+        "name": "Ghost notes (finger taps)",
+        "ko": "손가락 끝으로 앞판을 아주 작게 톡톡 친다. 큰 bass와 slap 사이를 채워 리듬을 촘촘하게 만든다.",
+        "suno": "Play a groove with soft fingertip ghost notes on the cajon filling the space between bass tones and slaps."
+      },
+      {
+        "id": "finger-roll",
+        "name": "Finger roll",
+        "ko": "손가락을 차례로 떨어뜨려 빠르게 굴리듯 친다. 짧은 필인이나 강세 앞의 장식으로 쓴다.",
+        "suno": "Play quick cajon finger rolls, the fingers dropping one after another in a fast rattling flurry before accented slaps."
+      },
+      {
+        "id": "heel-muting",
+        "name": "Heel muting",
+        "ko": "발뒤꿈치를 앞판에 대고 누르는 힘을 바꿔 소리를 막거나 음높이를 살짝 올린다. 울림이 짧아지고 소리가 건조해진다.",
+        "suno": "Play a cajon groove while pressing a heel against the front plate, changing the tone so some notes become tight, muted and slightly higher."
+      },
+      {
+        "id": "brushes",
+        "name": "Played with brushes",
+        "ko": "손 대신 브러시로 앞판을 쓸고 친다. '샤아' 하는 마찰음이 섞여 조용한 어쿠스틱 곡에 어울린다.",
+        "suno": "Play the cajon with wire brushes, soft swishing sweeps and light taps for a gentle acoustic groove."
+      }
+    ],
+    "dynamics": {
+      "overview": "카혼은 손으로 치는 악기라 손의 무게와 닿는 면적이 곧 셈여림이다. 같은 slap이라도 세게 치면 스네어 줄 버즈가 커지고, 여리게 친 고스트 노트는 리듬의 바탕이 된다. 언플러그드 무대에서 드럼 키트 대신 쓰는 만큼 작은 소리에서의 섬세함이 중요하다.",
+      "techniques": [
+        {
+          "id": "ghost-vs-accent",
+          "name": "Ghost notes vs accents",
+          "ko": "아주 작은 고스트 노트 사이로 큰 slap과 bass가 튀어나오게 친다. 강약 대비만으로 그루브가 얼마나 살아나는지 듣는다.",
+          "suno": "Play a cajon groove with barely audible ghost notes contrasting against loud, accented bass tones and slaps."
+        },
+        {
+          "id": "roll-crescendo",
+          "name": "Roll crescendo",
+          "ko": "손가락 롤을 작게 시작해 점점 키워 강한 slap으로 터뜨린다.",
+          "suno": "Play a cajon finger roll that starts very soft and grows louder until it explodes into a strong slap."
+        },
+        {
+          "id": "song-arc",
+          "name": "Verse to chorus arc",
+          "ko": "조용한 벌스에서는 손가락과 bass만, 큰 후렴에서는 강한 slap까지 써서 곡의 에너지 곡선을 만든다.",
+          "suno": "Play a quiet verse groove with soft bass tones and fingertips, then a loud chorus groove with strong snare-wire slaps."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "unplugged-backbeat",
+        "name": "Unplugged pop backbeat",
+        "ko": "1·3박의 bass와 2·4박의 slap으로 드럼 키트의 백비트를 대신한다. 어쿠스틱 무대의 가장 흔한 역할이다.",
+        "suno": "Play a simple pop backbeat on the cajon with deep bass tones on one and three and sharp slaps on two and four, as it would support an acoustic guitar singer, but performed alone."
+      },
+      {
+        "id": "flamenco",
+        "name": "Flamenco rhythm",
+        "ko": "빠른 slap과 강세로 플라멩코 기타와 춤을 몰아붙인다. 1970년대 후반 플라멩코에 들어온 뒤 대표 타악기가 되었다.",
+        "suno": "Play a fiery flamenco rumba pattern on the cajon with rapid slaps, flams and accents, as it would drive a flamenco guitar, but performed alone."
+      },
+      {
+        "id": "afro-peruvian",
+        "name": "Afro-Peruvian festejo",
+        "ko": "카혼의 고향인 페루 흑인 음악의 당김음 리듬이다. 전통 카혼은 스네어 줄 없이 건조한 나무 소리로 연주한다.",
+        "suno": "Play an Afro-Peruvian festejo rhythm on a traditional cajon without snare wires, syncopated and driving, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "bass tone이 드럼 킥보다 짧고 나무 질감이 강한지 비교한다.",
+      "slap에 스네어 줄의 '치익' 버즈가 붙어 있는지(현대식), 순수한 나무 '딱' 소리인지(전통 페루식) 구분한다.",
+      "작은 고스트 노트가 강한 slap 사이를 채우는 방식을 들어 본다.",
+      "손으로 친 어택이 스틱보다 부드럽고 손바닥이 닿는 '찰싹' 소리가 섞이는지 확인한다.",
+      "하이햇이나 심벌 같은 금속성 고역이 전혀 없다는 점을 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "drum-kit",
+        "tip": "드럼 키트는 하이햇과 심벌의 금속성 고역이 늘 함께 들린다. 킥·스네어 역할만 있고 금속 소리가 없으면 카혼이다."
+      },
+      {
+        "id": "congas-bongos",
+        "tip": "콩가는 가죽 막이라 open tone에서 음높이가 '통' 하고 노래하듯 남는다. 카혼은 나무판이라 음높이 변화가 적고 건조하다."
+      }
+    ],
+    "references": [
+      { "title": "Toro Mata", "by": "Caitro Soto", "why": "페루 흑인 음악의 대표곡으로, 카혼의 고향에서 쓰는 전통 리듬을 들을 수 있다." },
+      { "title": "Solo quiero caminar", "by": "Paco de Lucía Sextet", "why": "카혼이 플라멩코 앙상블에 자리 잡은 시기의 녹음으로, 기타와 맞물리는 카혼 리듬을 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "cajon",
+      "descriptor": "woody, punchy box drum with deep bass tones and crisp snare-wire slaps",
+      "loop": "repeating cajon backbeat with bass tones and slaps",
+      "excludeAdd": ["acoustic guitar", "drum kit", "flamenco guitar", "hand claps"],
+      "excludeRemove": ["drums", "percussion"],
+      "registerOverride": "Play from the deepest to the highest sounds, one at a time and clearly separated: deep bass tones in the center of the front plate, then mid tones, then sharp snare-wire slaps at the top corners, and finally quiet fingertip ghost notes.",
+      "explore": [
+        {
+          "title": "언플러그드 팝 그루브",
+          "goal": "카혼 하나가 드럼 키트의 킥과 스네어 역할을 어떻게 나눠 맡는지 듣는다.",
+          "style": "Solo cajon unplugged pop groove, deep bass tones on one and three, crisp snare-wire slaps on two and four, soft fingertip ghost notes in between. Only one cajon is playing. Dry, close-miked studio recording, no guitar, no vocals. Instrumental, 92 BPM."
+        },
+        {
+          "title": "플라멩코 룸바",
+          "goal": "빠른 slap·flam·강세가 플라멩코의 불꽃 같은 에너지를 어떻게 만드는지 듣는다.",
+          "style": "Solo cajon flamenco rumba, fiery rapid slaps, flams and syncopated accents, intense and driving. Only one cajon is playing. Natural room recording, no guitar, no hand claps. Instrumental, 130 BPM."
+        },
+        {
+          "title": "전통 페루 festejo",
+          "goal": "스네어 줄 없는 전통 카혼의 건조한 나무 소리와 아프로페루 리듬을 익힌다.",
+          "style": "Solo traditional Peruvian cajon without snare wires, Afro-Peruvian festejo rhythm, dry woody tones and syncopated accents. Only one cajon is playing. Warm, natural room recording, no guitar, no vocals. Instrumental, 112 BPM."
+        },
+        {
+          "title": "브러시 카혼 발라드",
+          "goal": "브러시로 연주할 때 카혼이 얼마나 부드러워지는지 손 연주와 비교한다.",
+          "style": "Solo cajon ballad played with wire brushes, soft swishing sweeps on the front plate, gentle bass tones and light accents. Only one cajon is playing. Intimate, close-miked recording. Instrumental, 68 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Percussion/z02 Performance Patches/Cajon Performance",
+          "hint": "카혼 하나를 여러 타법으로 녹음해 건반에 나눠 담은 Performance 패치다. bass·slap·고스트 노트 같은 타법별 음색을 익히기에 가장 좋다."
+        },
+        {
+          "path": "Percussion/Coffee Shop",
+          "hint": "어쿠스틱 카페 공연 느낌의 퍼커션 키트로, Logic Drummer의 퍼커셔니스트 Finn이 이 키트로 카혼 패턴을 친다. 78번이 Cajon Bass, 79번이 Cajon Snare다."
+        },
+        {
+          "path": "Percussion/z01 Producer Kits/Coffee Shop+",
+          "hint": "Coffee Shop의 Producer Kit 버전이다. Cajon Bass와 Cajon Snare가 별도 채널로 나뉘어 있어 저음과 slap을 따로 다듬을 수 있다."
+        },
+        {
+          "path": "Percussion/Studio",
+          "hint": "팝 스튜디오용 퍼커션 키트다. 같은 78·79번에 카혼이 있어 셰이커·탬버린과 함께 한 트랙에서 쓰기 좋다."
+        }
+      ],
+      "tips": "카혼의 손 타법을 익히려면 Cajon Performance를, 곡 안에서 셰이커·탬버린과 함께 빠르게 찍으려면 Coffee Shop 키트를 쓴다. 패턴을 직접 만들기 어렵다면 Drummer 트랙에서 퍼커셔니스트 Finn을 고르면 카혼 패턴을 자동으로 연주시킬 수 있다. Logic의 카혼 샘플은 스네어 줄이 있는 현대식 소리이므로 전통 페루식 건조한 카혼은 Suno로 따로 들어 본다."
+    },
+    "midi": { "kind": "unpitched", "note": 78 }
+  },
+  {
+    "id": "shakers-tambourine",
+    "family": "percussion",
+    "nameKo": "셰이커·탬버린",
+    "nameEn": "Shakers & Tambourine",
+    "aka": ["Shaker", "Maracas", "Caxixi", "Tambourine"],
+    "summary": "흔들고 두드려 리듬을 잘게 쪼개는 작은 손 타악기. 셰이커는 통 속 알갱이가 부딪히는 '착착' 소리로, 탬버린은 테에 달린 작은 금속 원판(jingle)의 '찰랑' 소리로 곡의 그루브에 반짝이는 고역을 더한다.",
+    "mechanism": "셰이커는 속이 빈 통(나무·금속·플라스틱·바구니·열매 껍질) 안의 모래·씨앗·구슬이 흔들 때마다 벽에 부딪혀 짧은 잡음을 낸다. 앞으로 밀 때와 뒤로 당길 때 알갱이가 벽에 부딪히는 순간이 강세가 된다. 탬버린은 둥근 테에 짝지은 얇은 금속 원판(jingle)을 달아, 흔들거나 손바닥으로 치면 원판끼리 부딪혀 '찰랑' 하는 금속성 소리를 낸다. 막이 있는 탬버린은 막을 칠 때 '탁' 하는 소리가 더해진다.",
+    "range": {
+      "low": "F#3",
+      "high": "B4",
+      "lowMidi": 54,
+      "highMidi": 71,
+      "sweetSpot": "F#3–A#4",
+      "sweetLowMidi": 54,
+      "sweetHighMidi": 70,
+      "notes": "음높이가 아니라 건반 배치다. GM과 Logic Percussion 키트 모두 54번(F#3)이 탬버린, 69번(A4)이 카바사, 70번(A#4)이 마라카스·셰이커 자리이고, Logic 키트는 59번(B3)에 슬레이 벨, 71번(B4)에 셰케레를 둔다. Drum Kit Designer 키트에서도 54번 탬버린과 70번 셰이커가 같은 자리다. Logic Pro는 가온 C를 C3로 표기하므로 70번은 Logic 화면에서 A#3로 보인다."
+    },
+    "timbre": {
+      "keywords": ["반짝이는 sparkly", "건조한 dry", "가벼운 airy", "찰랑거리는 jingly", "알갱이 같은 granular", "리드미컬한 rhythmic"],
+      "low": "알갱이가 크고 무거운 셰이커(씨앗을 그물로 엮은 셰케레, 큰 바구니 셰이커 caxixi)는 '쏴' 하는 두툼하고 어두운 잡음을 낸다.",
+      "mid": "일반 셰이커와 마라카스는 '착착' 하는 중고역 잡음으로 16분음표의 촘촘한 박을 만든다.",
+      "high": "탬버린의 금속 jingle은 '찰랑' 하는 가장 높은 대역을 차지해 백비트와 후렴의 에너지를 끌어올린다."
+    },
+    "articulations": [
+      {
+        "id": "shaker-sixteenths",
+        "name": "Shaker sixteenths (push-pull)",
+        "ko": "셰이커를 앞뒤로 흔들어 16분음표를 만든다. 밀 때와 당길 때 중 어느 쪽에 강세를 두느냐가 그루브의 성격을 정한다.",
+        "suno": "Play steady sixteenth notes on a shaker with a push-pull motion, accenting the off-beats so the groove breathes."
+      },
+      {
+        "id": "shaker-swirl",
+        "name": "Shaker swirl",
+        "ko": "셰이커를 원을 그리며 돌려 알갱이가 끊김 없이 굴러가는 '쏴아' 소리를 만든다. 구간 전환이나 크레셴도에 쓴다.",
+        "suno": "Play long shaker swirls, rotating the shaker in circles so the beads roll continuously into a smooth, washing sound."
+      },
+      {
+        "id": "maracas",
+        "name": "Maracas (alternating hands)",
+        "ko": "양손에 하나씩 든 마라카스를 번갈아 흔들어 또렷한 리듬을 낸다. 셰이커보다 알갱이 소리가 짧고 분명하다.",
+        "suno": "Play a pair of maracas with alternating hands, crisp and clearly articulated rhythmic shakes."
+      },
+      {
+        "id": "tambourine-shake",
+        "name": "Tambourine shake",
+        "ko": "탬버린을 손목으로 흔들어 jingle이 계속 '찰랑'거리게 한다. 후렴의 8분음표나 16분음표 반주에 쓴다.",
+        "suno": "Play continuous rhythmic tambourine shakes, the jingles rattling evenly in steady eighth notes."
+      },
+      {
+        "id": "tambourine-hit",
+        "name": "Tambourine hit",
+        "ko": "탬버린을 손바닥으로 쳐서 '착' 하는 짧은 강세를 낸다. 2·4박 백비트를 밝게 강조한다.",
+        "suno": "Play sharp tambourine hits with the palm on beats two and four, bright jingling accents with short shakes in between."
+      },
+      {
+        "id": "thumb-roll",
+        "name": "Thumb roll",
+        "ko": "젖은 엄지로 탬버린 막의 가장자리를 문질러 jingle이 길게 떨리는 롤을 만든다. 오케스트라에서 쓰는 고급 주법이다.",
+        "suno": "Play a tambourine thumb roll, the thumb rubbing along the edge of the head so the jingles shiver in a long continuous roll."
+      }
+    ],
+    "dynamics": {
+      "overview": "셰이커와 탬버린은 음량보다 강세(accent)의 위치가 중요하다. 같은 16분음표라도 어느 음을 세게 흔드느냐에 따라 그루브의 밀고 당김이 달라지고, 후렴에서 탬버린을 더하는 것만으로 곡의 에너지가 한 단계 올라간다.",
+      "techniques": [
+        {
+          "id": "accent-placement",
+          "name": "Accent placement",
+          "ko": "같은 셰이커 패턴에서 강세를 정박에 둘 때와 엇박에 둘 때를 번갈아 들려 준다.",
+          "suno": "Play a shaker pattern first accenting the downbeats, then shifting the accents to the off-beats, so the change in feel is clearly audible."
+        },
+        {
+          "id": "density-build",
+          "name": "Density build",
+          "ko": "탬버린을 4분음표 강세로 시작해 8분음표, 16분음표로 점점 촘촘하게 하며 커진다.",
+          "suno": "Play a tambourine part that starts with quiet quarter-note hits and builds through eighth notes to loud, continuous sixteenth-note shakes."
+        },
+        {
+          "id": "fade-out",
+          "name": "Fade out",
+          "ko": "셰이커 그루브를 그대로 유지하면서 점점 작아져 사라진다. 작아질수록 알갱이 하나하나의 질감이 드러난다.",
+          "suno": "Play a steady shaker groove that slowly fades from loud to a barely audible whisper."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "groove-layer",
+        "name": "Groove subdivision layer",
+        "ko": "드럼 위에 셰이커 16분음표를 얹어 곡에 끊임없는 움직임을 준다.",
+        "suno": "Play steady sixteenth notes on a shaker with off-beat accents, as it would add motion under a pop song, but performed alone."
+      },
+      {
+        "id": "backbeat-tambourine",
+        "name": "Backbeat tambourine",
+        "ko": "2·4박 탬버린으로 소울과 팝의 백비트를 밝게 강조한다. 1960년대 소울 녹음의 상징적인 소리다.",
+        "suno": "Play tambourine hits on beats two and four with short shakes in between, as it would brighten a 1960s soul groove, but performed alone."
+      },
+      {
+        "id": "chorus-lift",
+        "name": "Chorus lift",
+        "ko": "벌스에서는 드문드문, 후렴에서는 끊임없이 흔들어 곡의 에너지를 끌어올린다.",
+        "suno": "Play a tambourine part that starts sparse and becomes a continuous eighth-note shake for the chorus, lifting the energy, but performed alone."
+      },
+      {
+        "id": "samba-shaker",
+        "name": "Samba shaker (ganzá)",
+        "ko": "금속 원통 셰이커로 삼바의 빠른 16분음표를 몰아친다.",
+        "suno": "Play a fast samba shaker pattern on a metal tube shaker, driving sixteenth notes with strong accents, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "셰이커를 앞으로 밀 때와 뒤로 당길 때 중 어느 쪽에 강세가 있는지 들어 본다.",
+      "탬버린을 손바닥으로 친 '착'과 흔들기만 한 '찰랑'을 구분한다.",
+      "같은 패턴을 8분음표와 16분음표로 바꿨을 때 곡의 속도감이 어떻게 달라지는지 확인한다.",
+      "셰이커 알갱이의 재질(씨앗·모래·금속 구슬)에 따라 잡음의 밝기가 다른지 비교한다.",
+      "박이 완벽하게 같은 기계 루프와 미세하게 흔들리는 사람 연주를 비교해 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "drum-kit",
+        "tip": "하이햇도 16분음표 고역을 맡지만 금속 심벌이 닫히는 '칫' 소리라서 셰이커의 '착착' 알갱이 소리보다 날카롭고 짧다."
+      },
+      {
+        "id": "drum-machine",
+        "tip": "드럼 머신의 셰이커·탬버린 샘플은 매번 똑같은 소리가 반복된다. 사람이 흔든 셰이커는 강세와 알갱이 질감이 칠 때마다 조금씩 다르다."
+      }
+    ],
+    "references": [
+      { "title": "Bo Diddley", "by": "Bo Diddley", "why": "Jerome Green의 마라카스가 곡 전체를 끌고 가는, 마라카스 리듬의 대표 녹음이다." },
+      { "title": "Carmen: Chanson bohème", "by": "Georges Bizet", "why": "오케스트라 안에서 탬버린이 춤곡의 열기를 끌어올리는 방식을 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "shaker and tambourine",
+      "descriptor": "crisp, airy shaker with bright jingling tambourine accents",
+      "loop": "repeating sixteenth-note shaker groove with tambourine backbeat",
+      "excludeAdd": ["drum kit", "hi-hat", "acoustic guitar", "hand claps"],
+      "excludeRemove": ["percussion"],
+      "registerOverride": "Play from the darkest to the brightest sounds, one at a time and clearly separated: a large seed shaker, then a small sand shaker, then maracas, and finally the bright metal jingles of a tambourine, first shaken and then struck.",
+      "explore": [
+        {
+          "title": "팝 셰이커 16분음표",
+          "goal": "셰이커 하나가 만드는 밀고 당기는 그루브와 강세 위치의 효과를 듣는다.",
+          "style": "Solo shaker playing a steady pop groove in sixteenth notes, push-pull motion with soft off-beat accents, crisp and airy. Only one shaker is playing. Dry, close-miked studio recording, no drums, no guitar. Instrumental, 100 BPM."
+        },
+        {
+          "title": "소울 백비트 탬버린",
+          "goal": "2·4박 탬버린이 그루브를 얼마나 밝게 만드는지 듣는다.",
+          "style": "Solo tambourine 1960s soul backbeat, bright palm hits on beats two and four with short jingling shakes in between, energetic and joyful. Only one tambourine is playing. Vintage, slightly roomy studio recording, no drums. Instrumental, 112 BPM."
+        },
+        {
+          "title": "삼바 셰이커",
+          "goal": "빠른 16분음표 셰이커가 삼바의 추진력을 어떻게 만드는지 듣는다.",
+          "style": "Solo metal tube shaker playing a fast samba pattern, driving sixteenth notes with strong accents and occasional swirls. Only one shaker is playing. Dry, close-miked studio recording, no drums, no surdo. Instrumental, 104 BPM."
+        },
+        {
+          "title": "오케스트라 탬버린 썸 롤",
+          "goal": "탬버린의 jingle이 길게 떨리는 썸 롤과 손가락 연타를 가까이에서 듣는다.",
+          "style": "Solo concert tambourine study, delicate thumb rolls with shivering jingles, crisp finger taps and bright accented hits, in a classical dance style. Only one tambourine is playing. Concert hall recording, no orchestra. Instrumental, 120 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Percussion/z02 Performance Patches/Shaker 1 Performance",
+          "hint": "셰이커 하나를 여러 흔들기 방식으로 담은 Performance 패치다. 밀기·당기기 같은 동작별 소리를 건반에 나눠 담았다."
+        },
+        {
+          "path": "Percussion/z02 Performance Patches/Shaker 2 Performance",
+          "hint": "Shaker 1과 다른 셰이커의 Performance 패치다. 두 패치를 같은 MIDI로 번갈아 들으며 알갱이 질감이 곡에 맞는 쪽을 고른다."
+        },
+        {
+          "path": "Percussion/z02 Performance Patches/Tambourines Performance",
+          "hint": "탬버린을 흔들기·치기 등 여러 타법으로 담은 Performance 패치다."
+        },
+        {
+          "path": "Percussion/Studio",
+          "hint": "팝 스튜디오용 퍼커션 키트로, Logic Drummer의 퍼커셔니스트 Quincy가 이 키트로 셰이커(70번)와 탬버린(54번) 패턴을 친다."
+        },
+        {
+          "path": "Percussion/z01 Producer Kits/Studio+",
+          "hint": "Studio의 Producer Kit 버전이다. Shaker Studio·Tambourine·Cabasa·Shekere·Sleigh Bells가 조각별 채널로 나뉘어 있다."
+        },
+        {
+          "path": "Percussion/z01 Producer Kits/Coffee Shop+",
+          "hint": "어쿠스틱 카페 느낌의 Producer Kit이다. 바구니 셰이커(Shaker Caxixi)와 딤플 jingle 탬버린(Tambourine Dimple)이 들어 있어 Studio+보다 부드럽고 자연스럽다."
+        },
+        {
+          "path": "Percussion/z01 Producer Kits/Latin+",
+          "hint": "라틴 Producer Kit이다. 마라카스와 빈티지 탬버린(Tambourine Vintage)이 들어 있어 라틴 곡에 어울린다."
+        }
+      ],
+      "tips": "셰이커의 밀기·당기기 같은 동작별 소리를 익히려면 Performance 패치를 먼저 듣는다. 곡 안에서 셰이커와 탬버린을 한 트랙에 빠르게 찍으려면 Studio 키트(54번 탬버린, 70번 셰이커)를 쓰고, 패턴을 직접 만들기 어렵다면 Drummer 트랙에서 퍼커셔니스트 Quincy나 Finn을 고른다. 셰이커 16분음표는 velocity를 강세 패턴에 맞춰 크게 흔들어 주어야 기계적으로 들리지 않는다."
+    },
+    "midi": { "kind": "unpitched", "note": 70 }
+  },
+  {
+    "id": "taiko",
+    "family": "percussion",
+    "nameKo": "타이코",
+    "nameEn": "Taiko",
+    "aka": ["Wadaiko", "Japanese drums", "Kumi-daiko"],
+    "summary": "일본의 큰 북. 두꺼운 나무 채(bachi)로 소가죽 막을 강하게 내리쳐 몸을 울리는 묵직한 저음과 날카로운 타격을 낸다. 오늘날에는 여러 북을 여러 명이 함께 치는 kumi-daiko 공연으로 잘 알려져 있다.",
+    "mechanism": "나무 몸통 양쪽에 소가죽을 강하게 당겨 못으로 고정한 북(byō-uchi-daiko)이 대표적이다. 막의 장력을 연주 중에 조율하지 않으므로 음높이는 북의 크기로 정해진다. 두꺼운 bachi로 막 가운데를 치면 깊은 'don' 소리가, 나무 테두리(fuchi)를 치면 'ka' 하는 딱딱한 소리가 난다. 거대한 ō-daiko는 몸통 지름이 1m를 넘기도 하며, 큰 몸통 속 공기가 오래 울려 저음이 길게 남는다. 줄로 막을 조인 작은 shime-daiko는 높고 팽팽한 소리로 빠른 박을 이끈다.",
+    "range": {
+      "low": "B1",
+      "high": "D3",
+      "lowMidi": 35,
+      "highMidi": 50,
+      "sweetSpot": "B1–D3",
+      "sweetLowMidi": 35,
+      "sweetHighMidi": 50,
+      "notes": "음높이가 아니라 건반 배치다. GM 표준에는 타이코 전용 건반이 없어서 GM 음원으로 옮길 때는 큰 북을 킥 자리(35·36번)에, 중간·작은 북을 탐 자리(41~50번)에 놓아 흉내 낸다. Logic의 Taiko Drums 패치는 자체 배치를 쓰므로 건반을 하나씩 눌러 어떤 북과 타법이 어디 있는지 확인한다."
+    },
+    "timbre": {
+      "keywords": ["묵직한 heavy", "우렁찬 thunderous", "원초적인 primal", "날카로운 어택 sharp attack", "몸을 울리는 visceral", "장엄한 epic"],
+      "low": "ō-daiko는 공기를 밀어내는 깊은 저음으로 귀보다 몸이 먼저 느낀다. 울림이 길어 한 번 치면 공간 전체가 울린다.",
+      "mid": "중간 크기의 긴 통 북(nagadō-daiko)은 타이코 공연의 중심 소리로, 둥근 'don' 앞에 bachi의 단단한 어택이 또렷하다.",
+      "high": "shime-daiko는 '탁' 하는 높고 팽팽한 소리로 빠른 리듬을 잘게 쪼개 앙상블의 박을 이끈다. 테두리를 치는 ka 소리도 이 대역을 차지한다."
+    },
+    "articulations": [
+      {
+        "id": "don",
+        "name": "Don (center stroke)",
+        "ko": "bachi로 막 가운데를 크게 내리친다. 타이코의 기본 소리인 깊은 'don'이 길게 울린다.",
+        "suno": "Play big, full center strokes on a large taiko drum, deep booming hits that ring out in the room."
+      },
+      {
+        "id": "ka",
+        "name": "Ka (rim strike)",
+        "ko": "bachi로 북의 나무 테두리를 친다. '딱' 하는 건조한 나무 소리로 리듬의 빈 곳을 채우거나 강세를 준다.",
+        "suno": "Play dry, clicking strikes on the wooden rim of the taiko drum, interlocking with occasional deep center strokes."
+      },
+      {
+        "id": "tsu",
+        "name": "Tsu (light stroke)",
+        "ko": "손목만 써서 막을 가볍게 친다. 작고 부드러운 소리로 큰 타격 사이의 리듬을 잇는다.",
+        "suno": "Play light, quiet taiko strokes with small wrist movements, soft taps that connect the rhythm between big accented hits."
+      },
+      {
+        "id": "oroshi",
+        "name": "Oroshi (accelerating roll)",
+        "ko": "느린 타격에서 시작해 점점 빨라지며 롤로 이어진다. 타이코 공연의 도입과 클라이맥스에 쓰는 대표적인 표현이다.",
+        "suno": "Play an oroshi on the taiko drum, strokes that start slow and spaced, then accelerate steadily into a thundering roll."
+      },
+      {
+        "id": "shime-rhythm",
+        "name": "Shime-daiko rhythm",
+        "ko": "높고 팽팽한 shime-daiko로 빠르고 일정한 리듬을 친다. 큰 북의 긴 박 위에서 시간을 촘촘하게 유지한다.",
+        "suno": "Play fast, steady rhythms on a small, high-pitched, tightly tuned shime-daiko, crisp and driving."
+      }
+    ],
+    "dynamics": {
+      "overview": "타이코의 셈여림은 팔 전체와 몸의 움직임에서 나온다. 같은 북이라도 크게 휘둘러 친 ff는 공간을 압도하는 저음을, 손목만으로 친 작은 타격은 속삭이는 소리를 낸다. 공연에서는 아주 작은 소리에서 시작해 귀를 압도하는 소리까지 키우는 긴 크레셴도가 핵심 구조다.",
+      "techniques": [
+        {
+          "id": "oroshi-crescendo",
+          "name": "Oroshi crescendo",
+          "ko": "느리고 작은 타격이 빨라지면서 동시에 커져 천둥 같은 롤로 끝난다.",
+          "suno": "Play an accelerating taiko oroshi that starts soft and slow and grows into a thunderous, fast fortissimo roll."
+        },
+        {
+          "id": "contrast",
+          "name": "Soft and loud contrast",
+          "ko": "작은 tsu 연타 사이에 갑자기 거대한 don을 터뜨린다. 강약의 낙차가 타이코의 극적인 힘이다.",
+          "suno": "Play quiet, delicate taiko strokes interrupted by sudden, enormous fortissimo hits."
+        },
+        {
+          "id": "ma-silence",
+          "name": "Impact and silence (ma)",
+          "ko": "한 번 크게 친 뒤 울림이 완전히 사라질 때까지 침묵한다. 일본 음악의 '간(ma)', 즉 소리 사이의 비어 있는 시간이 긴장을 만든다.",
+          "suno": "Play single massive taiko strikes separated by long silences, letting each boom decay completely before the next."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "epic-film",
+        "name": "Epic film percussion",
+        "ko": "느리고 거대한 타격으로 전투 장면이나 예고편의 긴장을 쌓는다.",
+        "suno": "Play massive, slow taiko hits with long gaps, building tension like an epic battle scene in a film score, but performed alone."
+      },
+      {
+        "id": "matsuri",
+        "name": "Festival rhythm (matsuri)",
+        "ko": "축제 행렬을 이끄는 흥겹고 꾸준한 리듬이다.",
+        "suno": "Play a driving Japanese festival rhythm on taiko, steady and celebratory, as it would lead a street matsuri, but performed alone."
+      },
+      {
+        "id": "kumi-daiko-solo",
+        "name": "Kumi-daiko solo break",
+        "ko": "빠른 교대 타격, 테두리 소리, 폭발적인 강세를 섞어 기교를 보여 주는 독주 구간이다.",
+        "suno": "Play a virtuosic taiko solo with fast alternating strokes, rim clicks and explosive accents, as in a kumi-daiko performance, but by one player."
+      }
+    ],
+    "listenFor": [
+      "막 가운데를 친 깊은 don과 테두리를 친 날카로운 ka를 구분한다.",
+      "오케스트라 큰북보다 어택이 훨씬 단단하고 '딱' 하는 채 소리가 먼저 들리는지 확인한다.",
+      "점점 빨라지며 커지는 oroshi를 찾는다.",
+      "큰 북의 울림이 다음 타격과 겹치며 공간 전체가 울리는지 들어 본다.",
+      "높은 shime-daiko가 빠른 박을 쪼개는 동안 큰 북이 긴 박을 찍는 층 구조를 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "orchestral-percussion",
+        "tip": "콘서트 베이스 드럼은 부드러운 말렛으로 쳐서 어택이 둥글고 울림만 깊게 남는다. '딱' 하는 단단한 나무 채 어택이 먼저 들리면 타이코다."
+      },
+      {
+        "id": "timpani",
+        "tip": "팀파니는 음높이가 분명하고 페달로 음을 바꾸거나 미끄러뜨린다. 타이코는 음높이가 고정되어 있고 선율보다 타격의 힘과 리듬이 중심이다."
+      }
+    ],
+    "references": [
+      { "title": "Yatai-bayashi", "by": "Traditional (Chichibu), Kodo repertoire", "why": "앉은 자세로 큰 북을 치는 지구력 넘치는 곡으로, Kodo 공연의 대표 레퍼토리다." },
+      { "title": "Monochrome", "by": "Maki Ishii", "why": "현대 작곡가가 타이코 앙상블을 위해 쓴 작품으로, 극도로 작은 소리에서 거대한 소리까지 이어지는 구조를 들을 수 있다." }
+    ],
+    "suno": {
+      "noun": "taiko drum",
+      "descriptor": "massive, booming Japanese taiko drum with sharp wooden stick attacks and long roomy resonance",
+      "loop": "repeating heavy taiko pattern with rim clicks",
+      "excludeAdd": ["shakuhachi", "shamisen", "drum kit", "electronic beats"],
+      "excludeRemove": ["drums", "percussion"],
+      "registerOverride": "Play the drums one at a time from lowest to highest, clearly separated: huge booming strokes on a giant o-daiko, then the middle nagado-daiko, then sharp high strokes on a small shime-daiko, and finally dry wooden rim clicks.",
+      "explore": [
+        {
+          "title": "ō-daiko의 거대한 울림",
+          "goal": "가장 큰 북의 저음과 긴 울림이 공간을 어떻게 채우는지 듣는다.",
+          "style": "Solo giant o-daiko drum, slow, enormous strikes with long resonant booms filling a large wooden hall, occasional rim clicks between hits. Only one taiko drummer is playing. Large hall recording, no flute, no vocals. Instrumental, 60 BPM."
+        },
+        {
+          "title": "oroshi와 축제 리듬",
+          "goal": "점점 빨라지는 oroshi에서 꾸준한 축제 리듬으로 넘어가는 흐름을 듣는다.",
+          "style": "Solo taiko performance opening with an accelerating oroshi roll that settles into a driving Japanese festival rhythm, don and ka strokes interlocking. Only one taiko drummer is playing. Natural outdoor-like ambience, no flute, no shouts. Instrumental, 120 BPM."
+        },
+        {
+          "title": "작은 소리와 침묵",
+          "goal": "아주 작은 tsu 타격과 긴 침묵 사이에서 터지는 강타의 낙차를 듣는다.",
+          "style": "Solo taiko meditation, very quiet light strokes and long silences, then sudden single thunderous hits that decay completely. Only one taiko drummer is playing. Close-miked, dry studio recording. Instrumental, slow free tempo around 60 BPM."
+        },
+        {
+          "title": "영화 예고편 타이코",
+          "goal": "영화음악에서 타이코가 만드는 긴장과 웅장함을 혼자 연주된 상태로 듣는다.",
+          "style": "Solo cinematic taiko performance, massive layered-feeling hits from one player on several drums, building tension into a powerful rhythmic climax. Only one taiko drummer is playing. Big, roomy epic recording, no orchestra, no synths. Instrumental, 90 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "World/Percussion/Taiko Drums",
+          "hint": "Japanese Traditional 패키지의 타이코 샘플 악기다. 큰 북용 공간 잔향(Big Drums 룸)이 기본으로 걸려 있어 바로 웅장한 소리가 난다."
+        }
+      ],
+      "tips": "Logic 기본 라이브러리의 타이코는 이 패치 하나뿐이다. 건반마다 북의 크기와 타법이 다르게 배치되어 있으므로 먼저 건반을 하나씩 눌러 큰 북과 테두리 소리의 위치를 메모한다. 영화음악식 웅장함이 필요하면 같은 패턴을 두 트랙에 나눠 하나는 큰 북 위주, 하나는 테두리와 작은 북 위주로 찍고 잔향의 양을 다르게 한다. Japanese Traditional 패키지가 설치되어 있지 않으면 샘플이 없으므로 Sound Library에서 내려받는다."
+    },
+    "midi": { "kind": "unpitched", "note": 36 }
+  }
+]

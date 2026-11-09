@@ -1,0 +1,2155 @@
+[
+  {
+    "id": "piccolo",
+    "family": "woodwinds",
+    "subgroup": "플루트족",
+    "nameKo": "피콜로",
+    "nameEn": "Piccolo",
+    "aka": [
+      "Ottavino",
+      "Flauto piccolo",
+      "Petite flûte"
+    ],
+    "summary": "플루트를 절반 크기로 줄인 오케스트라의 최고음 악기. 플루트보다 한 옥타브 높게 울리며, 고음에서는 오케스트라 전체를 뚫고 나오는 날카롭고 반짝이는 소리가 나고 저음에서는 의외로 여리고 소박한 소리가 난다.",
+    "mechanism": "플루트와 같은 원리로 소리를 낸다. 연주자가 취구(embouchure hole)의 건너편 가장자리에 가는 입김을 부딪치면, 공기 줄기가 가장자리 안팎으로 빠르게 흔들리며(edge tone) 관 속 공기 기둥을 진동시킨다. 관 길이가 플루트의 약 절반이라 모든 음이 한 옥타브 높고, 진동하는 리드가 없어서 배음이 적은 순수한 음색이 난다. 몸통은 나무(grenadilla)나 금속으로 만들며, 최저음은 기보상 D4로 플루트에 있는 C4·C#4 키가 없다.",
+    "range": {
+      "low": "D5",
+      "high": "C8",
+      "lowMidi": 74,
+      "highMidi": 108,
+      "sweetSpot": "D6–A7",
+      "sweetLowMidi": 86,
+      "sweetHighMidi": 105,
+      "notes": "옥타브 이조 악기다. 악보보다 한 옥타브 높게 소리 나며(기보 D4–C7, 실음 D5–C8), 덧줄이 너무 많아지지 않도록 높은음자리표에 한 옥타브 낮춰 적는다. B7·C8 근처의 최고음은 매우 날카롭고 여리게 불기 어려워서, 실전에서는 A7 정도까지가 편하다. Logic Pro는 가온 C를 C3로 표기하므로 피콜로 최저음 D5(MIDI 74)는 Logic 화면에서 D4로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "밝은 bright",
+        "날카로운 piercing",
+        "반짝이는 sparkling",
+        "새소리 같은 birdlike",
+        "가벼운 light",
+        "휘파람 같은 whistling"
+      ],
+      "low": "D5–D6 구간은 숨소리가 섞인 여리고 둥근 소리다. 음량이 작아서 오케스트라에서는 쉽게 묻히지만, 혼자 연주하면 나무 피리처럼 소박하고 맑게 들린다.",
+      "mid": "D6–D7 구간은 피콜로가 가장 자연스럽게 노래하는 구간으로, 새소리처럼 경쾌하고 반짝인다. 행진곡의 장식 선율이나 빠른 Trill이 가장 잘 사는 음역이다.",
+      "high": "D7 이상은 귀를 찌를 만큼 날카롭고 강렬하다. 이 음역은 오케스트라 전체가 fortissimo로 연주해도 그 위로 뚫고 나오며, 여리게 연주하기가 매우 어렵다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "혀로 끊지 않고 숨을 이어서 음과 음을 매끄럽게 연결한다. 피콜로의 맑고 가는 선율선이 가장 잘 드러난다.",
+        "suno": "Play a light, graceful melody with smooth legato phrasing, notes connected in one continuous breath.",
+        "logic": "Legato"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊어 낸다. 피콜로의 Staccato는 바늘 끝처럼 가늘고 또렷해서 리듬을 반짝이게 장식한다.",
+        "suno": "Play crisp, short staccato notes, each one sharply tongued and clearly separated, light and sparkling.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "double-tonguing",
+        "name": "Double / Triple Tonguing",
+        "ko": "혀를 '투-쿠(tu-ku)'나 '투-투-쿠(tu-tu-ku)'처럼 앞뒤로 번갈아 움직여, 혀를 한 방향으로만 쓸 때는 불가능한 빠른 반복음을 만든다. 행진곡과 스케르초에서 자주 들린다.",
+        "suno": "Play very fast repeated notes and rapid scales using double and triple tonguing, a brilliant, rattling articulation."
+      },
+      {
+        "id": "flutter-tongue",
+        "name": "Flutter-tongue",
+        "ko": "혀를 'ㄹㄹㄹ' 하고 굴리면서 불어 소리 전체가 떨리며 거칠게 끓게 만든다. 피콜로에서는 새의 지저귐이나 경보음 같은 효과가 난다.",
+        "suno": "Play sustained high notes with flutter-tonguing, rolling the tongue to give a buzzing, fluttering, birdlike texture."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 피콜로의 Trill은 새의 지저귐을 묘사하는 대표 수단이다.",
+        "suno": "Play long high notes decorated with fast, bright trills, like birdsong."
+      },
+      {
+        "id": "grace-notes",
+        "name": "Grace notes / Ornaments",
+        "ko": "주음 앞에 아주 짧은 꾸밈음을 붙인다. 군악대 피리(fife)처럼 경쾌하고 장난스러운 느낌이 난다.",
+        "suno": "Play a jaunty march tune decorated with quick grace notes and short ornaments, like a military fife."
+      }
+    ],
+    "dynamics": {
+      "overview": "피콜로는 음역에 따라 낼 수 있는 셈여림이 거꾸로 제한된다. 저음역에서는 세게 불어도 음량이 작고, 고음역에서는 여리게 불기가 어려워 소리가 저절로 강하고 날카로워진다. 그래서 pp의 고음과 ff의 저음은 피콜로에게 가장 어려운 주문이며, 이 비대칭을 귀로 확인하는 것이 핵심이다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 음 하나를 여리게 시작해 점점 키운 뒤 다시 줄인다. 셈여림이 커질수록 소리가 얼마나 빨리 날카로워지는지 듣는다.",
+          "suno": "Play long sustained notes in the middle register that start very softly, swell to loud, then fade away, repeated on several pitches."
+        },
+        {
+          "id": "pianissimo-high",
+          "name": "Pianissimo in the high register",
+          "ko": "고음역을 최대한 여리게 연주한다. 피콜로에게 가장 어려운 주문이라, 성공하면 공중에 떠 있는 듯한 가는 소리가 나고 실패하면 음정이 흔들린다.",
+          "suno": "Play a slow, floating melody very high and very softly, pianissimo throughout, delicate and airy."
+        },
+        {
+          "id": "accent",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 피콜로의 강세는 호루라기처럼 귀를 찌른다.",
+          "suno": "Play a lively phrase with sudden sharp accents on certain notes, piercing like a whistle."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "Vibrato 없이 시작해 점점 촘촘한 Vibrato를 더한다. 피콜로의 Vibrato는 음정이 크게 흔들려 보이지 않도록 플루트보다 좁고 빠르게 쓰는 편이다.",
+          "suno": "Play long notes that begin with no vibrato and gradually add a fast, narrow, shimmering vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "octave-doubling",
+        "name": "Octave doubling of the melody",
+        "ko": "오케스트라에서 플루트나 바이올린 선율을 한 옥타브 위에서 겹쳐 반짝임을 더한다. 피콜로의 가장 흔한 역할이다.",
+        "suno": "Play a bright, singing melody high above the staff, as if doubling an orchestral tune an octave higher to add sparkle, but performed alone."
+      },
+      {
+        "id": "march-obbligato",
+        "name": "March obbligato",
+        "ko": "행진곡에서 주선율 위를 빠른 음형과 Trill로 장식하는 독립 성부다. Sousa 행진곡의 피콜로 독주가 대표적이다.",
+        "suno": "Play a brilliant, fast-moving march obbligato full of runs, trills and grace notes, like the piccolo countermelody in a Sousa march, but performed alone."
+      },
+      {
+        "id": "birdsong",
+        "name": "Birdsong imitation",
+        "ko": "Trill·꾸밈음·짧은 도약으로 새소리를 묘사한다. 영화음악과 표제음악에서 자연 풍경을 그릴 때 쓴다.",
+        "suno": "Imitate birdsong with quick chirps, trills, grace notes and short leaps in the high register."
+      },
+      {
+        "id": "fife-tune",
+        "name": "Fife and drum tune",
+        "ko": "군악대 피리(fife)처럼 단순하고 씩씩한 선율을 분다. 역사극이나 군대 장면의 색채를 만든다.",
+        "suno": "Play a simple, spirited fife-and-drum style military tune with crisp tonguing, the kind heard at a parade, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "같은 선율을 플루트와 비교했을 때 피콜로가 정확히 한 옥타브 위에서 더 가늘고 날카롭게 들리는지 확인한다.",
+      "D7 이상의 최고음에서 소리가 귀를 찌르듯 날카로워지는 지점을 찾는다. 이 음역은 여리게 연주하기가 거의 불가능하다.",
+      "저음역(D5–D6)에서 숨소리가 섞이고 음량이 갑자기 작아지는지 들어 본다.",
+      "빠른 Staccato와 Double Tonguing에서 음 하나하나가 바늘 끝처럼 또렷하게 분리되는지 확인한다.",
+      "Trill과 꾸밈음이 새소리처럼 들리는지, 금속성 휘파람처럼 들리는지 음색의 질감을 메모한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "flute",
+        "tip": "피콜로는 플루트보다 정확히 한 옥타브 높게 울리고, 두 악기가 겹치는 D5–C7 구간에서도 피콜로가 더 가늘고 몸통 울림이 적다. 음형이 D5 아래로 내려가면 피콜로는 낼 수 없으므로 플루트다."
+      },
+      {
+        "id": "tin-whistle",
+        "tip": "틴 휘슬은 키가 없는 단순한 관이라 반음계 passage가 어색하고, 손가락으로 음을 끊는 아일랜드식 꾸밈음(cut·tap)과 숨소리 섞인 소박한 음색이 특징이다. 피콜로는 반음계를 고르게 오르내리고 Vibrato를 섞으며, 음색이 더 단단하고 날카롭다."
+      }
+    ],
+    "references": [
+      {
+        "title": "The Stars and Stripes Forever",
+        "by": "John Philip Sousa",
+        "why": "마지막 트리오에서 피콜로가 밴드 전체 위로 화려한 obbligato를 연주한다. 피콜로가 합주를 뚫고 나오는 투사력의 교과서다."
+      },
+      {
+        "title": "Concerto in C major, RV 443",
+        "by": "Antonio Vivaldi",
+        "why": "원래 flautino(소프라니노 리코더로 추정되는 작은 피리)를 위한 협주곡이지만 오늘날 피콜로 협주곡으로 가장 많이 연주된다. 빠른 음계와 Trill로 피콜로의 민첩함을 들을 수 있다."
+      },
+      {
+        "title": "Symphony No. 5 in C minor, Op. 67 — IV. Allegro",
+        "by": "Ludwig van Beethoven",
+        "why": "교향곡에 피콜로를 본격적으로 들여온 초기 사례로, 피날레의 총주 위에서 피콜로가 반짝이며 정점을 만든다."
+      },
+      {
+        "title": "Boléro",
+        "by": "Maurice Ravel",
+        "why": "중간 변주에서 호른과 첼레스타가 연주하는 선율 위에 두 대의 피콜로가 서로 다른 조로 평행하게 겹친다. 피콜로가 배음처럼 녹아들어 새로운 음색을 만드는 효과를 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "piccolo",
+      "descriptor": "bright, piercing, sparkling high flute tone, pure and whistle-like",
+      "loop": "repeating fast staccato figure with trills in the high register",
+      "excludeAdd": [
+        "orchestra",
+        "marching band",
+        "flute section"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "Sousa 행진곡 obbligato",
+          "goal": "행진곡에서 피콜로가 빠른 음형과 Trill로 선율을 장식하는 화려한 방식을 듣는다.",
+          "style": "Solo piccolo playing a brilliant march obbligato in the style of John Philip Sousa, fast runs, sparkling trills, crisp double tonguing and grace notes in the high register. Only one piccolo is playing. Dry, close-miked studio recording, no band, no drums. Instrumental, 120 BPM."
+        },
+        {
+          "title": "새소리 묘사",
+          "goal": "Trill·꾸밈음·Flutter-tongue으로 새소리를 그리는 피콜로의 묘사력을 듣는다.",
+          "style": "Solo piccolo imitating birdsong in a forest, quick chirps, fast trills, flutter-tongued calls and short playful leaps in the very high register. Only one piccolo is playing. Natural outdoor-like ambience, no other instruments. Instrumental, free tempo around 90 BPM."
+        },
+        {
+          "title": "저음역의 여린 피리",
+          "goal": "잘 쓰이지 않는 저음역(D5–D6)의 숨소리 섞인 부드러운 음색을 집중적으로 듣는다.",
+          "style": "Solo piccolo playing a quiet, simple folk melody only in its lowest register, soft and breathy, hollow and gentle like a wooden pipe, no high notes. Only one piccolo is playing. Intimate, close-miked dry recording. Instrumental, 70 BPM."
+        },
+        {
+          "title": "바로크 협주곡 passage",
+          "goal": "Vivaldi 스타일의 빠른 음계와 arpeggio로 피콜로의 민첩함을 듣는다.",
+          "style": "Solo piccolo baroque concerto passage in the style of Vivaldi, rapid scales, sequences and arpeggios with bright articulation and trills at cadences, unaccompanied. Only one piccolo is playing. Clean chamber recording, no strings, no harpsichord. Instrumental, 112 BPM."
+        },
+        {
+          "title": "Flutter-tongue과 최고음 비명",
+          "goal": "현대음악과 영화음악에서 쓰는 Flutter-tongue과 최고음의 날카로운 효과를 듣는다.",
+          "style": "Solo piccolo tense film cue, shrill flutter-tongued high notes, sudden piercing accents, fast chromatic flurries and sharp staccato bursts, nervous and agitated. Only one piccolo is playing. Dry, close-miked recording, no orchestra. Instrumental, 100 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Woodwinds/Piccolo",
+          "hint": "Logic 기본 오케스트라 라이브러리의 피콜로. Articulation Set은 Legato와 Staccato 두 가지뿐이라 단순하지만, 오케스트라 총주 위에 한 옥타브 위 겹침을 올릴 때는 이것으로 충분하다."
+        },
+        {
+          "path": "Orchestral/Woodwinds/Flute Solo",
+          "hint": "비교용 솔로 플루트. 같은 선율을 피콜로와 한 옥타브 차이로 겹쳐 쳐 보면 피콜로가 선율에 어떻게 반짝임을 더하는지 바로 들린다."
+        }
+      ],
+      "tips": "Logic에서 피콜로 패치는 Orchestral/Woodwinds/Piccolo 하나뿐이므로 주법 표현은 단순하다. 선율 겹침에는 Legato를, 리듬 장식에는 Staccato를 고르고, Trill이나 Flutter-tongue은 패치에 없으므로 Suno와 실제 녹음으로 익힌다. 편곡에서는 피콜로를 단독 선율보다 플루트나 바이올린 선율의 한 옥타브 위 겹침으로 쓰는 것이 가장 자연스럽고, D7 이상의 최고음은 아주 짧게만 쓴다. Logic에서는 건반으로 실음을 그대로 치면 되고, 악보로 뽑을 때만 한 옥타브 낮춰 적는 관례를 따른다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "flute",
+    "family": "woodwinds",
+    "subgroup": "플루트족",
+    "nameKo": "플루트",
+    "nameEn": "Flute",
+    "aka": [
+      "Concert flute",
+      "Transverse flute",
+      "Flauto",
+      "Flûte"
+    ],
+    "summary": "옆으로 들고 취구의 가장자리에 입김을 부딪쳐 소리 내는 리드 없는 목관악기. 배음이 적어 맑고 순수하며, 저음에서는 숨결 섞인 어두운 소리가, 고음에서는 밝고 화려한 소리가 난다.",
+    "mechanism": "연주자가 취구(embouchure hole)의 건너편 가장자리를 향해 가는 공기 줄기를 불면, 그 공기 줄기가 가장자리 안팎으로 빠르게 흔들리며(edge tone) 관 속 공기 기둥을 진동시킨다. 리드처럼 떨리는 고체가 없기 때문에 음색이 사인파에 가깝고 숨소리가 함께 들린다. 관은 음향적으로 양쪽이 열린 관처럼 동작하므로 같은 운지에서 입김을 빠르게 하면 한 옥타브 위로 넘어가고(overblowing), 키 장치(Boehm system)로 관의 유효 길이를 바꿔 음높이를 정한다. 대부분 은이나 니켈 합금 같은 금속으로 만들지만, 원래 나무로 만들었고 리드 대신 공기 줄기로 소리를 내는 관악기라서 목관악기로 분류된다.",
+    "range": {
+      "low": "C4",
+      "high": "C7",
+      "lowMidi": 60,
+      "highMidi": 96,
+      "sweetSpot": "G4–G6",
+      "sweetLowMidi": 67,
+      "sweetHighMidi": 91,
+      "notes": "이조 없음(실음 기보), 높은음자리표. 표준 C 플루트의 최저음은 C4이고, B 풋조인트(B foot joint)가 달린 악기는 B3까지 내려간다. C7 위의 음도 낼 수 있지만 매우 날카로워서 실전에서는 드물다. Logic Pro는 가온 C를 C3로 표기하므로 플루트 최저음 C4(MIDI 60)는 Logic 화면에서 C3로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "맑은 pure",
+        "숨결 섞인 breathy",
+        "부드러운 soft",
+        "밝은 bright",
+        "투명한 transparent",
+        "공기 같은 airy"
+      ],
+      "low": "C4–G4 구간은 숨소리가 많이 섞인 어둡고 신비로운 소리다. 음량이 작아서 다른 악기가 함께 연주하면 쉽게 묻히지만, 독주에서는 관능적이고 몽롱한 분위기를 만드는 데 탁월하다.",
+      "mid": "A4–A5 구간은 가장 부드럽고 노래하듯 흐르는 구간이다. 숨결과 음의 핵이 균형을 이루어 '플루트' 하면 떠오르는 맑은 소리가 난다.",
+      "high": "A5 이상은 밝고 화려하며 잘 뚫고 나온다. C6 위로 올라갈수록 점점 날카로워지고 여리게 부는 것이 어려워진다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "혀로 끊지 않고 한 호흡 안에서 음을 매끄럽게 잇는다. 플루트의 노래하는 선율이 가장 잘 드러난다.",
+        "suno": "Play a lyrical, flowing melody with smooth legato phrasing, long connected lines in one continuous breath.",
+        "logic": "Legato"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 플루트의 Staccato는 가볍고 통통 튀어서 리드 악기의 Staccato보다 부드럽게 들린다.",
+        "suno": "Play light, bouncy staccato notes, each one softly tongued and clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "double-tonguing",
+        "name": "Double / Triple Tonguing",
+        "ko": "혀를 '투-쿠(tu-ku)'처럼 앞뒤로 번갈아 움직여 빠른 반복음과 빠른 음계를 만든다. 입에 리드를 물지 않는 플루트는 목관악기 중에서 이 주법이 가장 자연스러운 악기다.",
+        "suno": "Play rapid repeated notes and fast scales with double and triple tonguing, brilliant and precise."
+      },
+      {
+        "id": "flutter-tongue",
+        "name": "Flutter-tongue",
+        "ko": "혀를 'ㄹㄹㄹ' 하고 굴리거나 목젖을 떨면서 불어 소리 전체가 떨리며 거칠게 끓게 만든다. 긴장감, 공포, 새소리 효과에 쓴다.",
+        "suno": "Play sustained notes with flutter-tonguing, a rolling, buzzing tremor running through the tone."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 플루트는 키 구조 덕분에 대부분의 Trill을 가볍고 고르게 낸다.",
+        "suno": "Play long notes decorated with fast, even trills between two adjacent pitches."
+      },
+      {
+        "id": "harmonics",
+        "name": "Harmonics",
+        "ko": "낮은 음의 운지를 그대로 둔 채 입김만 바꿔 배음을 낸다. 같은 높이의 일반 운지보다 가늘고 유리처럼 텅 빈 소리가 난다.",
+        "suno": "Play delicate flute harmonics, overblowing low fingerings to produce thin, hollow, glassy tones."
+      },
+      {
+        "id": "air-tone",
+        "name": "Air tone (Breath tone)",
+        "ko": "음의 핵을 줄이고 바람 소리를 일부러 많이 섞는다. 현대음악, 앰비언트, 영화음악에서 바람이나 숨결의 질감을 만들 때 쓴다.",
+        "suno": "Play with an intentionally breathy, airy tone, more wind noise than pitch, soft and whispering."
+      },
+      {
+        "id": "pitch-bend",
+        "name": "Pitch bend / Glissando",
+        "ko": "입술 각도를 바꾸거나 오픈 홀(open hole) 키의 구멍을 손가락으로 반쯤 열어 음을 미끄러뜨린다. 재즈와 월드뮤직 스타일의 표현에서 들린다.",
+        "suno": "Play an expressive melody with smooth pitch bends and short glissandos sliding between notes, in a jazzy, vocal style."
+      }
+    ],
+    "dynamics": {
+      "overview": "플루트는 리드가 없어서 셈여림의 폭이 다른 목관악기보다 좁다. 저음역은 세게 불어도 크게 키우기 어렵고, 고음역은 여리게 불기가 어렵다. 셈여림이 커질수록 숨소리의 비율이 줄고 음의 핵이 단단해지는 변화를 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 음을 아주 여리게 시작해 점점 키운 뒤 다시 줄인다. 음량이 커질 때 숨소리가 줄고 음색이 밝아지는지 듣는다.",
+          "suno": "Play one long sustained note that starts pianissimo, swells to forte, then fades back to silence, repeated on low, middle and high pitches."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "Vibrato 없이(non vibrato) 시작해 점점 넓고 빠른 Vibrato로 바꾼다. 플루트의 Vibrato는 입술이 아니라 횡격막과 목에서 숨의 압력을 출렁이게 해서 만든다.",
+          "suno": "Play long notes that begin completely straight without vibrato and gradually develop a warm, expressive vibrato."
+        },
+        {
+          "id": "subito-piano",
+          "name": "Subito piano",
+          "ko": "세게 연주하다가 갑자기 여리게 떨어뜨린다. 음량이 떨어지는 순간 음색이 밝음에서 숨결로 바뀌는 대비를 듣는다.",
+          "suno": "Play a phrase loudly and brightly, then suddenly drop to a hushed pianissimo, alternating several times."
+        },
+        {
+          "id": "accent",
+          "name": "Accent",
+          "ko": "특정 음에 강세를 준다. 플루트의 강세는 리드 악기보다 부드럽고, 숨이 '후' 하고 터지듯이 들린다.",
+          "suno": "Play a lively phrase with breathy, punchy accents on selected notes."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "lyrical-solo",
+        "name": "Lyrical solo melody",
+        "ko": "플루트가 주인공이 되는 서정적 독주다. 맑고 순수한 음색이 영화음악과 발라드의 감성을 만든다.",
+        "suno": "Play a tender, lyrical solo melody in the middle register, pure and singing, like the main theme of a gentle film score."
+      },
+      {
+        "id": "obbligato",
+        "name": "Decorative obbligato",
+        "ko": "주선율 위를 빠른 음형과 Trill로 장식하는 역할이다. 오케스트라와 팝 편곡에서 반짝이는 장식을 맡는다.",
+        "suno": "Play a decorative, fast-moving obbligato line full of runs and trills, floating above an imagined main melody, but performed alone."
+      },
+      {
+        "id": "jazz-flute",
+        "name": "Jazz flute solo",
+        "ko": "재즈와 라틴 재즈에서 즉흥 독주를 맡는다. 숨소리 섞인 어택과 Pitch bend가 섞인다.",
+        "suno": "Play a jazzy improvised flute solo with bluesy bends, breathy accents and swinging eighth notes, as it would sound in a Latin jazz combo, but performed alone."
+      },
+      {
+        "id": "arpeggio-figure",
+        "name": "Arpeggiated accompaniment figure",
+        "ko": "화음을 쪼갠 arpeggio를 반복해 반주의 움직임을 만든다. 오케스트라 목관 파트에서 흔한 질감이다.",
+        "suno": "Play flowing repeated arpeggio figures outlining chords, a light rippling texture like the woodwind accompaniment in an orchestra, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "음 하나하나에 섞인 숨소리(air noise)가 플루트와 리드 악기를 구분하는 가장 쉬운 단서다.",
+      "C4–G4 저음역에서 음량이 갑자기 작아지고 어두워지는지, A5 이상에서 밝고 화려해지는지 비교한다.",
+      "어택이 리드 악기처럼 '톡' 하고 터지지 않고 '후' 하는 숨과 함께 부드럽게 시작하는지 들어 본다.",
+      "Vibrato가 음정의 흔들림보다 음량의 출렁임에 가깝게 들리는지 확인한다.",
+      "Double Tonguing passage에서 빠른 반복음이 고르게 분리되는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "piccolo",
+        "tip": "음형이 D5 아래로 내려가면 피콜로는 낼 수 없으므로 플루트다. 같은 높이의 음에서는 플루트가 더 둥글고 숨소리가 많으며, 피콜로는 가늘고 날카롭다."
+      },
+      {
+        "id": "clarinet",
+        "tip": "중음역을 여리게 연주하면 둘 다 부드럽고 둥글다. 플루트는 어택에 숨소리가 섞이고, 클라리넷은 리드 때문에 어택이 또렷하며 저음역에서 속이 빈 듯한(hollow) 어두운 소리가 난다. 음형이 C4 아래로 내려가면 플루트는 불가능하므로 클라리넷이다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Prélude à l'après-midi d'un faune",
+        "by": "Claude Debussy",
+        "why": "첫머리의 플루트 독주가 C#5에서 반음계로 내려갔다 올라오며 중저음역의 관능적이고 몽롱한 음색을 보여 준다."
+      },
+      {
+        "title": "Syrinx",
+        "by": "Claude Debussy",
+        "why": "무반주 플루트 독주곡이다. 저음역의 어두운 숨결부터 고음의 밝은 소리까지 플루트 한 대의 음색 변화를 온전히 들을 수 있다."
+      },
+      {
+        "title": "Partita in A minor for solo flute, BWV 1013",
+        "by": "Johann Sebastian Bach",
+        "why": "쉼 없이 이어지는 무반주 선율 속에서 플루트 혼자 큰 도약으로 화성을 암시하는 방식을 들을 수 있다."
+      },
+      {
+        "title": "Bourée (album Stand Up, 1969)",
+        "by": "Jethro Tull",
+        "why": "Bach의 류트 모음곡 선율을 재즈와 록으로 편곡한 곡이다. Ian Anderson의 숨소리 섞인 어택과 자유로운 즉흥이 클래식과 전혀 다른 플루트 음색을 들려준다."
+      }
+    ],
+    "suno": {
+      "noun": "flute",
+      "descriptor": "pure, airy concert flute tone with a soft breathy attack and gentle vibrato",
+      "loop": "repeating flowing arpeggio figure in the middle register",
+      "excludeAdd": [
+        "string section",
+        "harp",
+        "orchestra"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "저음역의 숨결",
+          "goal": "C4–G4 저음역의 어둡고 숨결 섞인 음색을 집중적으로 듣는다.",
+          "style": "Solo flute nocturne played almost entirely in the lowest register, dark, breathy and sensual, slow chromatic lines in the style of Debussy, soft dynamics. Only one flute is playing. Intimate, close-miked dry recording, no harp, no strings. Instrumental, 58 BPM."
+        },
+        {
+          "title": "재즈 플루트 즉흥",
+          "goal": "Pitch bend, 숨소리 섞인 어택, 스윙 리듬으로 재즈 플루트의 표현을 듣는다.",
+          "style": "Solo jazz flute improvisation, swinging eighth notes, bluesy pitch bends, breathy accents and occasional flutter-tongue growls, cool and playful. Only one flute is playing. Dry studio recording, no rhythm section, no bass, no drums. Instrumental, 120 BPM swing."
+        },
+        {
+          "title": "현대음악 확장 주법",
+          "goal": "Flutter-tongue, Air tone, Harmonics, key click 같은 확장 주법을 한 곡 안에서 듣는다.",
+          "style": "Solo flute contemporary classical piece exploring extended techniques: flutter-tongue, airy breath tones, glassy harmonics, percussive key clicks and sudden silences, free and atmospheric. Only one flute is playing. Close-miked, dry recording. Instrumental, slow free tempo around 60 BPM."
+        },
+        {
+          "title": "바로크 무반주 파르티타",
+          "goal": "쉼 없는 16분음표와 Double Tonguing으로 플루트의 민첩함을 듣는다.",
+          "style": "Unaccompanied solo flute baroque partita movement in the style of Bach, continuous sixteenth notes, wide leaps implying harmony, crisp articulation and clean double tonguing. Only one flute is playing. Warm chamber room sound, no harpsichord. Instrumental, 96 BPM."
+        },
+        {
+          "title": "영화음악 서정 선율",
+          "goal": "따뜻한 Vibrato와 긴 호흡으로 플루트가 노래하는 감성적 음색을 듣는다.",
+          "style": "Solo flute cinematic love theme, long expressive legato phrases climbing into the bright upper register, warm vibrato, gentle swells and soft endings. Only one flute is playing. Clean studio recording with light natural ambience, no orchestra. Instrumental, 72 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Woodwinds/Flute Solo",
+          "hint": "Logic 기본 오케스트라 라이브러리의 솔로 플루트. Articulation Set은 Legato·Staccato 두 가지이며, 맑고 단순한 클래식 플루트 음색이다. 독주 선율의 기본 선택이다."
+        },
+        {
+          "path": "Orchestral/Woodwinds/Flutes",
+          "hint": "여러 대가 함께 부는 플루트 섹션. 솔로보다 소리가 두텁고 부드럽게 퍼져서, 오케스트라 화음이나 배경 선율에 쓴다."
+        },
+        {
+          "path": "Vintage Mellotron/Flute",
+          "hint": "Mellotron(건반마다 녹음 테이프가 달린 1960년대 샘플 재생 악기)의 플루트 음색. 테이프 특유의 흔들림과 빈티지한 질감이 있어서 사이키델릭 록이나 로파이 편곡에 어울린다."
+        },
+        {
+          "path": "Keyboards/Mellotron Flutes",
+          "hint": "Producer Pack에 들어 있는 Mellotron 플루트 샘플 패치. Vintage Mellotron 악기와는 별개의 패치이므로, 두 패치를 번갈아 들어 질감 차이를 메모한다."
+        },
+        {
+          "path": "Keyboards/Sweet Dream Flute",
+          "hint": "Producer Pack 폴더에 있는 샘플 기반 플루트 패치. 오케스트라 패치와 성격이 다를 수 있으므로 직접 들어 보고 어떤 장르에 맞는지 메모한다."
+        },
+        {
+          "path": "Synthesizer/Lead/Synth Flute",
+          "hint": "신시사이저로 플루트를 흉내 낸 리드 음색. 실제 플루트와 번갈아 들으면서 숨소리와 Vibrato가 어떻게 단순화되었는지 비교하는 교재로 쓴다."
+        }
+      ],
+      "tips": "독주 선율은 Flute Solo의 Legato가 기본이고, 리듬 반주나 빠른 음형은 Staccato로 바꾼다. 화음을 길게 깔거나 선율을 부드럽고 두텁게 만들려면 Flutes 섹션을 고른다. Logic 오케스트라 패치에는 Flutter-tongue, Harmonics, Double Tonguing이 없으므로 이런 주법은 Suno와 실제 녹음으로 익힌다. 빈티지 팝이나 로파이 곡에서는 Mellotron 계열이 실제 플루트보다 오히려 장르에 잘 맞는다. 플루트는 숨을 쉬어야 하는 악기이므로, MIDI로 연주할 때 phrase 사이에 숨 쉴 틈을 남기면 훨씬 자연스럽게 들린다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "oboe",
+    "family": "woodwinds",
+    "subgroup": "겹리드",
+    "nameKo": "오보에",
+    "nameEn": "Oboe",
+    "aka": [
+      "Hautbois",
+      "Hautboy"
+    ],
+    "summary": "두 장의 갈대 리드가 서로 부딪쳐 떨리는 겹리드 목관악기. 코에 걸린 듯한 비음과 또렷한 음의 핵이 특징이며, 작은 음량으로도 오케스트라 속에서 선명하게 들린다.",
+    "mechanism": "연주자가 입술로 물고 부는 겹리드(double reed)는 얇게 깎은 갈대 두 장을 마주 묶은 것이다. 두 장이 빠르게 붙었다 떨어지며 공기 흐름을 끊어 관 속 공기 기둥을 진동시킨다. 관은 원뿔형(conical bore)이라 overblowing하면 한 옥타브 위로 넘어가고, 홀수와 짝수 배음이 모두 풍부하다. 리드 입구가 매우 좁아서 숨이 적게 들고 오히려 숨이 남아 답답해지는 악기이며, 음색의 상당 부분은 연주자가 직접 깎는 리드의 상태로 결정된다. 음정이 안정적이고 잘 들리기 때문에 오케스트라는 오보에의 A음에 맞춰 조율한다.",
+    "range": {
+      "low": "Bb3",
+      "high": "G6",
+      "lowMidi": 58,
+      "highMidi": 91,
+      "sweetSpot": "F4–C6",
+      "sweetLowMidi": 65,
+      "sweetHighMidi": 84,
+      "notes": "이조 없음(실음 기보), 높은음자리표. 최저음 Bb3 근처는 거칠고 여리게 내기 어렵다. G6 위로도 올라갈 수 있지만 가늘고 불안정해서 실전에서는 드물다."
+    },
+    "timbre": {
+      "keywords": [
+        "비음 섞인 nasal",
+        "또렷한 focused",
+        "애절한 plaintive",
+        "목가적인 pastoral",
+        "리드 소리가 짙은 reedy",
+        "달콤한 sweet"
+      ],
+      "low": "Bb3–E4 구간은 굵고 거칠며 꽥꽥거리는 듯한(honky) 소리가 난다. 여리게 연주하기가 어렵고, 투박하거나 우스꽝스러운 성격을 만들 때 쓴다.",
+      "mid": "F4–C6 구간은 오보에가 가장 아름답게 노래하는 구간이다. 비음이 섞인 달콤하고 애절한 소리로, 목가적인 장면이나 슬픈 독주 선율을 맡는다.",
+      "high": "C6 이상은 가늘고 팽팽해지며 음량과 음색의 폭이 좁아진다. 날카롭지만 피콜로처럼 뚫고 나오기보다 긴장되고 가냘프게 들린다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "혀로 끊지 않고 숨을 이어 선율을 노래한다. 오보에의 비음 섞인 애절한 음색이 가장 잘 드러난다.",
+        "suno": "Play a slow, singing melody with smooth legato phrasing, long connected lines with a focused, plaintive tone.",
+        "logic": "Legato"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 오보에의 Staccato는 리드 때문에 어택이 또렷하고 톡 쏘는 맛이 있다.",
+        "suno": "Play short, pointed staccato notes, crisp and clearly separated, with a sharp reedy attack.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "portato",
+        "name": "Portato",
+        "ko": "음을 혀로 부드럽게 나누되 음 사이를 거의 띄우지 않는다. 노래하는 선율에 말하는 듯한 발음을 더한다.",
+        "suno": "Play a gentle melody in portato, each note softly tongued and slightly separated but still connected, like speaking words."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 오보에의 Trill은 또렷한 음색 덕분에 새소리처럼 선명하게 들린다.",
+        "suno": "Play sustained notes decorated with clear, fast trills between two adjacent pitches."
+      },
+      {
+        "id": "baroque-ornaments",
+        "name": "Baroque ornaments",
+        "ko": "앞꾸밈음(appoggiatura), 모르덴트(mordent), 턴(turn) 같은 바로크 장식으로 선율을 꾸민다. 오보에는 바로크 시대의 대표 독주 악기라 이런 장식이 자연스럽다.",
+        "suno": "Play an elegant baroque melody decorated with appoggiaturas, mordents and turns, graceful and ornate."
+      },
+      {
+        "id": "flutter-tongue",
+        "name": "Flutter-tongue",
+        "ko": "목을 떨거나 혀를 굴리면서 불어 소리가 거칠게 떨리게 한다. 오보에에서는 플루트보다 드물게 쓰는 현대 주법이다.",
+        "suno": "Play sustained notes with flutter-tonguing, a rough, buzzing tremor in the reedy tone."
+      },
+      {
+        "id": "multiphonics",
+        "name": "Multiphonics",
+        "ko": "특수 운지로 한 번에 여러 음이 동시에 울리게 한다. 거칠고 울퉁불퉁한 화음 소리가 나며 현대음악에서 쓴다.",
+        "suno": "Play eerie oboe multiphonics, special fingerings that make several pitches sound at once, rough and shimmering."
+      }
+    ],
+    "dynamics": {
+      "overview": "오보에는 음량의 폭이 좁은 대신 음색의 집중도가 높아서, 여리게 불어도 오케스트라 속에서 선명하게 들린다. 저음역은 여리게 내기 어렵고 고음역은 크게 키우기 어렵다. 셈여림보다 Vibrato와 phrase의 굴곡으로 표정을 만드는 악기라는 점을 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 음을 아주 여리게 시작해 점점 키운 뒤 다시 줄인다. 음량이 커져도 음색의 핵이 흐트러지지 않는지 듣는다.",
+          "suno": "Play long sustained notes that start very softly, swell to forte, then fade away, repeated on several pitches in the middle register."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "Vibrato 없이 시작해 점점 깊은 Vibrato로 바꾼다. 오보에에서 Vibrato는 표정의 핵심이며, Logic의 Oboe 패치에도 Vibrato 아티큘레이션이 따로 있다.",
+          "suno": "Play long notes that begin with a straight tone and gradually develop a warm, singing vibrato.",
+          "logic": "Vibrato"
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 오보에의 강세는 리드가 날카롭게 터지며 거친 질감이 섞인다.",
+          "suno": "Play a dramatic phrase with sudden sforzando accents, the reed biting sharply on the accented notes."
+        },
+        {
+          "id": "echo-dynamics",
+          "name": "Echo (terraced) dynamics",
+          "ko": "같은 구절을 세게 한 번, 여리게 한 번 메아리처럼 반복한다. 바로크 음악의 계단식 셈여림(terraced dynamics)이다.",
+          "suno": "Play a short baroque phrase loudly, then repeat it softly like an echo, alternating loud and soft statements."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "pastoral-solo",
+        "name": "Pastoral solo",
+        "ko": "목동의 피리처럼 단순하고 소박한 선율로 들판, 아침, 전원 풍경을 그린다. 오보에의 가장 상징적인 역할이다.",
+        "suno": "Play a simple, pastoral shepherd's melody, gentle and rustic, evoking a morning countryside scene."
+      },
+      {
+        "id": "lament",
+        "name": "Lyrical lament",
+        "ko": "느리고 애절한 독주 선율이다. 비음 섞인 음색이 슬픔과 그리움을 표현한다.",
+        "suno": "Play a slow, sorrowful lament melody in the middle register, plaintive and expressive, with tender vibrato."
+      },
+      {
+        "id": "baroque-concerto",
+        "name": "Baroque concerto solo",
+        "ko": "바로크 협주곡의 독주 성부처럼 장식이 많은 선율을 연주한다.",
+        "suno": "Play a lively baroque concerto solo line with ornaments and sequences, as an oboe would play over a string orchestra, but performed alone."
+      },
+      {
+        "id": "color-line",
+        "name": "Orchestral color line",
+        "ko": "오케스트라에서 짧은 응답 구절을 맡거나 다른 악기 선율에 겹쳐 비음 섞인 색깔을 입힌다.",
+        "suno": "Play short, characterful answering phrases and colorful melodic fragments, as an oboe adds color within an orchestra, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "어택마다 리드가 '톡' 하고 터지는 또렷한 시작과, 음 전체에 깔린 비음(nasal) 질감을 확인한다.",
+      "Bb3–E4 저음역에서 소리가 굵고 거칠어지며 여리게 내기 어려워지는지 들어 본다.",
+      "F4–C6 구간에서 음색이 가장 달콤하고 애절해지는지, C6 위에서 가늘고 팽팽해지는지 비교한다.",
+      "Vibrato의 속도와 깊이가 음 길이에 따라 어떻게 달라지는지 들어 본다.",
+      "작은 음량으로도 음의 윤곽이 선명하게 들리는지, 즉 음의 핵(core)이 단단한지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "english-horn",
+        "tip": "잉글리시 호른은 오보에보다 완전5도 낮은 악기로, 같은 음에서 더 어둡고 둥글며 베일에 싸인 듯하다. 음형이 Bb3 아래로 내려가면 오보에는 낼 수 없으므로 잉글리시 호른이다."
+      },
+      {
+        "id": "clarinet",
+        "tip": "오보에는 모든 음역에서 비음이 섞이고 어택이 날카롭다. 클라리넷은 비음이 없고 둥글며, 특히 저음역에서 속이 빈 듯한(hollow) 어두운 소리가 나고 여린 소리를 거의 무음에 가깝게 낼 수 있다."
+      },
+      {
+        "id": "shehnai",
+        "tip": "셰나이도 겹리드 악기지만 관 끝이 나팔처럼 벌어지고 음과 음 사이를 미끄러지듯 잇는 장식이 많으며, 음색이 더 거칠고 쩌렁쩌렁하다. 오보에는 반음계를 고르게 오르내리고 음과 음이 또렷하게 분리된다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Gabriel's Oboe (The Mission, 1986)",
+        "by": "Ennio Morricone",
+        "why": "영화 'The Mission'의 주제 선율이다. 오보에가 중음역에서 노래하는 서정적인 독주의 대표작이다."
+      },
+      {
+        "title": "Oboe Concerto in C major, K. 314",
+        "by": "Wolfgang Amadeus Mozart",
+        "why": "빠른 음계와 Trill, 맑은 중고음역으로 오보에의 민첩함과 우아함을 함께 들을 수 있다."
+      },
+      {
+        "title": "Swan Lake, Op. 20 — Act II, Scene",
+        "by": "Pyotr Ilyich Tchaikovsky",
+        "why": "백조의 주제를 오보에가 하프와 현악 tremolo 위에서 연주한다. 오보에의 애절한 음색이 극적인 장면을 이끄는 방식을 들을 수 있다."
+      },
+      {
+        "title": "Peter and the Wolf, Op. 67",
+        "by": "Sergei Prokofiev",
+        "why": "오리 역할을 오보에가 맡는다. 뒤뚱거리는 듯한 선율과 애처로운 음색이 오보에의 성격을 그대로 보여 준다."
+      }
+    ],
+    "suno": {
+      "noun": "oboe",
+      "descriptor": "focused, nasal double-reed tone, sweet and plaintive with a clear reedy core",
+      "loop": "repeating pastoral melodic figure in the middle register",
+      "excludeAdd": [
+        "string section",
+        "orchestra",
+        "harp"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "목가적 독주",
+          "goal": "오보에 하면 떠오르는 전원 풍경의 단순하고 소박한 선율을 듣는다.",
+          "style": "Solo oboe pastoral melody, a simple, rustic shepherd's tune evoking dawn over green hills, gentle legato, light ornaments, sweet nasal tone in the middle register. Only one oboe is playing. Natural room recording, no strings, no harp. Instrumental, 72 BPM."
+        },
+        {
+          "title": "바로크 협주곡 장식",
+          "goal": "앞꾸밈음, 모르덴트, Trill로 꾸민 바로크 독주로 오보에의 우아함을 듣는다.",
+          "style": "Solo oboe baroque concerto movement in the style of Marcello and Vivaldi, an ornate slow aria with appoggiaturas, mordents and cadential trills, then a lively fast passage. Only one oboe is playing. Warm chamber recording, no strings, no harpsichord. Instrumental, 66 BPM."
+        },
+        {
+          "title": "저음역의 투박한 성격",
+          "goal": "잘 쓰지 않는 Bb3–E4 저음역의 굵고 꽥꽥거리는 음색을 집중적으로 듣는다.",
+          "style": "Solo oboe character piece played mostly in its lowest register, gruff, honky and comic, heavy staccato notes and clumsy leaps, like a waddling duck. Only one oboe is playing. Dry, close-miked studio recording. Instrumental, 100 BPM."
+        },
+        {
+          "title": "영화음악 애가",
+          "goal": "깊은 Vibrato와 긴 호흡으로 오보에의 애절함을 극대화한 서정 선율을 듣는다.",
+          "style": "Solo oboe cinematic lament, slow and deeply emotional, long legato phrases with expressive vibrato, gentle swells and soft, aching high notes. Only one oboe is playing. Clean studio recording with light natural reverb, no orchestra. Instrumental, 60 BPM."
+        },
+        {
+          "title": "현대음악 확장 주법",
+          "goal": "Multiphonics, Flutter-tongue, 입술로 음정을 끌어내리는 bend로 오보에의 낯선 음색을 듣는다.",
+          "style": "Solo oboe contemporary classical study with extended techniques: rough multiphonics, flutter-tongued notes, lip bends, sudden sharp accents and long silences. Only one oboe is playing. Close-miked, dry recording, no other instruments. Instrumental, slow free tempo around 60 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Woodwinds/Oboe",
+          "hint": "Logic 기본 오케스트라 라이브러리의 솔로 오보에. Articulation Set이 Legato·Staccato·Vibrato 세 가지라서, Vibrato 없는 담백한 선율과 Vibrato가 실린 표정 있는 선율을 나눠 쓸 수 있다."
+        },
+        {
+          "path": "Orchestral/Woodwinds/English Horn",
+          "hint": "비교용 잉글리시 호른. 같은 선율을 낮은 음역에서 쳐 보면 오보에보다 어둡고 둥근 겹리드 음색을 바로 들을 수 있다."
+        },
+        {
+          "path": "World/Woodwinds/Indian Shehnai Oboe",
+          "hint": "비교용 인도 겹리드 악기 셰나이. 같은 겹리드라도 관 모양과 장식 방식에 따라 음색이 얼마나 거칠고 쩌렁쩌렁해지는지 비교한다."
+        }
+      ],
+      "tips": "서정적인 독주는 Oboe 패치의 Vibrato를, 화음 속에 섞이는 내성부나 바로크 스타일의 담백한 선율은 Legato를 고른다. 리듬감 있는 반주 음형은 Staccato가 기본이다. 오보에는 F4–C6에서 가장 아름다우므로, MIDI로 선율을 쓸 때 이 구간에 주선율을 두고 Bb3 근처 최저음은 짧게만 쓴다. 오보에 연주자는 숨이 남아 답답해지는 것을 풀기 위해 phrase 사이에 숨을 내쉬고 다시 들이쉬므로, 실제처럼 들리게 하려면 긴 phrase 사이에 쉼표를 넣는다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "english-horn",
+    "family": "woodwinds",
+    "subgroup": "겹리드",
+    "nameKo": "잉글리시 호른",
+    "nameEn": "English Horn",
+    "aka": [
+      "Cor anglais",
+      "Corno inglese",
+      "Alto oboe in F"
+    ],
+    "summary": "오보에보다 완전5도 낮은 알토 겹리드 악기. 이름과 달리 영국과도 금관 호른과도 관계가 없으며, 오보에보다 어둡고 둥글며 우수에 찬 목소리를 낸다.",
+    "mechanism": "오보에와 같은 겹리드(갈대 두 장이 서로 부딪쳐 떠는 리드)로 소리를 내지만, 관이 오보에보다 길고 리드가 구부러진 금속관(bocal)에 꽂혀 있다. 관 끝의 벨이 나팔처럼 벌어지지 않고 양파처럼 둥글게 부풀었다가 좁아지는 모양(bulb bell)이라, 높은 배음이 걸러져 오보에보다 어둡고 베일에 싸인 소리가 난다. 원뿔형 관이라 오보에처럼 한 옥타브 위로 넘어가며, 운지법도 오보에와 거의 같아서 보통 오보에 연주자가 바꿔 분다.",
+    "range": {
+      "low": "E3",
+      "high": "Bb5",
+      "lowMidi": 52,
+      "highMidi": 82,
+      "sweetSpot": "F3–F5",
+      "sweetLowMidi": 53,
+      "sweetHighMidi": 77,
+      "notes": "F조 이조 악기다. 악보보다 완전5도 낮게 소리 나며(기보 B3–F6, 실음 E3–Bb5), 오보에와 같은 운지로 불 수 있도록 오보에 기준으로 적는 것이다. 일부 악기는 기보 Bb3(실음 Eb3)까지 내려간다. Logic Pro에서 MIDI로 칠 때는 실음 그대로 연주하면 된다."
+    },
+    "timbre": {
+      "keywords": [
+        "어두운 dark",
+        "우수에 찬 melancholic",
+        "베일에 싸인 veiled",
+        "둥근 round",
+        "향수 어린 nostalgic",
+        "비음 섞인 nasal"
+      ],
+      "low": "E3–A3 구간은 굵고 어둡게 울리며 리드의 떨림이 거칠게 느껴진다. 음량은 작지만 그늘진 무게감이 있다.",
+      "mid": "Bb3–C5 구간은 잉글리시 호른이 가장 잉글리시 호른답게 노래하는 구간이다. 오보에의 비음을 둥글게 감싼 듯한 따뜻하고 우수에 찬 소리로, 향수와 고독을 그리는 독주를 맡는다.",
+      "high": "C5 이상은 오보에의 중음역과 비슷해지면서 고유한 어둠이 옅어진다. 이 음역의 선율은 대개 오보에에게 맡기는 편이 더 자연스럽다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "혀로 끊지 않고 숨을 이어 길고 느린 선율을 노래한다. 잉글리시 호른의 우수에 찬 음색이 가장 잘 드러나는 주법이다.",
+        "suno": "Play a slow, melancholic melody with smooth legato phrasing, long connected lines with a dark, veiled tone.",
+        "logic": "Legato"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 오보에보다 둥글고 무거운 Staccato가 난다.",
+        "suno": "Play short, detached staccato notes, round and gently pointed, clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "portato",
+        "name": "Portato",
+        "ko": "음을 혀로 부드럽게 나누되 거의 띄우지 않고 잇는다. 민요풍 선율을 말하듯 발음할 때 쓴다.",
+        "suno": "Play a folk-like melody in gentle portato, each note softly tongued but still connected, like speaking words."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 오보에의 Trill보다 부드럽고 어둡게 떨린다.",
+        "suno": "Play sustained notes decorated with smooth trills between two adjacent pitches."
+      },
+      {
+        "id": "grace-notes",
+        "name": "Grace notes",
+        "ko": "주음 앞에 짧은 꾸밈음을 붙인다. 목동의 피리나 민요 선율의 소박한 장식을 만든다.",
+        "suno": "Play a simple shepherd's tune decorated with quick grace notes and turns, rustic and wistful."
+      }
+    ],
+    "dynamics": {
+      "overview": "잉글리시 호른은 음량이 크지 않고 셈여림의 폭도 좁다. 대신 pp에서 매우 내밀하고 멀리서 들려오는 듯한 소리를 내며, 이것이 독주 악기로서의 가장 큰 매력이다. 셈여림이 커지면 오보에에 가까운 비음이 드러나는지 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 음을 아주 여리게 시작해 점점 키운 뒤 다시 줄인다. 음량이 커질 때 둥근 음색 속에서 비음이 얼마나 드러나는지 듣는다.",
+          "suno": "Play long sustained notes that start pianissimo, swell gently to mezzo-forte, then fade away, repeated on several pitches."
+        },
+        {
+          "id": "distant-pianissimo",
+          "name": "Distant pianissimo",
+          "ko": "아주 여리게 연주해 멀리서 들려오는 목동의 피리 같은 소리를 만든다.",
+          "suno": "Play a lonely melody very softly, pianissimo throughout, as if heard from far away across a valley."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "Vibrato 없이 시작해 점점 따뜻하고 느린 Vibrato를 더한다. 곧은 음에서는 소박하게, Vibrato가 실리면 노래하듯 들린다.",
+          "suno": "Play long notes that begin with a straight, plain tone and gradually add a warm, slow vibrato."
+        },
+        {
+          "id": "accent",
+          "name": "Accent",
+          "ko": "특정 음에 강세를 준다. 오보에보다 무겁고 둔한 강세가 난다.",
+          "suno": "Play a dance-like phrase with firm accents on the strong beats, the reed speaking with a darker, heavier bite."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "nostalgic-solo",
+        "name": "Nostalgic lyrical solo",
+        "ko": "향수, 고독, 그리움을 그리는 느린 독주다. Dvořák 'New World' 교향곡 2악장이 대표적이다.",
+        "suno": "Play a slow, nostalgic solo melody full of longing, like a homesick song, in the warm middle register."
+      },
+      {
+        "id": "shepherd-call",
+        "name": "Shepherd's call",
+        "ko": "목동이 멀리서 부르는 피리 소리처럼 자유로운 리듬의 선율을 분다. Wagner와 Berlioz가 쓴 방식이다.",
+        "suno": "Play a free, unmeasured shepherd's call that rises and falls, lonely and distant, with pauses as if waiting for an answer."
+      },
+      {
+        "id": "alto-inner-voice",
+        "name": "Alto inner voice",
+        "ko": "목관 합주에서 오보에와 바순 사이의 알토 성부를 채운다.",
+        "suno": "Play a gentle sustained alto inner-voice line in the middle register, the kind of harmony part that sits between oboe and bassoon, but performed alone."
+      },
+      {
+        "id": "folk-theme",
+        "name": "Folk-like theme",
+        "ko": "민요처럼 단순한 선율을 소박하게 노래한다. 어두운 음색이 옛이야기 같은 분위기를 만든다.",
+        "suno": "Play a simple, modal folk song melody with a dark, rustic color and gentle ornaments."
+      }
+    ],
+    "listenFor": [
+      "같은 선율을 오보에와 비교했을 때 비음이 둥글게 감싸여 더 어둡고 부드럽게 들리는지 확인한다.",
+      "Bb3–C5 구간에서 음색이 가장 따뜻하고 우수에 차는지, C5 위에서 오보에와 비슷해지는지 들어 본다.",
+      "아주 여린 음(pp)에서 멀리서 들려오는 듯한 아련한 느낌이 나는지 확인한다.",
+      "음과 음 사이의 연결이 오보에보다 느긋하고 무겁게 들리는지 비교한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "oboe",
+        "tip": "오보에는 비음이 더 직접적이고 밝으며 음의 핵이 날카롭다. 잉글리시 호른은 같은 음에서도 둥글고 어두우며, 음형이 Bb3 아래(E3–A3)로 내려가면 오보에는 불가능하므로 잉글리시 호른이다."
+      },
+      {
+        "id": "bassoon",
+        "tip": "음형이 E3 아래로 내려가면 잉글리시 호른은 불가능하므로 바순이다. 두 악기가 겹치는 G3–D4 구간에서 바순은 소리가 더 건조하고 리드의 떨림이 거칠며, 잉글리시 호른은 비음이 섞여 더 노래하듯 들린다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Symphony No. 9 'From the New World', Op. 95 — II. Largo",
+        "by": "Antonín Dvořák",
+        "why": "관악기들의 느린 화음이 문을 연 뒤에 잉글리시 호른이 향수 어린 주제를 노래한다. 이 악기의 음색을 가장 많은 사람이 기억하는 장면이다."
+      },
+      {
+        "title": "The Swan of Tuonela (Lemminkäinen Suite, Op. 22)",
+        "by": "Jean Sibelius",
+        "why": "죽음의 강을 떠도는 백조를 잉글리시 호른 독주가 그린다. 어둡고 신비로운 중저음역의 교과서다."
+      },
+      {
+        "title": "Symphonie fantastique, Op. 14 — III. Scène aux champs",
+        "by": "Hector Berlioz",
+        "why": "무대 위의 잉글리시 호른과 무대 밖의 오보에가 목동의 피리처럼 멀리서 주고받는다. 두 겹리드 악기의 음색 차이와 거리감을 함께 들을 수 있다."
+      },
+      {
+        "title": "Tristan und Isolde — Act III, shepherd's tune ('alte Weise')",
+        "by": "Richard Wagner",
+        "why": "3막에서 목동이 부는 쓸쓸한 옛 노래를 잉글리시 호른이 반주 없이 길게 연주한다."
+      }
+    ],
+    "suno": {
+      "noun": "English horn",
+      "descriptor": "dark, veiled cor anglais double-reed tone, round and melancholic with a soft nasal color",
+      "loop": "repeating gentle melodic figure in the low-middle register",
+      "excludeAdd": [
+        "French horn",
+        "string section",
+        "orchestra"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "New World Largo 스타일",
+          "goal": "향수 어린 느린 독주로 잉글리시 호른의 가장 대표적인 음색을 듣는다.",
+          "style": "Solo English horn (cor anglais) playing a slow, nostalgic, hymn-like melody in the style of the Largo from Dvořák's New World Symphony, long legato phrases, warm and veiled tone, soft dynamics. Only one English horn is playing. Natural concert hall ambience, no strings, no brass. Instrumental, 52 BPM."
+        },
+        {
+          "title": "목동의 부름",
+          "goal": "자유 리듬의 쓸쓸한 선율로 멀리서 들려오는 듯한 거리감을 듣는다.",
+          "style": "Solo English horn (cor anglais) shepherd's call, free and unmeasured, a lonely melody rising and falling with long pauses, distant and mournful, gentle grace notes. Only one English horn is playing. Spacious natural reverb, no other instruments. Instrumental, free slow tempo around 50 BPM."
+        },
+        {
+          "title": "저음역의 그늘",
+          "goal": "E3–A3 저음역의 어둡고 굵은 겹리드 음색을 집중적으로 듣는다.",
+          "style": "Solo English horn (cor anglais) dark nocturne played mostly in its lowest register, brooding and mysterious, slow phrases with a thick, shadowy reed tone. Only one English horn is playing. Dry, close-miked recording. Instrumental, 56 BPM."
+        },
+        {
+          "title": "민요풍 춤곡",
+          "goal": "Portato와 꾸밈음으로 잉글리시 호른이 소박한 민요 선율을 말하듯 노래하는 방식을 듣는다.",
+          "style": "Solo English horn (cor anglais) rustic folk dance tune, modal melody with portato articulation, quick grace notes and gentle accents, earthy and wistful. Only one English horn is playing. Warm room recording, no accompaniment. Instrumental, 96 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Woodwinds/English Horn",
+          "hint": "Logic 기본 오케스트라 라이브러리의 잉글리시 호른 독주 패치. Articulation Set은 Legato·Staccato 두 가지이며, 느린 독주 선율에 쓰기 좋은 둥글고 어두운 소리다."
+        },
+        {
+          "path": "Orchestral/Woodwinds/Oboe",
+          "hint": "비교용 오보에. 같은 선율을 완전5도 위에서 오보에로 쳐 보면 두 겹리드 악기의 밝기 차이가 분명히 들린다."
+        }
+      ],
+      "tips": "Logic에서 잉글리시 호른 패치는 하나뿐이다. 느린 독주 선율은 Legato로, 민요풍의 말하는 듯한 선율은 Staccato를 섞어 표현한다. 이 악기는 빠른 passage보다 느리고 쓸쓸한 선율에서 진가가 드러나므로, 오보에로 쓰기에는 너무 밝다고 느껴지는 선율을 한 단계 어둡게 바꾸고 싶을 때 고른다. 이조 악기이지만 Logic에서는 실음 그대로 건반을 치면 되고, 악보로 뽑을 때만 완전5도 위로 적는다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "clarinet",
+    "family": "woodwinds",
+    "subgroup": "홑리드",
+    "nameKo": "클라리넷",
+    "nameEn": "Clarinet",
+    "aka": [
+      "Bb clarinet",
+      "Clarinetto",
+      "Klarinette"
+    ],
+    "summary": "원통형 관에 홑리드를 단 목관악기. 저음은 속이 빈 듯 어둡고 깊으며 고음은 밝고 맑아서, 한 악기 안에 서로 다른 목소리가 들어 있는 것이 특징이다. 거의 들리지 않는 여린 소리부터 큰 소리까지 셈여림의 폭이 목관악기 중 가장 넓다.",
+    "mechanism": "마우스피스에 붙인 갈대 리드 한 장(single reed)이 마우스피스 면에 붙었다 떨어지며 공기 흐름을 끊어 관 속 공기 기둥을 진동시킨다. 관이 원통형이고 리드 쪽 끝이 막힌 관처럼 동작하기 때문에, 저음역에서 홀수 배음이 강하고 짝수 배음이 약하다. 이 배음 구조가 클라리넷 특유의 속이 빈 듯한(hollow) 음색을 만든다. 같은 이유로 레지스터 키(register key)를 누르면 한 옥타브가 아니라 12도(옥타브와 완전5도) 위로 넘어가므로, 음역마다 운지가 달라지고 throat 음역과 clarion 음역 사이에 '브레이크(break)'라는 운지 경계가 생긴다.",
+    "range": {
+      "low": "D3",
+      "high": "F6",
+      "lowMidi": 50,
+      "highMidi": 89,
+      "sweetSpot": "D3–Bb5",
+      "sweetLowMidi": 50,
+      "sweetHighMidi": 82,
+      "notes": "Bb조 이조 악기다. 악보보다 장2도 낮게 소리 난다(기보 E3–G6, 실음 D3–F6). 음역은 네 구역으로 나뉜다. chalumeau는 기보 E3–F#4(실음 D3–E4), throat는 기보 G4–Bb4(실음 F4–Ab4), clarion은 기보 B4–C6(실음 A4–Bb5), altissimo는 기보 C#6 이상(실음 B5 이상)이다. 숙련자는 실음 Bb6 근처까지 올라가지만 매우 날카롭다. 오케스트라는 반음 낮은 A 클라리넷도 함께 쓴다."
+    },
+    "timbre": {
+      "keywords": [
+        "속이 빈 hollow",
+        "따뜻한 warm",
+        "부드러운 mellow",
+        "맑은 clear",
+        "어두운 dark",
+        "유연한 agile"
+      ],
+      "low": "chalumeau 음역(D3–E4)은 속이 빈 듯하고 어둡고 깊은 소리다. 홀수 배음이 강해서 목관악기 중 가장 독특한 저음을 내며, 아주 여리게 불면 숨결처럼 사라진다.",
+      "mid": "throat 음역(F4–Ab4)은 상대적으로 힘이 빠지고 흐릿하다. 그 위의 clarion 음역(A4–Bb5)은 밝고 맑고 노래하듯 울려서 클라리넷 선율이 가장 많이 머무는 구간이다.",
+      "high": "altissimo 음역(B5 이상)은 밝고 날카로우며 크게 울린다. 재즈와 클레즈머(klezmer, 동유럽 유대인 민속음악)에서 비명처럼 터지는 고음이 이 구간이다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "혀로 끊지 않고 숨을 이어 음을 매끄럽게 잇는다. 넓은 도약도 고르게 이어지는 부드러운 선율선이 클라리넷의 강점이다.",
+        "suno": "Play a smooth, singing melody with seamless legato, long connected lines flowing across the low and middle registers.",
+        "logic": "Legato"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 클라리넷의 Staccato는 가볍고 통통 튀어서 익살스럽거나 민첩한 성격을 만든다.",
+        "suno": "Play light, bouncy staccato notes, crisp and playful, clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "glissando",
+        "name": "Glissando (Smear)",
+        "ko": "손가락을 구멍 위에서 미끄러뜨리고 입술로 음정을 끌어올려 낮은 음에서 높은 음으로 연속적으로 미끄러진다. Gershwin 'Rhapsody in Blue'의 첫머리가 대표적이다.",
+        "suno": "Play dramatic upward glissandos, smearing continuously from a low trill up to a high note, jazzy and wailing."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 대부분의 Trill은 고르게 나지만, 브레이크를 넘나드는 Trill은 운지가 까다롭다.",
+        "suno": "Play long notes decorated with fast, even trills between two adjacent pitches."
+      },
+      {
+        "id": "subtone",
+        "name": "Subtone",
+        "ko": "리드의 진동을 최소화하는 아주 여린 입김으로 저음역을 불어 숨결 섞인 부드러운 소리를 만든다. 스윙 시대 재즈 발라드에서 많이 쓴다.",
+        "suno": "Play a soft, breathy subtone melody in the low register, intimate and hushed, like a late-night jazz ballad."
+      },
+      {
+        "id": "klezmer-ornaments",
+        "name": "Klezmer ornaments (Krekhts)",
+        "ko": "음 끝을 흐느끼듯 꺾어 올리거나 떨어뜨리는 클레즈머의 장식음이다. 울음과 웃음이 섞인 듯한 표현을 만든다.",
+        "suno": "Play a klezmer melody with sobbing, crying ornaments, bent notes, quick slides and laughing trills, full of emotion."
+      },
+      {
+        "id": "flutter-tongue",
+        "name": "Flutter-tongue",
+        "ko": "혀를 굴리거나 목을 떨면서 불어 소리가 거칠게 떨리게 한다. 재즈의 Growl에 가까운 거친 효과를 낸다.",
+        "suno": "Play sustained notes with flutter-tonguing, a rough, buzzing growl through the tone."
+      },
+      {
+        "id": "altissimo",
+        "name": "Altissimo",
+        "ko": "가장 높은 altissimo 음역의 음을 세게 불어 비명처럼 터뜨린다. 스윙 재즈 독주의 클라이맥스에서 쓴다.",
+        "suno": "Play soaring high notes in the altissimo register, bright, piercing and wailing, like the climax of a swing solo."
+      }
+    ],
+    "dynamics": {
+      "overview": "클라리넷은 목관악기 중 셈여림의 폭이 가장 넓다. 특히 저음역에서 거의 들리지 않을 만큼 여린 소리로 시작할 수 있는 것이 가장 큰 특징이다. 셈여림이 커질수록 chalumeau의 어두운 음색이 거칠어지고 clarion이 쩌렁쩌렁해지는 변화를 들어 본다.",
+      "techniques": [
+        {
+          "id": "dal-niente",
+          "name": "Dal niente / Al niente",
+          "ko": "소리가 없는 상태에서 아주 천천히 피어나 커지거나, 반대로 점점 줄어 완전히 사라지게 한다. 클라리넷이 가장 잘하는 셈여림 표현이다.",
+          "suno": "Play long low notes that emerge from complete silence, swell gently, then fade away to nothing, so soft that the start and end of each note are barely audible."
+        },
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "같은 음을 여리게 시작해 아주 세게 키운 뒤 다시 줄인다. 음역마다 음색이 셈여림에 따라 어떻게 바뀌는지 비교한다.",
+          "suno": "Play one long sustained note that starts pianissimo, swells to fortissimo, then fades back down, repeated in the low, middle and high registers."
+        },
+        {
+          "id": "sforzando",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 강세 순간 리드가 '왁' 하고 거칠게 짖는 듯한 소리를 듣는다.",
+          "suno": "Play a lively phrase with sudden sharp accents on certain notes, the reed barking on the accents."
+        },
+        {
+          "id": "vibrato",
+          "name": "Straight tone vs. Vibrato",
+          "ko": "클래식 클라리넷은 전통적으로 Vibrato를 거의 쓰지 않고 곧은 음(straight tone)으로 분다. 반면 재즈와 클레즈머에서는 넓은 Vibrato를 쓰므로 두 스타일을 비교해 듣는다.",
+          "suno": "Play a melody first with a pure straight tone and no vibrato, then repeat it with a wide, expressive jazz vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "lyrical-solo",
+        "name": "Lyrical solo melody",
+        "ko": "클라리넷이 주인공이 되는 서정적 독주다. 따뜻하고 부드러운 음색이 노래하는 목소리처럼 들린다.",
+        "suno": "Play a warm, lyrical solo melody moving between the dark low register and the clear middle register, tender and singing."
+      },
+      {
+        "id": "swing-lead",
+        "name": "Swing lead",
+        "ko": "스윙 빅밴드 시대에 클라리넷이 맡던 화려한 리드 선율과 즉흥 독주다.",
+        "suno": "Play a hot swing-era clarinet lead with bluesy bends, fast runs and soaring high notes, as Benny Goodman would play in front of a big band, but performed alone."
+      },
+      {
+        "id": "klezmer-melody",
+        "name": "Klezmer melody",
+        "ko": "클레즈머의 춤곡 선율이다. 흐느끼고 웃는 듯한 장식과 증2도가 들어간 독특한 음계(Freygish)가 특징이다.",
+        "suno": "Play a lively klezmer dance melody in the Freygish mode with crying ornaments, slides and fast trills."
+      },
+      {
+        "id": "arpeggio-accompaniment",
+        "name": "Arpeggio accompaniment",
+        "ko": "chalumeau 음역에서 분산화음(arpeggio)을 부드럽게 굴려 반주의 움직임을 만든다. 오케스트라 목관 반주에서 흔한 질감이다.",
+        "suno": "Play smooth, rolling arpeggio accompaniment figures in the low chalumeau register, soft and flowing, the kind of background motion a clarinet gives in an orchestra, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "chalumeau 저음(D3–E4)의 속이 빈 듯한 어두운 음색이 다른 목관악기와 구분되는 가장 확실한 지문이다.",
+      "음계를 올라가다가 실음 Ab4–A4 근처(브레이크)에서 음색이 흐릿해졌다가 다시 밝아지는 지점을 찾아본다.",
+      "아주 여린 음이 무(無)에서 피어나듯 시작하는지 확인한다. 다른 리드 악기는 이렇게 여리게 시작하기 어렵다.",
+      "클래식 스타일에서는 Vibrato가 거의 없는 곧은 음인지, 재즈와 클레즈머에서는 넓은 Vibrato와 bend가 섞이는지 비교한다.",
+      "Glissando가 손가락 미끄러짐과 입술 조절로 끊김 없이 이어지는지 들어 본다."
+    ],
+    "confusedWith": [
+      {
+        "id": "flute",
+        "tip": "중고음역을 여리게 불면 클라리넷과 플루트는 비슷하게 들린다. 플루트는 어택에 '후' 하는 숨소리가 섞이고, 클라리넷은 리드 때문에 어택이 또렷하며 음의 핵이 더 단단하다. 음형이 C4 아래로 내려가면 플루트는 불가능하므로 클라리넷이다."
+      },
+      {
+        "id": "alto-sax",
+        "tip": "재즈에서는 둘 다 홑리드라 헷갈린다. 알토 색소폰은 원뿔형 관이라 짝수 배음까지 풍부해서 더 크고 밝으며 사람 목소리처럼 비음이 섞인다. 클라리넷은 더 가늘고 둥글며 저음에서 속이 빈 듯하다."
+      },
+      {
+        "id": "oboe",
+        "tip": "오보에는 모든 음역에서 비음이 뚜렷하고 어택이 날카롭다. 클라리넷은 비음이 없고, 저음역이 오보에보다 훨씬 낮고(D3까지) 어둡다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Rhapsody in Blue",
+        "by": "George Gershwin",
+        "why": "첫머리에서 클라리넷이 낮은 Trill에서 시작해 높은 음까지 미끄러져 올라가는 Glissando가 이 악기의 상징이 되었다."
+      },
+      {
+        "title": "Clarinet Concerto in A major, K. 622",
+        "by": "Wolfgang Amadeus Mozart",
+        "why": "A 클라리넷(원래는 음역이 더 낮은 basset clarinet)을 위한 협주곡이다. 2악장 Adagio에서 chalumeau의 어두운 음색과 clarion의 맑은 음색을 한 선율 안에서 오가는 방식을 들을 수 있다."
+      },
+      {
+        "title": "Sing, Sing, Sing (1937)",
+        "by": "Benny Goodman and His Orchestra (composed by Louis Prima)",
+        "why": "스윙 시대 클라리넷 리드의 대표 녹음이다. altissimo 고음과 빠른 즉흥 독주를 들을 수 있다."
+      },
+      {
+        "title": "Peter and the Wolf, Op. 67",
+        "by": "Sergei Prokofiev",
+        "why": "고양이 역할을 클라리넷이 맡는다. 낮은 음역에서 살금살금 걷는 듯한 가벼운 Staccato가 클라리넷의 민첩함을 보여 준다."
+      }
+    ],
+    "suno": {
+      "noun": "clarinet",
+      "descriptor": "warm, woody clarinet tone, hollow and dark in the low register and clear and singing in the middle",
+      "loop": "repeating rolling arpeggio figure in the low chalumeau register",
+      "excludeAdd": [
+        "big band",
+        "string section",
+        "upright bass"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "chalumeau 저음의 어둠",
+          "goal": "클라리넷만의 속이 빈 듯한 저음 음색과 무에서 피어나는 여린 소리를 집중적으로 듣는다.",
+          "style": "Solo clarinet nocturne played almost entirely in the low chalumeau register, dark, hollow and velvety, slow phrases that emerge from silence and fade to nothing. Only one clarinet is playing. Intimate, close-miked dry recording, no piano, no strings. Instrumental, 60 BPM."
+        },
+        {
+          "title": "스윙 시대 리드",
+          "goal": "Glissando, bend, altissimo 고음으로 스윙 재즈 클라리넷의 화려함을 듣는다.",
+          "style": "Solo clarinet hot swing improvisation in the style of Benny Goodman, fast bluesy runs, rising glissandos, wailing altissimo high notes and swinging eighth notes. Only one clarinet is playing. Dry studio recording, no big band, no rhythm section, no drums. Instrumental, 160 BPM swing."
+        },
+        {
+          "title": "클레즈머 흐느낌",
+          "goal": "흐느끼고 웃는 듯한 장식음(krekhts)과 bend로 클레즈머 클라리넷의 감정 표현을 듣는다.",
+          "style": "Solo clarinet klezmer doina, free and rubato, crying sobbing ornaments, bent notes, quick slides and laughing trills, then a lively freylekhs dance section. Only one clarinet is playing. Warm, natural room recording, no accordion, no violin. Instrumental, free tempo then 130 BPM."
+        },
+        {
+          "title": "Mozart 스타일 Adagio",
+          "goal": "곧은 음(straight tone)과 넓은 셈여림으로 클래식 클라리넷의 순수한 서정성을 듣는다.",
+          "style": "Solo clarinet classical adagio in the style of Mozart, pure straight tone without vibrato, long legato lines moving between the dark low register and the clear upper register, delicate pianissimo endings. Only one clarinet is playing. Clean concert hall recording, no orchestra. Instrumental, 56 BPM."
+        },
+        {
+          "title": "음역 넘나들기",
+          "goal": "chalumeau에서 altissimo까지 넓게 도약하며 음역마다 달라지는 음색을 한 번에 듣는다.",
+          "style": "Solo clarinet virtuoso study with wide leaps and fast arpeggios sweeping from the dark low chalumeau register through the clear clarion to bright altissimo, a rising glissando at the climax. Only one clarinet is playing. Dry, close-miked studio recording. Instrumental, 108 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Woodwinds/Clarinet Solo",
+          "hint": "Logic 기본 오케스트라 라이브러리의 솔로 클라리넷. Articulation Set은 Legato·Staccato 두 가지이며, 클래식 스타일의 담백한 음색이다. 독주 선율의 기본 선택이다."
+        },
+        {
+          "path": "Orchestral/Woodwinds/Clarinets",
+          "hint": "여러 대가 함께 부는 클라리넷 섹션. 솔로보다 부드럽게 퍼지므로 화음을 길게 깔거나 배경 arpeggio를 만들 때 쓴다."
+        }
+      ],
+      "tips": "클래식과 영화음악 선율은 Clarinet Solo의 Legato를, 익살스럽거나 민첩한 음형은 Staccato를 고른다. 화음을 길게 깔 때는 Clarinets 섹션이 자연스럽다. Logic 기본 라이브러리에는 재즈 클라리넷(Glissando, bend, Growl)이나 클레즈머 장식을 낼 전용 패치가 없으므로, 이런 스타일은 Suno와 실제 녹음으로 익히고 Logic에서는 Pitch Bend 휠로 흉내 내 본다. 클라리넷은 실음 D3까지 내려가는 저음이 매력이므로, MIDI로 쓸 때 저음역 선율을 아끼지 말고 써 본다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "bassoon",
+    "family": "woodwinds",
+    "subgroup": "겹리드",
+    "nameKo": "바순",
+    "nameEn": "Bassoon",
+    "aka": [
+      "Fagotto",
+      "Fagott",
+      "Basson"
+    ],
+    "summary": "긴 원뿔형 관을 반으로 접은 겹리드 목관악기로, 목관의 베이스를 맡는다. 저음은 굵고 묵직하며 고음은 가늘고 애처로워서, 익살스러운 성격과 슬픈 성격을 모두 낼 수 있다.",
+    "mechanism": "오보에보다 훨씬 큰 겹리드(갈대 두 장이 서로 부딪쳐 떠는 리드)를 구부러진 금속관(bocal)에 끼워 분다. 약 2.5m에 이르는 원뿔형 관을 U자로 접어 들기 쉽게 만들었으며, 원뿔형이라 오보에처럼 한 옥타브 위로 넘어간다. 관이 길어서 일부 음공은 손가락이 닿도록 비스듬히 뚫려 있고, 연주자는 열 손가락과 양손 엄지로 많은 키를 다룬다. 음마다 음색이 조금씩 고르지 않은데, 이것이 오히려 바순의 개성이 된다.",
+    "range": {
+      "low": "Bb1",
+      "high": "Eb5",
+      "lowMidi": 34,
+      "highMidi": 75,
+      "sweetSpot": "F2–G4",
+      "sweetLowMidi": 41,
+      "sweetHighMidi": 67,
+      "notes": "이조 없음(실음 기보). 낮은음자리표가 기본이고 고음역은 테너 음자리표, 아주 높은 음은 높은음자리표로 적는다. Eb5 위로도 올라가지만 매우 어렵고 실전에서는 드물다. Logic Pro는 가온 C를 C3로 표기하므로 바순 최저음 Bb1(MIDI 34)은 Logic 화면에서 Bb0으로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "묵직한 heavy",
+        "익살스러운 comic",
+        "따뜻한 warm",
+        "건조한 dry",
+        "애처로운 plaintive",
+        "나무 결 같은 woody"
+      ],
+      "low": "Bb1–F2 구간은 굵고 묵직하며 리드가 '부르르' 떨리는 거친 질감(buzzing)이 섞인다. 짧게 끊으면 익살스럽고, 길게 끌면 어둡고 위협적이다.",
+      "mid": "F2–G4 구간은 바순이 가장 따뜻하고 부드럽게 노래하는 구간이다. 첼로의 같은 음역보다 건조하고 나무 결이 느껴지는 소리로, 서정적인 독주와 목관 화음의 베이스를 모두 맡는다.",
+      "high": "A4 이상은 가늘고 팽팽하며 애처롭게 들린다. Stravinsky 'The Rite of Spring'의 첫머리처럼 낯설고 아슬아슬한 긴장감을 만든다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato",
+        "ko": "혀로 끊지 않고 숨을 이어 선율을 노래한다. 중음역에서 따뜻하고 서정적인 바순의 진가가 드러난다.",
+        "suno": "Play a warm, singing melody with smooth legato phrasing in the tenor register, long connected lines.",
+        "logic": "Legato"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 바순의 저음 Staccato는 '통통' 튀는 건조하고 익살스러운 소리로 유명하다.",
+        "suno": "Play short, bouncy staccato notes in the low register, dry and comical, like a clumsy character tiptoeing.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "double-tonguing",
+        "name": "Double Tonguing",
+        "ko": "혀를 앞뒤로 번갈아 움직여 빠른 반복음을 만든다. 입에 리드를 문 겹리드 악기라 플루트보다 어렵지만, 빠른 Staccato passage에서 쓴다.",
+        "suno": "Play rapid repeated notes and fast staccato runs using double tonguing, crisp and agile."
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 중음역의 Trill은 부드럽게 굴러가는 듯한 소리가 난다.",
+        "suno": "Play sustained notes decorated with fast trills between two adjacent pitches, in the middle register."
+      },
+      {
+        "id": "flutter-tongue",
+        "name": "Flutter-tongue",
+        "ko": "혀를 굴리거나 목을 떨면서 불어 소리가 거칠게 떨리게 한다. 저음에서는 으르렁거리는 효과가 난다.",
+        "suno": "Play low sustained notes with flutter-tonguing, a rough, growling, buzzing texture."
+      },
+      {
+        "id": "multiphonics",
+        "name": "Multiphonics",
+        "ko": "특수 운지로 여러 음을 동시에 울린다. 현대음악에서 거칠고 기이한 화음을 만든다.",
+        "suno": "Play eerie bassoon multiphonics, special fingerings that make several pitches sound at once, rough and otherworldly."
+      }
+    ],
+    "dynamics": {
+      "overview": "바순은 저음역에서 셈여림의 폭이 넓지만, 음량 자체는 크지 않아서 오케스트라 총주 속에서는 쉽게 묻힌다. 반대로 pp에서는 매우 부드럽고 따뜻해서 목관 화음의 바닥을 조용히 받친다. 셈여림이 커질 때 리드의 '부르르' 하는 질감이 얼마나 드러나는지 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "긴 저음을 아주 여리게 시작해 점점 키운 뒤 다시 줄인다. 음량이 커질수록 리드의 거친 떨림이 드러나는지 듣는다.",
+          "suno": "Play long sustained low notes that start very softly, swell to forte, then fade away, repeated on several pitches."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "Vibrato 없이 시작해 점점 따뜻한 Vibrato를 더한다. 바순의 Vibrato는 서정적인 독주에서 노래하는 느낌을 만든다.",
+          "suno": "Play long notes in the tenor register that begin straight and gradually develop a warm, gentle vibrato.",
+          "logic": "Vibrato"
+        },
+        {
+          "id": "accent",
+          "name": "Sforzando / Accent",
+          "ko": "특정 음에 갑작스러운 강세를 준다. 저음역의 강세는 '붕' 하고 터지는 익살스러운 효과가 난다.",
+          "suno": "Play a heavy, plodding phrase with strong accents on the low notes, punchy and comic."
+        },
+        {
+          "id": "pianissimo-high",
+          "name": "Pianissimo in the high register",
+          "ko": "높은 음역을 여리게 연주한다. 아슬아슬하게 떨리는 듯한 가냘픈 음색을 듣는다.",
+          "suno": "Play a fragile, plaintive melody very high in the register and very softly, thin and haunting."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "woodwind-bass",
+        "name": "Woodwind bass line",
+        "ko": "목관 합주의 베이스 성부를 맡아 화음의 뿌리를 받친다. 바순의 기본 역할이다.",
+        "suno": "Play a steady, supportive bass line with clear harmonic roots, as a bassoon would underpin a woodwind ensemble, but performed alone."
+      },
+      {
+        "id": "comic-character",
+        "name": "Comic character",
+        "ko": "짧은 Staccato와 큰 도약으로 익살스럽거나 어설픈 캐릭터를 그린다. 영화와 만화 음악에서 자주 쓴다.",
+        "suno": "Play a comical, clumsy character theme with bouncy staccato notes and wide leaps, like a cartoon character sneaking around."
+      },
+      {
+        "id": "lyrical-tenor",
+        "name": "Lyrical tenor solo",
+        "ko": "중고음역에서 노래하는 서정적 독주다. 의외로 애수 어린 음색이 드러난다.",
+        "suno": "Play a tender, melancholic solo melody in the high tenor register, warm, singing and a little fragile."
+      },
+      {
+        "id": "rhythmic-ostinato",
+        "name": "Rhythmic ostinato",
+        "ko": "짧은 음형을 반복해 곡의 추진력을 만든다.",
+        "suno": "Play a dry, rhythmic ostinato of repeated short notes in the low register, steady and propulsive."
+      }
+    ],
+    "listenFor": [
+      "저음역(Bb1–F2)에서 리드가 '부르르' 떨리는 거친 질감이 섞이는지 들어 본다. 이 buzzing이 바순을 첼로나 튜바와 가르는 단서다.",
+      "짧은 Staccato가 건조하게 '통통' 튀어 익살스럽게 들리는지 확인한다.",
+      "중음역(F2–G4)에서 첼로보다 건조하고 나무 결이 느껴지는 따뜻한 소리가 나는지 비교한다.",
+      "A4 이상 고음에서 소리가 가늘고 애처롭게 바뀌는 지점을 찾는다.",
+      "음계를 따라 들으며 음마다 음색이 조금씩 고르지 않게 바뀌는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "cello",
+        "tip": "같은 음역에서 첼로는 활의 마찰음과 깊은 몸통 울림이 섞여 길게 지속되고, 바순은 리드의 buzzing이 섞인 건조한 소리라 음의 시작과 끝이 더 또렷하다. phrase 사이에 숨 쉬는 틈이 있으면 바순일 가능성이 높다."
+      },
+      {
+        "id": "baritone-sax",
+        "tip": "바리톤 색소폰은 금속 원뿔형 관이라 훨씬 크고 밝으며 쩌렁쩌렁하다. 바순은 같은 음역에서 더 작고 건조하며 나무 결 같은 음색이다. 재즈나 펑크 맥락이면 대개 바리톤 색소폰이다."
+      }
+    ],
+    "references": [
+      {
+        "title": "The Rite of Spring — Introduction",
+        "by": "Igor Stravinsky",
+        "why": "첫머리에서 바순이 음역의 꼭대기 근처(C5)로 독주를 시작한다. 바순의 고음이 얼마나 낯설고 가냘프게 들리는지 보여 주는 대표 사례다."
+      },
+      {
+        "title": "The Sorcerer's Apprentice (L'apprenti sorcier)",
+        "by": "Paul Dukas",
+        "why": "물을 길어 나르는 빗자루의 주제를 바순들이 Staccato로 연주한다. 바순의 익살스러운 성격의 교과서다."
+      },
+      {
+        "title": "Peter and the Wolf, Op. 67",
+        "by": "Sergei Prokofiev",
+        "why": "할아버지 역할을 바순이 맡는다. 투덜거리는 듯한 저음 선율이 바순의 성격을 그대로 보여 준다."
+      },
+      {
+        "title": "Bassoon Concerto in B-flat major, K. 191",
+        "by": "Wolfgang Amadeus Mozart",
+        "why": "빠른 도약과 노래하는 중음역을 함께 담은 바순 협주곡의 대표작이다."
+      }
+    ],
+    "suno": {
+      "noun": "bassoon",
+      "descriptor": "woody, reedy bassoon tone, warm and dry in the middle, buzzy and heavy in the low register",
+      "loop": "repeating bouncy staccato bass figure in the low register",
+      "excludeAdd": [
+        "orchestra",
+        "string section",
+        "tuba"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "익살스러운 캐릭터",
+          "goal": "저음 Staccato와 큰 도약으로 바순의 익살스러운 성격을 듣는다.",
+          "style": "Solo bassoon comic scherzo, bouncy low staccato notes, wide clumsy leaps and sudden accents, like a cartoon character sneaking and stumbling, playful and dry. Only one bassoon is playing. Dry, close-miked studio recording, no orchestra. Instrumental, 116 BPM."
+        },
+        {
+          "title": "Rite of Spring식 고음",
+          "goal": "바순 최고음역의 낯설고 가냘픈 음색을 집중적으로 듣는다.",
+          "style": "Solo bassoon playing a slow, eerie folk-like melody very high in its register, thin, strained and haunting, free rubato, in the spirit of the opening of Stravinsky's Rite of Spring. Only one bassoon is playing. Natural hall ambience, no other instruments. Instrumental, free slow tempo around 50 BPM."
+        },
+        {
+          "title": "서정적 테너 선율",
+          "goal": "중음역에서 노래하는 따뜻하고 애수 어린 바순을 듣는다.",
+          "style": "Solo bassoon lyrical romance, a warm, melancholic melody in the tenor register, long legato phrases with gentle vibrato and soft dynamics. Only one bassoon is playing. Clean, warm chamber recording, no piano. Instrumental, 63 BPM."
+        },
+        {
+          "title": "바로크 베이스 선율",
+          "goal": "음계와 arpeggio로 화성을 받치는 바순의 기본 역할을 혼자 듣는다.",
+          "style": "Solo bassoon baroque sonata movement, a running bass line of steady eighth and sixteenth notes, arpeggios and scales outlining the harmony, crisp articulation. Only one bassoon is playing. Warm chamber room sound, no harpsichord, no cello. Instrumental, 100 BPM."
+        },
+        {
+          "title": "저음역 확장 주법",
+          "goal": "Flutter-tongue과 Multiphonics로 바순 저음의 거칠고 기이한 소리를 듣는다.",
+          "style": "Solo bassoon contemporary piece with growling low flutter-tongue, rough multiphonics, sudden accents and long dark held notes, ominous and strange. Only one bassoon is playing. Close-miked, dry recording. Instrumental, slow free tempo around 60 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Orchestral/Woodwinds/Bassoon Solo",
+          "hint": "Logic 기본 오케스트라 라이브러리의 솔로 바순. Articulation Set이 Legato·Staccato·Vibrato 세 가지라서, 담백한 베이스 성부와 Vibrato가 실린 서정 선율을 나눠 쓸 수 있다."
+        }
+      ],
+      "tips": "목관 화음의 베이스나 반복 음형은 Bassoon Solo의 Legato와 Staccato로, 서정적인 테너 선율은 Vibrato로 연주한다. 익살스러운 장면에는 저음역의 Staccato가 가장 잘 맞는다. Logic 기본 라이브러리에는 바순 섹션이나 콘트라바순 패치가 없으므로, 더 두터운 저음이 필요하면 같은 선율을 첼로나 베이스 패치와 겹쳐 본다. 바순 최저음 Bb1은 Logic 화면에서 Bb0으로 표시된다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "alto-sax",
+    "family": "woodwinds",
+    "subgroup": "홑리드",
+    "nameKo": "알토 색소폰",
+    "nameEn": "Alto Saxophone",
+    "aka": [
+      "Alto sax",
+      "Eb alto saxophone",
+      "Sax alto"
+    ],
+    "summary": "금속 원뿔형 관에 홑리드를 단 Eb조 색소폰. 사람 목소리처럼 유연하게 노래하며, 밝고 날렵한 음색으로 재즈, 팝, 펑크의 독주 악기로 가장 널리 쓰인다.",
+    "mechanism": "클라리넷처럼 마우스피스에 붙인 홑리드(single reed)가 떨려 공기 기둥을 진동시킨다. 하지만 관이 금속 원뿔형(conical)이라 짝수 배음까지 풍부하고, 옥타브 키를 누르면 정확히 한 옥타브 위로 넘어간다. 그래서 클라리넷보다 크고 밝으며 목소리에 가까운 음색이 난다. 몸통은 황동이지만 리드로 소리를 내므로 목관악기로 분류되며, 1840년대에 벨기에의 Adolphe Sax가 발명했다. 마우스피스 모양(재즈용·클래식용)과 입 모양(embouchure)에 따라 음색이 크게 달라진다.",
+    "range": {
+      "low": "Db3",
+      "high": "Ab5",
+      "lowMidi": 49,
+      "highMidi": 80,
+      "sweetSpot": "F3–F5",
+      "sweetLowMidi": 53,
+      "sweetHighMidi": 77,
+      "notes": "Eb조 이조 악기다. 악보보다 장6도 낮게 소리 난다(기보 Bb3–F6, 실음 Db3–Ab5). 모든 색소폰은 같은 운지와 같은 기보 음역(높은음자리표)을 쓰므로 악기만 바꿔 불 수 있다. 높은 F# 키가 있는 악기는 기보 F#6(실음 A5)까지 가고, 재즈 연주자는 altissimo 운지로 그보다 훨씬 높이 올라간다. Logic에서는 실음 그대로 건반을 치면 된다."
+    },
+    "timbre": {
+      "keywords": [
+        "밝은 bright",
+        "날렵한 agile",
+        "목소리 같은 vocal",
+        "달콤한 sweet",
+        "톡 쏘는 edgy",
+        "유연한 flexible"
+      ],
+      "low": "Db3–F3 최저음 구간은 굵고 '뿌' 하고 터지는 honk가 섞인다. 여리게 내기가 어렵고, 펑크나 R&B에서 거친 강세를 만들 때 쓴다.",
+      "mid": "F3–F5 구간은 알토 색소폰이 가장 목소리처럼 노래하는 구간이다. 마우스피스와 연주 스타일에 따라 Paul Desmond처럼 부드럽고 건조한 소리부터 David Sanborn처럼 밝고 톡 쏘는 소리까지 폭이 넓다.",
+      "high": "F5 이상은 밝고 날카로우며 울부짖는 듯하다. altissimo 음역으로 넘어가면 비명처럼 터지는 고음이 나와 독주의 클라이맥스를 만든다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato (Sustain)",
+        "ko": "혀로 끊지 않고 음을 길게 이어 노래한다. 색소폰의 목소리 같은 음색이 가장 잘 드러난다.",
+        "suno": "Play a smooth, singing melody with long sustained legato notes, warm and vocal.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 펑크와 스윙 riff에서 리듬을 또렷하게 찍는다.",
+        "suno": "Play short, punchy staccato notes in a tight rhythmic riff, crisp and clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "marcato",
+        "name": "Marcato",
+        "ko": "강한 어택으로 음을 짧고 단단하게 찍는다. 혼 섹션의 강세 hit에 쓴다.",
+        "suno": "Play hard-attacked marcato notes, short, strong and accented, like punchy horn hits.",
+        "logic": "Marcato Short"
+      },
+      {
+        "id": "subtone",
+        "name": "Subtone",
+        "ko": "리드의 진동을 최소화하는 여린 입김으로 숨결 섞인 부드러운 소리를 낸다. 재즈 발라드와 스무드 재즈의 저음역에서 쓴다.",
+        "suno": "Play a soft, breathy subtone melody in the low register, intimate and airy like a late-night jazz ballad."
+      },
+      {
+        "id": "growl",
+        "name": "Growl",
+        "ko": "불면서 목으로 소리를 내거나 허밍을 섞어 거칠게 으르렁거리는 음색을 만든다. R&B, 록, 블루스 독주의 단골 표현이다.",
+        "suno": "Play gritty growled notes, humming into the horn while blowing to create a rough, raspy, bluesy tone.",
+        "logic": "Growl"
+      },
+      {
+        "id": "fall",
+        "name": "Fall",
+        "ko": "음을 낸 직후 음정을 아래로 미끄러뜨리며 사라지게 한다. 재즈와 빅밴드 phrase의 끝에서 자주 쓴다.",
+        "suno": "End phrases with long falls, each final note sliding steeply down in pitch and fading out, jazz big band style.",
+        "logic": "Fall Long"
+      },
+      {
+        "id": "doit",
+        "name": "Doit",
+        "ko": "음 끝을 위로 미끄러뜨려 '뚜잇' 하고 튀어 오르게 한다. Fall과 반대 방향의 효과다.",
+        "suno": "End notes with doits, quick upward slides that flip the pitch up at the end of each note, playful and jazzy.",
+        "logic": "Doit"
+      },
+      {
+        "id": "scoop",
+        "name": "Scoop",
+        "ko": "목표 음보다 낮게 시작해 미끄러지듯 음정을 끌어올려 도달한다. 노래하는 듯한 블루스 느낌을 만든다.",
+        "suno": "Play a bluesy melody where many notes are scooped, starting slightly below the pitch and bending up into it.",
+        "logic": "Scoop"
+      },
+      {
+        "id": "trill",
+        "name": "Trill / Shake",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 재즈에서는 더 넓은 간격으로 흔드는 shake와 함께 흥분을 고조시킬 때 쓴다.",
+        "suno": "Play long notes decorated with fast trills and wide jazz shakes, building excitement.",
+        "logic": "Trill"
+      },
+      {
+        "id": "altissimo",
+        "name": "Altissimo",
+        "ko": "정상 음역 위의 배음을 특수 운지로 끌어내 비명처럼 높은 음을 낸다. 재즈와 R&B 독주의 클라이맥스에서 쓴다.",
+        "suno": "Play soaring altissimo notes above the normal range, piercing, screaming high notes at the climax of a solo."
+      },
+      {
+        "id": "ghost-notes",
+        "name": "Ghost notes",
+        "ko": "빠른 재즈 라인에서 일부 음을 혀로 반쯤 막아 거의 들리지 않게 삼킨다. 스윙 리듬의 굴곡을 만든다.",
+        "suno": "Play fast bebop lines with ghosted, half-swallowed notes and accented off-beats, swinging hard."
+      }
+    ],
+    "dynamics": {
+      "overview": "알토 색소폰은 목관악기 중 가장 크게 울리는 축에 속하며, 세게 불면 배음이 폭발적으로 늘어 밝고 거칠어진다. 여린 소리는 Subtone으로 숨결을 섞어 만든다. 셈여림과 함께 음색이 부드러운 숨결에서 쩌렁쩌렁한 금속성으로 바뀌는 폭을 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "숨결 섞인 여린 소리로 시작해 아주 세게 키운 뒤 다시 줄인다. 음량이 커질 때 음색이 얼마나 밝고 거칠어지는지 듣는다.",
+          "suno": "Play long notes that start with a soft, breathy subtone, swell to a bright, full-throated fortissimo, then fade back down."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "색소폰의 Vibrato는 주로 턱(jaw)을 움직여 만든다. 쿨 재즈에서는 긴 음의 끝에만 살짝 걸고, 클래식 색소폰에서는 처음부터 고르게 거는 경향이 있으므로 둘을 비교해 듣는다.",
+          "suno": "Play long notes that begin straight and then bloom into a wide, slow vibrato at the end of each note, jazz ballad style."
+        },
+        {
+          "id": "accent",
+          "name": "Accent / Punch",
+          "ko": "특정 음에 강한 강세를 준다. 펑크 riff에서 엇박을 찍는 데 쓴다.",
+          "suno": "Play a funky riff with hard accents on syncopated off-beats, punchy and aggressive."
+        },
+        {
+          "id": "fp-swell",
+          "name": "Fortepiano swell",
+          "ko": "세게 시작해 곧바로 여리게 떨어뜨린 뒤 다시 키운다. 혼 섹션에서 자주 쓰는 fp crescendo 효과다.",
+          "suno": "Play sustained notes with a strong attack that immediately drops to soft and then crescendos again, like a horn-section fortepiano swell."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "jazz-solo",
+        "name": "Jazz improvised solo",
+        "ko": "재즈 콤보에서 즉흥 독주를 맡는다. 비밥의 빠른 음표 라인부터 쿨 재즈의 담백한 선율까지 폭이 넓다.",
+        "suno": "Play a bebop-style improvised solo with fast eighth-note lines, chromatic passing tones and swinging phrasing, as an alto sax would solo over a jazz rhythm section, but performed alone."
+      },
+      {
+        "id": "pop-hook",
+        "name": "Pop sax hook",
+        "ko": "팝과 스무드 재즈에서 노래 대신 선율 hook을 맡는다. 밝고 매끄러운 음색과 Scoop, Fall 같은 장식이 특징이다.",
+        "suno": "Play a catchy, smooth pop saxophone hook with bright tone, scoops and falls, as it would answer a lead vocal in an 80s pop song, but performed alone."
+      },
+      {
+        "id": "funk-riff",
+        "name": "Funk horn riff",
+        "ko": "혼 섹션의 일원으로 짧고 날카로운 리듬 riff를 찍는다.",
+        "suno": "Play a tight, syncopated funk horn riff with short staccato stabs and accented hits, as an alto sax would play inside a funk horn section, but performed alone."
+      },
+      {
+        "id": "ballad",
+        "name": "Jazz ballad melody",
+        "ko": "느린 발라드에서 Subtone과 넓은 Vibrato로 감정을 노래한다.",
+        "suno": "Play a slow, romantic jazz ballad melody with soft subtone, gentle scoops and a wide vibrato at the ends of phrases."
+      }
+    ],
+    "listenFor": [
+      "음 시작이 사람 목소리처럼 살짝 아래에서 휘어 들어가는 Scoop와, 음 끝이 아래로 떨어지는 Fall이 들리는지 확인한다.",
+      "같은 음을 여리게 불 때의 숨결 섞인 Subtone과 세게 불 때의 쩌렁쩌렁한 금속성 음색의 차이를 비교한다.",
+      "Db3–F3 최저음에서 '뿌' 하고 터지는 honk가 섞이는지 들어 본다.",
+      "테너 색소폰과 비교해 소리가 더 가볍고 밝으며 빠른 passage에서 날렵한지 확인한다.",
+      "Growl에서 깨끗한 음 위에 으르렁거리는 잡음이 겹쳐 들리는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "tenor-sax",
+        "tip": "알토는 테너보다 완전4도 높고, 같은 음에서 더 밝고 가볍고 날렵하다. 테너는 같은 음에서 더 굵고 허스키하며 가슴을 울리는 무게가 있다. 음형이 Db3 아래로 내려가면 알토는 불가능하므로 테너다."
+      },
+      {
+        "id": "clarinet",
+        "tip": "클라리넷은 원통형 관이라 소리가 더 가늘고 둥글며 저음에서 속이 빈 듯하다. 알토 색소폰은 짝수 배음까지 풍부해서 더 크고 밝으며, 음정을 휘게 하는 Scoop와 bend가 훨씬 자연스럽다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Take Five (album Time Out, 1959)",
+        "by": "The Dave Brubeck Quartet (Paul Desmond, alto sax)",
+        "why": "Paul Desmond의 부드럽고 건조한 쿨 재즈 알토 음색을 대표하는 녹음이다. 5/4박자 위에서 과장 없는 담백한 선율을 들을 수 있다."
+      },
+      {
+        "title": "Ornithology",
+        "by": "Charlie Parker",
+        "why": "비밥 알토의 교과서다. 빠른 음표 라인과 반음계 경과음, 날카로운 어택을 들을 수 있다."
+      },
+      {
+        "title": "Concerto in E-flat major for alto saxophone and string orchestra, Op. 109",
+        "by": "Alexander Glazunov",
+        "why": "클래식 색소폰의 둥글고 고른 음색과 일정한 Vibrato를 들을 수 있는 협주곡이다. 재즈 알토와 같은 악기가 얼마나 다르게 들리는지 비교하기 좋다."
+      },
+      {
+        "title": "Pictures at an Exhibition — The Old Castle (orchestrated by Maurice Ravel)",
+        "by": "Modest Mussorgsky / Maurice Ravel",
+        "why": "Ravel이 오케스트라 편곡에서 알토 색소폰에게 쓸쓸한 중세풍 독주를 맡겼다. 오케스트라 안의 색소폰 음색을 들을 수 있다."
+      }
+    ],
+    "suno": {
+      "noun": "alto saxophone",
+      "descriptor": "bright, vocal alto saxophone tone, agile and expressive with a singing edge",
+      "loop": "repeating syncopated funk riff with short staccato stabs",
+      "excludeAdd": [
+        "upright bass",
+        "bass guitar",
+        "rhythm section",
+        "horn section",
+        "brass section"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "비밥 즉흥",
+          "goal": "빠른 음표 라인과 반음계 경과음으로 비밥 알토의 민첩함을 듣는다.",
+          "style": "Solo alto saxophone bebop improvisation in the style of Charlie Parker, fast eighth-note lines, chromatic passing tones, sharp accents and ghosted notes, swinging hard. Only one alto saxophone is playing. Dry, close-miked studio recording, no piano, no bass, no drums. Instrumental, 200 BPM swing."
+        },
+        {
+          "title": "쿨 재즈 발라드",
+          "goal": "Subtone과 느린 Vibrato로 알토의 부드럽고 담백한 음색을 듣는다.",
+          "style": "Solo alto saxophone cool jazz ballad in the style of Paul Desmond, soft dry airy tone, gentle subtone in the low register, long phrases with a slow vibrato at the ends of notes. Only one alto saxophone is playing. Intimate, close-miked recording, no rhythm section. Instrumental, 66 BPM."
+        },
+        {
+          "title": "80년대 팝 hook",
+          "goal": "밝고 톡 쏘는 팝 색소폰 음색과 Scoop, Fall, altissimo 고음을 듣는다.",
+          "style": "Solo alto saxophone 1980s pop and smooth jazz hook, bright edgy tone, bluesy scoops and falls, a soaring altissimo climax, catchy and emotional. Only one alto saxophone is playing. Polished studio recording with light reverb, no drums. Instrumental, 96 BPM."
+        },
+        {
+          "title": "R&B Growl과 블루스",
+          "goal": "Growl, bend, Fall로 알토 색소폰의 거칠고 끈적한 블루스 표현을 듣는다.",
+          "style": "Solo alto saxophone slow blues, gritty growled notes, bending scoops, long falls, wailing high notes and raw emotional phrasing in the style of R&B saxophone. Only one alto saxophone is playing. Dry, close-miked studio recording, no band. Instrumental, 70 BPM, 12/8 feel."
+        },
+        {
+          "title": "클래식 색소폰",
+          "goal": "클래식 마우스피스의 둥글고 고른 음색과 일정한 Vibrato를 재즈 음색과 비교한다.",
+          "style": "Solo alto saxophone classical concert piece in the French style, round, sweet and homogeneous tone, steady even vibrato, elegant legato lines and light staccato runs. Only one alto saxophone is playing. Concert hall recording, no orchestra, no piano. Instrumental, 84 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Horns/Single Instruments/Studio Alto Sax 1",
+          "hint": "Studio Horns 엔진의 솔로 알토 색소폰 중 주력 패치. Articulation Set이 15가지(Sustain·Staccato·Marcato·Expressive·Passionate·Fall·Doit·Growl·Trill·Scoop 등)로, Logic에서 가장 표현력이 풍부한 색소폰이다. 팝, 펑크, 재즈 독주를 찍을 때 먼저 고른다."
+        },
+        {
+          "path": "Studio Horns/Single Instruments/Studio Alto Sax 2",
+          "hint": "Studio Horns의 두 번째 알토. Articulation Set이 9가지(Sustain·Staccato·Expressive·Fall·Doit·Trill)로 단출하며 Growl·Scoop·Marcato가 없다. 1번과 다른 녹음이므로 두 패치를 나눠 2성부 화음을 만들면 같은 패치를 두 번 쓰는 것보다 자연스럽다."
+        },
+        {
+          "path": "Orchestral/Woodwinds/Saxophone",
+          "hint": "구형 샘플 기반의 알토 색소폰 패치(샘플 파일 이름이 Alto Sax). Articulation Set이 없는 단순한 패치라 표현력은 Studio Horns보다 떨어지지만, 오케스트라 편곡 안에 색소폰 색채를 잠깐 더할 때 쓸 수 있다."
+        }
+      ],
+      "tips": "독주나 hook 선율은 Studio Alto Sax 1을 기본으로 한다. 긴 음은 Sustain, riff는 Staccato나 Marcato Short, phrase 끝은 Fall Long이나 Doit, 블루스 표현은 Growl과 Scoop를 섞는다. Expressive와 Passionate 계열은 표정이 미리 녹음된 지속음이므로, Sustain과 번갈아 들어 어느 쪽이 곡에 맞는지 메모한다. Logic의 Piano Roll에서는 음표마다 Articulation을 지정할 수 있으므로, 음이 바뀌는 지점마다 알맞은 주법을 골라 줘야 색소폰다운 phrasing이 살아난다. 2성부 이상의 화음은 Alto Sax 1과 2를 나눠 쓰고, 혼 섹션 전체 소리가 필요하면 Studio Horns의 3-Piece·6-Piece·7-Piece Section 패치를 쓴다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "tenor-sax",
+    "family": "woodwinds",
+    "subgroup": "홑리드",
+    "nameKo": "테너 색소폰",
+    "nameEn": "Tenor Saxophone",
+    "aka": [
+      "Tenor sax",
+      "Bb tenor saxophone",
+      "Tenor"
+    ],
+    "summary": "알토보다 완전4도 낮은 Bb조 색소폰. 굵고 허스키하며 가슴을 울리는 음색으로, 재즈의 대표 독주 악기이자 로큰롤과 R&B의 거친 독주 악기다.",
+    "mechanism": "알토와 같은 원리로, 홑리드가 떨려 금속 원뿔형 관의 공기 기둥을 진동시킨다. 관이 알토보다 길고 굵어서 음이 낮으며, 넥(neck)이 위로 크게 굽어 있다. 리드와 마우스피스가 커서 입김과 입 모양에 따른 음색 변화의 폭이 넓고, 그래서 연주자마다 소리가 매우 다르다.",
+    "range": {
+      "low": "Ab2",
+      "high": "Eb5",
+      "lowMidi": 44,
+      "highMidi": 75,
+      "sweetSpot": "C3–C5",
+      "sweetLowMidi": 48,
+      "sweetHighMidi": 72,
+      "notes": "Bb조 이조 악기다. 악보보다 장9도(한 옥타브와 장2도) 낮게 소리 난다(기보 Bb3–F6, 실음 Ab2–Eb5). 높은음자리표에 적으며 운지는 다른 색소폰과 같다. 재즈 연주자는 altissimo로 실음 Eb5 위까지 자주 올라간다. Logic에서는 실음 그대로 건반을 치면 되고, 최저음 Ab2(MIDI 44)는 Logic 화면에서 Ab1로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "허스키한 husky",
+        "굵은 thick",
+        "따뜻한 warm",
+        "거친 gritty",
+        "관능적인 sultry",
+        "울부짖는 wailing"
+      ],
+      "low": "Ab2–C3 최저음 구간은 굵게 '뿌웅' 하고 터지는 honk가 강하다. 로큰롤과 R&B 색소폰의 거친 저음 riff가 이 음역이다.",
+      "mid": "C3–C5 구간은 테너 색소폰이 가장 따뜻하고 허스키하게 노래하는 구간이다. Subtone으로 숨결을 섞으면 관능적인 발라드 음색이, 세게 불면 가슴을 울리는 두터운 소리가 난다.",
+      "high": "C5 이상은 밝고 울부짖는 듯하며, altissimo로 넘어가면 비명처럼 터진다. Coltrane식 고음 질주나 R&B 독주의 클라이맥스가 이 음역이다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato (Sustain)",
+        "ko": "혀로 끊지 않고 음을 길게 이어 노래한다. 테너의 허스키하고 따뜻한 목소리가 가장 잘 드러난다.",
+        "suno": "Play a smooth, singing melody with long sustained legato notes, warm, husky and vocal.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 소울과 펑크 riff에서 리듬을 단단하게 찍는다.",
+        "suno": "Play short, punchy staccato notes in a tight rhythmic riff, crisp and clearly separated.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "marcato",
+        "name": "Marcato",
+        "ko": "강한 어택으로 음을 짧고 단단하게 찍는다. 혼 섹션의 강세 hit에 쓴다.",
+        "suno": "Play hard-attacked marcato notes, short, strong and accented, like punchy horn hits.",
+        "logic": "Marcato Short"
+      },
+      {
+        "id": "subtone",
+        "name": "Subtone",
+        "ko": "리드의 진동을 최소화하는 여린 입김으로 음보다 숨결이 앞서는 부드러운 소리를 낸다. Ben Webster와 Stan Getz 같은 연주자의 발라드 음색이다.",
+        "suno": "Play a soft, breathy subtone melody in the low register, more air than tone, intimate and sultry."
+      },
+      {
+        "id": "growl",
+        "name": "Growl",
+        "ko": "불면서 목으로 소리를 내거나 허밍을 섞어 거칠게 으르렁거리는 음색을 만든다. R&B와 록 독주의 핵심 표현이다.",
+        "suno": "Play gritty growled notes, humming into the horn while blowing to create a rough, raspy, roaring tone.",
+        "logic": "Growl"
+      },
+      {
+        "id": "honk",
+        "name": "Honk",
+        "ko": "최저음역을 세게 불어 '뿌웅' 하고 터지는 거친 소리를 반복한다. 1950년대 로큰롤과 R&B의 'honking' 스타일이다.",
+        "suno": "Play rough, honking low notes repeated with heavy accents, raw and raucous like 1950s rock and roll saxophone."
+      },
+      {
+        "id": "fall",
+        "name": "Fall",
+        "ko": "음을 낸 직후 음정을 아래로 미끄러뜨리며 사라지게 한다. phrase 끝의 한숨 같은 표현이다.",
+        "suno": "End phrases with long falls, each final note sliding steeply down in pitch and fading out.",
+        "logic": "Fall Long"
+      },
+      {
+        "id": "doit",
+        "name": "Doit",
+        "ko": "음 끝을 위로 미끄러뜨려 '뚜잇' 하고 튀어 오르게 한다. Fall과 반대 방향의 효과다.",
+        "suno": "End notes with doits, quick upward slides that flip the pitch up at the end of each note, playful and jazzy.",
+        "logic": "Doit"
+      },
+      {
+        "id": "scoop",
+        "name": "Scoop",
+        "ko": "목표 음보다 낮게 시작해 미끄러지듯 음정을 끌어올려 도달한다. 블루스와 소울의 노래하는 느낌을 만든다.",
+        "suno": "Play a soulful melody where many notes are scooped, starting slightly below the pitch and bending up into it.",
+        "logic": "Scoop"
+      },
+      {
+        "id": "trill",
+        "name": "Trill / Shake",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주하거나 더 넓은 간격으로 흔든다(shake). 독주의 흥분을 끌어올린다.",
+        "suno": "Play long notes decorated with fast trills and wide shakes, building excitement.",
+        "logic": "Trill"
+      },
+      {
+        "id": "altissimo",
+        "name": "Altissimo",
+        "ko": "정상 음역 위의 배음을 특수 운지로 끌어내 비명처럼 높은 음을 낸다. 록과 R&B 독주의 클라이맥스에서 쓴다.",
+        "suno": "Play screaming altissimo notes above the normal range, wailing and intense, at the climax of a solo."
+      }
+    ],
+    "dynamics": {
+      "overview": "테너 색소폰은 음량의 폭이 넓고, 셈여림에 따라 음색이 극적으로 바뀐다. 여리게 불면 숨결이 섞인 Subtone이 관능적으로 들리고, 세게 불면 배음이 폭발해 거칠고 울부짖는 소리가 된다. 같은 선율이 이 두 극단 사이에서 어떻게 성격이 바뀌는지 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "속삭이는 Subtone으로 시작해 거칠고 큰 소리까지 키운 뒤 다시 줄인다.",
+          "suno": "Play long notes that start as a whispering subtone, swell into a big, gritty, full-throated roar, then fade back down."
+        },
+        {
+          "id": "wide-vibrato",
+          "name": "Wide swing-era vibrato",
+          "ko": "긴 음 끝에 넓고 느린 Vibrato를 건다. 스윙 시대 테너(Coleman Hawkins, Ben Webster)의 핵심 표현이다.",
+          "suno": "Play a slow ballad with a wide, warm, swing-era vibrato blooming at the end of every long note."
+        },
+        {
+          "id": "accent",
+          "name": "Accent / Punch",
+          "ko": "엇박에 강한 강세를 준다. 강세 순간 소리가 얼마나 거칠어지는지 듣는다.",
+          "suno": "Play a hard-driving riff with heavy accents and punchy attacks on syncopated beats."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "jazz-solo",
+        "name": "Jazz improvised solo",
+        "ko": "재즈 콤보에서 즉흥 독주를 맡는다. 테너는 재즈 역사에서 가장 많은 거장을 낳은 독주 악기다.",
+        "suno": "Play a modern jazz improvised solo with fast arpeggiated runs, wide intervals and intense, searching phrases, as a tenor sax would solo over a jazz rhythm section, but performed alone."
+      },
+      {
+        "id": "ballad",
+        "name": "Jazz ballad",
+        "ko": "느린 발라드에서 Subtone과 넓은 Vibrato로 관능적인 선율을 노래한다.",
+        "suno": "Play a slow, sultry jazz ballad melody with breathy subtone, a wide vibrato and tender phrasing."
+      },
+      {
+        "id": "rock-solo",
+        "name": "Rock and roll / R&B solo",
+        "ko": "로큰롤, R&B, 소울 곡의 간주에서 거칠고 열정적인 독주를 맡는다.",
+        "suno": "Play a raucous rock and roll saxophone solo with honking low notes, growls and screaming high notes, as it would burst out in the middle of an R&B song, but performed alone."
+      },
+      {
+        "id": "horn-riff",
+        "name": "Horn section riff",
+        "ko": "혼 섹션의 가운데 성부로 펑크와 소울 riff를 찍는다.",
+        "suno": "Play a tight, syncopated soul horn riff with short punchy stabs and falls, as a tenor sax would play inside a horn section, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "알토보다 소리가 굵고 허스키하며, 가슴을 울리는 저음 공명이 섞이는지 확인한다.",
+      "Ab2–C3 최저음에서 '뿌웅' 하고 터지는 honk가 들리는지 확인한다.",
+      "Subtone에서 음보다 숨결이 앞서 들리는 관능적인 질감을 들어 본다.",
+      "Growl과 altissimo 고음이 나올 때 음색이 얼마나 거칠고 울부짖듯 변하는지 확인한다.",
+      "연주자마다 음색이 크게 다르다는 점을 염두에 두고, 가볍고 부드러운 소리(Stan Getz)와 강렬하고 단단한 소리(John Coltrane)를 비교해 메모한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "alto-sax",
+        "tip": "테너는 알토보다 완전4도 낮고 같은 음에서 더 굵고 허스키하다. 알토는 가볍고 밝으며 날렵하다. 음형이 Db3 아래로 내려가면 알토는 불가능하므로 테너다."
+      },
+      {
+        "id": "baritone-sax",
+        "tip": "바리톤은 테너보다 완전5도 낮아서 저음이 훨씬 무겁고 '부웅' 하는 굉음에 가깝다. 음형이 Ab2 아래로 내려가면 테너는 불가능하므로 바리톤이다."
+      },
+      {
+        "id": "trombone",
+        "tip": "같은 음역에서 트롬본은 금관의 입술 진동이라 어택이 둥글고 음 사이를 슬라이드로 잇는다. 테너 색소폰은 리드의 거친 숨결과 키 소리가 섞이고 빠른 passage가 훨씬 유연하다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Body and Soul (1939)",
+        "by": "Coleman Hawkins",
+        "why": "재즈 테너 발라드의 기준이 된 녹음이다. 넓은 Vibrato와 굵고 따뜻한 음색으로 선율을 즉흥적으로 풀어 간다."
+      },
+      {
+        "title": "Giant Steps",
+        "by": "John Coltrane",
+        "why": "빠른 화성 진행 위를 쉼 없이 질주하는 음표 라인으로 테너의 민첩함과 강렬한 음색을 보여 준다."
+      },
+      {
+        "title": "The Girl from Ipanema (album Getz/Gilberto, 1964)",
+        "by": "Stan Getz & João Gilberto",
+        "why": "노래 뒤에 이어지는 Stan Getz의 독주에서 가볍고 숨결 섞인 부드러운 테너 음색을 들을 수 있다."
+      },
+      {
+        "title": "Jungleland",
+        "by": "Bruce Springsteen (Clarence Clemons, tenor sax)",
+        "why": "Clarence Clemons의 긴 테너 독주가 록 음악 속 색소폰의 서사적이고 울부짖는 음색을 보여 준다."
+      }
+    ],
+    "suno": {
+      "noun": "tenor saxophone",
+      "descriptor": "husky, warm tenor saxophone tone, full-bodied and breathy with a gritty edge when pushed",
+      "loop": "repeating bluesy riff in the low-middle register with short accented notes",
+      "excludeAdd": [
+        "upright bass",
+        "bass guitar",
+        "rhythm section",
+        "horn section",
+        "brass section"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "스윙 시대 발라드",
+          "goal": "넓은 Vibrato와 Subtone으로 스윙 시대 테너의 따뜻하고 관능적인 음색을 듣는다.",
+          "style": "Solo tenor saxophone swing-era ballad in the style of Coleman Hawkins and Ben Webster, big warm husky tone, breathy subtone, wide vibrato at the end of long notes, tender rubato phrasing. Only one tenor saxophone is playing. Intimate, close-miked dry recording, no piano, no bass, no drums. Instrumental, 60 BPM."
+        },
+        {
+          "title": "Coltrane식 질주",
+          "goal": "쉼 없는 arpeggio 질주(sheets of sound)와 강렬한 음색을 듣는다.",
+          "style": "Solo tenor saxophone modern jazz improvisation in the style of John Coltrane, relentless fast runs and arpeggios, intense searching tone, rising into altissimo cries. Only one tenor saxophone is playing. Dry studio recording, no rhythm section. Instrumental, 220 BPM."
+        },
+        {
+          "title": "로큰롤 honk",
+          "goal": "honk, Growl, 비명 같은 고음으로 1950년대 R&B 테너의 거친 음색을 듣는다.",
+          "style": "Solo tenor saxophone 1950s rock and roll and R&B showcase, honking repeated low notes, raspy growls, screaming high notes and wild energy. Only one tenor saxophone is playing. Raw, dry studio recording, no band, no drums, no guitar. Instrumental, 150 BPM."
+        },
+        {
+          "title": "보사노바 Subtone",
+          "goal": "Stan Getz식의 가볍고 숨결 섞인 부드러운 테너 음색을 듣는다.",
+          "style": "Solo tenor saxophone bossa nova melody in the style of Stan Getz, light, airy and cool tone, soft subtone, relaxed laid-back phrasing with little vibrato. Only one tenor saxophone is playing. Warm, close-miked recording, no guitar, no percussion. Instrumental, 130 BPM."
+        },
+        {
+          "title": "소울 혼 riff",
+          "goal": "펑크와 소울 혼 섹션에서 테너가 찍는 짧고 단단한 riff를 혼자 듣는다.",
+          "style": "Solo tenor saxophone funk and soul riffs, tight syncopated staccato stabs, punchy marcato hits, short falls and doits between phrases. Only one tenor saxophone is playing. Dry, punchy studio recording, no horn section, no bass, no drums. Instrumental, 104 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Horns/Single Instruments/Studio Tenor Sax 1",
+          "hint": "Studio Horns의 주력 솔로 테너. Articulation Set이 15가지(Sustain·Staccato·Marcato·Expressive·Passionate·Fall·Doit·Growl·Trill·Scoop 등)로 가장 표현력이 풍부하다. R&B와 소울 독주, 발라드 선율에 먼저 고른다."
+        },
+        {
+          "path": "Studio Horns/Single Instruments/Studio Tenor Sax 2",
+          "hint": "Studio Horns의 두 번째 테너. Articulation Set이 9가지로 단출하며 Growl·Scoop·Marcato가 없다. 1번과 다른 녹음이라, 혼 섹션 편곡에서 테너 두 대를 쓸 때 짝으로 쓴다."
+        }
+      ],
+      "tips": "독주는 Studio Tenor Sax 1을 기본으로 한다. 발라드의 긴 음은 Sustain이나 Expressive 계열, 거친 독주는 Growl과 Scoop, phrase 끝은 Fall Long, riff는 Staccato와 Marcato Short를 고른다. honk나 Subtone처럼 Articulation Set에 없는 주법은 Velocity와 음역으로 근사한다. 예를 들어 Subtone은 여린 Velocity의 저음역 Sustain으로, honk는 최저음역의 센 Velocity로 흉내 낸다. 테너는 펑크와 소울 혼 섹션의 중심 성부이므로, 섹션이 필요하면 Studio Horns의 3-Piece·6-Piece·7-Piece Section 패치를 함께 비교한다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  },
+  {
+    "id": "baritone-sax",
+    "family": "woodwinds",
+    "subgroup": "홑리드",
+    "nameKo": "바리톤 색소폰",
+    "nameEn": "Baritone Saxophone",
+    "aka": [
+      "Bari sax",
+      "Baritone",
+      "Eb baritone saxophone"
+    ],
+    "summary": "알토보다 한 옥타브 낮은 Eb조 색소폰으로, 색소폰 가족의 저음을 맡는다. 굵고 무겁게 '부웅' 하고 울리는 저음이 혼 섹션과 빅밴드의 바닥을 단단히 받친다.",
+    "mechanism": "다른 색소폰과 같이 홑리드가 금속 원뿔형 관의 공기 기둥을 진동시킨다. 관이 매우 길어서 마우스피스 쪽 관을 고리 모양으로 한 번 감아 올렸고, 마우스피스와 리드가 커서 숨이 많이 든다. 저음에서는 거친 배음이 섞인 굉음 같은 소리가 나며, 대부분의 현대 악기는 기보 Bb3 아래의 낮은 A 키를 갖고 있다.",
+    "range": {
+      "low": "C2",
+      "high": "Ab4",
+      "lowMidi": 36,
+      "highMidi": 68,
+      "sweetSpot": "Eb2–Eb4",
+      "sweetLowMidi": 39,
+      "sweetHighMidi": 63,
+      "notes": "Eb조 이조 악기다. 악보보다 한 옥타브와 장6도 낮게 소리 난다(기보 A3–F6, 실음 C2–Ab4). 낮은 A 키가 없는 구형 악기는 기보 Bb3(실음 Db2)까지만 내려간다. 높은음자리표에 적으며 운지는 다른 색소폰과 같다. Logic Pro는 가온 C를 C3로 표기하므로 최저음 C2(MIDI 36)는 Logic 화면에서 C1로 보인다."
+    },
+    "timbre": {
+      "keywords": [
+        "굵은 thick",
+        "묵직한 heavy",
+        "으르렁거리는 growling",
+        "펀치감 있는 punchy",
+        "따뜻한 warm",
+        "거친 gritty"
+      ],
+      "low": "C2–F2 구간은 '부웅' 하고 바닥을 울리는 거대한 저음이다. 짧게 끊으면 베이스 기타처럼 펀치감이 있고, 길게 끌면 섹션 화음의 바닥을 단단히 받친다.",
+      "mid": "F2–Eb4 구간은 따뜻하고 굵게 노래하는 구간으로, Gerry Mulligan처럼 부드러운 선율 독주가 가능하다. 테너보다 무겁지만 의외로 유연하다.",
+      "high": "Eb4 이상은 테너 색소폰의 중음역과 같은 높이지만 더 탁하고 힘이 들어간 소리가 난다. 바리톤 고유의 무게감은 줄어든다."
+    },
+    "articulations": [
+      {
+        "id": "legato",
+        "name": "Legato (Sustain)",
+        "ko": "혀로 끊지 않고 음을 길게 이어 연주한다. 섹션 화음의 바닥을 받치는 긴 음에서 바리톤의 따뜻한 무게가 드러난다.",
+        "suno": "Play long, sustained legato low notes, warm, thick and steady.",
+        "logic": "Sustain"
+      },
+      {
+        "id": "staccato",
+        "name": "Staccato",
+        "ko": "혀로 음을 짧게 끊는다. 바리톤의 저음 Staccato는 펑크 riff에서 베이스 기타처럼 리듬을 찍는다.",
+        "suno": "Play short, punchy staccato low notes in a tight syncopated riff, like a bass line.",
+        "logic": "Staccato"
+      },
+      {
+        "id": "marcato",
+        "name": "Marcato",
+        "ko": "강한 어택으로 음을 짧고 단단하게 찍는다. 혼 섹션의 hit에서 바닥을 꽉 채운다.",
+        "suno": "Play hard-attacked marcato low notes, short, heavy and accented, like punchy horn hits."
+      },
+      {
+        "id": "subtone",
+        "name": "Subtone",
+        "ko": "리드의 진동을 최소화하는 여린 입김으로 숨결 섞인 부드러운 저음을 낸다. 쿨 재즈 발라드에서 쓴다.",
+        "suno": "Play a soft, breathy subtone melody in the low register, warm, airy and intimate."
+      },
+      {
+        "id": "growl",
+        "name": "Growl",
+        "ko": "불면서 목으로 소리를 내거나 허밍을 섞어 거칠게 으르렁거리게 한다. 바리톤의 Growl은 저음 때문에 특히 위협적으로 들린다.",
+        "suno": "Play gritty growled low notes, humming into the horn while blowing to create a rough, menacing roar."
+      },
+      {
+        "id": "slap-tongue",
+        "name": "Slap tongue",
+        "ko": "혀로 리드를 마우스피스에 붙였다가 떼면서 '탁' 하는 타악기 같은 어택을 만든다. 펑크와 현대음악에서 쓴다.",
+        "suno": "Play percussive slap-tongued low notes, each attack popping like a click, rhythmic and funky."
+      },
+      {
+        "id": "fall",
+        "name": "Fall",
+        "ko": "음을 낸 직후 음정을 아래로 미끄러뜨리며 사라지게 한다. 저음의 Fall은 무겁게 가라앉는 느낌을 준다.",
+        "suno": "End phrases with long falls, each final low note sliding down in pitch and fading out.",
+        "logic": "Fall Long"
+      },
+      {
+        "id": "doit",
+        "name": "Doit",
+        "ko": "음 끝을 위로 미끄러뜨려 튀어 오르게 한다. Fall과 반대 방향의 효과다.",
+        "suno": "End notes with doits, quick upward slides that flip the pitch up at the end of each note.",
+        "logic": "Doit"
+      },
+      {
+        "id": "trill",
+        "name": "Trill",
+        "ko": "인접한 두 음을 빠르게 번갈아 연주한다. 저음의 Trill은 굴러가는 듯한 진동처럼 들린다.",
+        "suno": "Play sustained low notes decorated with fast trills between two adjacent pitches, rumbling and lively.",
+        "logic": "Trill"
+      }
+    ],
+    "dynamics": {
+      "overview": "바리톤 색소폰은 음량이 매우 커서 혼 섹션 전체의 바닥을 혼자 받칠 수 있다. 세게 불면 저음에 거친 배음과 '부르르' 하는 진동이 섞이고, 여리게 불면 의외로 부드럽고 따뜻하다. 저음역에서 셈여림이 커질 때 소리가 얼마나 거칠어지는지 들어 본다.",
+      "techniques": [
+        {
+          "id": "crescendo",
+          "name": "Crescendo / Diminuendo",
+          "ko": "부드럽고 따뜻한 여린 저음에서 시작해 거친 굉음까지 키운 뒤 다시 줄인다.",
+          "suno": "Play long low notes that start soft and warm, swell into a huge, gritty roar, then fade back down."
+        },
+        {
+          "id": "accent",
+          "name": "Accent / Punch",
+          "ko": "엇박에 강한 강세를 준다. 강세가 베이스 연주자의 slap처럼 리듬을 찍는다.",
+          "suno": "Play a funky low riff with hard punchy accents on syncopated beats, like a bass player's slap line."
+        },
+        {
+          "id": "vibrato",
+          "name": "Vibrato 강도 변화",
+          "ko": "곧은 음으로 시작해 긴 음 끝에서 넓고 따뜻한 Vibrato를 더한다.",
+          "suno": "Play a slow melody with long notes that begin straight and bloom into a wide, warm vibrato."
+        }
+      ]
+    },
+    "roles": [
+      {
+        "id": "section-bass",
+        "name": "Horn section bass voice",
+        "ko": "혼 섹션과 빅밴드에서 가장 낮은 성부를 맡아 화음의 뿌리를 받친다.",
+        "suno": "Play a solid low harmony line that anchors the chords, as a baritone sax holds down the bottom of a big band sax section, but performed alone."
+      },
+      {
+        "id": "funk-bass-riff",
+        "name": "Funk bass riff",
+        "ko": "베이스 기타와 함께, 또는 베이스 대신 펑크 riff를 찍는다. Tower of Power의 바리톤이 대표적이다.",
+        "suno": "Play a tight, syncopated funk bass riff with punchy staccato low notes, as a baritone sax would lock in with a funk rhythm section, but performed alone."
+      },
+      {
+        "id": "cool-jazz-solo",
+        "name": "Cool jazz melodic solo",
+        "ko": "Gerry Mulligan처럼 부드럽고 유연한 선율 독주를 맡는다.",
+        "suno": "Play a relaxed, melodic cool jazz solo with a warm, light tone and smooth phrasing, in the style of Gerry Mulligan."
+      },
+      {
+        "id": "blues-riff",
+        "name": "Gritty blues riff",
+        "ko": "블루스와 R&B 밴드에서 거친 저음 riff를 반복한다.",
+        "suno": "Play a gritty, heavy low riff with growls and honks, raw and swaggering like a rhythm and blues band, but performed alone."
+      }
+    ],
+    "listenFor": [
+      "C2–F2 최저음에서 '부웅' 하고 바닥을 울리는 굵은 소리와, 그 위에 섞이는 거친 배음을 확인한다.",
+      "짧은 Staccato 저음이 베이스 기타처럼 펀치감 있게 리듬을 찍는지 들어 본다.",
+      "중음역 선율에서 테너보다 무겁지만 의외로 부드럽고 유연한 음색이 나는지 확인한다.",
+      "숨이 많이 드는 악기라 긴 phrase 사이에 숨 쉬는 틈과 키 소리가 들리는지 확인한다."
+    ],
+    "confusedWith": [
+      {
+        "id": "tenor-sax",
+        "tip": "바리톤은 테너보다 완전5도 낮아서 저음이 훨씬 무겁고 굉음에 가깝다. 음형이 Ab2 아래로 내려가면 테너는 불가능하므로 바리톤이다."
+      },
+      {
+        "id": "bassoon",
+        "tip": "바순은 같은 음역에서 작고 건조하며 나무 결 같은 음색이다. 바리톤 색소폰은 훨씬 크고 밝으며 금속성의 쩌렁쩌렁한 울림이 있다."
+      },
+      {
+        "id": "trombone",
+        "tip": "트롬본은 입술 진동이라 어택이 둥글고 음이 넓게 퍼지며 슬라이드로 음을 잇는다. 바리톤 색소폰은 리드의 거친 buzzing이 섞이고 빠른 음형이 훨씬 민첩하다."
+      }
+    ],
+    "references": [
+      {
+        "title": "Line for Lyons",
+        "by": "Gerry Mulligan Quartet (with Chet Baker)",
+        "why": "Gerry Mulligan의 가볍고 부드러운 바리톤이 트럼펫과 대위법적으로 얽힌다. 바리톤이 무거운 저음 악기만이 아니라 유연한 선율 악기라는 것을 보여 준다."
+      },
+      {
+        "title": "What Is Hip?",
+        "by": "Tower of Power",
+        "why": "Stephen 'Doc' Kupka의 바리톤이 펑크 혼 섹션의 바닥에서 리듬을 단단히 찍는 방식을 들을 수 있다."
+      },
+      {
+        "title": "Moanin' (album Blues & Roots, 1959)",
+        "by": "Charles Mingus (Pepper Adams, baritone sax)",
+        "why": "곡의 첫머리를 Pepper Adams의 바리톤 riff가 혼자 연다. 거칠고 묵직한 블루스 바리톤 음색의 대표 장면이다."
+      }
+    ],
+    "suno": {
+      "noun": "baritone saxophone",
+      "descriptor": "deep, thick baritone saxophone tone, punchy and growling in the low register and warm in the middle",
+      "loop": "repeating syncopated low funk riff with punchy staccato notes",
+      "excludeAdd": [
+        "bass guitar",
+        "upright bass",
+        "horn section",
+        "brass section",
+        "tuba"
+      ],
+      "excludeRemove": [],
+      "explore": [
+        {
+          "title": "펑크 베이스 riff",
+          "goal": "짧고 펀치감 있는 저음 riff로 바리톤이 리듬 악기처럼 쓰이는 방식을 듣는다.",
+          "style": "Solo baritone saxophone funk riff in the style of Tower of Power, tight syncopated low staccato notes, punchy accents and short growls, locked into a groove. Only one baritone saxophone is playing. Dry, punchy studio recording, no bass guitar, no drums, no horn section. Instrumental, 104 BPM."
+        },
+        {
+          "title": "쿨 재즈 선율 독주",
+          "goal": "Gerry Mulligan식의 부드럽고 유연한 바리톤 선율을 듣는다.",
+          "style": "Solo baritone saxophone cool jazz melody and improvisation in the style of Gerry Mulligan, light warm tone, relaxed swinging lines, gentle subtone and a soft vibrato. Only one baritone saxophone is playing. Intimate, close-miked dry recording, no piano, no bass. Instrumental, 120 BPM swing."
+        },
+        {
+          "title": "최저음 굉음",
+          "goal": "C2–F2 최저음의 거대하고 거친 소리와 Slap tongue 어택을 집중적으로 듣는다.",
+          "style": "Solo baritone saxophone exploring its very lowest notes, huge honking low tones, raspy growls and slap-tongued attacks, heavy and menacing. Only one baritone saxophone is playing. Close-miked, dry studio recording. Instrumental, 80 BPM."
+        },
+        {
+          "title": "가스펠 블루스 riff",
+          "goal": "Mingus 'Moanin''처럼 무겁고 끈적한 블루스 riff를 듣는다.",
+          "style": "Solo baritone saxophone heavy gospel-blues riff in the style of Pepper Adams, gritty low call-and-response phrases, bluesy bends, growls and falls. Only one baritone saxophone is playing. Raw, dry studio recording, no band. Instrumental, 92 BPM."
+        }
+      ]
+    },
+    "logic": {
+      "patches": [
+        {
+          "path": "Studio Horns/Single Instruments/Studio Baritone Sax",
+          "hint": "Studio Horns의 솔로 바리톤 색소폰. Articulation Set이 9가지(Sustain·Staccato·Expressive Medium·Expressive Short·Fall Long·Fall Medium·Fall Short·Doit·Trill)이며 Growl·Scoop·Marcato는 없다. 혼 섹션의 바닥 성부나 펑크 저음 riff에 쓴다."
+        }
+      ],
+      "tips": "Logic의 바리톤 패치는 Studio Baritone Sax 하나뿐이다. 혼 섹션의 바닥 성부는 Sustain, 펑크 riff는 Staccato, phrase 끝은 Fall Long을 쓴다. 이 패치에는 Growl이 없으므로 거친 느낌이 필요하면 센 Velocity의 Staccato와 짧은 Fall을 섞어 근사한다. 바리톤의 짧은 저음 riff를 베이스 기타와 같은 음으로 겹치면 펑크 혼 섹션 특유의 단단한 저음이 된다. 최저음 C2(MIDI 36)는 Logic 화면에서 C1로 보인다."
+    },
+    "midi": {
+      "kind": "pitched"
+    }
+  }
+]
