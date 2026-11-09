@@ -74,6 +74,11 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
     reload();
   }, [reload]);
 
+  // ▶ 플레이어가 체크리스트를 바꾸면 다시 읽는다
+  useEffect(() => {
+    if (store.labVersion > 0) reload();
+  }, [store.labVersion, reload]);
+
   const refresh = useCallback(() => {
     reload();
     store.refreshOverview();

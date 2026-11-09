@@ -8,6 +8,7 @@ import { z } from 'zod';
 import {
   CHECKLIST,
   GenerationInputSchema,
+  JourneyUpdateSchema,
   PatchNoteSchema,
   SettingsSchema,
   SlotIdSchema,
@@ -31,12 +32,14 @@ import {
   moveFile,
   readLab,
   readNotes,
+  readJourney,
   readPatchNotes,
   readQuizLog,
   readSettings,
   storeUpload,
   trashFile,
   writeLab,
+  writeJourney,
   writeNotes,
   writePatchNotes,
   writeSettings,
@@ -321,6 +324,34 @@ export function createApp(): express.Express {
     notes[path] = { ...prev, ...note, updatedAt: new Date().toISOString() };
     await writePatchNotes(notes);
     res.json(notes[path]);
+  });
+
+  // ── journey (▶ 학습 플레이어) ─────────────────────────────
+  app.get('/api/journey', async (_req, res) => {
+    res.json(await readJourney());
+  });
+
+  app.post('/api/journey', async (req, res) => {
+    const { state, event, effects } = body(JourneyUpdateSchema, req);
+    if (effects.checklist) {
+      const ins = await getInstrument(effects.checklist.instrument);
+      const lab = await readLab(ins);
+      lab.checklist[effects.checklist.item] = true;
+      await writeLab(ins, lab);
+    }
+    if (effects.patchListened) {
+      const notes = await readPatchNotes();
+      const prev = notes[effects.patchListened] ?? PatchNoteSchema.parse({});
+      notes[effects.patchListened] = { ...prev, listened: true, updatedAt: new Date().toISOString() };
+      await writePatchNotes(notes);
+    }
+    const journey = await readJourney();
+    const next = {
+      ...state,
+      history: event ? [...journey.history, { ...event, at: new Date().toISOString() }] : journey.history,
+    };
+    await writeJourney(next);
+    res.json(next);
   });
 
   // ── blind quiz ───────────────────────────────────────────

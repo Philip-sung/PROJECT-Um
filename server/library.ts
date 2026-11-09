@@ -3,6 +3,7 @@ import { mkdir, readdir, readFile, rename, stat, writeFile, copyFile, unlink } f
 import { basename, dirname, extname, join, relative, resolve, sep } from 'node:path';
 import type { z } from 'zod';
 import {
+  JourneySchema,
   LabStateSchema,
   PatchNotesSchema,
   QuizLogSchema,
@@ -15,6 +16,7 @@ import {
   type Generation,
   type Settings,
   type QuizResult,
+  type Journey,
 } from '../shared/schema';
 import { SLOT_DIRS, TEST_SLOTS, classifyKind } from '../shared/slots';
 
@@ -218,6 +220,11 @@ export const readSettings = (): Promise<Settings> =>
   readJsonFile(join(LIB_ROOT, 'settings.json'), SettingsSchema, SettingsSchema.parse({}));
 export const writeSettings = (s: Settings) => writeJsonFile(join(LIB_ROOT, 'settings.json'), s);
 
+const JOURNEY_HISTORY_LIMIT = 5000;
+export const readJourney = (): Promise<Journey> => readJsonFile(join(LIB_ROOT, 'journey.json'), JourneySchema, JourneySchema.parse({}));
+export const writeJourney = (j: Journey) =>
+  writeJsonFile(join(LIB_ROOT, 'journey.json'), { ...j, history: j.history.slice(-JOURNEY_HISTORY_LIMIT) });
+
 // ── evaluations.csv (설계안의 평가 데이터베이스) ─────────────
 
 function csvCell(v: string | number | boolean): string {
@@ -283,6 +290,7 @@ export async function ensureLibraryRoot(): Promise<void> {
         '',
         'evaluations.csv   전체 평가 기록 (대시보드가 자동 갱신)',
         'logic-notes.json  Logic 패치별 느낌 메모',
+        'journey.json      학습 플레이어(▶)의 경로별 위치와 지난 기록',
         '.trash/           대시보드에서 삭제한 파일 (직접 비우세요)',
         '',
       ].join('\n'),

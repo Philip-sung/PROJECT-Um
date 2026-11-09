@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { LogicPatchView } from '../../shared/api';
 import { PatchNoteSchema, type PatchNote } from '../../shared/schema';
-import { Empty, ProgressBar, Section } from '../components/ui';
-import { api } from '../lib/api';
+import { MIDI_KINDS } from '../../shared/midi-kinds';
+import { Empty, ProgressBar, Section, Stars } from '../components/ui';
+import { api, midiUrl } from '../lib/api';
 import { href } from '../lib/router';
 import { useStore } from '../lib/store';
 import { cx, shuffle } from '../lib/util';
@@ -12,7 +13,7 @@ import { FeelInput, PatchHeader } from './instrument/LogicTab';
 const DEFAULT_CATEGORIES = ['Bass', 'Drum Kit', 'Guitar', 'Mallet', 'Orchestral', 'Percussion', 'Piano', 'Studio Horns', 'Studio Strings', 'World'];
 const PAGE = 120;
 
-export function Atlas() {
+export function Atlas({ focus }: { focus?: string }) {
   const { logic, loadLogic, setLogic, catalog } = useStore();
   const [err, setErr] = useState('');
   const [cats, setCats] = useState<string[]>(DEFAULT_CATEGORIES);
@@ -70,6 +71,8 @@ export function Atlas() {
           {logic.logicApp} · Logic {logic.logicVersion} · 스캔 {logic.scannedAt.slice(0, 10)} · 전체 {logic.patches.length}개, 설치 {logic.patches.filter((p) => p.installed).length}개
         </p>
       </header>
+
+      {focus && <FocusPatch path={focus} notes={notes} onSave={(path, n) => void save(path, n)} />}
 
       <Section
         title="필터"
@@ -134,6 +137,61 @@ export function Atlas() {
         </button>
       )}
     </div>
+  );
+}
+
+/** ▶ 플레이어의 Logic 경로가 여는 "지금 들을 패치" 카드 */
+function FocusPatch({ path, notes, onSave }: { path: string; notes: Record<string, PatchNote>; onSave: (path: string, n: Partial<PatchNote>) => void }) {
+  const { logic, catalog, settings } = useStore();
+  const p = logic?.patches.find((x) => x.path === path);
+  if (!p) return <Empty>패치를 찾을 수 없다: {path}</Empty>;
+  const note = notes[path] ?? PatchNoteSchema.parse({});
+  const users = catalog.instruments.filter((i) => i.logic.patches.some((x) => x.path === path));
+  const midiFrom = users[0] ?? catalog.instruments.find((i) => i.id === 'piano');
+  return (
+    <section className="card focus-patch">
+      <header className="card-head">
+        <div>
+          <span className="small muted">지금 들을 패치</span>
+          <h2>{p.name}</h2>
+          <span className="small muted">{p.path.split('/').join(' › ')}</span>
+        </div>
+        <span className={cx('badge', p.installed ? 'ok' : 'warn')}>{p.installed ? '설치됨' : '미설치'}</span>
+      </header>
+      <ol className="steps">
+        <li>Logic에서 새 Software Instrument 트랙을 만들고 Library에서 위 경로의 패치를 고른다.</li>
+        <li>아래 MIDI를 트랙에 끌어다 놓고 재생한다. 직접 MIDI controller로 쳐 봐도 된다.</li>
+        <li>느낌을 한 줄로 적고 별점을 준 뒤, 아래 ▶ 버튼으로 다음 패치로 넘어간다.</li>
+      </ol>
+      {users.map((u) => (
+        <p key={u.id} className="small">
+          <a href={href('i', u.id, 'logic')}>{u.nameKo}</a> · {u.logic.patches.find((x) => x.path === path)?.hint}
+        </p>
+      ))}
+      {p.articulations.length > 0 && (
+        <div className="chips small">
+          {p.articulations.map((a) => (
+            <span key={a} className="chip">
+              {a}
+            </span>
+          ))}
+        </div>
+      )}
+      {midiFrom && (
+        <div className="row gap wrap">
+          {MIDI_KINDS.map((m) => (
+            <a key={m.id} className="btn small" href={midiUrl(midiFrom.id, m.id, settings.defaultBpm)} download>
+              ⬇ {m.ko}
+            </a>
+          ))}
+          <span className="small muted">({midiFrom.nameKo} 음역 기준)</span>
+        </div>
+      )}
+      <div className="row gap">
+        <Stars value={note.rating} onChange={(rating) => onSave(path, { rating })} />
+      </div>
+      <FeelInput value={note.feel} onSave={(feel) => onSave(path, { feel })} />
+    </section>
   );
 }
 

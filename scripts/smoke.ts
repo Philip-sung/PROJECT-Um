@@ -140,6 +140,30 @@ await check('quiz pool', async () => {
   const q = await get(QuizPoolResponseSchema, '/api/quiz/pool');
   return `${q.items.length} items`;
 });
+await check('journey: done with effects', async () => {
+  const { JourneySchema } = await import('../shared/schema');
+  const before = await get(JourneySchema, '/api/journey');
+  if (before.history.length !== 0 || before.active.join() !== 'curriculum,logic') throw new Error(JSON.stringify(before));
+  const after = await get(
+    JourneySchema,
+    '/api/journey',
+    json('POST', {
+      state: { active: ['curriculum', 'logic'], current: 'curriculum', cursors: { curriculum: `i:${ins.id}:t2` } },
+      event: { action: 'done', path: 'curriculum', key: `i:${ins.id}:t1` },
+      effects: { checklist: { instrument: ins.id, item: 'timbre' }, patchListened: 'Piano/Steinway Grand Piano' },
+    }),
+  );
+  if (after.history.length !== 1 || after.cursors.curriculum !== `i:${ins.id}:t2`) throw new Error(JSON.stringify(after));
+  const lab = await get(InstrumentLabResponseSchema, `/api/instruments/${ins.id}`);
+  if (lab.lab.checklist.timbre !== true) throw new Error('checklist effect not applied');
+  const l = await get(LogicResponseSchema, '/api/logic');
+  if (l.notes['Piano/Steinway Grand Piano']?.listened !== true) throw new Error('patch effect not applied');
+  return `history ${after.history.length}, cursor ${after.cursors.curriculum}`;
+});
+await check('journey: invalid checklist item rejected', async () => {
+  const res = await fetch(`${base}/api/journey`, json('POST', { state: {}, effects: { checklist: { instrument: ins.id, item: 'nope' } } }));
+  if (res.status !== 400) throw new Error(String(res.status));
+});
 await check('unknown instrument 404', async () => {
   const res = await fetch(`${base}/api/instruments/nope`);
   if (res.status !== 404) throw new Error(String(res.status));

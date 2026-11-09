@@ -244,6 +244,53 @@ export const SettingsSchema = z.object({
 export type Settings = z.infer<typeof SettingsSchema>;
 
 // ─────────────────────────────────────────────────────────────
+// Journey — 여러 학습 경로를 ▶ 버튼 하나로 순회하기 위한 상태와 기록
+// ─────────────────────────────────────────────────────────────
+
+export const DEFAULT_ACTIVE_PATHS = ['curriculum', 'logic'];
+
+export const JourneyActionSchema = z.enum(['done', 'skip', 'back', 'resume', 'jump', 'switch']);
+export type JourneyAction = z.infer<typeof JourneyActionSchema>;
+
+export const JourneyEventSchema = z.object({
+  at: z.string(),
+  action: JourneyActionSchema,
+  /** 경로 id (curriculum · logic · family:<id>) */
+  path: z.string(),
+  /** 단계 키 (i:<악기>:<단계> · cmp:<단계> · fam:<군> · p:<Logic 패치 경로>) */
+  key: z.string(),
+});
+export type JourneyEvent = z.infer<typeof JourneyEventSchema>;
+
+export const JourneyStateSchema = z.object({
+  /** ▶ 버튼이 순회하는 경로 목록 (순서대로 돌아가며 진행) */
+  active: z.array(z.string()).default(DEFAULT_ACTIVE_PATHS),
+  /** 지금 재생 중인 경로 */
+  current: z.string().nullable().default(null),
+  /** 경로별 현재 위치 (단계 키) — 경로를 오가도 각자 위치를 기억한다 */
+  cursors: z.record(z.string(), z.string()).default({}),
+});
+export type JourneyState = z.infer<typeof JourneyStateSchema>;
+
+export const JourneySchema = JourneyStateSchema.extend({
+  history: z.array(JourneyEventSchema).default([]),
+});
+export type Journey = z.infer<typeof JourneySchema>;
+
+export const JourneyUpdateSchema = z.object({
+  state: JourneyStateSchema,
+  event: JourneyEventSchema.omit({ at: true }).optional(),
+  /** 'done' 과 함께 서버가 원자적으로 반영할 부수 효과 */
+  effects: z
+    .object({
+      checklist: z.object({ instrument: z.string(), item: ChecklistIdSchema }).optional(),
+      patchListened: z.string().optional(),
+    })
+    .default({}),
+});
+export type JourneyUpdate = z.input<typeof JourneyUpdateSchema>;
+
+// ─────────────────────────────────────────────────────────────
 // Library file listing (API response)
 // ─────────────────────────────────────────────────────────────
 

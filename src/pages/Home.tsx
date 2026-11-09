@@ -2,7 +2,9 @@ import { CHECKLIST } from '../../shared/schema';
 import { ProgressBar, ProgressRing, Section } from '../components/ui';
 import { href } from '../lib/router';
 import { statusOf, useStore } from '../lib/store';
-import { cx, fmtDate, hueStyle } from '../lib/util';
+import { cx, hueStyle } from '../lib/util';
+import { useJourney } from '../lib/journey';
+import { History } from '../components/Player';
 
 export function Home() {
   const { catalog, overview, summary } = useStore();
@@ -12,10 +14,6 @@ export function Home() {
   const doing = statuses.filter((s) => s === 'doing').length;
   const passes = Object.values(overview?.instruments ?? {}).reduce((n, s) => n + s.passes, 0);
   const audio = Object.values(overview?.instruments ?? {}).reduce((n, s) => n + s.audio, 0);
-  const recent = all
-    .filter((i) => summary(i.id)?.updatedAt)
-    .sort((a, b) => (summary(b.id)?.updatedAt ?? '').localeCompare(summary(a.id)?.updatedAt ?? ''))
-    .slice(0, 6);
   const month = overview?.month;
   const settings = overview?.settings;
 
@@ -60,24 +58,7 @@ export function Home() {
         </div>
       </div>
 
-      {recent.length > 0 && (
-        <Section title="이어서 하기">
-          <div className="recent">
-            {recent.map((i) => {
-              const s = summary(i.id);
-              return (
-                <a key={i.id} className="recent-card" href={href('i', i.id)}>
-                  <strong>{i.nameKo}</strong>
-                  <span className="muted small">
-                    {i.nameEn} · {fmtDate(s?.updatedAt ?? '')}
-                  </span>
-                  <ProgressBar done={s?.done ?? 0} total={s?.total ?? CHECKLIST.length} />
-                </a>
-              );
-            })}
-          </div>
-        </Section>
-      )}
+      <JourneyCard />
 
       <div className="family-grid">
         {catalog.families.map((f) => {
@@ -110,5 +91,43 @@ export function Home() {
         })}
       </div>
     </div>
+  );
+}
+
+/** 지금 할 영역과 지난 기록. 실제 진행은 화면 아래 ▶ 플레이어로 한다. */
+function JourneyCard() {
+  const j = useJourney();
+  const pos = j.position;
+  const pg = pos ? j.progress(pos.path) : null;
+  const pathLabel = (id: string) => j.paths.find((p) => p.id === id)?.label ?? id;
+  return (
+    <Section title="지금 할 영역" sub="고를 필요 없이 화면 아래 가운데의 ▶ 만 누르면 된다. 누를 때마다 무엇을 했는지 기록이 남는다.">
+      <div className="journey-card">
+        <div className="journey-now">
+          {pos && pg ? (
+            <>
+              <span className="small muted">
+                {pos.path.label} · {pos.step.segmentLabel}
+              </span>
+              <h2>{pos.step.label}</h2>
+              <p className="small">{pos.step.hint}</p>
+              <ProgressBar done={pg.done} total={pg.total} label={`${pg.done}/${pg.total} 영역`} />
+              <button className="btn primary" onClick={j.resume} disabled={j.busy}>
+                ▶ 이어서 하기
+              </button>
+            </>
+          ) : (
+            <h2>켜 둔 경로를 모두 마쳤다</h2>
+          )}
+          <div className="small muted">
+            순회 중인 경로: {j.state.active.map(pathLabel).join(' · ')}
+          </div>
+        </div>
+        <div className="journey-history">
+          <h4>지난 기록</h4>
+          <History j={j} pathLabel={pathLabel} limit={8} />
+        </div>
+      </div>
+    </Section>
   );
 }

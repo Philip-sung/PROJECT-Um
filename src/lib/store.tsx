@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { CatalogResponse, LogicResponse, OverviewResponse, InstrumentSummary } from '../../shared/api';
-import type { Family, Instrument, Settings } from '../../shared/schema';
+import type { Family, Instrument, Journey, Settings } from '../../shared/schema';
 import { SettingsSchema } from '../../shared/schema';
 import { api } from './api';
 
@@ -16,6 +16,11 @@ interface Store {
   loadLogic: (force?: boolean) => Promise<LogicResponse>;
   setLogic: (l: LogicResponse) => void;
   setSettings: (s: Settings) => void;
+  journey: Journey | null;
+  setJourney: (j: Journey) => void;
+  /** 악기 기록이 화면 밖(▶ 플레이어)에서 바뀌었을 때 열린 악기 페이지가 다시 읽도록 올리는 번호 */
+  labVersion: number;
+  bumpLab: () => void;
 }
 
 const Ctx = createContext<Store | null>(null);
@@ -32,6 +37,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [logic, setLogic] = useState<LogicResponse | null>(null);
   const [settings, setSettings] = useState<Settings>(SettingsSchema.parse({}));
   const [error, setError] = useState<string | null>(null);
+  const [journey, setJourney] = useState<Journey | null>(null);
+  const [labVersion, setLabVersion] = useState(0);
+  const bumpLab = useCallback(() => setLabVersion((v) => v + 1), []);
 
   const refreshOverview = useCallback(() => {
     api
@@ -49,6 +57,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       .then(setCatalog)
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
     refreshOverview();
+    api
+      .journey()
+      .then(setJourney)
+      .catch((e: unknown) => console.error(e));
     const onFocus = () => refreshOverview();
     window.addEventListener('focus', onFocus);
     return () => window.removeEventListener('focus', onFocus);
@@ -80,8 +92,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       loadLogic,
       setLogic,
       setSettings,
+      journey,
+      setJourney,
+      labVersion,
+      bumpLab,
     };
-  }, [catalog, overview, settings, refreshOverview, logic, loadLogic]);
+  }, [catalog, overview, settings, refreshOverview, logic, loadLogic, journey, labVersion, bumpLab]);
 
   if (error) {
     return (

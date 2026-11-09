@@ -10,10 +10,12 @@ import {
   UploadResponseSchema,
 } from '../../shared/api';
 import {
+  JourneySchema,
   LabStateSchema,
   PatchNoteSchema,
   SettingsSchema,
   type GenerationInput,
+  type JourneyUpdate,
   type PatchNote,
   type Settings,
   type SlotId,
@@ -74,6 +76,8 @@ export const api = {
   quizResult: (answer: string, guess: string, file: string) =>
     request(OkSchema, '/api/quiz/result', json('POST', { answer, guess, file })),
   generations: () => request(GenerationsResponseSchema, '/api/generations'),
+  journey: () => request(JourneySchema, '/api/journey'),
+  updateJourney: (u: JourneyUpdate) => request(JourneySchema, '/api/journey', json('POST', u)),
   settings: () => request(SettingsSchema, '/api/settings'),
   saveSettings: (s: Settings) => request(SettingsSchema, '/api/settings', json('PUT', s)),
 };

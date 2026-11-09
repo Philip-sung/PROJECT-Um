@@ -10,6 +10,7 @@ import { Atlas } from './pages/Atlas';
 import { Quiz } from './pages/Quiz';
 import { Evaluations } from './pages/Evaluations';
 import { SettingsPage } from './pages/Settings';
+import { Player } from './components/Player';
 
 const NAV = [
   { id: '', label: '대시보드' },
@@ -55,9 +56,9 @@ function Shell() {
       ) : head === 'compare' ? (
         <Compare stage={Number(a)} />
       ) : head === 'atlas' ? (
-        <Atlas />
+        <Atlas key={b} focus={a === 'focus' ? b : undefined} />
       ) : head === 'quiz' ? (
-        <Quiz />
+        <Quiz key={a} initialScope={a || 'all'} />
       ) : head === 'evals' ? (
         <Evaluations />
       ) : head === 'settings' ? (
@@ -65,6 +66,7 @@ function Shell() {
       ) : (
         <Home />
       )}
+      <Player parts={parts} />
     </>
   );
 }

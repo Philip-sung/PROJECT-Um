@@ -13,11 +13,11 @@ interface Round {
   guess?: string;
 }
 
-export function Quiz() {
+export function Quiz({ initialScope = 'all' }: { initialScope?: string }) {
   const { catalog, instrument } = useStore();
   const [pool, setPool] = useState<QuizItem[] | null>(null);
   const [log, setLog] = useState<QuizResult[]>([]);
-  const [scope, setScope] = useState('all');
+  const [scope, setScope] = useState(initialScope);
   const [round, setRound] = useState<Round | null>(null);
 
   useEffect(() => {

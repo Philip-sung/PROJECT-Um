@@ -1,12 +1,20 @@
 import { useEffect, useState } from 'react';
 
 function current(): string[] {
-  return decodeURIComponent(window.location.hash.replace(/^#\/?/, ''))
+  return window.location.hash
+    .replace(/^#\/?/, '')
     .split('/')
-    .filter((s) => s.length > 0);
+    .filter((s) => s.length > 0)
+    .map((s) => {
+      try {
+        return decodeURIComponent(s);
+      } catch {
+        return s;
+      }
+    });
 }
 
-/** 해시 라우터: #/i/viola/t3 → ['i', 'viola', 't3'] */
+/** 해시 라우터: '#/i/viola/t3' 는 ['i', 'viola', 't3'] 가 된다. 각 조각은 따로 인코딩되므로 조각 안에 '/'가 있어도 된다. */
 export function useRoute(): string[] {
   const [parts, setParts] = useState(current);
   useEffect(() => {
@@ -18,6 +26,10 @@ export function useRoute(): string[] {
     return () => window.removeEventListener('hashchange', on);
   }, []);
   return parts;
+}
+
+export function navigate(parts: string[]): void {
+  window.location.hash = href(...parts);
 }
 
 export function href(...parts: string[]): string {
