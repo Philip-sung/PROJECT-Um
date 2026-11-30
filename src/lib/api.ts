@@ -20,6 +20,7 @@ import {
   type Settings,
   type SlotId,
 } from '../../shared/schema';
+import type { Score } from '../../shared/score';
 
 const ErrorSchema = z.object({ error: z.string() });
 
@@ -55,6 +56,7 @@ export const api = {
     request(LabStateSchema, `/api/instruments/${enc(id)}/links`, json('POST', { title, url })),
   deleteLink: (id: string, lid: string) =>
     request(LabStateSchema, `/api/instruments/${enc(id)}/links/${enc(lid)}`, { method: 'DELETE' }),
+  saveScore: (id: string, score: Score) => request(LabStateSchema, `/api/instruments/${enc(id)}/score`, json('PUT', score)),
   saveNotes: (id: string, text: string) => request(OkSchema, `/api/instruments/${enc(id)}/notes`, json('PUT', { text })),
   upload: (id: string, slot: SlotId, source: 'suno' | 'mine', files: File[], prefix?: string) => {
     const fd = new FormData();

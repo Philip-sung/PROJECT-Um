@@ -1,4 +1,4 @@
-import { CHECKLIST } from '../../shared/schema';
+import { checklistFor } from '../../shared/schema';
 import { RangeChart } from '../components/Range';
 import { ProgressBar, Section, StatusBadge } from '../components/ui';
 import { href } from '../lib/router';
@@ -51,7 +51,7 @@ export function FamilyPage({ id }: { id: string }) {
                   <div className="small muted">
                     {i.midi.kind === 'pitched' ? `${i.range.low}–${i.range.high} · sweet ${i.range.sweetSpot}` : '음높이 없는 타악기'} · Logic {i.logic.patches.length}
                   </div>
-                  <ProgressBar done={s?.done ?? 0} total={CHECKLIST.length} label={`${s?.done ?? 0}/${CHECKLIST.length}`} />
+                  <ProgressBar done={s?.done ?? 0} total={checklistFor(i).length} label={`${s?.done ?? 0}/${checklistFor(i).length}`} />
                   {s && (s.audio > 0 || s.passes > 0) && (
                     <div className="small muted">
                       오디오 {s.audio} · 합격 {s.passes}

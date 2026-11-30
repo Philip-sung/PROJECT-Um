@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { ScoreSchema } from './score';
 
 // ─────────────────────────────────────────────────────────────
 // Catalog (shipped, read-only content under catalog/)
@@ -172,9 +173,13 @@ export const ScoresSchema = z.object({
 });
 export type Scores = z.infer<typeof ScoresSchema>;
 
+/** 코드 랩 결과가 Suno에 들어간 길 */
+export const SunoRouteSchema = z.enum(['', 'midi', 'cover', 'custom']);
+export type SunoRoute = z.infer<typeof SunoRouteSchema>;
+
 export const GenerationSchema = z.object({
   id: z.string(),
-  test: z.union([TestIdSchema, z.literal('sounds'), z.literal('explore')]),
+  test: z.union([TestIdSchema, z.literal('sounds'), z.literal('explore'), z.literal('chords')]),
   createdAt: z.string(),
   sunoUrl: z.string().default(''),
   model: z.string().default(''),
@@ -185,13 +190,19 @@ export const GenerationSchema = z.object({
   file: z.string().default(''),
   scores: ScoresSchema,
   note: z.string().default(''),
+  route: SunoRouteSchema.default(''),
+  lyrics: z.string().default(''),
+  /** 코드 랩에서 만든 진행의 요약 (조 · BPM · 섹션별 코드) */
+  chart: z.string().default(''),
+  /** 결과가 정한 코드 진행을 지켰는가 (0 = 평가 안 함). 25점 합계와 별도로 본다. */
+  chordHold: z.number().int().min(0).max(5).default(0),
 });
 export type Generation = z.infer<typeof GenerationSchema>;
 export const GenerationInputSchema = GenerationSchema.omit({ id: true, createdAt: true });
 export type GenerationInput = z.infer<typeof GenerationInputSchema>;
 
 export const ChecklistIdSchema = z.enum([
-  'sounds', 'timbre', 'register', 'articulation', 'dynamics', 'role', 'logic', 'mine', 'study', 'blind',
+  'sounds', 'timbre', 'register', 'articulation', 'dynamics', 'role', 'chords', 'logic', 'mine', 'study', 'blind',
 ]);
 export type ChecklistId = z.infer<typeof ChecklistIdSchema>;
 export const CHECKLIST: readonly { id: ChecklistId; label: string }[] = [
@@ -201,16 +212,24 @@ export const CHECKLIST: readonly { id: ChecklistId; label: string }[] = [
   { id: 'articulation', label: 'T3 주법 정복' },
   { id: 'dynamics', label: 'T4 강약·표현 정복' },
   { id: 'role', label: 'T5 음악적 역할 정복' },
+  { id: 'chords', label: '코드 랩: 정한 코드 진행으로 Suno 결과를 만들고 코드 유지 확인' },
   { id: 'logic', label: 'Logic 패치 전부 듣고 느낌 메모' },
   { id: 'mine', label: 'MIDI controller로 같은 음형 직접 녹음' },
   { id: 'study', label: '스터디 노트 정리' },
   { id: 'blind', label: '블라인드 테스트로 소리만 듣고 구분' },
 ];
 
+/** 음높이가 없는 악기는 코드 랩을 할 수 없으므로 체크리스트에서 뺀다. */
+export function checklistFor(ins: Instrument): readonly { id: ChecklistId; label: string }[] {
+  return ins.midi.kind === 'pitched' ? CHECKLIST : CHECKLIST.filter((c) => c.id !== 'chords');
+}
+
 export const LabStateSchema = z.object({
   checklist: z.record(z.string(), z.boolean()).default({}),
   generations: z.array(GenerationSchema).default([]),
   links: z.array(z.object({ id: z.string(), title: z.string(), url: z.string() })).default([]),
+  /** 코드 랩의 작업 중인 진행 */
+  score: ScoreSchema.optional(),
   updatedAt: z.string().default(''),
 });
 export type LabState = z.infer<typeof LabStateSchema>;
@@ -295,7 +314,7 @@ export type JourneyUpdate = z.input<typeof JourneyUpdateSchema>;
 // ─────────────────────────────────────────────────────────────
 
 export const SlotIdSchema = z.enum([
-  'sounds', 'timbre', 'register', 'articulation', 'dynamics', 'role', 'explore', 'logic', 'mine', 'study',
+  'sounds', 'timbre', 'register', 'articulation', 'dynamics', 'role', 'explore', 'logic', 'mine', 'study', 'chords',
 ]);
 export const SLOT_IDS = SlotIdSchema.options;
 export type SlotId = z.infer<typeof SlotIdSchema>;

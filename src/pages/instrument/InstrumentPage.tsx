@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { InstrumentLabResponse } from '../../../shared/api';
-import { CHECKLIST, type ChecklistId, type Instrument, type TestId } from '../../../shared/schema';
+import { checklistFor, type ChecklistId, type Instrument, type TestId } from '../../../shared/schema';
 import { api } from '../../lib/api';
 import { href, replaceRoute } from '../../lib/router';
 import { statusOf, useStore } from '../../lib/store';
@@ -12,6 +12,7 @@ import { TestTab } from './TestTab';
 import { ExploreTab } from './ExploreTab';
 import { LogicTab } from './LogicTab';
 import { MineTab, StudyTab } from './StudyTab';
+import { ChordLabTab } from './ChordLabTab';
 import type { PromptState } from './PromptControls';
 
 interface TabDef {
@@ -29,6 +30,7 @@ export const TABS: readonly TabDef[] = [
   { id: 't3', label: 'T3 주법', check: 'articulation', test: 'articulation' },
   { id: 't4', label: 'T4 강약', check: 'dynamics', test: 'dynamics' },
   { id: 't5', label: 'T5 역할', check: 'role', test: 'role' },
+  { id: 'chords', label: '코드 랩', check: 'chords' },
   { id: 'explore', label: '심화 탐구' },
   { id: 'logic', label: 'Logic 패치', check: 'logic' },
   { id: 'mine', label: '내 연주', check: 'mine' },
@@ -85,11 +87,13 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
   }, [reload, store]);
 
   if (!ins || !fam) return <div className="page">알 수 없는 악기: {id}</div>;
-  const active = TABS.find((t) => t.id === tab) ?? TABS[0];
+  const items = checklistFor(ins);
+  const tabs = TABS.filter((t) => !t.check || items.some((c) => c.id === t.check));
+  const active = tabs.find((t) => t.id === tab) ?? tabs[0];
   const summary = store.summary(ins.id);
   const lab = data?.lab;
-  const done = CHECKLIST.filter((c) => lab?.checklist[c.id] === true).length;
-  const next = CHECKLIST.find((c) => lab?.checklist[c.id] !== true);
+  const done = items.filter((c) => lab?.checklist[c.id] === true).length;
+  const next = items.find((c) => lab?.checklist[c.id] !== true);
 
   const toggle = async (item: ChecklistId, value: boolean) => {
     await api.setChecklist(ins.id, item, value);
@@ -120,7 +124,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
           <span>
             Logic 패치 <strong>{ins.logic.patches.length}</strong>
           </span>
-          <ProgressBar done={done} total={CHECKLIST.length} label={`${done}/${CHECKLIST.length} 정복`} />
+          <ProgressBar done={done} total={items.length} label={`${done}/${items.length} 정복`} />
           <button className="btn small" onClick={() => void api.open(ins.id)}>
             Finder에서 폴더 열기
           </button>
@@ -128,7 +132,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
       </header>
 
       <div className="tabs" role="tablist">
-        {TABS.map((t) => (
+        {tabs.map((t) => (
           <button
             key={t.id}
             role="tab"
@@ -151,6 +155,8 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
             <TestTab key={active.test} test={active.test} ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : active?.id === 'sounds' ? (
             <SoundsTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
+          ) : active?.id === 'chords' ? (
+            <ChordLabTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : active?.id === 'explore' ? (
             <ExploreTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : active?.id === 'logic' ? (
@@ -168,7 +174,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
           <div className="side-card">
             <h4>정복 체크리스트</h4>
             <ul className="checklist">
-              {CHECKLIST.map((c) => {
+              {items.map((c) => {
                 const tabId = TAB_FOR_CHECK[c.id];
                 return (
                   <li key={c.id}>

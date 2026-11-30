@@ -244,7 +244,7 @@ export function isPass(g: Generation): boolean {
 export async function exportEvaluations(instruments: Instrument[]): Promise<string> {
   const header = [
     'date', 'family', 'instrument', 'test', 'total', 'pass', 'purity', 'timbre', 'technique', 'natural', 'learning',
-    'suno_url', 'model', 'midi', 'file', 'note', 'style', 'exclude',
+    'suno_url', 'model', 'midi', 'file', 'note', 'style', 'exclude', 'route', 'chord_hold', 'chart', 'lyrics',
   ];
   const rows: string[] = [header.join(',')];
   for (const ins of instruments) {
@@ -255,6 +255,7 @@ export async function exportEvaluations(instruments: Instrument[]): Promise<stri
         [
           g.createdAt, ins.family, ins.id, g.test, totalScore(g), isPass(g), g.scores.purity, g.scores.timbre,
           g.scores.technique, g.scores.natural, g.scores.learning, g.sunoUrl, g.model, g.midi, g.file, g.note, g.style, g.exclude,
+          g.route, g.chordHold, g.chart, g.lyrics,
         ]
           .map(csvCell)
           .join(','),
@@ -285,6 +286,7 @@ export async function ensureLibraryRoot(): Promise<void> {
         '  07-logic-bounces/     Logic 패치별 bounce (파일명에 패치 이름을 넣으면 패치와 자동 연결)',
         '  08-my-recordings/     자유 녹음',
         '  09-study/             PDF·이미지·악보 등 스터디 자료',
+        '  10-chord-lab/         코드 랩 결과 (suno/ = Suno Cover·MIDI 결과, mine/ = 직접 연주)',
         '  notes.md              스터디 노트',
         '  lab.json              진행 체크리스트·생성 기록·평가 점수',
         '',

@@ -1,4 +1,4 @@
-import { CHECKLIST } from '../../shared/schema';
+import { checklistFor } from '../../shared/schema';
 import { ProgressBar, ProgressRing, Section } from '../components/ui';
 import { href } from '../lib/router';
 import { statusOf, useStore } from '../lib/store';
@@ -64,7 +64,7 @@ export function Home() {
         {catalog.families.map((f) => {
           const members = all.filter((i) => i.family === f.id);
           const done = members.reduce((n, i) => n + (summary(i.id)?.done ?? 0), 0);
-          const total = members.length * CHECKLIST.length;
+          const total = members.reduce((n, i) => n + checklistFor(i).length, 0);
           return (
             <section key={f.id} className="family-card" style={hueStyle(f.hue)}>
               <a className="family-head" href={href('family', f.id)}>
@@ -79,8 +79,8 @@ export function Home() {
                 {members.map((i) => {
                   const s = summary(i.id);
                   return (
-                    <a key={i.id} className={cx('ins-chip', `status-${statusOf(s)}`)} href={href('i', i.id)} title={`${i.nameEn} · ${s?.done ?? 0}/${CHECKLIST.length}`}>
-                      <ProgressRing done={s?.done ?? 0} total={CHECKLIST.length} size={18} />
+                    <a key={i.id} className={cx('ins-chip', `status-${statusOf(s)}`)} href={href('i', i.id)} title={`${i.nameEn} · ${s?.done ?? 0}/${checklistFor(i).length}`}>
+                      <ProgressRing done={s?.done ?? 0} total={checklistFor(i).length} size={18} />
                       {i.nameKo}
                     </a>
                   );

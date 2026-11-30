@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import type { AddressInfo } from 'node:net';
 import { z } from 'zod';
+import type { Score } from '../shared/score';
 
 process.env.LIBRARY_DIR ??= mkdtempSync(join(tmpdir(), 'instrument-lab-smoke-'));
 const { createApp, prepare } = await import('../server/app');
@@ -167,6 +168,84 @@ await check('journey: invalid checklist item rejected', async () => {
 await check('unknown instrument 404', async () => {
   const res = await fetch(`${base}/api/instruments/nope`);
   if (res.status !== 404) throw new Error(String(res.status));
+});
+
+// ── 코드 랩 ────────────────────────────────────────────────
+const { compile, defaultScore, isPitched, patternsFor, parseChord, scoreMidi, MeterSchema } = await import('../shared/score');
+const { buildScorePrompt } = await import('../shared/prompts');
+const lookup = (id: string) => catalog.instruments.find((i) => i.id === id);
+
+await check('generation partial update keeps other fields', async () => {
+  const lab = await get(InstrumentLabResponseSchema, `/api/instruments/${ins.id}`);
+  const g = lab.lab.generations[0];
+  if (!g) throw new Error('no generation');
+  const after = await get(LabStateSchema, `/api/instruments/${ins.id}/generations/${g.id}`, json('PUT', { scores: { ...g.scores, natural: 2 } }));
+  const u = after.generations[0];
+  if (!u || u.scores.natural !== 2 || u.sunoUrl !== g.sunoUrl || u.style !== g.style || u.file !== g.file || u.note !== g.note) throw new Error(JSON.stringify(u));
+});
+await check('score save + load', async () => {
+  const score = { ...defaultScore(ins, 84), genre: 'ambient' };
+  await get(LabStateSchema, `/api/instruments/${ins.id}/score`, json('PUT', score));
+  const lab = await get(InstrumentLabResponseSchema, `/api/instruments/${ins.id}`);
+  if (lab.lab.score?.bpm !== 84 || lab.lab.score.genre !== 'ambient' || lab.lab.generations.length !== 1) throw new Error(JSON.stringify(lab.lab.score));
+});
+await check('score rejected for unpitched instrument', async () => {
+  const drum = catalog.instruments.find((i) => !isPitched(i));
+  if (!drum) return 'no unpitched instrument';
+  const res = await fetch(`${base}/api/instruments/${drum.id}/score`, json('PUT', defaultScore(ins, 90)));
+  if (res.status !== 400) throw new Error(String(res.status));
+});
+await check('chord lab upload stays out of blind quiz', async () => {
+  const fd = new FormData();
+  fd.append('files', new Blob([new Uint8Array([82, 73, 70, 70])], { type: 'audio/wav' }), 'cover.wav');
+  const r = await get(UploadResponseSchema, `/api/instruments/${ins.id}/upload?slot=chords&source=suno`, { method: 'POST', body: fd });
+  if (r.saved[0] !== '10-chord-lab/suno/cover.wav') throw new Error(JSON.stringify(r.saved));
+  const q = await get(QuizPoolResponseSchema, '/api/quiz/pool');
+  if (q.items.some((i) => i.slot === 'chords')) throw new Error('chord lab file in quiz pool');
+});
+await check('score engine: every pitched instrument × pattern × meter', async () => {
+  const chart = 'Cmaj7 | Am7 . Dm7 G7 | Em/B | F#m7b5 B7 | C/E Fdim7 | Gsus4 G9 | Abaug % | NC | Bbadd9 | C5';
+  let notes = 0;
+  for (const i of catalog.instruments.filter(isPitched)) {
+    for (const p of patternsFor(i)) {
+      for (const meter of MeterSchema.options) {
+        for (const octave of [-2, 0, 2]) {
+          const score: Score = { ...defaultScore(i, 90), meter, sections: [{ id: 's', tag: 'Verse', chart, repeat: 1 }], parts: [{ id: 'p', instrument: i.id, pattern: p.id, octave, velocity: 92, muted: false }] };
+          const c = compile(score, lookup);
+          for (const n of c.notes) {
+            notes += 1;
+            if (n.midi < i.range.lowMidi || n.midi > i.range.highMidi) throw new Error(`${i.id}/${p.id} ${n.midi} out of range`);
+            const slot = c.slots.find((s) => n.tick >= s.start && n.tick < s.start + s.dur);
+            const ch = slot?.chord;
+            if (!ch) throw new Error(`${i.id}/${p.id} note outside a chord`);
+            const pcs = new Set([...ch.iv.map((x) => (ch.root + x) % 12), ch.bass]);
+            if (p.id !== 'bass' && !pcs.has(n.midi % 12)) throw new Error(`${i.id}/${p.id} non-chord tone ${n.midi} on ${ch.symbol}`);
+          }
+        }
+      }
+    }
+  }
+  return `${notes} notes in range and on chord tones`;
+});
+await check('score MIDI · prompt agree on chords and tempo', async () => {
+  const score: Score = {
+    ...defaultScore(ins, 72),
+    key: { tonic: 'F', mode: 'minor' },
+    genre: 'cinematic orchestral',
+    sections: [{ id: 'a', tag: 'Intro', chart: 'Fm | Db | Ab | Eb', repeat: 1 }],
+    parts: [
+      { id: 'p1', instrument: 'violin', pattern: 'melody', octave: 0, velocity: 92, muted: false },
+      { id: 'p2', instrument: 'string-ensemble', pattern: 'block', octave: 0, velocity: 92, muted: false },
+    ],
+  };
+  const c = compile(score, lookup);
+  const midi = scoreMidi(score, c, lookup);
+  if (String.fromCharCode(...midi.slice(0, 4)) !== 'MThd' || midi[9] !== 1 || midi[11] !== 3) throw new Error('expected format 1 with 3 tracks');
+  const p = buildScorePrompt(score, catalog.instruments, true);
+  if (!p.lyrics.includes('[Intro] [Fm - Db - Ab - Eb]') || !p.style.includes('72 BPM') || !p.style.includes('F minor')) throw new Error(`${p.style} | ${p.lyrics}`);
+  if (/string section|orchestra\b/i.test(p.exclude)) throw new Error(`exclude clashes with ensemble/genre: ${p.exclude}`);
+  if (parseChord('Fm7b5/Cb') === null || parseChord('Fxyz') !== null) throw new Error('chord parser');
+  return `dropped: ${p.dropped.join(', ')}`;
 });
 
 server.close();

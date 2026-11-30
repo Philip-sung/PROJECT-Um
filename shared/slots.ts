@@ -12,10 +12,11 @@ export const SLOT_DIRS: Record<SlotId, string> = {
   logic: '07-logic-bounces',
   mine: '08-my-recordings',
   study: '09-study',
+  chords: '10-chord-lab',
 };
 
 /** suno/ 와 mine/ 하위 폴더를 갖는 테스트 slot */
-export const TEST_SLOTS: ReadonlySet<string> = new Set(['timbre', 'register', 'articulation', 'dynamics', 'role']);
+export const TEST_SLOTS: ReadonlySet<string> = new Set(['timbre', 'register', 'articulation', 'dynamics', 'role', 'chords']);
 
 const AUDIO = new Set(['.mp3', '.wav', '.m4a', '.aif', '.aiff', '.flac', '.ogg', '.caf', '.aac']);
 const IMAGE = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.heic']);

@@ -6,16 +6,18 @@ import express, { type NextFunction, type Request, type Response } from 'express
 import multer from 'multer';
 import { z } from 'zod';
 import {
-  CHECKLIST,
   GenerationInputSchema,
+  GenerationSchema,
   JourneyUpdateSchema,
   PatchNoteSchema,
   SettingsSchema,
   SlotIdSchema,
+  checklistFor,
   type Instrument,
   type LogicSnapshot,
 } from '../shared/schema';
 import { PatchNoteUpdateSchema, fileUrl, type InstrumentSummary } from '../shared/api';
+import { ScoreSchema, isPitched } from '../shared/score';
 import { loadCatalog, type Catalog } from './catalog';
 import { findLogicApp, isInstalled, readSnapshot, scanLogic, writeSnapshot } from './logic';
 import {
@@ -132,11 +134,12 @@ export function createApp(): express.Express {
       monthDownloads += files.filter(
         (f) => f.kind === 'audio' && (f.source === 'suno' || f.slot === 'sounds' || f.slot === 'explore') && monthKey(new Date(f.mtime)) === thisMonth,
       ).length;
-      const done = CHECKLIST.filter((c) => lab.checklist[c.id] === true).length;
+      const items = checklistFor(ins);
+      const done = items.filter((c) => lab.checklist[c.id] === true).length;
       out[ins.id] = {
         checklist: lab.checklist,
         done,
-        total: CHECKLIST.length,
+        total: items.length,
         generations: lab.generations.length,
         passes: lab.generations.filter(isPass).length,
         files: files.length,
@@ -188,12 +191,17 @@ export function createApp(): express.Express {
     const cat = await getCatalog();
     const ins = await getInstrument(param(req, 'id'));
     const gid = param(req, 'gid');
-    const input = body(GenerationInputSchema.partial(), req);
+    const raw: unknown = req.body;
+    if (typeof raw !== 'object' || raw === null) throw new HttpError(400, 'body must be an object');
+    // .partial()은 빠진 키에도 default('')를 채우므로, 보낸 키만 골라 기존 기록 위에 덮고 전체 스키마로 검증한다
+    const patch = Object.fromEntries(Object.entries(raw).filter(([k]) => k in GenerationInputSchema.shape));
     const lab = await readLab(ins);
     const idx = lab.generations.findIndex((g) => g.id === gid);
     const current = lab.generations[idx];
     if (!current) throw new HttpError(404, 'generation not found');
-    lab.generations[idx] = { ...current, ...input };
+    const merged = GenerationSchema.safeParse({ ...current, ...patch, id: current.id, createdAt: current.createdAt });
+    if (!merged.success) throw new HttpError(400, merged.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; '));
+    lab.generations[idx] = merged.data;
     const saved = await writeLab(ins, lab);
     await exportEvaluations(cat.instruments);
     res.json(saved);
@@ -231,6 +239,17 @@ export function createApp(): express.Express {
     const { text } = body(z.object({ text: z.string() }), req);
     await writeNotes(ins, text);
     res.json({ ok: true });
+  });
+
+  app.put('/api/instruments/:id/score', async (req, res) => {
+    const ins = await getInstrument(param(req, 'id'));
+    if (!isPitched(ins)) throw new HttpError(400, `음높이가 없는 악기는 코드 랩을 쓸 수 없음: ${ins.id}`);
+    const score = body(ScoreSchema, req);
+    const cat = await getCatalog();
+    const unknown = score.parts.map((p) => p.instrument).filter((id) => !cat.instruments.some((i) => i.id === id && isPitched(i)));
+    if (unknown.length > 0) throw new HttpError(400, `편성에 쓸 수 없는 악기: ${unknown.join(', ')}`);
+    const lab = await readLab(ins);
+    res.json(await writeLab(ins, { ...lab, score }));
   });
 
   app.post('/api/instruments/:id/upload', upload.array('files', 50), async (req, res) => {
@@ -361,7 +380,8 @@ export function createApp(): express.Express {
     for (const ins of cat.instruments) {
       if (!existsSync(instrumentDir(ins))) continue;
       for (const f of await listFiles(ins)) {
-        if (f.kind !== 'audio') continue;
+        // 코드 랩 결과는 여러 악기가 섞일 수 있어 정답 악기 하나로 채점할 수 없다
+        if (f.kind !== 'audio' || f.slot === 'chords') continue;
         items.push({ instrument: ins.id, family: ins.family, rel: f.rel, url: fileUrl(ins.family, ins.id, f.rel), slot: f.slot, source: f.source });
       }
     }

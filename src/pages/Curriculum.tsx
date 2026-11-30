@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { fileUrl, type InstrumentLabResponse } from '../../shared/api';
-import { CHECKLIST, type Instrument, type LibFile, type SlotId } from '../../shared/schema';
+import { checklistFor, type Instrument, type LibFile, type SlotId } from '../../shared/schema';
 import { RangeChart } from '../components/Range';
 import { total } from '../components/lab';
 import { Empty, ProgressBar, Section } from '../components/ui';
@@ -32,11 +32,11 @@ export function Curriculum() {
                 <div className="ins-chips">
                   {members.map((i) => (
                     <a key={i.id} className="ins-chip" href={href('i', i.id)} style={hueStyle(family(i.family)?.hue ?? 260)}>
-                      {i.nameKo} <span className="muted small">{summary(i.id)?.done ?? 0}/{CHECKLIST.length}</span>
+                      {i.nameKo} <span className="muted small">{summary(i.id)?.done ?? 0}/{checklistFor(i).length}</span>
                     </a>
                   ))}
                 </div>
-                <ProgressBar done={done} total={members.length * CHECKLIST.length} />
+                <ProgressBar done={done} total={members.reduce((n, i) => n + checklistFor(i).length, 0)} />
               </div>
               <a className="btn" href={href('compare', String(s.stage))}>
                 비교 실험실 →
@@ -56,6 +56,7 @@ const ROWS: { slot: SlotId; label: string }[] = [
   { slot: 'articulation', label: 'T3 주법' },
   { slot: 'dynamics', label: 'T4 강약' },
   { slot: 'role', label: 'T5 역할' },
+  { slot: 'chords', label: '코드 랩' },
   { slot: 'logic', label: 'Logic bounce' },
 ];
 

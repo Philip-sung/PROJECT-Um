@@ -1,73 +1,8 @@
 import type { Instrument } from '../shared/schema';
 import { MidiKindSchema, type MidiKind } from '../shared/midi-kinds';
+import { PPQ, Track, encodeSmf } from '../shared/smf';
 
 export { MidiKindSchema, type MidiKind };
-
-const PPQ = 480;
-
-interface Ev {
-  tick: number;
-  /** 0 = meta/marker, 1 = note off, 2 = cc, 3 = note on — 같은 tick에서의 정렬 순서 */
-  order: number;
-  bytes: number[];
-}
-
-class Track {
-  events: Ev[] = [];
-  constructor(private channel: number) {}
-
-  note(tick: number, pitch: number, durTicks: number, velocity: number): void {
-    const p = Math.max(0, Math.min(127, Math.round(pitch)));
-    const v = Math.max(1, Math.min(127, Math.round(velocity)));
-    this.events.push({ tick, order: 3, bytes: [0x90 | this.channel, p, v] });
-    this.events.push({ tick: tick + Math.max(1, Math.round(durTicks)), order: 1, bytes: [0x80 | this.channel, p, 0] });
-  }
-
-  cc(tick: number, controller: number, value: number): void {
-    this.events.push({ tick, order: 2, bytes: [0xb0 | this.channel, controller, Math.max(0, Math.min(127, Math.round(value)))] });
-  }
-
-  meta(tick: number, type: number, data: number[]): void {
-    this.events.push({ tick, order: 0, bytes: [0xff, type, ...vlq(data.length), ...data] });
-  }
-
-  marker(tick: number, text: string): void {
-    this.meta(tick, 0x06, [...new TextEncoder().encode(text)]);
-  }
-}
-
-function vlq(n: number): number[] {
-  let v = Math.max(0, Math.floor(n));
-  const bytes = [v & 0x7f];
-  v >>= 7;
-  while (v > 0) {
-    bytes.unshift((v & 0x7f) | 0x80);
-    v >>= 7;
-  }
-  return bytes;
-}
-
-function u32(n: number): number[] {
-  return [(n >>> 24) & 0xff, (n >>> 16) & 0xff, (n >>> 8) & 0xff, n & 0xff];
-}
-
-function encode(track: Track, name: string, bpm: number): Uint8Array {
-  const usPerQuarter = Math.round(60_000_000 / bpm);
-  track.meta(0, 0x03, [...new TextEncoder().encode(name)]);
-  track.meta(0, 0x51, [(usPerQuarter >> 16) & 0xff, (usPerQuarter >> 8) & 0xff, usPerQuarter & 0xff]);
-  track.meta(0, 0x58, [4, 2, 24, 8]);
-  const sorted = [...track.events].sort((a, b) => a.tick - b.tick || a.order - b.order);
-  const body: number[] = [];
-  let last = 0;
-  for (const e of sorted) {
-    body.push(...vlq(e.tick - last), ...e.bytes);
-    last = e.tick;
-  }
-  body.push(0x00, 0xff, 0x2f, 0x00);
-  const header = [0x4d, 0x54, 0x68, 0x64, ...u32(6), 0x00, 0x00, 0x00, 0x01, (PPQ >> 8) & 0xff, PPQ & 0xff];
-  const trk = [0x4d, 0x54, 0x72, 0x6b, ...u32(body.length), ...body];
-  return new Uint8Array([...header, ...trk]);
-}
 
 const MAJOR = [0, 2, 4, 5, 7, 9, 11];
 const COMMON_KEYS = new Set([0, 2, 3, 5, 7, 9, 10]); // C D Eb F G A Bb
@@ -284,5 +219,5 @@ export function buildMidi(ins: Instrument, kind: MidiKind, bpm: number): Uint8Ar
   else if (kind === 'articulation') articulation(ins, t);
   else if (kind === 'dynamics') dynamics(ins, t);
   else pattern(ins, t);
-  return encode(t, `${ins.nameEn} — ${kind}`, bpm);
+  return encodeSmf([t], { name: `${ins.nameEn} — ${kind}`, bpm });
 }

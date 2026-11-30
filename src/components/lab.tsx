@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { fileUrl } from '../../shared/api';
 import { MIDI_KINDS } from '../../shared/midi-kinds';
 import { SLOT_DIRS, TEST_SLOTS } from '../../shared/slots';
-import type { Generation, GenerationInput, Instrument, LibFile, Scores, SlotId } from '../../shared/schema';
+import { SunoRouteSchema, type Generation, type GenerationInput, type Instrument, type LibFile, type Scores, type SlotId, type SunoRoute } from '../../shared/schema';
 import { api } from '../lib/api';
 import { useStore } from '../lib/store';
 import { cx, fmtDate, fmtSize } from '../lib/util';
@@ -84,6 +84,7 @@ const SLOT_LABEL: Record<SlotId, string> = {
   logic: 'Logic',
   mine: '내 녹음',
   study: '스터디',
+  chords: '코드 랩',
 };
 
 export function FileList({
@@ -206,6 +207,33 @@ export function passes(s: Scores): boolean {
   return total(s) >= 20 && s.purity >= 4;
 }
 
+const ROUTES = SunoRouteSchema.options;
+
+export const ROUTE_LABEL: Record<SunoRoute, string> = {
+  '': '기록 안 함',
+  midi: 'MIDI → Simple Mode',
+  cover: '가이드 WAV → Cover',
+  custom: '텍스트만 → Custom Mode',
+};
+
+export function ChordHold({ value, onChange }: { value: number; onChange: (v: number) => void }) {
+  return (
+    <div className="rubric-row chord-hold">
+      <div>
+        <strong>코드 유지</strong>
+        <span className="muted small"> 정한 코드 진행이 결과에서 그대로 들리는가? (25점 합계와 따로 본다)</span>
+      </div>
+      <div className="rubric-scale">
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button key={n} className={cx('score', value === n && 'on')} onClick={() => onChange(value === n ? 0 : n)}>
+            {n}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function Rubric({ scores, onChange }: { scores: Scores; onChange: (s: Scores) => void }) {
   const t = total(scores);
   const complete = RUBRIC.every((r) => scores[r.key] > 0);
@@ -253,6 +281,7 @@ export function GenerationForm({
   exclude,
   files,
   initialFile,
+  chords,
   onSaved,
   onCancel,
 }: {
@@ -262,6 +291,8 @@ export function GenerationForm({
   exclude: string;
   files: LibFile[];
   initialFile?: string;
+  /** 코드 랩에서 열면 Suno 경로·가사·진행 요약을 함께 기록한다 */
+  chords?: { route: SunoRoute; lyrics: string; chart: string };
   onSaved: () => void;
   onCancel: () => void;
 }) {
@@ -272,10 +303,14 @@ export function GenerationForm({
     model: settings.sunoModel,
     style,
     exclude,
-    midi: '',
+    midi: chords ? 'score' : '',
     file: initialFile ?? '',
     scores: EMPTY_SCORES,
     note: '',
+    route: chords?.route ?? '',
+    lyrics: chords?.lyrics ?? '',
+    chart: chords?.chart ?? '',
+    chordHold: 0,
   });
   const [busy, setBusy] = useState(false);
   const audio = files.filter((f) => f.kind === 'audio');
@@ -290,17 +325,30 @@ export function GenerationForm({
           모델 버전
           <input value={g.model} onChange={(e) => setG({ ...g, model: e.target.value })} />
         </label>
-        <label>
-          사용한 MIDI
-          <select value={g.midi} onChange={(e) => setG({ ...g, midi: e.target.value })}>
-            <option value="">없음 (프롬프트만)</option>
-            {MIDI_KINDS.map((m) => (
-              <option key={m.id} value={m.id}>
-                {m.ko}
-              </option>
-            ))}
-          </select>
-        </label>
+        {chords ? (
+          <label>
+            Suno에 넣은 길
+            <select value={g.route} onChange={(e) => setG({ ...g, route: ROUTES.find((r) => r === e.target.value) ?? '' })}>
+              {ROUTES.filter((r) => r !== '').map((r) => (
+                <option key={r} value={r}>
+                  {ROUTE_LABEL[r]}
+                </option>
+              ))}
+            </select>
+          </label>
+        ) : (
+          <label>
+            사용한 MIDI
+            <select value={g.midi} onChange={(e) => setG({ ...g, midi: e.target.value })}>
+              <option value="">없음 (프롬프트만)</option>
+              {MIDI_KINDS.map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.ko}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <label>
           연결할 파일 (다운로드한 경우)
           <select value={g.file} onChange={(e) => setG({ ...g, file: e.target.value })}>
@@ -314,6 +362,7 @@ export function GenerationForm({
         </label>
       </div>
       <Rubric scores={g.scores} onChange={(scores) => setG({ ...g, scores })} />
+      {chords && <ChordHold value={g.chordHold} onChange={(chordHold) => setG({ ...g, chordHold })} />}
       <label>
         메모 — 들은 것, 실제 악기와 다른 점, 다음 시도에서 바꿀 것
         <textarea rows={3} value={g.note} onChange={(e) => setG({ ...g, note: e.target.value })} />
@@ -328,6 +377,12 @@ export function GenerationForm({
           Exclude
           <textarea rows={2} value={g.exclude} onChange={(e) => setG({ ...g, exclude: e.target.value })} />
         </label>
+        {chords && (
+          <label>
+            Lyrics
+            <textarea rows={4} value={g.lyrics} onChange={(e) => setG({ ...g, lyrics: e.target.value })} />
+          </label>
+        )}
       </details>
       <div className="row gap">
         <button
@@ -378,7 +433,12 @@ export function GenerationLog({
               <span className={cx('score-pill', passes(g.scores) ? 'pass' : 'fail')}>{t}/25</span>
               <span className="small">{fmtDate(g.createdAt)}</span>
               {g.model && <span className="badge ghost">{g.model}</span>}
-              {g.midi && <span className="badge ghost">MIDI · {MIDI_KINDS.find((m) => m.id === g.midi)?.ko ?? g.midi}</span>}
+              {g.route ? (
+                <span className="badge ghost">{ROUTE_LABEL[g.route]}</span>
+              ) : (
+                g.midi && <span className="badge ghost">MIDI · {MIDI_KINDS.find((m) => m.id === g.midi)?.ko ?? g.midi}</span>
+              )}
+              {g.chordHold > 0 && <span className={cx('badge', g.chordHold >= 4 ? 'pass' : 'warn')}>코드 유지 {g.chordHold}/5</span>}
               {g.sunoUrl && (
                 <a href={g.sunoUrl} target="_blank" rel="noreferrer" className="small">
                   Suno에서 열기 ↗
@@ -403,21 +463,34 @@ export function GenerationLog({
             <div className="gen-scores small muted">
               {RUBRIC.map((r) => `${r.label} ${g.scores[r.key]}`).join(' · ')}
             </div>
+            {g.chart && <p className="small muted gen-chart">{g.chart}</p>}
             {g.note && <p className="gen-note">{g.note}</p>}
             {file && <audio controls preload="none" src={fileUrl(ins.family, ins.id, file.rel)} />}
             {editing === g.id && (
-              <Rubric
-                scores={g.scores}
-                onChange={async (scores) => {
-                  await api.updateGeneration(ins.id, g.id, { scores });
-                  onChange();
-                }}
-              />
+              <>
+                <Rubric
+                  scores={g.scores}
+                  onChange={async (scores) => {
+                    await api.updateGeneration(ins.id, g.id, { scores });
+                    onChange();
+                  }}
+                />
+                {g.test === 'chords' && (
+                  <ChordHold
+                    value={g.chordHold}
+                    onChange={async (chordHold) => {
+                      await api.updateGeneration(ins.id, g.id, { chordHold });
+                      onChange();
+                    }}
+                  />
+                )}
+              </>
             )}
             <details>
               <summary className="muted small">프롬프트</summary>
               <pre className="prompt-pre">{g.style}</pre>
               {g.exclude && <pre className="prompt-pre muted">Exclude: {g.exclude}</pre>}
+              {g.lyrics && <pre className="prompt-pre muted">{g.lyrics}</pre>}
             </details>
           </li>
         );

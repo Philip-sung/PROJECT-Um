@@ -1,5 +1,6 @@
 import type { Instrument, TestId } from './schema';
 import { midiToNote } from './notes';
+import { PATTERNS, keyLabel, prefersFlats, sectionChords, type Score } from './score';
 
 /** 설계안의 기본 Exclude 목록 */
 export const BASE_EXCLUDE = [
@@ -157,6 +158,111 @@ export function buildSoundsPrompt(
     return `One single ${n} note${pitch}, ${ins.suno.descriptor}, natural attack with the full decay and release, dry studio recording, no other instruments.`;
   }
   return `Solo ${n} loop: ${ins.suno.loop}, ${ins.suno.descriptor}, ${opts.bpm} BPM, dry studio recording, no other instruments.`;
+}
+
+// ─────────────────────────────────────────────────────────────
+// 코드 랩 — Score 하나에서 세 갈래 Suno 입력을 만든다
+// ─────────────────────────────────────────────────────────────
+
+export interface ScorePrompt {
+  /** Custom Mode · Cover의 Style: 장르 → 분위기 → 악기·역할 → BPM → 조 (앞쪽 태그일수록 강하게 반영된다) */
+  style: string;
+  /** 연주곡이어도 섹션 구조와 코드를 전달하는 태그 */
+  lyrics: string;
+  exclude: string;
+  /** MIDI를 올리는 Simple Mode의 곡 설명 */
+  simple: string;
+  /** 독주(파트 하나)인가 */
+  solo: boolean;
+  /** 편성·장르와 부딪혀 Exclude에서 뺀 항목 */
+  dropped: string[];
+}
+
+/** 편성에 실제로 들어간 악기를 빼지 않도록, 편성이 여럿이면 합주를 막는 항목을 걷어낸다. */
+const ENSEMBLE_WORDS = new Set(['orchestral backing', 'layered instrumentation', 'accompaniment', 'ensemble', 'duet', 'other instruments']);
+
+const words = (s: string) => s.toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 0);
+const stem = (w: string) => w.replace(/(al|s|a|e)$/, '');
+
+/**
+ * Exclude 후보 가운데 지금 편성·장르와 부딪히는 것을 걸러 낸다.
+ * - 편성 악기 이름 그대로, 또는 그 머리 명사(guitar, ensemble …)
+ * - 편성 악기 이름의 수식어로 시작하는 것 (string ensemble이 있으면 string section·string quartet)
+ * - 장르·분위기에 이미 들어 있는 말 (cinematic orchestral이면 orchestra)
+ * 같은 머리 명사의 형제 악기(classical guitar 편성의 steel-string guitar)는 카탈로그가 일부러 넣은 구분이라 남긴다.
+ */
+export function buildScoreExclude(members: Instrument[], all: Instrument[], confusable: boolean, styleText = ''): { text: string; dropped: string[] } {
+  const nouns = new Set(members.map((m) => m.suno.noun.toLowerCase()));
+  const heads = new Set(members.map((m) => words(m.suno.noun).pop() ?? ''));
+  const modifiers = new Set(members.flatMap((m) => words(m.suno.noun).slice(0, -1).map(stem)));
+  const styleStems = new Set(words(styleText).map(stem));
+  const remove = new Set(members.flatMap((m) => m.suno.excludeRemove.map((s) => s.toLowerCase())));
+  const solo = members.length <= 1;
+  const items: string[] = BASE_EXCLUDE.filter((x) => !remove.has(x) && (solo || !ENSEMBLE_WORDS.has(x)));
+  for (const m of members) items.push(...m.suno.excludeAdd);
+  if (confusable) {
+    for (const m of members) {
+      const head = words(m.suno.noun).pop() ?? '';
+      for (const c of m.confusedWith) {
+        const other = all.find((x) => x.id === c.id);
+        if (other && (words(other.suno.noun).pop() ?? '') !== head) items.push(other.suno.noun);
+      }
+    }
+  }
+  const seen = new Set<string>();
+  const dropped: string[] = [];
+  const merged = items.filter((x) => {
+    const k = x.toLowerCase();
+    if (seen.has(k)) return false;
+    seen.add(k);
+    const ws = words(k).map(stem);
+    const clash =
+      nouns.has(k) ||
+      heads.has(k) ||
+      modifiers.has(ws[0] ?? '') ||
+      (ws.length > 0 && ws.every((w) => styleStems.has(w)));
+    if (clash) dropped.push(x);
+    return !clash;
+  });
+  const text = merged.join(', ');
+  return { text: text.charAt(0).toUpperCase() + text.slice(1), dropped };
+}
+
+export function buildScorePrompt(score: Score, all: Instrument[], confusable: boolean): ScorePrompt {
+  const byId = new Map(all.map((i) => [i.id, i]));
+  const live = score.parts.filter((p) => !p.muted && byId.has(p.instrument));
+  const members = live.map((p) => byId.get(p.instrument)).filter((i): i is Instrument => i !== undefined);
+  const solo = live.length <= 1;
+  const role = (pattern: string) => PATTERNS.find((x) => x.id === pattern)?.en ?? pattern;
+  const roles = live.map((p) => `${solo ? 'solo ' : ''}${byId.get(p.instrument)?.suno.noun ?? p.instrument} ${role(p.pattern)}`);
+  const key = keyLabel(score);
+  const meter = score.meter === '4/4' ? '' : `${score.meter} time`;
+  const genre = score.genre.trim();
+  const mood = score.mood.trim();
+  const style = [genre, mood, ...roles, `${score.bpm} BPM`, key, meter, 'instrumental'].filter((s) => s.length > 0).join(', ');
+
+  const flats = prefersFlats(score.key.tonic, score.key.mode);
+  const lines = ['[Instrumental]'];
+  for (const sec of score.sections) {
+    const chords = sectionChords(sec, flats);
+    if (chords.length === 0) continue;
+    for (let i = 0; i < sec.repeat; i++) lines.push(`[${sec.tag}] [${chords.join(' - ')}]`);
+  }
+
+  const first = live[0];
+  const who =
+    solo && first
+      ? `Only one ${byId.get(first.instrument)?.suno.noun ?? 'instrument'} plays, as ${role(first.pattern)}.`
+      : `The band is exactly: ${roles.join('; ')}.`;
+  const simple = [
+    `Instrumental ${genre || 'piece'}${mood ? `, ${mood}` : ''}.`,
+    who,
+    `${score.bpm} BPM in ${key}${meter ? `, ${meter}` : ''}.`,
+    `Follow the uploaded MIDI notes and chords exactly. No vocals${solo ? ', no other instruments' : ''}.`,
+  ].join(' ');
+
+  const ex = buildScoreExclude(members, all, confusable, `${genre} ${mood}`);
+  return { style, lyrics: lines.join('\n'), exclude: ex.text, simple, solo, dropped: ex.dropped };
 }
 
 export const TESTS: readonly { id: TestId; code: string; ko: string; en: string; goal: string }[] = [

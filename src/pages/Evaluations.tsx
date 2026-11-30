@@ -15,6 +15,7 @@ const TEST_LABEL: Record<string, string> = {
   dynamics: 'T4 강약',
   role: 'T5 역할',
   explore: '심화',
+  chords: '코드 랩',
 };
 
 export function Evaluations() {
