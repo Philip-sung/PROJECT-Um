@@ -1,0 +1,17 @@
+{
+  "name": "Instrument Lab",
+  "short_name": "악기 랩",
+  "description": "Suno 와 Logic Pro 로 악기를 하나씩 정복하는 학습 대시보드",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070513",
+  "theme_color": "#070513",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

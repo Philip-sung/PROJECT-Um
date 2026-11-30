@@ -8,7 +8,9 @@ import express, { type NextFunction, type Request, type Response } from 'express
 
 const COOKIE = 'um_session';
 const TTL_MS = 1000 * 60 * 60 * 24 * 90;
-const OPEN_PATHS = new Set(['/login', '/api/login', '/api/health']);
+// 설치형 앱(PWA)은 로그인 전에도 매니페스트·아이콘·서비스 워커를 읽을 수 있어야 설치 단추가 뜬다
+const OPEN_PATHS = new Set(['/login', '/api/login', '/api/health', '/manifest.webmanifest', '/sw.js']);
+const OPEN_PREFIXES = ['/icons/'];
 
 export interface AuthOptions {
   password: string;
@@ -75,7 +77,7 @@ export function authGate(opts: AuthOptions): express.Router {
   });
 
   router.use((req: Request, res: Response, next: NextFunction) => {
-    if (OPEN_PATHS.has(req.path) || valid(readCookie(req, COOKIE))) {
+    if (OPEN_PATHS.has(req.path) || OPEN_PREFIXES.some((p) => req.path.startsWith(p)) || valid(readCookie(req, COOKIE))) {
       next();
       return;
     }
@@ -95,6 +97,10 @@ function loginPage(failed: boolean): string {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070513">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <title>Instrument Lab</title>
 <style>
   :root { color-scheme: light dark; --bg: #f6f7fb; --panel: #fff; --text: #22252f; --muted: #6b7080; --line: #dfe2ea; --accent: #6b5bd2; --bad: #c2412d; }
@@ -110,7 +116,8 @@ function loginPage(failed: boolean): string {
 </head>
 <body>
 <form method="post" action="/api/login">
-  <h1>🎻 Instrument Lab</h1>
+  <img src="/icons/icon-192.png" alt="" width="64" height="64" style="border-radius:16px">
+  <h1>Instrument Lab</h1>
   <p>개인 학습 라이브러리입니다. 비밀번호를 입력하세요.</p>
   ${failed ? '<p class="err">비밀번호가 맞지 않습니다.</p>' : ''}
   <input type="password" name="password" autocomplete="current-password" autofocus required>

@@ -384,6 +384,10 @@ await check('auth: health is open, API and files are closed', async () => {
   if ((await fetch(`${gBase}/api/health`)).status !== 200) throw new Error('health');
   if ((await fetch(`${gBase}/api/catalog`)).status !== 401) throw new Error('catalog not gated');
   if ((await fetch(`${gBase}/files/x.wav`)).status !== 401) throw new Error('files not gated');
+  for (const open of ['/manifest.webmanifest', '/sw.js', '/icons/icon-192.png']) {
+    const r = await fetch(`${gBase}${open}`, { redirect: 'manual' });
+    if (r.status === 401 || r.status === 302) throw new Error(`${open} blocked before login (${r.status})`);
+  }
   const page = await fetch(`${gBase}/`, { redirect: 'manual' });
   if (page.status !== 302 || page.headers.get('location') !== '/login') throw new Error(`page ${page.status}`);
 });

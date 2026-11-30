@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { href, useRoute } from './lib/router';
+import { href, navigate, useRoute } from './lib/router';
 import { StoreProvider, useStore } from './lib/store';
 import { cx } from './lib/util';
 import { Home } from './pages/Home';
@@ -43,7 +43,8 @@ function Shell() {
     <>
       <header className="topbar">
         <a className="brand" href={href()}>
-          🎻 Instrument Lab
+          <img className="brand-icon" src="/icons/icon-192.png" alt="" />
+          Instrument Lab
         </a>
         <nav>
           {NAV.map((n) => (
@@ -107,7 +108,7 @@ function Search() {
     ? catalog.instruments.filter((i) => [i.nameKo, i.nameEn, i.id, ...i.aka].some((s) => s.toLowerCase().includes(needle))).slice(0, 8)
     : [];
   const go = (id: string) => {
-    window.location.hash = href('i', id);
+    navigate(['i', id]);
     setQ('');
     setOpen(false);
     input.current?.blur();

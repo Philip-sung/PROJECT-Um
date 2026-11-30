@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import type { InstrumentLabResponse } from '../../../shared/api';
 import { checklistFor, type ChecklistId, type Instrument, type TestId } from '../../../shared/schema';
 import { api } from '../../lib/api';
-import { href, replaceRoute } from '../../lib/router';
+import { href, navigate } from '../../lib/router';
 import { statusOf, useStore } from '../../lib/store';
 import { cx, hueStyle } from '../../lib/util';
 import { ProgressBar, StatusBadge } from '../../components/ui';
@@ -41,6 +41,9 @@ const TAB_FOR_CHECK: Partial<Record<ChecklistId, string>> = Object.fromEntries(
   TABS.flatMap((t) => (t.check ? [[t.check, t.id]] : [])),
 );
 
+/** 뒤로가기로 돌아왔을 때 빈 화면 없이 바로 그리려고 악기마다 마지막으로 읽은 데이터를 둔다 (곧바로 새로 읽어 바꾼다) */
+const labCache = new Map<string, InstrumentLabResponse>();
+
 export interface TabProps {
   ins: Instrument;
   data: InstrumentLabResponse;
@@ -53,7 +56,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
   const store = useStore();
   const ins = store.instrument(id);
   const fam = ins ? store.family(ins.family) : undefined;
-  const [data, setData] = useState<InstrumentLabResponse | null>(null);
+  const [data, setData] = useState<InstrumentLabResponse | null>(() => labCache.get(id) ?? null);
   const [error, setError] = useState('');
   const [prompt, setPrompt] = useState<PromptState>({
     bpm: store.settings.defaultBpm,
@@ -66,6 +69,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
       api
         .instrument(id)
         .then((d) => {
+          labCache.set(id, d);
           setData(d);
           setError('');
         })
@@ -79,8 +83,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
   }, [store.historyVersion, reload]);
 
   useEffect(() => {
-    setData(null);
-    reload();
+    void reload();
   }, [reload]);
 
   // ▶ 플레이어가 체크리스트를 바꾸면 다시 읽는다
@@ -152,7 +155,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
             role="tab"
             aria-selected={t.id === active?.id}
             className={cx('tab', t.id === active?.id && 'on', t.check && lab?.checklist[t.check] && 'done')}
-            onClick={() => replaceRoute('i', ins.id, t.id)}
+            onClick={() => navigate(['i', ins.id, t.id])}
           >
             {t.check && lab?.checklist[t.check] ? '✓ ' : ''}
             {t.label}
@@ -197,7 +200,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
                       <span>{c.label}</span>
                     </label>
                     {tabId ? (
-                      <button className="link small" onClick={() => replaceRoute('i', ins.id, tabId)}>
+                      <button className="link small" onClick={() => navigate(['i', ins.id, tabId])}>
                         열기
                       </button>
                     ) : c.id === 'blind' ? (

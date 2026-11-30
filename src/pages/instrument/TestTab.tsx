@@ -6,7 +6,7 @@ import { CopyBox, Section, Segmented } from '../../components/ui';
 import { FileList, GenerationForm, GenerationLog, UploadZone } from '../../components/lab';
 import { midiUrl } from '../../lib/api';
 import { useStore } from '../../lib/store';
-import { replaceRoute } from '../../lib/router';
+import { navigate } from '../../lib/router';
 import { cx } from '../../lib/util';
 import { api } from '../../lib/api';
 import type { TabProps } from './InstrumentPage';
@@ -201,7 +201,7 @@ function TestContext({ test, props }: { test: TestId; props: TabProps }) {
   return (
     <p className="muted">
       편곡 안에서의 역할을 혼자 연주시키면 그 악기가 반주 속에서 무엇을 담당하는지 귀에 남는다. 역할을 고르고 생성한다. 코드 진행과 패턴을 직접 정해 같은 역할을 정확히 들어 보려면{' '}
-      <button className="link" onClick={() => replaceRoute('i', ins.id, 'chords')}>
+      <button className="link" onClick={() => navigate(['i', ins.id, 'chords'])}>
         코드 랩
       </button>
       으로 간다.

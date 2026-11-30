@@ -15,6 +15,8 @@ COPY package.json pnpm-lock.yaml ./
 FROM base AS builder
 RUN pnpm install --frozen-lockfile
 COPY index.html vite.config.ts tsconfig.json ./
+# public/ 의 매니페스트·서비스 워커·아이콘은 vite 가 dist 루트로 그대로 복사한다
+COPY public ./public
 COPY src ./src
 COPY shared ./shared
 RUN pnpm exec vite build

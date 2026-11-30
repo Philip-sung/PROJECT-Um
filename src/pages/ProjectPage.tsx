@@ -6,16 +6,26 @@ import { ScoreWorkbench, useScoreDraft, type Route } from '../components/ScoreWo
 import { Empty, ProgressBar, Section } from '../components/ui';
 import { api } from '../lib/api';
 import { useWorkEnv } from '../lib/env';
-import { href, replaceRoute } from '../lib/router';
+import { href, navigate } from '../lib/router';
 import { useStore } from '../lib/store';
 import { downloadBlob } from '../lib/synth';
 import { cx, fmtDateTime, fmtSize } from '../lib/util';
 
+/** 뒤로가기로 돌아왔을 때 빈 화면 없이 바로 그리려고 프로젝트마다 마지막으로 읽은 상태를 둔다 (곧바로 새로 읽어 바꾼다) */
+const projectCache = new Map<string, { project: Project; files: ProjectFile[] }>();
+
 export function ProjectPage({ id, stage }: { id: string; stage: string }) {
   const store = useStore();
   const { catalog, settings, refreshOverview } = store;
-  const [project, setProject] = useState<Project | null>(null);
-  const [files, setFiles] = useState<ProjectFile[]>([]);
+  const [project, setProjectState] = useState<Project | null>(() => projectCache.get(id)?.project ?? null);
+  const [files, setFiles] = useState<ProjectFile[]>(() => projectCache.get(id)?.files ?? []);
+  const setProject = useCallback(
+    (p: Project) => {
+      projectCache.set(id, { project: p, files: projectCache.get(id)?.files ?? [] });
+      setProjectState(p);
+    },
+    [id],
+  );
   const [error, setError] = useState('');
   const [epoch, setEpoch] = useState(0);
 
@@ -23,7 +33,8 @@ export function ProjectPage({ id, stage }: { id: string; stage: string }) {
     try {
       const r = await api.project(id);
       if (r.project) {
-        setProject(r.project);
+        projectCache.set(id, { project: r.project, files: r.files });
+        setProjectState(r.project);
         setFiles(r.files);
         return;
       }
@@ -46,7 +57,7 @@ export function ProjectPage({ id, stage }: { id: string; stage: string }) {
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     }
-  }, [id, catalog.instruments, settings.defaultBpm, refreshOverview]);
+  }, [id, catalog.instruments, settings.defaultBpm, refreshOverview, setProject]);
 
   useEffect(() => {
     void load();
@@ -126,7 +137,7 @@ function ProjectWorkspace({
         {STAGES.map((s, i) => {
           const done = stageOf(project, s.id).done;
           return (
-            <button key={s.id} role="tab" aria-selected={s.id === stage} className={cx('tab', s.id === stage && 'on', done && 'done')} onClick={() => replaceRoute('project', project.id, s.id)}>
+            <button key={s.id} role="tab" aria-selected={s.id === stage} className={cx('tab', s.id === stage && 'on', done && 'done')} onClick={() => navigate(['project', project.id, s.id])}>
               {done ? '✓ ' : `${i + 1}. `}
               {s.title}
               {s.where !== 'any' && <span className="where-tag">{WHERE_LABEL[s.where]}</span>}

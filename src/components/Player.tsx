@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ACTION_LABEL, routeMatches, useJourney, type JourneyApi } from '../lib/journey';
-import { navigate } from '../lib/router';
+import { navigate, registerOverlay } from '../lib/router';
 import { useStore } from '../lib/store';
 import { useWorkEnv } from '../lib/env';
 import { cx } from '../lib/util';
@@ -27,6 +27,9 @@ export function Player({ parts }: { parts: string[] }) {
   const { loadLogic, instrument } = useStore();
   const [panel, setPanel] = useState<null | 'paths' | 'history'>(null);
   const [env] = useWorkEnv();
+  // 패널이 열려 있는 동안 휴대폰 뒤로가기는 화면을 떠나지 않고 패널만 닫는다
+  const open = panel !== null;
+  useEffect(() => (open ? registerOverlay(() => setPanel(null)) : undefined), [open]);
   useEffect(() => {
     void loadLogic().catch(() => undefined);
   }, [loadLogic]);
@@ -155,7 +158,14 @@ function PlayerPanel({ j, tab, setTab, onClose }: { j: JourneyApi; tab: 'paths' 
                   {playing ? (
                     <span className="badge pass">재생 중</span>
                   ) : (
-                    <button className="btn small" onClick={() => j.switchPath(p.id)} disabled={j.busy || p.steps.length === 0}>
+                    <button
+                      className="btn small"
+                      onClick={() => {
+                        onClose();
+                        j.switchPath(p.id);
+                      }}
+                      disabled={j.busy || p.steps.length === 0}
+                    >
                       이 경로로 재생
                     </button>
                   )}
@@ -165,13 +175,13 @@ function PlayerPanel({ j, tab, setTab, onClose }: { j: JourneyApi; tab: 'paths' 
           </ul>
         </>
       ) : (
-        <History j={j} pathLabel={pathLabel} limit={80} />
+        <History j={j} pathLabel={pathLabel} limit={80} onPick={onClose} />
       )}
     </div>
   );
 }
 
-export function History({ j, pathLabel, limit }: { j: JourneyApi; pathLabel: (id: string) => string; limit: number }) {
+export function History({ j, pathLabel, limit, onPick }: { j: JourneyApi; pathLabel: (id: string) => string; limit: number; onPick?: () => void }) {
   const events = [...j.history].reverse().slice(0, limit);
   if (events.length === 0) return <div className="empty">아직 기록이 없다. ▶ 를 누르면 여기에 쌓인다.</div>;
   let lastDay = '';
@@ -191,7 +201,15 @@ export function History({ j, pathLabel, limit }: { j: JourneyApi; pathLabel: (id
                 완료 취소
               </button>
             )}
-            <button className="history-row" onClick={() => step && navigate(step.route)} disabled={!step}>
+            <button
+              className="history-row"
+              onClick={() => {
+                if (!step) return;
+                onPick?.();
+                navigate(step.route);
+              }}
+              disabled={!step}
+            >
               <span className="history-time">{`${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`}</span>
               <span className={cx('badge', e.action === 'done' ? 'pass' : e.action === 'skip' ? 'warn' : 'ghost')}>{ACTION_LABEL[e.action]}</span>
               <span className="history-label">{step?.label ?? e.key}</span>

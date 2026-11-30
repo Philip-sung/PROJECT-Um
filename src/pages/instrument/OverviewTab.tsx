@@ -1,6 +1,6 @@
 import { RangeKeyboard } from '../../components/Range';
 import { Section } from '../../components/ui';
-import { href, replaceRoute } from '../../lib/router';
+import { href, navigate } from '../../lib/router';
 import { useStore } from '../../lib/store';
 import type { TabProps } from './InstrumentPage';
 
@@ -68,7 +68,7 @@ export function OverviewTab({ ins }: TabProps) {
       )}
 
       <div className="grid-2">
-        <Section title="주법 한눈에" actions={<button className="btn small" onClick={() => replaceRoute('i', ins.id, 't3')}>T3에서 듣기</button>}>
+        <Section title="주법 한눈에" actions={<button className="btn small" onClick={() => navigate(['i', ins.id, 't3'])}>T3에서 듣기</button>}>
           <ul className="compact-list">
             {ins.articulations.map((a) => (
               <li key={a.id}>
@@ -77,7 +77,7 @@ export function OverviewTab({ ins }: TabProps) {
             ))}
           </ul>
         </Section>
-        <Section title="음악적 역할" actions={<button className="btn small" onClick={() => replaceRoute('i', ins.id, 't5')}>T5에서 듣기</button>}>
+        <Section title="음악적 역할" actions={<button className="btn small" onClick={() => navigate(['i', ins.id, 't5'])}>T5에서 듣기</button>}>
           <ul className="compact-list">
             {ins.roles.map((r) => (
               <li key={r.id}>
