@@ -549,3 +549,29 @@ details summary { cursor: pointer; font-size: 0.86rem; color: var(--muted); }
   .cl-bars { grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); }
   .cl-roll { height: 150px; }
 }
+
+/* ── 되돌리기 · 기록 · 복원 ─────────────────────────────────── */
+.history-controls { display: flex; align-items: center; gap: 0.15rem; position: relative; }
+.history-controls .btn { min-width: 2rem; justify-content: center; }
+.history-toast { position: fixed; top: 4.2rem; left: 50%; transform: translateX(-50%); z-index: 60; max-width: min(92vw, 36rem); padding: 0.55rem 0.9rem; border-radius: 10px; background: var(--panel-2); border: 1px solid var(--accent); color: var(--text); font-size: 0.86rem; box-shadow: var(--shadow); }
+.history-toast.bad { border-color: var(--bad); }
+.history-item { position: relative; }
+.history-reopen { position: absolute; right: 0.2rem; top: 50%; transform: translateY(-50%); z-index: 1; background: var(--panel); }
+.history-item .history-day + .history-reopen { top: auto; bottom: 0.1rem; transform: none; }
+.change-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.change { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr) auto; gap: 0.6rem; align-items: center; padding: 0.4rem 0.2rem; border-bottom: 1px solid var(--line-soft); font-size: 0.86rem; }
+.change.undone { opacity: 0.5; }
+.change.undone .change-label { text-decoration: line-through; }
+.change.head { background: var(--ok-soft); border-radius: 8px; }
+.change-time { color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+.change-label { min-width: 0; overflow-wrap: anywhere; }
+.reset-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 0.8rem; }
+.reset-card { display: flex; flex-direction: column; gap: 0.45rem; padding: 0.8rem; border: 1px solid var(--line-soft); border-radius: 10px; background: var(--bg-2); }
+.reset-card p { margin: 0; flex: 1; }
+.reset-card .btn { align-self: flex-start; }
+@media (max-width: 640px) {
+  .change { grid-template-columns: minmax(0, 1fr) auto; }
+  .change-time { grid-column: 1 / -1; }
+}
+.topbar .history-controls { margin-left: auto; }
+.topbar .history-controls + .search { margin-left: 0.4rem; }

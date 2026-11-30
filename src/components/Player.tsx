@@ -57,7 +57,16 @@ export function Player({ parts }: { parts: string[] }) {
                     {pos.path.label} · {pg.done}/{pg.total}
                   </span>
                   <strong className="player-title">{pos.step.label}</strong>
-                  <span className="player-hint">{here ? pos.step.hint : '▶ 를 누르면 이 영역으로 이동한다'}</span>
+                  {j.isDone(pos.step) ? (
+                    <span className="player-hint">
+                      ✓ 이미 완료한 영역이다{' '}
+                      <button className="link" onClick={() => j.reopen(pos.step.key)} disabled={j.busy}>
+                        완료 취소
+                      </button>
+                    </span>
+                  ) : (
+                    <span className="player-hint">{here ? pos.step.hint : '▶ 를 누르면 이 영역으로 이동한다'}</span>
+                  )}
                 </>
               ) : (
                 <>
@@ -169,8 +178,13 @@ export function History({ j, pathLabel, limit }: { j: JourneyApi; pathLabel: (id
         lastDay = day;
         const step = j.byKey.get(e.key);
         return (
-          <li key={`${e.at}-${i}`}>
+          <li key={`${e.at}-${i}`} className="history-item">
             {showDay && <div className="history-day">{day}</div>}
+            {e.action === 'done' && step && j.isDone(step) && (
+              <button className="btn small ghost history-reopen" onClick={() => j.reopen(e.key)} disabled={j.busy} title="이 영역을 다시 할 일로 돌린다">
+                완료 취소
+              </button>
+            )}
             <button className="history-row" onClick={() => step && navigate(step.route)} disabled={!step}>
               <span className="history-time">{`${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`}</span>
               <span className={cx('badge', e.action === 'done' ? 'pass' : e.action === 'skip' ? 'warn' : 'ghost')}>{ACTION_LABEL[e.action]}</span>

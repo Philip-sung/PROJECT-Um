@@ -43,11 +43,9 @@ import { CopyBox, Empty, Section, Segmented } from '../../components/ui';
 import { api } from '../../lib/api';
 import { useStore } from '../../lib/store';
 import { Previewer, downloadBlob, renderWav, toPlayNotes, voiceFor } from '../../lib/synth';
+import { draftGeneration, scoreDrafts as drafts } from '../../lib/drafts';
 import { cx } from '../../lib/util';
 import type { TabProps } from './InstrumentPage';
-
-/** 탭을 오가도 저장 응답을 기다리지 않고 마지막 편집을 이어 가기 위한 악기별 작업본 */
-const drafts = new Map<string, Score>();
 
 const GENRES = ['cinematic orchestral', 'classical chamber', 'acoustic folk', 'jazz ballad', 'lo-fi hip hop', 'ambient', 'bossa nova', 'k-pop ballad'];
 const MOODS = ['melancholic', 'warm', 'uplifting', 'dreamy', 'tense', 'calm', 'nostalgic', 'epic'];
@@ -87,6 +85,7 @@ export function ChordLabTab({ ins, data, refresh, prompt, setPrompt }: TabProps)
   const playhead = useRef<HTMLDivElement>(null);
 
   const dirty = useRef(false);
+  const generation = useRef(draftGeneration());
   const setScore = useCallback(
     (next: Score) => {
       drafts.set(ins.id, next);
@@ -103,6 +102,7 @@ export function ChordLabTab({ ins, data, refresh, prompt, setPrompt }: TabProps)
   useEffect(() => {
     if (saveState !== 'pending') return;
     const t = setTimeout(() => {
+      if (draftGeneration() !== generation.current) return;
       const sent = latest.current;
       api
         .saveScore(ins.id, sent)
@@ -118,7 +118,7 @@ export function ChordLabTab({ ins, data, refresh, prompt, setPrompt }: TabProps)
     const p = player.current;
     return () => {
       p.stop();
-      if (dirty.current) void api.saveScore(ins.id, latest.current).catch(() => undefined);
+      if (dirty.current && draftGeneration() === generation.current) void api.saveScore(ins.id, latest.current).catch(() => undefined);
     };
   }, [ins.id]);
 

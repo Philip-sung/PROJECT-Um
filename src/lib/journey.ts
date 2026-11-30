@@ -168,13 +168,22 @@ export function buildPaths(catalog: CatalogResponse, logic: LogicResponse | null
 interface DoneContext {
   summary: (id: string) => InstrumentSummary | undefined;
   notes: Record<string, PatchNote>;
-  doneKeys: Set<string>;
+  /** 체크 항목이 없는 영역(개요·비교 실험실 등)의 마지막 완료 / 완료 취소 기록 */
+  marks: Map<string, 'done' | 'reopen'>;
+  /** 서버 반영 전에 다음 영역을 계산할 때 방금 끝낸 영역을 완료로 친다 */
+  assume: Set<string>;
 }
 
+/**
+ * 체크 항목이 있는 영역은 체크리스트가, Logic 패치 영역은 "들어 봤음"이 완료의 원천이다.
+ * 그래서 체크를 풀면 ▶ 플레이어도 그 영역을 다시 할 일로 본다.
+ */
 export function isDone(step: Step, ctx: DoneContext): boolean {
-  if (ctx.doneKeys.has(step.key)) return true;
+  if (ctx.assume.has(step.key)) return true;
   if (step.check) return ctx.summary(step.check.instrument)?.checklist[step.check.item] === true;
   if (step.patch) return ctx.notes[step.patch]?.listened === true;
+  const mark = ctx.marks.get(step.key);
+  if (mark) return mark === 'done';
   if (step.key.startsWith('i:') && step.key.endsWith(':overview')) {
     const id = step.key.split(':')[1] ?? '';
     return (ctx.summary(id)?.done ?? 0) > 0;
@@ -259,6 +268,7 @@ export const ACTION_LABEL: Record<JourneyAction, string> = {
   resume: '이어서 시작',
   jump: '여기로 이동',
   switch: '경로 전환',
+  reopen: '완료 취소',
 };
 
 export function useJourney() {
@@ -273,8 +283,13 @@ export function useJourney() {
   }, [paths]);
   const state: JourneyState = journey ?? JourneyStateSchema.parse({});
   const history = journey?.history ?? [];
-  const doneKeys = useMemo(() => new Set(history.filter((e) => e.action === 'done').map((e) => e.key)), [history]);
-  const ctx: DoneContext = { summary, notes: logic?.notes ?? {}, doneKeys };
+  const marks = useMemo(() => {
+    const m = new Map<string, 'done' | 'reopen'>();
+    for (const e of history) if (e.action === 'done' || e.action === 'reopen') m.set(e.key, e.action);
+    return m;
+  }, [history]);
+  const ctx: DoneContext = { summary, notes: logic?.notes ?? {}, marks, assume: new Set() };
+  const assuming = (key: string): DoneContext => ({ ...ctx, assume: new Set([...ctx.assume, key]) });
 
   const pathById = (id: string | null) => paths.find((p) => p.id === id);
   const active = state.active.filter((id) => pathById(id));
@@ -299,9 +314,7 @@ export function useJourney() {
     }
   }
 
-  const preview = position
-    ? planNext(paths, { ...state, current: position.path.id }, position, { ...ctx, doneKeys: new Set([...doneKeys, position.step.key]) }).position
-    : null;
+  const preview = position ? planNext(paths, { ...state, current: position.path.id }, position, assuming(position.step.key)).position : null;
 
   const commit = useCallback(
     async (u: JourneyUpdate, go: Step | null) => {
@@ -313,7 +326,7 @@ export function useJourney() {
           refreshOverview();
           bumpLab();
         }
-        if (u.effects?.patchListened) await loadLogic(true);
+        if (u.effects?.patchListened || u.effects?.patchUnlistened) await loadLogic(true);
         if (go) navigate(go.route);
       } finally {
         setBusy(false);
@@ -337,20 +350,24 @@ export function useJourney() {
     resume: () => {
       if (!position) return;
       void commit(
-        { state: { ...base(), current: position.path.id, cursors: { ...state.cursors, [position.path.id]: position.step.key } }, event: { action: 'resume', path: position.path.id, key: position.step.key } },
+        {
+          state: { ...base(), current: position.path.id, cursors: { ...state.cursors, [position.path.id]: position.step.key } },
+          event: { action: 'resume', path: position.path.id, key: position.step.key },
+          label: `▶ 이어서 · ${position.step.label}`,
+        },
         position.step,
       );
     },
     /** 지금 영역을 완료로 기록하고 다음 영역으로 */
     complete: () => {
       if (!position) return;
-      const done = { ...ctx, doneKeys: new Set([...doneKeys, position.step.key]) };
-      const plan = planNext(paths, { ...base(), current: position.path.id }, position, done);
+      const plan = planNext(paths, { ...base(), current: position.path.id }, position, assuming(position.step.key));
       void commit(
         {
           state: plan.state,
           event: { action: 'done', path: position.path.id, key: position.step.key },
           effects: { checklist: position.step.check, patchListened: position.step.patch },
+          label: `▶ 완료 · ${position.step.label}`,
         },
         plan.position?.step ?? null,
       );
@@ -358,9 +375,11 @@ export function useJourney() {
     /** 완료 표시 없이 다음 영역으로 */
     skip: () => {
       if (!position) return;
-      const skipped = { ...ctx, doneKeys: new Set([...doneKeys, position.step.key]) };
-      const plan = planNext(paths, { ...base(), current: position.path.id }, position, skipped);
-      void commit({ state: plan.state, event: { action: 'skip', path: position.path.id, key: position.step.key } }, plan.position?.step ?? null);
+      const plan = planNext(paths, { ...base(), current: position.path.id }, position, assuming(position.step.key));
+      void commit(
+        { state: plan.state, event: { action: 'skip', path: position.path.id, key: position.step.key }, label: `▶ 건너뜀 · ${position.step.label}` },
+        plan.position?.step ?? null,
+      );
     },
     /** 같은 경로의 바로 앞 영역으로 */
     back: () => {
@@ -368,7 +387,11 @@ export function useJourney() {
       const prev = position.path.steps[position.index - 1];
       if (!prev) return;
       void commit(
-        { state: { ...base(), current: position.path.id, cursors: { ...state.cursors, [position.path.id]: prev.key } }, event: { action: 'back', path: position.path.id, key: prev.key } },
+        {
+          state: { ...base(), current: position.path.id, cursors: { ...state.cursors, [position.path.id]: prev.key } },
+          event: { action: 'back', path: position.path.id, key: prev.key },
+          label: `▶ 뒤로 · ${prev.label}`,
+        },
         prev,
       );
     },
@@ -381,7 +404,11 @@ export function useJourney() {
       const target = steps.find(({ s }) => !isDone(s, ctx)) ?? steps[0];
       if (!target) return;
       void commit(
-        { state: { ...base(), current: path.id, cursors: { ...state.cursors, [path.id]: target.s.key } }, event: { action: 'jump', path: path.id, key: target.s.key } },
+        {
+          state: { ...base(), current: path.id, cursors: { ...state.cursors, [path.id]: target.s.key } },
+          event: { action: 'jump', path: path.id, key: target.s.key },
+          label: `▶ 이동 · ${target.s.label}`,
+        },
         target.s,
       );
     },
@@ -393,15 +420,37 @@ export function useJourney() {
       const step = p.steps[idx];
       if (!step) return;
       const nextActive = state.active.includes(id) ? state.active : [...state.active, id];
-      void commit({ state: { ...base(), active: nextActive, current: id, cursors: { ...state.cursors, [id]: step.key } }, event: { action: 'switch', path: id, key: step.key } }, step);
+      void commit(
+        { state: { ...base(), active: nextActive, current: id, cursors: { ...state.cursors, [id]: step.key } }, event: { action: 'switch', path: id, key: step.key }, label: `▶ 경로 전환 · ${p.label}` },
+        step,
+      );
     },
     /** ▶ 순회에 포함할 경로를 켜고 끈다 */
     toggleActive: (id: string) => {
       const on = state.active.includes(id);
       const nextActive = on ? state.active.filter((x) => x !== id) : [...state.active, id];
       if (nextActive.length === 0) return;
-      void commit({ state: { ...base(), active: nextActive, current: on && state.current === id ? (nextActive[0] ?? null) : state.current } }, null);
+      void commit(
+        { state: { ...base(), active: nextActive, current: on && state.current === id ? (nextActive[0] ?? null) : state.current }, label: `▶ 경로 ${on ? '끄기' : '켜기'} · ${pathById(id)?.label ?? id}` },
+        null,
+      );
     },
+    /** 완료한 영역을 다시 할 일로 돌린다. 체크 항목·Logic 들어 봤음도 함께 푼다 */
+    reopen: (key: string) => {
+      const step = byKey.get(key);
+      if (!step) return;
+      const pathId = paths.find((p) => p.steps.some((s) => s.key === key) && state.active.includes(p.id))?.id ?? position?.path.id ?? 'curriculum';
+      void commit(
+        {
+          state: base(),
+          event: { action: 'reopen', path: pathId, key },
+          effects: { checklist: step.check ? { ...step.check, done: false } : undefined, patchUnlistened: step.patch },
+          label: `완료 취소 · ${step.label}`,
+        },
+        null,
+      );
+    },
+    isDone: (step: Step) => isDone(step, ctx),
     progress: (p: PathDef) => ({ done: p.steps.filter((s) => isDone(s, ctx)).length, total: p.steps.length }),
   };
 }

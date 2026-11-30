@@ -93,3 +93,28 @@ export const UploadResponseSchema = z.object({ saved: z.array(z.string()) });
 export function fileUrl(family: string, instrument: string, rel: string): string {
   return ['/files', family, instrument, ...rel.split('/')].map((s, i) => (i === 0 ? s : encodeURIComponent(s))).join('/');
 }
+
+// ── 변경 기록 · 복원 지점 ────────────────────────────────────
+
+export const HistoryEntrySchema = z.object({
+  seq: z.number(),
+  at: z.string(),
+  updatedAt: z.string(),
+  label: z.string(),
+  group: z.string().nullable(),
+  undone: z.boolean(),
+});
+export type HistoryEntry = z.infer<typeof HistoryEntrySchema>;
+
+export const SnapshotInfoSchema = z.object({ name: z.string(), at: z.string(), label: z.string(), commit: z.string(), files: z.number() });
+export type SnapshotInfo = z.infer<typeof SnapshotInfoSchema>;
+
+/** cursor 는 적용된 변경의 개수다. entries[cursor..] 가 다시하기 대상이다. */
+export const HistoryResponseSchema = z.object({
+  cursor: z.number(),
+  entries: z.array(HistoryEntrySchema),
+  snapshots: z.array(SnapshotInfoSchema),
+  commit: z.string(),
+});
+export type HistoryResponse = z.infer<typeof HistoryResponseSchema>;
+export const HistoryMoveResponseSchema = HistoryResponseSchema.extend({ moved: z.string().nullable() });

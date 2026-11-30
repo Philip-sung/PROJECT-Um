@@ -6,6 +6,7 @@ import express, { type NextFunction, type Request, type Response } from 'express
 import multer from 'multer';
 import { z } from 'zod';
 import {
+  CHECKLIST,
   GenerationInputSchema,
   GenerationSchema,
   JourneyUpdateSchema,
@@ -41,6 +42,7 @@ import {
   storeUpload,
   trashFile,
   writeLab,
+  removeRecord,
   writeJourney,
   writeNotes,
   writePatchNotes,
@@ -48,6 +50,20 @@ import {
 } from './library';
 import { buildMidi, MidiKindSchema } from './midi';
 import { authGate } from './auth';
+import {
+  HistoryConflict,
+  createSnapshot,
+  goTo,
+  inChange,
+  journalView,
+  listSnapshots,
+  recordFiles,
+  recordPath,
+  redo,
+  restoreSnapshot,
+  snapshotOnBoot,
+  undo,
+} from './history';
 
 export const ROOT = resolve(import.meta.dirname, '..');
 const CATALOG_DIR = join(ROOT, 'catalog');
@@ -106,6 +122,15 @@ function body<S extends z.ZodType>(schema: S, req: Request): z.infer<S> {
   if (!r.success) throw new HttpError(400, r.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; '));
   return r.data;
 }
+
+const SLOT_NAME: Record<string, string> = { explore: '심화 탐구', logic: 'Logic bounce', mine: '내 연주', study: '스터디 자료' };
+
+/** 변경 기록에 보일 짧은 이름 */
+function slotName(slot: string): string {
+  return CHECKLIST.find((c) => c.id === slot)?.short ?? SLOT_NAME[slot] ?? slot;
+}
+
+const COMMIT = process.env.UM_COMMIT_STAMP ?? 'dev';
 
 function monthKey(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
@@ -191,18 +216,24 @@ export function createApp(opts: { password?: string } = {}): express.Express {
   app.put('/api/instruments/:id/checklist', async (req, res) => {
     const ins = await getInstrument(param(req, 'id'));
     const { item, done } = body(z.object({ item: z.string(), done: z.boolean() }), req);
-    const lab = await readLab(ins);
-    lab.checklist[item] = done;
-    res.json(await writeLab(ins, lab));
+    const name = CHECKLIST.find((c) => c.id === item)?.short ?? item;
+    const saved = await inChange(`${ins.nameKo} · ${name} ${done ? '완료' : '완료 취소'}`, null, async () => {
+      const lab = await readLab(ins);
+      lab.checklist[item] = done;
+      return writeLab(ins, lab);
+    });
+    res.json(saved);
   });
 
   app.post('/api/instruments/:id/generations', async (req, res) => {
     const cat = await getCatalog();
     const ins = await getInstrument(param(req, 'id'));
     const input = body(GenerationInputSchema, req);
-    const lab = await readLab(ins);
-    lab.generations.push({ ...input, id: crypto.randomUUID(), createdAt: new Date().toISOString() });
-    const saved = await writeLab(ins, lab);
+    const saved = await inChange(`${ins.nameKo} · ${slotName(input.test)} 생성 기록 추가`, null, async () => {
+      const lab = await readLab(ins);
+      lab.generations.push({ ...input, id: crypto.randomUUID(), createdAt: new Date().toISOString() });
+      return writeLab(ins, lab);
+    });
     await exportEvaluations(cat.instruments);
     res.json(saved);
   });
@@ -215,14 +246,16 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     if (typeof raw !== 'object' || raw === null) throw new HttpError(400, 'body must be an object');
     // .partial()은 빠진 키에도 default('')를 채우므로, 보낸 키만 골라 기존 기록 위에 덮고 전체 스키마로 검증한다
     const patch = Object.fromEntries(Object.entries(raw).filter(([k]) => k in GenerationInputSchema.shape));
-    const lab = await readLab(ins);
-    const idx = lab.generations.findIndex((g) => g.id === gid);
-    const current = lab.generations[idx];
-    if (!current) throw new HttpError(404, 'generation not found');
-    const merged = GenerationSchema.safeParse({ ...current, ...patch, id: current.id, createdAt: current.createdAt });
-    if (!merged.success) throw new HttpError(400, merged.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; '));
-    lab.generations[idx] = merged.data;
-    const saved = await writeLab(ins, lab);
+    const saved = await inChange(`${ins.nameKo} · 생성 기록 수정`, `generation:${gid}`, async () => {
+      const lab = await readLab(ins);
+      const idx = lab.generations.findIndex((g) => g.id === gid);
+      const current = lab.generations[idx];
+      if (!current) throw new HttpError(404, 'generation not found');
+      const merged = GenerationSchema.safeParse({ ...current, ...patch, id: current.id, createdAt: current.createdAt });
+      if (!merged.success) throw new HttpError(400, merged.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; '));
+      lab.generations[idx] = merged.data;
+      return writeLab(ins, lab);
+    });
     await exportEvaluations(cat.instruments);
     res.json(saved);
   });
@@ -231,9 +264,11 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     const cat = await getCatalog();
     const ins = await getInstrument(param(req, 'id'));
     const gid = param(req, 'gid');
-    const lab = await readLab(ins);
-    lab.generations = lab.generations.filter((g) => g.id !== gid);
-    const saved = await writeLab(ins, lab);
+    const saved = await inChange(`${ins.nameKo} · 생성 기록 삭제`, null, async () => {
+      const lab = await readLab(ins);
+      lab.generations = lab.generations.filter((g) => g.id !== gid);
+      return writeLab(ins, lab);
+    });
     await exportEvaluations(cat.instruments);
     res.json(saved);
   });
@@ -241,23 +276,29 @@ export function createApp(opts: { password?: string } = {}): express.Express {
   app.post('/api/instruments/:id/links', async (req, res) => {
     const ins = await getInstrument(param(req, 'id'));
     const { title, url } = body(z.object({ title: z.string(), url: z.string().min(1) }), req);
-    const lab = await readLab(ins);
-    lab.links.push({ id: crypto.randomUUID(), title: title || url, url });
-    res.json(await writeLab(ins, lab));
+    const saved = await inChange(`${ins.nameKo} · 링크 추가`, null, async () => {
+      const lab = await readLab(ins);
+      lab.links.push({ id: crypto.randomUUID(), title: title || url, url });
+      return writeLab(ins, lab);
+    });
+    res.json(saved);
   });
 
   app.delete('/api/instruments/:id/links/:lid', async (req, res) => {
     const ins = await getInstrument(param(req, 'id'));
     const lid = param(req, 'lid');
-    const lab = await readLab(ins);
-    lab.links = lab.links.filter((l) => l.id !== lid);
-    res.json(await writeLab(ins, lab));
+    const saved = await inChange(`${ins.nameKo} · 링크 삭제`, null, async () => {
+      const lab = await readLab(ins);
+      lab.links = lab.links.filter((l) => l.id !== lid);
+      return writeLab(ins, lab);
+    });
+    res.json(saved);
   });
 
   app.put('/api/instruments/:id/notes', async (req, res) => {
     const ins = await getInstrument(param(req, 'id'));
     const { text } = body(z.object({ text: z.string() }), req);
-    await writeNotes(ins, text);
+    await inChange(`${ins.nameKo} · 스터디 노트 편집`, `notes:${ins.id}`, () => writeNotes(ins, text));
     res.json({ ok: true });
   });
 
@@ -268,8 +309,11 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     const cat = await getCatalog();
     const unknown = score.parts.map((p) => p.instrument).filter((id) => !cat.instruments.some((i) => i.id === id && isPitched(i)));
     if (unknown.length > 0) throw new HttpError(400, `편성에 쓸 수 없는 악기: ${unknown.join(', ')}`);
-    const lab = await readLab(ins);
-    res.json(await writeLab(ins, { ...lab, score }));
+    const saved = await inChange(`${ins.nameKo} · 코드 랩 진행 편집`, `score:${ins.id}`, async () => {
+      const lab = await readLab(ins);
+      return writeLab(ins, { ...lab, score });
+    });
+    res.json(saved);
   });
 
   app.post('/api/instruments/:id/upload', upload.array('files', 50), async (req, res) => {
@@ -280,26 +324,29 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     if (!q.success) throw new HttpError(400, 'slot/source 쿼리가 올바르지 않음');
     const files = Array.isArray(req.files) ? req.files : [];
     const saved: string[] = [];
-    for (const f of files) {
-      // multer는 multipart 파일명을 latin1로 디코딩한다 — 한글 파일명 복원
-      const original = Buffer.from(f.originalname, 'latin1').toString('utf8');
-      // Logic bounce는 파일명 앞에 패치 이름을 붙여 패치와 자동 연결되게 한다
-      const name = q.data.prefix && !original.toLowerCase().includes(q.data.prefix.toLowerCase()) ? `${q.data.prefix} - ${original}` : original;
-      saved.push(await storeUpload(ins, q.data.slot, q.data.source, f.path, name));
-    }
+    await inChange(`${ins.nameKo} · ${slotName(q.data.slot)} 파일 ${files.length}개 올림`, null, async () => {
+      for (const f of files) {
+        // multer는 multipart 파일명을 latin1로 디코딩한다 — 한글 파일명 복원
+        const original = Buffer.from(f.originalname, 'latin1').toString('utf8');
+        // Logic bounce는 파일명 앞에 패치 이름을 붙여 패치와 자동 연결되게 한다
+        const name = q.data.prefix && !original.toLowerCase().includes(q.data.prefix.toLowerCase()) ? `${q.data.prefix} - ${original}` : original;
+        saved.push(await storeUpload(ins, q.data.slot, q.data.source, f.path, name));
+      }
+    });
     res.json({ saved });
   });
 
   app.post('/api/instruments/:id/files/move', async (req, res) => {
     const ins = await getInstrument(param(req, 'id'));
     const { rel, slot, source } = body(z.object({ rel: z.string(), slot: SlotIdSchema, source: z.enum(['suno', 'mine']) }), req);
-    res.json({ rel: await moveFile(ins, rel, slot, source) });
+    const moved = await inChange(`${ins.nameKo} · 파일 이동 (${rel.split('/').pop() ?? rel})`, null, () => moveFile(ins, rel, slot, source));
+    res.json({ rel: moved });
   });
 
   app.delete('/api/instruments/:id/files', async (req, res) => {
     const ins = await getInstrument(param(req, 'id'));
     const rel = z.string().min(1).parse(req.query.rel);
-    await trashFile(ins, rel);
+    await inChange(`${ins.nameKo} · 파일 삭제 (${rel.split('/').pop() ?? rel})`, null, () => trashFile(ins, rel));
     res.json({ ok: true });
   });
 
@@ -360,11 +407,16 @@ export function createApp(opts: { password?: string } = {}): express.Express {
 
   app.put('/api/logic/notes', async (req, res) => {
     const { path, note } = body(PatchNoteUpdateSchema, req);
-    const notes = await readPatchNotes();
-    const prev = notes[path] ?? PatchNoteSchema.parse({});
-    notes[path] = { ...prev, ...note, updatedAt: new Date().toISOString() };
-    await writePatchNotes(notes);
-    res.json(notes[path]);
+    const name = path.split('/').pop() ?? path;
+    const label = note.listened === undefined ? `Logic · ${name} 메모` : `Logic · ${name} ${note.listened ? '들어 봤음' : '들어 봤음 해제'}`;
+    const saved = await inChange(label, note.listened === undefined ? `patch:${path}` : null, async () => {
+      const notes = await readPatchNotes();
+      const prev = notes[path] ?? PatchNoteSchema.parse({});
+      notes[path] = { ...prev, ...note, updatedAt: new Date().toISOString() };
+      await writePatchNotes(notes);
+      return notes[path];
+    });
+    res.json(saved);
   });
 
   // ── journey (▶ 학습 플레이어) ─────────────────────────────
@@ -373,25 +425,33 @@ export function createApp(opts: { password?: string } = {}): express.Express {
   });
 
   app.post('/api/journey', async (req, res) => {
-    const { state, event, effects } = body(JourneyUpdateSchema, req);
-    if (effects.checklist) {
-      const ins = await getInstrument(effects.checklist.instrument);
-      const lab = await readLab(ins);
-      lab.checklist[effects.checklist.item] = true;
-      await writeLab(ins, lab);
-    }
-    if (effects.patchListened) {
-      const notes = await readPatchNotes();
-      const prev = notes[effects.patchListened] ?? PatchNoteSchema.parse({});
-      notes[effects.patchListened] = { ...prev, listened: true, updatedAt: new Date().toISOString() };
-      await writePatchNotes(notes);
-    }
-    const journey = await readJourney();
-    const next = {
-      ...state,
-      history: event ? [...journey.history, { ...event, at: new Date().toISOString() }] : journey.history,
-    };
-    await writeJourney(next);
+    const { state, event, effects, label } = body(JourneyUpdateSchema, req);
+    const checklist = effects.checklist;
+    if (checklist) await getInstrument(checklist.instrument);
+    // 위치만 옮기는 동작(이어서·이동·전환)은 되돌릴 만한 변경이 아니라서 한 묶음으로 합쳐 기록을 어지럽히지 않는다
+    const navigation = !event || ['resume', 'jump', 'switch', 'back'].includes(event.action);
+    const next = await inChange(label ?? `▶ ${event?.action ?? '경로 설정'}`, navigation ? 'journey:nav' : null, async () => {
+      if (checklist) {
+        const ins = await getInstrument(checklist.instrument);
+        const lab = await readLab(ins);
+        lab.checklist[checklist.item] = checklist.done;
+        await writeLab(ins, lab);
+      }
+      const patch = effects.patchListened ?? effects.patchUnlistened;
+      if (patch) {
+        const notes = await readPatchNotes();
+        const prev = notes[patch] ?? PatchNoteSchema.parse({});
+        notes[patch] = { ...prev, listened: effects.patchListened !== undefined, updatedAt: new Date().toISOString() };
+        await writePatchNotes(notes);
+      }
+      const journey = await readJourney();
+      const updated = {
+        ...state,
+        history: event ? [...journey.history, { ...event, at: new Date().toISOString() }] : journey.history,
+      };
+      await writeJourney(updated);
+      return updated;
+    });
     res.json(next);
   });
 
@@ -412,7 +472,7 @@ export function createApp(opts: { password?: string } = {}): express.Express {
 
   app.post('/api/quiz/result', async (req, res) => {
     const r = body(z.object({ answer: z.string(), guess: z.string(), file: z.string() }), req);
-    await appendQuiz({ ...r, at: new Date().toISOString() });
+    await inChange(`블라인드 테스트 답 (${r.answer === r.guess ? '정답' : '오답'})`, null, () => appendQuiz({ ...r, at: new Date().toISOString() }));
     res.json({ ok: true });
   });
 
@@ -443,8 +503,85 @@ export function createApp(opts: { password?: string } = {}): express.Express {
 
   app.put('/api/settings', async (req, res) => {
     const s = body(SettingsSchema, req);
-    await writeSettings(s);
+    await inChange('설정 변경', 'settings', () => writeSettings(s));
     res.json(s);
+  });
+
+  // ── 변경 기록 · 되돌리기 · 복원 지점 · 초기화 ──────────────
+  const afterHistory = async () => {
+    const cat = await getCatalog();
+    await exportEvaluations(cat.instruments);
+  };
+  const historyState = async () => ({ ...(await journalView()), snapshots: await listSnapshots(), commit: COMMIT });
+
+  app.get('/api/history', async (_req, res) => {
+    res.json(await historyState());
+  });
+
+  app.post('/api/history/undo', async (_req, res) => {
+    const entry = await undo();
+    await afterHistory();
+    res.json({ moved: entry?.label ?? null, ...(await historyState()) });
+  });
+
+  app.post('/api/history/redo', async (_req, res) => {
+    const entry = await redo();
+    await afterHistory();
+    res.json({ moved: entry?.label ?? null, ...(await historyState()) });
+  });
+
+  app.post('/api/history/goto', async (req, res) => {
+    const { seq } = body(z.object({ seq: z.number().int().min(0) }), req);
+    const entry = await goTo(seq);
+    await afterHistory();
+    res.json({ moved: entry?.label ?? null, ...(await historyState()) });
+  });
+
+  app.post('/api/history/snapshots', async (req, res) => {
+    const { label } = body(z.object({ label: z.string().max(80).default('') }), req);
+    await createSnapshot(label.trim() || '직접 만든 복원 지점', COMMIT);
+    res.json(await historyState());
+  });
+
+  app.post('/api/history/snapshots/:name/restore', async (req, res) => {
+    const restored = await restoreSnapshot(param(req, 'name'));
+    if (!restored) throw new HttpError(404, '복원 지점을 찾을 수 없음');
+    await afterHistory();
+    res.json({ moved: restored.label, ...(await historyState()) });
+  });
+
+  /** 초기화도 변경 하나로 남긴다. 오디오·자료 파일과 설정은 건드리지 않는다. */
+  app.post('/api/history/reset', async (req, res) => {
+    const { scope, instrument } = body(z.object({ scope: z.enum(['progress', 'instrument', 'all']), instrument: z.string().optional() }), req);
+    const cat = await getCatalog();
+    if (scope === 'instrument') {
+      const ins = await getInstrument(instrument ?? '');
+      await inChange(`초기화 · ${ins.nameKo} 기록 전체`, null, async () => {
+        await removeRecord(join(instrumentDir(ins), 'lab.json'));
+        await removeRecord(join(instrumentDir(ins), 'notes.md'));
+      });
+    } else if (scope === 'progress') {
+      await inChange('초기화 · 학습 진행 (체크리스트 · ▶ 플레이어 · Logic 들어 봤음)', null, async () => {
+        for (const ins of cat.instruments) {
+          if (!existsSync(join(instrumentDir(ins), 'lab.json'))) continue;
+          const lab = await readLab(ins);
+          if (Object.keys(lab.checklist).length > 0) await writeLab(ins, { ...lab, checklist: {} });
+        }
+        await removeRecord(join(LIB_ROOT, 'journey.json'));
+        const notes = await readPatchNotes();
+        if (Object.values(notes).some((n) => n.listened)) {
+          await writePatchNotes(Object.fromEntries(Object.entries(notes).map(([k, n]) => [k, { ...n, listened: false }])));
+        }
+      });
+    } else {
+      await inChange('초기화 · 모든 기록 (파일과 설정은 유지)', null, async () => {
+        for (const rel of await recordFiles()) {
+          if (rel !== 'settings.json') await removeRecord(recordPath(rel));
+        }
+      });
+    }
+    await afterHistory();
+    res.json(await historyState());
   });
 
   // ── library files (audio · pdf · image) ──────────────────
@@ -452,7 +589,7 @@ export function createApp(opts: { password?: string } = {}): express.Express {
 
   app.use('/api', (_req, _res, next) => next(new HttpError(404, 'not found')));
   app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
-    const status = err instanceof HttpError ? err.status : err instanceof z.ZodError || err instanceof PathError ? 400 : 500;
+    const status = err instanceof HttpError ? err.status : err instanceof HistoryConflict ? 409 : err instanceof z.ZodError || err instanceof PathError ? 400 : 500;
     const message = err instanceof Error ? err.message : String(err);
     if (status >= 500) console.error(err);
     res.status(status).json({ error: message });
@@ -464,4 +601,5 @@ export function createApp(opts: { password?: string } = {}): express.Express {
 export async function prepare(): Promise<void> {
   await ensureLibraryRoot();
   await mkdir(join(LIB_ROOT, '.uploads'), { recursive: true });
+  await snapshotOnBoot(COMMIT);
 }

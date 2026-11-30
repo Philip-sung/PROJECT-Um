@@ -2,6 +2,8 @@ import { z } from 'zod';
 import {
   CatalogResponseSchema,
   GenerationsResponseSchema,
+  HistoryMoveResponseSchema,
+  HistoryResponseSchema,
   InstrumentLabResponseSchema,
   LogicResponseSchema,
   OkSchema,
@@ -24,6 +26,15 @@ import type { Score } from '../../shared/score';
 
 const ErrorSchema = z.object({ error: z.string() });
 
+/** 기록을 바꾸는 요청이 끝날 때마다 알린다. 상단의 되돌리기 버튼이 이걸 듣고 최신 상태를 다시 읽는다. */
+const mutationListeners = new Set<() => void>();
+export function onMutation(fn: () => void): () => void {
+  mutationListeners.add(fn);
+  return () => {
+    mutationListeners.delete(fn);
+  };
+}
+
 async function request<S extends z.ZodType>(schema: S, url: string, init?: RequestInit): Promise<z.output<S>> {
   const res = await fetch(url, init);
   // 세션이 끝났으면 서버의 로그인 화면으로 보낸다. 로컬 실행(비밀번호 없음)에서는 401이 오지 않는다.
@@ -33,6 +44,7 @@ async function request<S extends z.ZodType>(schema: S, url: string, init?: Reque
     const e = ErrorSchema.safeParse(data);
     throw new Error(e.success ? e.data.error : `HTTP ${res.status}`);
   }
+  if (init?.method && init.method !== 'GET') mutationListeners.forEach((fn) => fn());
   return schema.parse(data);
 }
 
@@ -84,6 +96,13 @@ export const api = {
   updateJourney: (u: JourneyUpdate) => request(JourneySchema, '/api/journey', json('POST', u)),
   settings: () => request(SettingsSchema, '/api/settings'),
   logout: () => request(OkSchema, '/api/logout', { method: 'POST' }),
+  history: () => request(HistoryResponseSchema, '/api/history'),
+  undo: () => request(HistoryMoveResponseSchema, '/api/history/undo', { method: 'POST' }),
+  redo: () => request(HistoryMoveResponseSchema, '/api/history/redo', { method: 'POST' }),
+  goTo: (seq: number) => request(HistoryMoveResponseSchema, '/api/history/goto', json('POST', { seq })),
+  createSnapshot: (label: string) => request(HistoryResponseSchema, '/api/history/snapshots', json('POST', { label })),
+  restoreSnapshot: (name: string) => request(HistoryMoveResponseSchema, `/api/history/snapshots/${enc(name)}/restore`, { method: 'POST' }),
+  reset: (scope: 'progress' | 'instrument' | 'all', instrument?: string) => request(HistoryResponseSchema, '/api/history/reset', json('POST', { scope, instrument })),
   saveSettings: (s: Settings) => request(SettingsSchema, '/api/settings', json('PUT', s)),
 };
 

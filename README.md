@@ -27,6 +27,7 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
 - Logic 아틀라스: Logic 패치 전체를 듣고 느낌을 적고 플래시카드로 외운다.
 - 블라인드 테스트: 모은 오디오를 무작위로 틀고 악기 이름을 맞힌다.
 - 평가 기록: 모든 생성 기록과 점수. CSV로 내려받는다.
+- 기록·복원: 모든 변경의 되돌리기·다시하기, 복원 지점, 초기화. 화면 맨 위의 ↶ ↷ 버튼과 Ctrl/⌘+Z로도 된다.
 
 ## 02 ▶ 학습 플레이어
 
@@ -97,7 +98,38 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - 생성 기록 위에 갈래별 코드 유지 평균이 쌓인다. 어느 갈래가 진행을 가장 잘 지키는지 이 숫자로 판단한다.
   - 진행은 악기별 `lab.json`의 `score`에 자동 저장된다. 코드 랩 결과는 여러 악기가 섞일 수 있어 블라인드 테스트 문제에는 쓰지 않는다.
 
-## 05 폴더 구조
+## 05 기록 · 되돌리기 · 복원
+
+데이터를 바꾸는 모든 일이 변경 기록에 쌓인다. 기본 방향은 앞으로 나아가는 것이지만, 잘못 누른 것, 데이터를 정리하다 망친 것, 시스템을 업데이트하다 생긴 문제를 언제든 되돌릴 수 있다.
+
+- 기록되는 것
+  - 기록: 체크리스트, 생성 기록·점수, 링크, 스터디 노트, 코드 랩 진행, Logic 패치 메모·"들어 봤음", 블라인드 테스트 답, 설정.
+  - ▶ 플레이어: 완료·건너뜀·완료 취소는 변경 하나씩이다. 이어서·이동·경로 전환 같은 위치 이동은 3분 안이면 하나로 합쳐진다.
+  - 파일: 올리기·옮기기·삭제. 되돌리면 올린 파일은 잠시 비켜 두었다가 다시하기 때 제자리로 돌아오고, 지운 파일은 .trash 에서 돌아온다.
+- 되돌리기 · 다시하기
+  - 버튼: 화면 맨 위의 ↶ ↷. 마우스를 올리면 무엇이 되돌려지는지 보인다.
+  - 단축키: 입력칸 밖에서 Ctrl/⌘+Z 는 되돌리기, Ctrl/⌘+Shift+Z 또는 Ctrl+Y 는 다시하기. 입력칸 안에서는 브라우저의 글자 되돌리기가 그대로 동작한다.
+  - 여러 칸: 기록·복원 화면의 변경 목록에서 "여기로 되돌리기"를 누르면 그 변경 직후 상태로 한 번에 간다. "처음 상태로"는 기록이 시작되기 전으로 간다.
+  - 합치기: 코드 랩 자동 저장, 노트 타이핑, 생성 기록 점수 수정처럼 잇달아 일어나는 같은 종류의 변경은 3분 안이면 하나로 합쳐진다.
+  - 갈래: 되돌린 뒤 새 변경을 하면 다시하기 갈래는 사라진다. 그때 비켜 두었던 업로드 파일은 지우지 않고 .trash 로 보낸다.
+  - 보관: 최근 300개까지 남는다.
+  - 막힐 때: Finder 등 대시보드 밖에서 그 파일을 고쳤으면, 덮어쓰지 않도록 되돌리기를 거절하고 어떤 파일인지 알려 준다.
+- 완료 취소
+  - 체크리스트: 체크를 풀면 ▶ 플레이어도 그 영역을 다시 할 일로 본다. 체크리스트가 완료 여부의 원천이다.
+  - ▶ 플레이어: 완료한 영역에 있으면 "완료 취소"가 보인다. ☰ 의 지난 기록에서도 완료 항목마다 "완료 취소"를 누를 수 있다. 개요·비교 실험실처럼 체크 항목이 없는 영역도 이렇게 푼다.
+- 복원 지점
+  - 내용: 기록 파일(체크리스트·생성 기록·노트·코드 랩·▶ 플레이어·Logic 메모·설정)의 통째 사본이다. 오디오·자료 파일은 들어 있지 않다.
+  - 자동: 새 버전의 서버가 처음 뜰 때 "서버 기동" 복원 지점이 하나 생긴다. 업데이트한 코드가 기록을 잘못 다루면 이 지점으로 돌아간다.
+  - 직접: 큰 정리를 하기 전에 "지금 상태 저장"으로 이름을 붙여 남긴다. 최근 30개까지 남는다.
+  - 복원도 변경 하나라서, 복원한 뒤 마음이 바뀌면 되돌리기로 복원 전으로 간다.
+- 초기화 (모두 되돌릴 수 있다)
+  - 학습 진행만: 체크리스트, ▶ 플레이어의 위치와 지난 기록, Logic "들어 봤음"을 비운다.
+  - 악기 하나: 그 악기의 체크리스트·생성 기록·링크·코드 랩·노트를 비운다.
+  - 모든 기록: 설정을 뺀 모든 기록을 비운다.
+  - 파일: 오디오·자료 파일은 어떤 초기화로도 지워지지 않는다.
+- 시스템 업데이트 안전장치: 새 버전이 옛 기록 파일을 읽지 못하면 기본값으로 대신 읽기 전에 원본을 `.history/quarantine/` 에 떼어 둔다.
+
+## 06 폴더 구조
 
 - `library/<군>/<악기>/`: 대시보드가 처음 쓸 때 자동으로 만든다. Finder에서 직접 파일을 넣어도 된다.
   - `00-sounds/`: Suno Sounds 결과
@@ -112,10 +144,11 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
 - `library/evaluations.csv`: 전체 평가 기록. 평가를 저장할 때마다 다시 쓴다.
 - `library/logic-notes.json`: Logic 패치별 느낌 메모·청취 여부·별점
 - `library/journey.json`: ▶ 플레이어의 경로별 위치와 지난 기록
-- `library/.trash/`: 대시보드에서 지운 파일. 직접 비운다.
+- `library/.trash/`: 대시보드에서 지운 파일. 직접 비운다. 비우면 그 삭제는 더 되돌릴 수 없다.
+- `library/.history/`: 변경 기록(`journal.json`, `changes/`), 복원 지점(`snapshots/`), 되돌리며 비켜 둔 업로드(`parked/`), 읽지 못한 옛 기록(`quarantine/`). 직접 고치지 않는다.
 - 오디오·PDF·MIDI는 `.gitignore`로 git에서 빠진다. 기록용 JSON·노트만 추적된다.
 
-## 06 카탈로그 고치기
+## 07 카탈로그 고치기
 
 - 위치: `catalog/instruments/<군>.json`. 군 정의는 `catalog/families.json`, 비교 단계는 `catalog/curriculum.json`.
 - 형식: `shared/schema.ts` 의 `InstrumentSchema` (Zod)
@@ -123,14 +156,14 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - 스키마 오류뿐 아니라 음이름과 MIDI 번호 불일치, 존재하지 않는 Logic 패치 경로, 끊어진 악기 참조까지 잡는다.
 - 서버가 켜져 있으면 JSON 저장 후 브라우저를 새로고침하면 반영된다.
 
-## 07 Logic 패치 스캔
+## 08 Logic 패치 스캔
 
 - `catalog/logic-patches.json` 은 Logic 앱 번들(`Contents/Resources/Patches/Instrument`)에서 읽은 패치 목록이다.
 - 설치 여부는 실행 중에 매번 다시 판정한다. 패치가 요구하는 샘플 파일이 `/Library/Application Support/Logic` 아래에 있으면 설치된 것으로 본다.
 - Sound Library Manager로 라이브러리를 더 받았거나 Logic을 업데이트했으면 설정 화면의 "다시 스캔" 또는 `npm run scan:logic` 을 실행한다.
 - Logic 앱 위치가 다르면 `LOGIC_APP="/Applications/Logic Pro.app" npm run scan:logic` 처럼 지정한다.
 
-## 08 명령어
+## 09 명령어
 
 - `npm start`: 개발 모드 서버(Vite) 실행
 - `npm run start:prod`: 빌드 후 정적 파일로 실행
@@ -147,11 +180,11 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - `NO_OPEN=1`: 브라우저 자동 열기 끄기
   - `UM_PASSWORD`: 로그인 비밀번호. 비어 있으면 로그인 없이 열리고, 운영 모드(`NODE_ENV=production`)에서는 비어 있으면 서버가 뜨지 않는다.
 
-## 09 클러스터 배포 (mzmz.monster)
+## 10 클러스터 배포 (mzmz.monster)
 
 PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스가 API, 라이브러리 파일, 빌드된 SPA를 함께 서빙하고, 기록과 업로드 파일은 PVC(노드의 `/data/um`)에 산다. 프로젝트 이름은 Um 이지만 남는 도메인 `mzmz.monster` 로 올린다.
 
-### 09.00 구성 요소
+### 10.00 구성 요소
 
 - 이미지: `Dockerfile` 이 SPA를 빌드하고 서버를 tsx 로 띄운다. main 에 push 하면 `.github/workflows/build-push.yml` 이 `ghcr.io/philip-sung/um-image:latest` 로 올린다.
 - 매니페스트 (`k8s/`):
@@ -163,7 +196,7 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
 - 호스트 nginx: `nginx-config/um-proxy.conf` 와 그 README 가 VM 정문 설정과 인증서 발급 절차다.
 - 시크릿: `.env.example` 을 `.env.production` 으로 복사해 `UM_PASSWORD` 를 채운다(git 에는 들어가지 않는다).
 
-### 09.01 처음 올리는 순서
+### 10.01 처음 올리는 순서
 
 1. 이미지: 이 리포의 main 에 push 하고 Actions 의 빌드가 성공했는지 본다.
 2. 노드 디렉터리: VM 에서 `sudo mkdir -p /data/um`. 없으면 PVC 가 붙지 않는다.
@@ -172,12 +205,12 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
 5. 정문과 인증서: `nginx-config/README.md` 의 절차(DNS 확인, conf 배치, `sudo certbot --nginx -d mzmz.monster`)를 따른다.
 6. 확인: `https://mzmz.monster/api/health` 가 `{"ok":true,...}` 를 주고, `https://mzmz.monster` 가 로그인 화면을 보이면 끝이다.
 
-### 09.02 기존 기록 옮기기
+### 10.02 기존 기록 옮기기
 
 - 로컬 `library/` 의 기록과 오디오를 클러스터로 옮기려면 파드에 복사한다: `kubectl cp library/. $(kubectl get pod -l app=um-pod -o jsonpath='{.items[0].metadata.name}'):/data/`
 - 노드에 직접 넣어도 된다: VM 의 `/data/um/` 에 같은 구조로 복사한 뒤 `kubectl rollout restart deployment um-deployment`.
 
-### 09.03 웹앱에서 달라지는 것
+### 10.03 웹앱에서 달라지는 것
 
 - 로그인: 첫 화면이 비밀번호 화면이다. 세션은 90일 유지되고, 설정 화면에서 로그아웃한다. 비밀번호를 바꾸면(`.env.production` 수정 후 `pnpm kube:deploy:all`) 모든 기기의 세션이 끊긴다.
 - Finder: 클러스터에는 Finder가 없어서 "Finder에서 열기" 버튼이 사라진다.
@@ -185,7 +218,7 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
 - 업로드 상한: 파일 하나에 256MiB. 정문 nginx, Ingress, 앱이 같은 값을 쓴다.
 - 백업: 클러스터의 mongodump CronJob 은 MongoDB만 받아 가므로 `/data/um` 은 백업 대상이 아니다. 노드의 디렉터리를 따로 백업한다.
 
-## 10 Suno Pro 운용 메모
+## 11 Suno Pro 운용 메모
 
 - Studio는 Premier 전용이므로 쓰지 않는다. Pro의 생성, Sounds, MIDI 업로드, Cover, Stem Separation과 Logic Pro를 결합한다.
 - MIDI 업로드는 2026-11-04부터 Create의 Simple Mode(v6-wild)에서 된다. Custom Mode는 아직 MIDI를 받지 않는다.

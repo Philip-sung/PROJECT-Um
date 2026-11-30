@@ -1,0 +1,36 @@
+{
+  "active": [
+    "curriculum",
+    "logic"
+  ],
+  "current": "curriculum",
+  "cursors": {
+    "curriculum": "i:piano:overview"
+  },
+  "history": [
+    {
+      "at": "2026-11-30T12:53:30.893Z",
+      "action": "resume",
+      "path": "curriculum",
+      "key": "i:piano:overview"
+    },
+    {
+      "at": "2026-11-30T13:47:11.866Z",
+      "action": "resume",
+      "path": "curriculum",
+      "key": "i:piano:overview"
+    },
+    {
+      "at": "2026-11-30T13:50:07.886Z",
+      "action": "resume",
+      "path": "curriculum",
+      "key": "i:piano:overview"
+    },
+    {
+      "action": "resume",
+      "path": "curriculum",
+      "key": "i:piano:overview",
+      "at": "2026-11-30T13:51:47.672Z"
+    }
+  ]
+}

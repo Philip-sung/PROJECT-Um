@@ -11,6 +11,8 @@ import { Quiz } from './pages/Quiz';
 import { Evaluations } from './pages/Evaluations';
 import { SettingsPage } from './pages/Settings';
 import { Player } from './components/Player';
+import { HistoryControls } from './components/HistoryControls';
+import { HistoryPage } from './pages/HistoryPage';
 
 const NAV = [
   { id: '', label: '대시보드' },
@@ -18,6 +20,7 @@ const NAV = [
   { id: 'atlas', label: 'Logic 아틀라스' },
   { id: 'quiz', label: '블라인드 테스트' },
   { id: 'evals', label: '평가 기록' },
+  { id: 'history', label: '기록·복원' },
   { id: 'settings', label: '설정' },
 ];
 
@@ -45,6 +48,7 @@ function Shell() {
             </a>
           ))}
         </nav>
+        <HistoryControls />
         <Search />
       </header>
       {head === 'i' ? (
@@ -63,6 +67,8 @@ function Shell() {
         <Evaluations />
       ) : head === 'settings' ? (
         <SettingsPage />
+      ) : head === 'history' ? (
+        <HistoryPage />
       ) : (
         <Home />
       )}

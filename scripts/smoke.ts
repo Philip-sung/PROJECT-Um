@@ -248,6 +248,81 @@ await check('score MIDI · prompt agree on chords and tempo', async () => {
   return `dropped: ${p.dropped.join(', ')}`;
 });
 
+// ── 변경 기록 · 되돌리기 · 복원 지점 · 초기화 ───────────────
+const { HistoryResponseSchema, HistoryMoveResponseSchema } = await import('../shared/api');
+const labOf = async () => (await get(InstrumentLabResponseSchema, `/api/instruments/${ins.id}`)).lab;
+const post = (path: string, body?: unknown) => get(HistoryMoveResponseSchema, path, body === undefined ? { method: 'POST' } : json('POST', body));
+
+await check('history: checklist change can be undone and redone', async () => {
+  await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'study', done: true }));
+  if ((await labOf()).checklist.study !== true) throw new Error('not set');
+  const u = await post('/api/history/undo');
+  if (!u.moved?.includes('스터디') || (await labOf()).checklist.study === true) throw new Error(`undo: ${u.moved}`);
+  const r = await post('/api/history/redo');
+  if ((await labOf()).checklist.study !== true) throw new Error(`redo: ${r.moved}`);
+  return u.moved;
+});
+await check('history: upload and trash are reversible', async () => {
+  const fd = new FormData();
+  fd.append('files', new Blob([new Uint8Array([1, 2, 3])], { type: 'audio/wav' }), 'undo-me.wav');
+  await get(UploadResponseSchema, `/api/instruments/${ins.id}/upload?slot=mine&source=mine`, { method: 'POST', body: fd });
+  const has = async () => (await get(InstrumentLabResponseSchema, `/api/instruments/${ins.id}`)).files.some((f) => f.name === 'undo-me.wav');
+  if (!(await has())) throw new Error('upload missing');
+  await post('/api/history/undo');
+  if (await has()) throw new Error('upload not undone');
+  await post('/api/history/redo');
+  if (!(await has())) throw new Error('upload not redone');
+  const rel = (await get(InstrumentLabResponseSchema, `/api/instruments/${ins.id}`)).files.find((f) => f.name === 'undo-me.wav')?.rel ?? '';
+  await fetch(`${base}/api/instruments/${ins.id}/files?rel=${encodeURIComponent(rel)}`, { method: 'DELETE' });
+  if (await has()) throw new Error('trash failed');
+  await post('/api/history/undo');
+  if (!(await has())) throw new Error('trash not undone');
+});
+await check('history: rapid score saves coalesce into one change', async () => {
+  const before = await get(HistoryResponseSchema, '/api/history');
+  for (const bpm of [91, 92, 93]) await get(LabStateSchema, `/api/instruments/${ins.id}/score`, json('PUT', { ...defaultScore(ins, bpm), genre: 'ambient' }));
+  const after = await get(HistoryResponseSchema, '/api/history');
+  if (after.cursor !== before.cursor + 1 || after.entries.length !== after.cursor) throw new Error(`applied ${before.cursor} → ${after.cursor}, entries ${after.entries.length}`);
+  await post('/api/history/undo');
+  const lab = await labOf();
+  if (lab.score?.bpm !== 84) throw new Error(`undo should restore bpm 84, got ${lab.score?.bpm}`);
+  await post('/api/history/redo');
+});
+await check('history: reset progress is undoable', async () => {
+  await get(HistoryResponseSchema, '/api/history/reset', json('POST', { scope: 'progress' }));
+  const cleared = await labOf();
+  if (Object.keys(cleared.checklist).length !== 0 || cleared.generations.length === 0) throw new Error('reset should clear checklist only');
+  await post('/api/history/undo');
+  if ((await labOf()).checklist.study !== true) throw new Error('undo of reset failed');
+});
+await check('history: restore point round trip', async () => {
+  const made = await get(HistoryResponseSchema, '/api/history/snapshots', json('POST', { label: 'smoke point' }));
+  const snap = made.snapshots.find((s) => s.label === 'smoke point');
+  if (!snap || !made.snapshots.some((s) => s.label.startsWith('서버 기동'))) throw new Error(`snapshots: ${made.snapshots.map((s) => s.label).join(', ')}`);
+  await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'study', done: false }));
+  await post(`/api/history/snapshots/${encodeURIComponent(snap.name)}/restore`);
+  if ((await labOf()).checklist.study !== true) throw new Error('restore did not bring the checklist back');
+  await post('/api/history/undo');
+  if ((await labOf()).checklist.study !== false) throw new Error('undo of restore failed');
+});
+await check('history: outside edit blocks undo with 409', async () => {
+  await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'mine', done: true }));
+  const { writeFile } = await import('node:fs/promises');
+  await writeFile(join(process.env.LIBRARY_DIR ?? '', ins.family, ins.id, 'lab.json'), '{"checklist":{}}\n', 'utf8');
+  const res = await fetch(`${base}/api/history/undo`, { method: 'POST' });
+  if (res.status !== 409) throw new Error(`status ${res.status}`);
+});
+await check('journey: reopen un-completes a checklist step', async () => {
+  await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'sounds', done: true }));
+  const { JourneySchema } = await import('../shared/schema');
+  const j = await get(
+    JourneySchema,
+    '/api/journey',
+    json('POST', { state: {}, event: { action: 'reopen', path: 'curriculum', key: `i:${ins.id}:sounds` }, effects: { checklist: { instrument: ins.id, item: 'sounds', done: false } }, label: '완료 취소 · smoke' }),
+  );
+  if (j.history[j.history.length - 1]?.action !== 'reopen' || (await labOf()).checklist.sounds !== false) throw new Error('reopen not applied');
+});
+
 // ── 비밀번호 게이트 (클러스터 배포) ─────────────────────────
 const gated = createApp({ password: 'smoke-pw' }).listen(0, '127.0.0.1');
 await new Promise<void>((r) => gated.once('listening', () => r()));

@@ -207,18 +207,18 @@ export const ChecklistIdSchema = z.enum([
   'sounds', 'timbre', 'register', 'articulation', 'dynamics', 'role', 'chords', 'logic', 'mine', 'study', 'blind',
 ]);
 export type ChecklistId = z.infer<typeof ChecklistIdSchema>;
-export const CHECKLIST: readonly { id: ChecklistId; label: string }[] = [
-  { id: 'sounds', label: 'Sounds One Shot으로 단음 어택·잔향 듣기' },
-  { id: 'timbre', label: 'T1 기본 음색 정복' },
-  { id: 'register', label: 'T2 음역 정복' },
-  { id: 'articulation', label: 'T3 주법 정복' },
-  { id: 'dynamics', label: 'T4 강약·표현 정복' },
-  { id: 'role', label: 'T5 음악적 역할 정복' },
-  { id: 'chords', label: '코드 랩: 정한 코드 진행으로 Suno 결과를 만들고 코드 유지 확인' },
-  { id: 'logic', label: 'Logic 패치 전부 듣고 느낌 메모' },
-  { id: 'mine', label: 'MIDI controller로 같은 음형 직접 녹음' },
-  { id: 'study', label: '스터디 노트 정리' },
-  { id: 'blind', label: '블라인드 테스트로 소리만 듣고 구분' },
+export const CHECKLIST: readonly { id: ChecklistId; label: string; short: string }[] = [
+  { id: 'sounds', label: 'Sounds One Shot으로 단음 어택·잔향 듣기', short: 'Sounds' },
+  { id: 'timbre', label: 'T1 기본 음색 정복', short: 'T1 음색' },
+  { id: 'register', label: 'T2 음역 정복', short: 'T2 음역' },
+  { id: 'articulation', label: 'T3 주법 정복', short: 'T3 주법' },
+  { id: 'dynamics', label: 'T4 강약·표현 정복', short: 'T4 강약' },
+  { id: 'role', label: 'T5 음악적 역할 정복', short: 'T5 역할' },
+  { id: 'chords', label: '코드 랩: 정한 코드 진행으로 Suno 결과를 만들고 코드 유지 확인', short: '코드 랩' },
+  { id: 'logic', label: 'Logic 패치 전부 듣고 느낌 메모', short: 'Logic 패치' },
+  { id: 'mine', label: 'MIDI controller로 같은 음형 직접 녹음', short: '내 연주' },
+  { id: 'study', label: '스터디 노트 정리', short: '스터디' },
+  { id: 'blind', label: '블라인드 테스트로 소리만 듣고 구분', short: '블라인드' },
 ];
 
 /** 음높이가 없는 악기는 코드 랩을 할 수 없으므로 체크리스트에서 뺀다. */
@@ -270,7 +270,7 @@ export type Settings = z.infer<typeof SettingsSchema>;
 
 export const DEFAULT_ACTIVE_PATHS = ['curriculum', 'logic'];
 
-export const JourneyActionSchema = z.enum(['done', 'skip', 'back', 'resume', 'jump', 'switch']);
+export const JourneyActionSchema = z.enum(['done', 'skip', 'back', 'resume', 'jump', 'switch', 'reopen']);
 export type JourneyAction = z.infer<typeof JourneyActionSchema>;
 
 export const JourneyEventSchema = z.object({
@@ -304,10 +304,14 @@ export const JourneyUpdateSchema = z.object({
   /** 'done' 과 함께 서버가 원자적으로 반영할 부수 효과 */
   effects: z
     .object({
-      checklist: z.object({ instrument: z.string(), item: ChecklistIdSchema }).optional(),
+      /** done 이 false 면 체크를 푼다 (완료 취소) */
+      checklist: z.object({ instrument: z.string(), item: ChecklistIdSchema, done: z.boolean().default(true) }).optional(),
       patchListened: z.string().optional(),
+      patchUnlistened: z.string().optional(),
     })
     .default({}),
+  /** 변경 기록에 남길 이름 (예: "▶ 완료 · 피아노 · Sounds") */
+  label: z.string().max(200).optional(),
 });
 export type JourneyUpdate = z.input<typeof JourneyUpdateSchema>;
 

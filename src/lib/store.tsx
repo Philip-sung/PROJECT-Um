@@ -3,6 +3,7 @@ import type { CatalogResponse, LogicResponse, OverviewResponse, InstrumentSummar
 import type { Family, Instrument, Journey, Settings } from '../../shared/schema';
 import { SettingsSchema } from '../../shared/schema';
 import { api } from './api';
+import { discardDrafts } from './drafts';
 
 interface Store {
   catalog: CatalogResponse;
@@ -21,6 +22,10 @@ interface Store {
   /** 악기 기록이 화면 밖(▶ 플레이어)에서 바뀌었을 때 열린 악기 페이지가 다시 읽도록 올리는 번호 */
   labVersion: number;
   bumpLab: () => void;
+  /** 되돌리기·다시하기·복원·초기화가 일어날 때마다 오르는 번호. 화면이 들고 있던 편집 상태를 버리고 다시 읽게 한다 */
+  historyVersion: number;
+  /** 기록이 통째로 바뀐 뒤 화면의 모든 데이터를 서버에서 다시 읽는다 */
+  afterHistory: () => Promise<void>;
 }
 
 const Ctx = createContext<Store | null>(null);
@@ -40,6 +45,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [journey, setJourney] = useState<Journey | null>(null);
   const [labVersion, setLabVersion] = useState(0);
   const bumpLab = useCallback(() => setLabVersion((v) => v + 1), []);
+  const [historyVersion, setHistoryVersion] = useState(0);
 
   const refreshOverview = useCallback(() => {
     api
@@ -76,6 +82,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     [logic],
   );
 
+  const afterHistory = useCallback(async () => {
+    discardDrafts();
+    refreshOverview();
+    const [j, l] = await Promise.all([api.journey(), api.logic()]);
+    setJourney(j);
+    setLogic(l);
+    setHistoryVersion((v) => v + 1);
+    setLabVersion((v) => v + 1);
+  }, [refreshOverview]);
+
   const value = useMemo<Store | null>(() => {
     if (!catalog) return null;
     const byId = new Map(catalog.instruments.map((i) => [i.id, i]));
@@ -96,8 +112,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       setJourney,
       labVersion,
       bumpLab,
+      historyVersion,
+      afterHistory,
     };
-  }, [catalog, overview, settings, refreshOverview, logic, loadLogic, journey, labVersion, bumpLab]);
+  }, [catalog, overview, settings, refreshOverview, logic, loadLogic, journey, labVersion, bumpLab, historyVersion, afterHistory]);
 
   if (error) {
     return (

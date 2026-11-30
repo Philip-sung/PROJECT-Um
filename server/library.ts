@@ -19,8 +19,10 @@ import {
   type Journey,
 } from '../shared/schema';
 import { SLOT_DIRS, TEST_SLOTS, classifyKind } from '../shared/slots';
+import { journalArrival, journaledRename, journaledWrite, quarantine } from './history';
+import { LIB_ROOT } from './paths';
 
-export const LIB_ROOT = resolve(process.env.LIBRARY_DIR ?? join(import.meta.dirname, '..', 'library'));
+export { LIB_ROOT };
 const TRASH = join(LIB_ROOT, '.trash');
 
 export class PathError extends Error {}
@@ -65,19 +67,24 @@ async function readJsonFile<S extends z.ZodType>(file: string, schema: S, fallba
     const raw: unknown = JSON.parse(await readFile(file, 'utf8'));
     const parsed = schema.safeParse(raw);
     if (parsed.success) return parsed.data;
-    console.warn(`[library] ${file} 스키마 불일치 — 기본값 사용:`, parsed.error.issues[0]?.message);
+    console.warn(`[library] ${file} 스키마 불일치 — 원본을 .history/quarantine 에 떼어 두고 기본값 사용:`, parsed.error.issues[0]?.message);
+    await quarantine(file);
     return fallback;
   } catch (e) {
-    console.warn(`[library] ${file} 읽기 실패:`, e);
+    console.warn(`[library] ${file} 읽기 실패 — 원본을 .history/quarantine 에 떼어 두고 기본값 사용:`, e);
+    await quarantine(file);
     return fallback;
   }
 }
 
 async function writeJsonFile(file: string, data: unknown): Promise<void> {
-  await mkdir(dirname(file), { recursive: true });
-  const tmp = `${file}.tmp`;
-  await writeFile(tmp, JSON.stringify(data, null, 2) + '\n', 'utf8');
-  await rename(tmp, file);
+  const text = JSON.stringify(data, null, 2) + '\n';
+  await journaledWrite(file, text, async () => {
+    await mkdir(dirname(file), { recursive: true });
+    const tmp = `${file}.tmp`;
+    await writeFile(tmp, text, 'utf8');
+    await rename(tmp, file);
+  });
 }
 
 // ── lab.json ────────────────────────────────────────────────
@@ -93,6 +100,13 @@ export async function writeLab(ins: Instrument, lab: LabState): Promise<LabState
   return next;
 }
 
+/** 기록 파일 하나를 지운다(초기화). 변경 기록에 남으므로 되돌릴 수 있다. */
+export async function removeRecord(file: string): Promise<void> {
+  await journaledWrite(file, null, async () => {
+    if (existsSync(file)) await unlink(file);
+  });
+}
+
 export async function readNotes(ins: Instrument): Promise<string> {
   const f = join(instrumentDir(ins), 'notes.md');
   return existsSync(f) ? readFile(f, 'utf8') : '';
@@ -100,7 +114,8 @@ export async function readNotes(ins: Instrument): Promise<string> {
 
 export async function writeNotes(ins: Instrument, text: string): Promise<void> {
   await ensureInstrumentDir(ins);
-  await writeFile(join(instrumentDir(ins), 'notes.md'), text, 'utf8');
+  const file = join(instrumentDir(ins), 'notes.md');
+  await journaledWrite(file, text, () => writeFile(file, text, 'utf8'));
 }
 
 // ── files ───────────────────────────────────────────────────
@@ -183,6 +198,7 @@ export async function storeUpload(
     await copyFile(tmpPath, dest);
     await unlink(tmpPath);
   }
+  journalArrival(dest);
   return relative(instrumentDir(ins), dest).split(sep).join('/');
 }
 
@@ -192,6 +208,7 @@ export async function moveFile(ins: Instrument, rel: string, slot: SlotId, sourc
   await mkdir(dir, { recursive: true });
   const dest = await uniquePath(dir, basename(from));
   await rename(from, dest);
+  journaledRename(from, dest);
   return relative(instrumentDir(ins), dest).split(sep).join('/');
 }
 
@@ -202,6 +219,7 @@ export async function trashFile(ins: Instrument, rel: string): Promise<void> {
   const dest = join(TRASH, `${stamp}__${ins.id}__${rel.split('/').join('__')}`);
   await mkdir(TRASH, { recursive: true });
   await rename(from, dest);
+  journaledRename(from, dest);
 }
 
 // ── global files ────────────────────────────────────────────
@@ -294,6 +312,7 @@ export async function ensureLibraryRoot(): Promise<void> {
         'logic-notes.json  Logic 패치별 느낌 메모',
         'journey.json      학습 플레이어(▶)의 경로별 위치와 지난 기록',
         '.trash/           대시보드에서 삭제한 파일 (직접 비우세요)',
+        '.history/         변경 기록 · 복원 지점 (대시보드의 기록·복원 화면이 다룹니다. 직접 고치지 마세요)',
         '',
       ].join('\n'),
       'utf8',

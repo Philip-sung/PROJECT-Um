@@ -61,15 +61,22 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
     excludeConfusable: true,
   });
 
-  const reload = useCallback(() => {
-    api
-      .instrument(id)
-      .then((d) => {
-        setData(d);
-        setError('');
-      })
-      .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
-  }, [id]);
+  const reload = useCallback(
+    () =>
+      api
+        .instrument(id)
+        .then((d) => {
+          setData(d);
+          setError('');
+        })
+        .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e))),
+    [id],
+  );
+  // 되돌리기·복원 뒤에는 새 데이터를 받은 다음 탭을 새로 그린다. 탭이 들고 있던 편집 상태(노트·코드 랩)가 옛 값을 다시 저장하지 않게 한다
+  const [epoch, setEpoch] = useState(0);
+  useEffect(() => {
+    if (store.historyVersion > 0) void reload().then(() => setEpoch((e) => e + 1));
+  }, [store.historyVersion, reload]);
 
   useEffect(() => {
     setData(null);
@@ -149,7 +156,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
       </div>
 
       <div className="ins-body">
-        <main className="ins-main">
+        <main className="ins-main" key={epoch}>
           {error && <div className="error">{error}</div>}
           {!data ? (
             <div className="muted">불러오는 중…</div>
