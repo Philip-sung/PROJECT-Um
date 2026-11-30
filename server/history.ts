@@ -307,7 +307,8 @@ export interface SnapshotInfo {
 }
 
 const ROOT_RECORDS = ['journey.json', 'logic-notes.json', 'quiz-log.json', 'settings.json'];
-const INSTRUMENT_RECORDS = ['lab.json', 'notes.md'];
+/** 악기 폴더(<군>/<악기>/)의 기록과 실습 코스 폴더(projects/<id>/)의 기록 */
+const INSTRUMENT_RECORDS = ['lab.json', 'notes.md', 'project.json'];
 
 /** 기록 파일(오디오·자료가 아닌 것)의 라이브러리 상대 경로. 복원 지점과 초기화가 다루는 범위다. */
 export async function recordFiles(): Promise<string[]> {

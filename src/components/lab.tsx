@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { fileUrl } from '../../shared/api';
 import { MIDI_KINDS } from '../../shared/midi-kinds';
 import { SLOT_DIRS, TEST_SLOTS } from '../../shared/slots';
-import { SunoRouteSchema, type Generation, type GenerationInput, type Instrument, type LibFile, type Scores, type SlotId, type SunoRoute } from '../../shared/schema';
+import { SlotIdSchema, SunoRouteSchema, type Generation, type GenerationInput, type Instrument, type LibFile, type Scores, type SlotId, type SunoRoute } from '../../shared/schema';
 import { api } from '../lib/api';
 import { useStore } from '../lib/store';
 import { cx, fmtDate, fmtSize } from '../lib/util';
@@ -217,6 +217,7 @@ export const ROUTE_LABEL: Record<SunoRoute, string> = {
   midi: 'MIDI → Simple Mode',
   cover: '가이드 WAV → Cover',
   custom: '텍스트만 → Custom Mode',
+  studio: 'MIDI → Studio',
 };
 
 export function ChordHold({ value, onChange }: { value: number; onChange: (v: number) => void }) {
@@ -316,13 +317,30 @@ export function GenerationForm({
     chordHold: 0,
   });
   const [busy, setBusy] = useState(false);
+  const [newFile, setNewFile] = useState<File | null>(null);
+  const [error, setError] = useState('');
   const audio = files.filter((f) => f.kind === 'audio');
+  const slot = SlotIdSchema.safeParse(test);
   return (
     <div className="gen-form">
       <div className="grid-2">
         <label>
-          Suno URL
-          <input value={g.sunoUrl} placeholder="https://suno.com/song/…" onChange={(e) => setG({ ...g, sunoUrl: e.target.value })} />
+          Suno 링크
+          <input value={g.sunoUrl} placeholder="https://suno.com/song/… (앱: 공유 → 링크 복사)" onChange={(e) => setG({ ...g, sunoUrl: e.target.value })} />
+        </label>
+        <label>
+          결과 파일 (받은 경우)
+          <input type="file" accept="audio/*" onChange={(e) => setNewFile(e.currentTarget.files?.[0] ?? null)} />
+          {!newFile && audio.length > 0 && (
+            <select value={g.file} onChange={(e) => setG({ ...g, file: e.target.value })}>
+              <option value="">또는 이미 올린 파일 고르기</option>
+              {audio.map((f) => (
+                <option key={f.rel} value={f.rel}>
+                  {f.name}
+                </option>
+              ))}
+            </select>
+          )}
         </label>
         <label>
           모델 버전
@@ -352,18 +370,8 @@ export function GenerationForm({
             </select>
           </label>
         )}
-        <label>
-          연결할 파일 (다운로드한 경우)
-          <select value={g.file} onChange={(e) => setG({ ...g, file: e.target.value })}>
-            <option value="">다운로드 안 함 (URL로만 추적)</option>
-            {audio.map((f) => (
-              <option key={f.rel} value={f.rel}>
-                {f.name}
-              </option>
-            ))}
-          </select>
-        </label>
       </div>
+      <p className="muted small">링크와 파일 중 하나만 있어도 저장된다. 점수는 지금 매기지 않고 나중에 기록 목록의 "점수 수정"으로 매겨도 된다.</p>
       <Rubric scores={g.scores} onChange={(scores) => setG({ ...g, scores })} />
       {chords && <ChordHold value={g.chordHold} onChange={(chordHold) => setG({ ...g, chordHold })} />}
       <label>
@@ -387,21 +395,31 @@ export function GenerationForm({
           </label>
         )}
       </details>
+      {error && <p className="callout warn">{error}</p>}
       <div className="row gap">
         <button
           className="btn primary"
-          disabled={busy}
+          disabled={busy || (!g.sunoUrl.trim() && !g.file && !newFile)}
           onClick={async () => {
             setBusy(true);
+            setError('');
             try {
-              await api.addGeneration(ins.id, g);
+              let file = g.file;
+              // 파일을 먼저 이 결과의 폴더(suno/)에 올리고, 저장된 경로를 기록에 잇는다
+              if (newFile && slot.success) {
+                const r = await api.upload(ins.id, slot.data, 'suno', [newFile]);
+                file = r.saved[0] ?? '';
+              }
+              await api.addGeneration(ins.id, { ...g, file });
               onSaved();
+            } catch (e) {
+              setError(e instanceof Error ? e.message : '저장 실패');
             } finally {
               setBusy(false);
             }
           }}
         >
-          생성 기록 저장
+          {busy ? '저장 중…' : '결과 저장'}
         </button>
         <button className="btn ghost" onClick={onCancel}>
           취소

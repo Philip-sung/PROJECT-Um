@@ -574,4 +574,37 @@ details summary { cursor: pointer; font-size: 0.86rem; color: var(--muted); }
   .change-time { grid-column: 1 / -1; }
 }
 .topbar .history-controls { margin-left: auto; }
-.topbar .history-controls + .search { margin-left: 0.4rem; }
+.topbar .history-controls + .env-toggle, .topbar .env-toggle + .search { margin-left: 0.4rem; }
+.env-toggle button { padding: 0.2rem 0.55rem; font-size: 0.78rem; }
+.env-note { align-self: flex-start; }
+.suno-steps { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+.suno-steps .callout { margin: 0; }
+.gen-form input[type='file'] { padding: 0.35rem; font-size: 0.82rem; }
+
+/* ── 실습 코스 ─────────────────────────────────────────────── */
+.pipeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 0.5rem; counter-reset: stage; }
+.pipeline-step { counter-increment: stage; display: flex; flex-direction: column; gap: 0.25rem; padding: 0.7rem 0.8rem; border: 1px solid var(--line-soft); border-radius: 10px; background: var(--bg-2); }
+.pipeline-step strong::before { content: counter(stage) '. '; color: var(--accent); }
+.where-tag { display: inline-block; align-self: flex-start; font-size: 0.68rem; font-weight: 700; padding: 0.05rem 0.4rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); margin-left: 0.35rem; }
+.pipeline-step .where-tag { margin-left: 0; }
+.where-pc .where-tag { color: var(--warn); border-color: color-mix(in oklch, var(--warn) 50%, transparent); }
+.where-mac .where-tag { color: var(--accent); border-color: color-mix(in oklch, var(--accent) 50%, transparent); }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0.8rem; }
+.course-card { display: flex; flex-direction: column; gap: 0.45rem; padding: 0.9rem; border: 1px solid var(--line-soft); border-radius: 12px; background: var(--bg-2); }
+.course-card h3 { margin: 0; font-size: 1.02rem; }
+.course-card p { margin: 0; }
+.course-card .btn { align-self: flex-start; }
+.course-list { list-style: none; margin: 0.4rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.course-list li { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: 0.6rem; align-items: center; }
+.stage-tabs .tab { white-space: nowrap; }
+.take-links { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.take-links li { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+.take-url { overflow-wrap: anywhere; flex: 1 1 10rem; }
+.patch-picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0.8rem; }
+.patch-pick { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.7rem; border: 1px solid var(--line-soft); border-radius: 10px; background: var(--bg-2); }
+.patch-pick ul li { margin-bottom: 0.35rem; }
+.ab-item { display: flex; flex-direction: column; gap: 0.2rem; margin-bottom: 0.6rem; }
+.ab-item audio { width: 100%; }
+@media (max-width: 640px) {
+  .course-list li { grid-template-columns: 1fr; }
+}

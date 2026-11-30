@@ -112,12 +112,12 @@ export function TestTab(props: TabProps & { test: TestId }) {
       </Section>
 
       <Section
-        title="생성 기록 · 평가"
-        sub="다운로드하지 않은 결과도 Suno URL과 점수로 남긴다."
+        title="결과 저장 · 평가"
+        sub="결과마다 Suno 링크나 파일을 남긴다. 받지 않은 결과도 링크로 남겨 두면 나중에 다시 듣고 점수를 매길 수 있다."
         actions={
           !evaluating && (
             <button className="btn small primary" onClick={() => setEvaluating({})}>
-              + 생성 기록 추가
+              ＋ 결과 저장
             </button>
           )
         }

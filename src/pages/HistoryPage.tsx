@@ -8,7 +8,7 @@ import { cx, fmtDateTime } from '../lib/util';
 type ResetScope = 'progress' | 'instrument' | 'all';
 
 const RESETS: readonly { scope: ResetScope; title: string; desc: string }[] = [
-  { scope: 'progress', title: '학습 진행만', desc: '모든 악기의 체크리스트, ▶ 플레이어의 위치와 지난 기록, Logic 패치의 "들어 봤음" 표시를 비운다. 생성 기록·점수·노트·코드 랩·파일은 그대로다.' },
+  { scope: 'progress', title: '학습 진행만', desc: '모든 악기의 체크리스트, ▶ 플레이어의 위치와 지난 기록, Logic 패치의 "들어 봤음" 표시, 실습 코스의 단계 완료 표시를 비운다. 생성 기록·점수·노트·코드 랩·실습 결과물·파일은 그대로다.' },
   { scope: 'instrument', title: '악기 하나', desc: '고른 악기의 체크리스트·생성 기록·링크·코드 랩 진행·스터디 노트를 비운다. 그 악기 폴더의 오디오·자료 파일은 그대로다.' },
   { scope: 'all', title: '모든 기록', desc: '모든 악기의 기록과 노트, ▶ 플레이어, Logic 패치 메모, 블라인드 테스트 기록을 비운다. 오디오·자료 파일과 설정은 그대로다.' },
 ];

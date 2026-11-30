@@ -28,6 +28,8 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
 - 블라인드 테스트: 모은 오디오를 무작위로 틀고 악기 이름을 맞힌다.
 - 평가 기록: 모든 생성 기록과 점수. CSV로 내려받는다.
 - 기록·복원: 모든 변경의 되돌리기·다시하기, 복원 지점, 초기화. 화면 맨 위의 ↶ ↷ 버튼과 Ctrl/⌘+Z로도 된다.
+- 실습 코스: 의도 → Suno 아이디어 → Stem·MIDI 추출 → Logic 재구성 → 믹스 → 회고까지 결과물을 끝까지 만드는 프로젝트. 악기별과 앙상블이 있다.
+- PC / 모바일: 화면 맨 위에서 이 기기의 작업 환경을 고른다. Suno 안내가 웹(PC) 또는 앱(모바일) 메뉴 기준으로 바뀌고, 휴대폰으로 못 하는 단계에 표시가 붙는다. 기기마다 따로 기억한다.
 
 ## 02 ▶ 학습 플레이어
 
@@ -88,10 +90,11 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - 미리듣기: 피아노 롤과 재생 위치를 보며 듣는다. 재생 중에 차트·BPM·편성을 바꾸면 지금 마디부터 바로 다시 들린다.
   - .mid: 파트마다 트랙이 나뉘고, 섹션 마커와 코드 이름 텍스트가 들어 있다. Logic에서 패치를 골라 bounce하면 실제 음색의 가이드가 된다.
   - 가이드 .wav: 브라우저에서 바로 렌더링한다. 오실레이터 소리라 음색이 아니라 코드·리듬·선율을 전달하는 용도다.
-- Suno로 보내기 (세 갈래)
-  - MIDI → Simple Mode: .mid를 Simple Mode의 + 메뉴로 올리고 곡 설명을 붙여 넣는다. 음표와 타이밍을 가장 강하게 고정한다. Custom Mode가 아직 MIDI를 받지 않아 Exclude·Lyrics는 쓸 수 없다.
-  - 가이드 WAV → Cover: WAV(또는 Logic bounce)를 Upload Audio로 올려 Cover하고 Style·Lyrics·Exclude를 붙여 넣는다. Cover는 선율 유지가 공식 기능이고 코드 유지는 보장되지 않으므로 가이드 선율 파트를 넣어 두면 유리하다.
-  - 텍스트 → Custom: Style과 Lyrics의 코드 태그(`[Intro] [Fm - Db - Ab - Eb]`)만으로 요청한다. 다른 두 갈래와 비교하는 기준선이다.
+- Suno로 보내기 (네 갈래, PC 환경은 Studio 갈래로, 모바일 환경은 텍스트 갈래로 시작한다)
+  - MIDI → Studio (PC, Premier): .mid 를 Suno Studio 에 올려 파트마다 MIDI 트랙을 만들고, 채팅창에 파트별 문장을 넣어 그 MIDI 클립을 따르는 오디오 스템을 만든다. 음표를 가장 정확히 따르고, Studio 안에서 받는 파일은 다운로드 한도에 세지 않는다. Studio 는 화면 폭 768px 이상(PC·태블릿) 전용이다.
+  - MIDI → Simple Mode (PC): .mid를 Simple Mode의 + 메뉴로 올리고 곡 설명을 붙여 넣는다. 데스크톱 웹 전용이고, Custom Mode가 아직 MIDI를 받지 않아 Exclude·Lyrics는 쓸 수 없다.
+  - 가이드 WAV → Cover: WAV(또는 Logic bounce)를 Upload Audio로 올려 Cover하고 Style·Lyrics·Exclude를 붙여 넣는다. Instrumental 은 끄고 Lyrics 첫 줄의 [Instrumental] 태그로 보컬을 막는다. 안드로이드 앱에서 파일을 올리는 경로는 공식 안내에 없어 PC 웹에서 하는 것이 확실하다.
+  - 텍스트 → Custom: Style과 Lyrics의 코드 태그(`[Intro] [Fm - Db - Ab - Eb]`)만으로 요청한다. 휴대폰 앱에서 바로 되고, 다른 갈래와 비교하는 기준선이다.
   - Style 순서: 장르 → 분위기 → 악기·역할 → BPM → 조. 앞쪽 태그일수록 강하게 반영된다.
 - 평가
   - 25점 평가에 더해 "코드 유지"를 1~5점으로 따로 남긴다. 합격 판정(25점 기준)에는 들어가지 않는다.
@@ -129,7 +132,24 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - 파일: 오디오·자료 파일은 어떤 초기화로도 지워지지 않는다.
 - 시스템 업데이트 안전장치: 새 버전이 옛 기록 파일을 읽지 못하면 기본값으로 대신 읽기 전에 원본을 `.history/quarantine/` 에 떼어 둔다.
 
-## 06 폴더 구조
+## 06 실습 코스
+
+전문가가 Suno 를 쓰는 흐름(작곡·편곡 의도 → Suno 로 아이디어 → Stem·MIDI 추출 → DAW 재구성 → 믹싱·마스터링·출시)을 그대로 따라 Logic Pro 결과물까지 만든다. 생성된 진행을 MIDI 로 뽑아 Logic 의 고품질 가상악기로 다시 만드는 방식이 중심이다.
+
+- 코스 종류
+  - 앙상블 코스: 시네마틱 소품(기획서 예시), 현악 사중주, 재즈 트리오, 어쿠스틱 팝 밴드, 브라스 섹션, 목관 앙상블, 국악 퓨전, 로파이 비트. 편성마다 배울 점이 적혀 있다.
+  - 악기별 코스: 음높이가 있는 악기 하나로 끝까지 간다. 그 악기 코드 랩의 진행이 있으면 이어받는다. 악기 페이지 위쪽의 "이 악기 실습 코스"로도 들어간다.
+- 여섯 단계 (괄호는 하는 곳)
+  - 작곡·편곡 의도 (모바일 가능): 의도 메모를 쓰고, 코드 랩과 같은 작업대에서 조 · BPM · 진행 · 편성을 정해 들어 본다. 이 진행이 정답지다.
+  - Suno로 아이디어 생성 (모바일 가능): 2~4번 생성해 테이크 하나를 고른다. 후보 링크는 모두 남기고, 고른 테이크만 파일로 받는다.
+  - Stem·MIDI 추출 (PC): Suno Studio 의 Stems 패널에서 스템을 나누고, 스템마다 Get MIDI(10 크레딧)로 MIDI 를 뽑는다. 정답 MIDI 도 받아 두고 Suno 가 바꾼 곳을 비교한다.
+  - Logic에서 재구성 (Mac): 정답 MIDI 를 Logic 에 올리고, 파트마다 화면이 추천하는 Logic 패치(설치 여부와 내 느낌 메모가 함께 보인다)를 골라 다시 연주시킨다. Logic 12 이상은 Chord ID 로 코드 트랙을 채워 Session Player 가 빈 역할을 따라 치게 할 수 있다(Apple silicon 필요).
+  - 믹싱·마스터링·바운스 (Mac): 밸런스 · EQ · 공간 · Mastering Assistant(-14 LUFS 안팎)를 거쳐 24-bit/48kHz WAV 로 내보낸다.
+  - 비교·회고 (모바일 가능): Suno 테이크와 Logic 최종본을 나란히 듣고 메모를 남긴다.
+- 결과물: 단계마다 파일이 `library/projects/<프로젝트>/<단계>/` 에 쌓인다. 올리기·삭제·단계 완료 모두 변경 기록에 남아 되돌릴 수 있다.
+- ▶ 플레이어: ☰ 에서 "실습 · 앙상블 프로덕션" 또는 "실습 · 악기별 프로덕션" 경로를 켜면 ▶ 하나로 단계를 차례로 돈다. 모바일 환경에서 PC · Mac 단계에 닿으면 "PC 에서 하는 영역" 표시가 붙고, ⏭ 로 넘겨 두면 경로 끝에서 다시 돌아온다.
+
+## 07 폴더 구조
 
 - `library/<군>/<악기>/`: 대시보드가 처음 쓸 때 자동으로 만든다. Finder에서 직접 파일을 넣어도 된다.
   - `00-sounds/`: Suno Sounds 결과
@@ -145,10 +165,11 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
 - `library/logic-notes.json`: Logic 패치별 느낌 메모·청취 여부·별점
 - `library/journey.json`: ▶ 플레이어의 경로별 위치와 지난 기록
 - `library/.trash/`: 대시보드에서 지운 파일. 직접 비운다. 비우면 그 삭제는 더 되돌릴 수 없다.
+- `library/projects/<프로젝트>/`: 실습 코스. `project.json`(의도 · 진행 · 단계 메모)과 단계별 폴더(`generate/` · `extract/` · `rebuild/` · `mix/` · `review/`).
 - `library/.history/`: 변경 기록(`journal.json`, `changes/`), 복원 지점(`snapshots/`), 되돌리며 비켜 둔 업로드(`parked/`), 읽지 못한 옛 기록(`quarantine/`). 직접 고치지 않는다.
 - 오디오·PDF·MIDI는 `.gitignore`로 git에서 빠진다. 기록용 JSON·노트만 추적된다.
 
-## 07 카탈로그 고치기
+## 08 카탈로그 고치기
 
 - 위치: `catalog/instruments/<군>.json`. 군 정의는 `catalog/families.json`, 비교 단계는 `catalog/curriculum.json`.
 - 형식: `shared/schema.ts` 의 `InstrumentSchema` (Zod)
@@ -156,14 +177,14 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - 스키마 오류뿐 아니라 음이름과 MIDI 번호 불일치, 존재하지 않는 Logic 패치 경로, 끊어진 악기 참조까지 잡는다.
 - 서버가 켜져 있으면 JSON 저장 후 브라우저를 새로고침하면 반영된다.
 
-## 08 Logic 패치 스캔
+## 09 Logic 패치 스캔
 
 - `catalog/logic-patches.json` 은 Logic 앱 번들(`Contents/Resources/Patches/Instrument`)에서 읽은 패치 목록이다.
 - 설치 여부는 실행 중에 매번 다시 판정한다. 패치가 요구하는 샘플 파일이 `/Library/Application Support/Logic` 아래에 있으면 설치된 것으로 본다.
 - Sound Library Manager로 라이브러리를 더 받았거나 Logic을 업데이트했으면 설정 화면의 "다시 스캔" 또는 `npm run scan:logic` 을 실행한다.
 - Logic 앱 위치가 다르면 `LOGIC_APP="/Applications/Logic Pro.app" npm run scan:logic` 처럼 지정한다.
 
-## 09 명령어
+## 10 명령어
 
 - `npm start`: 개발 모드 서버(Vite) 실행
 - `npm run start:prod`: 빌드 후 정적 파일로 실행
@@ -180,11 +201,11 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
   - `NO_OPEN=1`: 브라우저 자동 열기 끄기
   - `UM_PASSWORD`: 로그인 비밀번호. 비어 있으면 로그인 없이 열리고, 운영 모드(`NODE_ENV=production`)에서는 비어 있으면 서버가 뜨지 않는다.
 
-## 10 클러스터 배포 (mzmz.monster)
+## 11 클러스터 배포 (mzmz.monster)
 
 PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스가 API, 라이브러리 파일, 빌드된 SPA를 함께 서빙하고, 기록과 업로드 파일은 PVC(노드의 `/data/um`)에 산다. 프로젝트 이름은 Um 이지만 남는 도메인 `mzmz.monster` 로 올린다.
 
-### 10.00 구성 요소
+### 11.00 구성 요소
 
 - 이미지: `Dockerfile` 이 SPA를 빌드하고 서버를 tsx 로 띄운다. main 에 push 하면 `.github/workflows/build-push.yml` 이 `ghcr.io/philip-sung/um-image:latest` 로 올린다.
 - 매니페스트 (`k8s/`):
@@ -196,7 +217,7 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
 - 호스트 nginx: `nginx-config/um-proxy.conf` 와 그 README 가 VM 정문 설정과 인증서 발급 절차다.
 - 시크릿: `.env.example` 을 `.env.production` 으로 복사해 `UM_PASSWORD` 를 채운다(git 에는 들어가지 않는다).
 
-### 10.01 처음 올리는 순서
+### 11.01 처음 올리는 순서
 
 1. 이미지: 이 리포의 main 에 push 하고 Actions 의 빌드가 성공했는지 본다.
 2. 노드 디렉터리: VM 에서 `sudo mkdir -p /data/um`. 없으면 PVC 가 붙지 않는다.
@@ -205,12 +226,12 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
 5. 정문과 인증서: `nginx-config/README.md` 의 절차(DNS 확인, conf 배치, `sudo certbot --nginx -d mzmz.monster`)를 따른다.
 6. 확인: `https://mzmz.monster/api/health` 가 `{"ok":true,...}` 를 주고, `https://mzmz.monster` 가 로그인 화면을 보이면 끝이다.
 
-### 10.02 기존 기록 옮기기
+### 11.02 기존 기록 옮기기
 
 - 로컬 `library/` 의 기록과 오디오를 클러스터로 옮기려면 파드에 복사한다: `kubectl cp library/. $(kubectl get pod -l app=um-pod -o jsonpath='{.items[0].metadata.name}'):/data/`
 - 노드에 직접 넣어도 된다: VM 의 `/data/um/` 에 같은 구조로 복사한 뒤 `kubectl rollout restart deployment um-deployment`.
 
-### 10.03 웹앱에서 달라지는 것
+### 11.03 웹앱에서 달라지는 것
 
 - 로그인: 첫 화면이 비밀번호 화면이다. 세션은 90일 유지되고, 설정 화면에서 로그아웃한다. 비밀번호를 바꾸면(`.env.production` 수정 후 `pnpm kube:deploy:all`) 모든 기기의 세션이 끊긴다.
 - Finder: 클러스터에는 Finder가 없어서 "Finder에서 열기" 버튼이 사라진다.
@@ -218,11 +239,16 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
 - 업로드 상한: 파일 하나에 256MiB. 정문 nginx, Ingress, 앱이 같은 값을 쓴다.
 - 백업: 클러스터의 mongodump CronJob 은 MongoDB만 받아 가므로 `/data/um` 은 백업 대상이 아니다. 노드의 디렉터리를 따로 백업한다.
 
-## 11 Suno Pro 운용 메모
+## 12 Suno Premier 운용 메모
 
-- Studio는 Premier 전용이므로 쓰지 않는다. Pro의 생성, Sounds, MIDI 업로드, Cover, Stem Separation과 Logic Pro를 결합한다.
-- MIDI 업로드는 2026-11-04부터 Create의 Simple Mode(v6-wild)에서 된다. Custom Mode는 아직 MIDI를 받지 않는다.
-- Cover는 Pro·Premier에서 업로드 음원(최대 8분)의 선율을 지키며 스타일을 바꾼다. 코드 유지는 보장되지 않으므로 코드 랩의 코드 유지 점수로 검증한다.
-- Pro의 월 다운로드 한도는 20회이므로, 모든 결과를 내려받지 말고 우수 결과만 내려받는다.
-- MIDI는 생성 결과를 유도할 뿐, 음표와 주법을 완전히 고정하지는 않는다.
-- Suno는 확률적 생성 모델이라 완벽한 단일 악기 분리를 보장할 수 없다. 악기 순도 평가가 그 검증 장치다.
+2026-12-01 에 Suno 공식 요금표·도움말·release notes 로 확인한 내용이다.
+
+- 요금제: Premier 는 월 10,000 크레딧, 다운로드 월 60곡(남은 횟수는 이월되지 않는다), 업로드 최대 30분, 상업적 이용 가능. 설정의 "Suno 요금제"에서 고르면 다운로드 한도가 맞춰진다.
+- 모델: v6(대표 모델)과 v6-wild(탐색용)를 쓸 수 있다. v6-mini 는 모두가 쓰는 빠른 모델이다.
+- Studio: Premier 에서 쓴다. 화면 폭 768px 이상(PC·태블릿) 전용이고 휴대폰은 지원하지 않는다. WAV · mp3 · MIDI 를 올릴 수 있고, MIDI 클립을 바탕으로 오디오 스템을 만들 수 있다. Stems 패널의 Get MIDI 는 10 크레딧이다. Studio 안에서 받는 파일은 다운로드 한도에 세지 않는다.
+- MIDI 업로드(Create): 데스크톱 웹의 Simple 모드에서 된다. Custom 모드는 아직 MIDI 를 받지 않는다.
+- Sounds: 웹의 Create 화면에서 Custom 드롭다운 → Sounds. 휴대폰 앱에는 없다.
+- 휴대폰 앱(안드로이드): 하단 가운데 Create → 오른쪽 위 Custom → Styles · Advanced options · Instrumental. 파일 업로드 · 다운로드 위치는 공식 안내에 없다. 그래서 받은 파일은 PC 에서 올리고, 휴대폰에서는 곡의 공유 → 링크 복사로 링크를 남긴다.
+- Cover: 업로드 음원의 선율을 지키며 스타일을 바꾼다. 코드 유지는 보장되지 않으므로 코드 랩의 코드 유지 점수로 검증한다.
+- 다운로드: 모든 결과를 받지 말고 고른 테이크만 받는다. 듣기만 하면 한도를 쓰지 않는다.
+- 한계: Suno 는 확률적 생성 모델이라 완벽한 단일 악기 분리를 보장할 수 없다. 악기 순도 평가와 실습 코스의 Logic 재구성이 그 보완이다.

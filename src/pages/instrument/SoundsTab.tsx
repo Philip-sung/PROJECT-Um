@@ -50,7 +50,7 @@ export function SoundsTab({ ins, data, refresh, prompt, setPrompt }: TabProps) {
         )}
         <CopyBox label="One Shot 프롬프트" text={oneShot} rows={3} />
         <button className="btn small" onClick={() => setEvaluating({ style: oneShot })}>
-          + One Shot 기록
+          ＋ One Shot 결과 저장
         </button>
       </Section>
 
@@ -58,12 +58,12 @@ export function SoundsTab({ ins, data, refresh, prompt, setPrompt }: TabProps) {
         <PromptControls value={prompt} onChange={setPrompt} confusable={false} />
         <CopyBox label="Loop 프롬프트" text={loop} rows={3} />
         <button className="btn small" onClick={() => setEvaluating({ style: loop })}>
-          + Loop 기록
+          ＋ Loop 결과 저장
         </button>
       </Section>
 
       {evaluating && (
-        <Section title="Sounds 생성 기록">
+        <Section title="Sounds 결과 저장">
           <GenerationForm
             ins={ins}
             test="sounds"

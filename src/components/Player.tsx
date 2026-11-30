@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ACTION_LABEL, routeMatches, useJourney, type JourneyApi } from '../lib/journey';
 import { navigate } from '../lib/router';
 import { useStore } from '../lib/store';
+import { useWorkEnv } from '../lib/env';
 import { cx } from '../lib/util';
 import { ProgressBar } from './ui';
 
@@ -25,6 +26,7 @@ export function Player({ parts }: { parts: string[] }) {
   const j = useJourney();
   const { loadLogic, instrument } = useStore();
   const [panel, setPanel] = useState<null | 'paths' | 'history'>(null);
+  const [env] = useWorkEnv();
   useEffect(() => {
     void loadLogic().catch(() => undefined);
   }, [loadLogic]);
@@ -57,7 +59,11 @@ export function Player({ parts }: { parts: string[] }) {
                     {pos.path.label} · {pg.done}/{pg.total}
                   </span>
                   <strong className="player-title">{pos.step.label}</strong>
-                  {j.isDone(pos.step) ? (
+                  {env === 'mobile' && pos.step.where && !j.isDone(pos.step) ? (
+                    <span className="player-hint">
+                      {pos.step.where === 'mac' ? 'Mac · Logic 에서 하는 영역이다.' : 'PC 에서 하는 영역이다.'} 지금은 ⏭ 로 넘겨 두면 경로 끝에서 다시 돌아온다.
+                    </span>
+                  ) : j.isDone(pos.step) ? (
                     <span className="player-hint">
                       ✓ 이미 완료한 영역이다{' '}
                       <button className="link" onClick={() => j.reopen(pos.step.key)} disabled={j.busy}>

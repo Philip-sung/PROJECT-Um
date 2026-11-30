@@ -132,6 +132,11 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
             Logic 패치 <strong>{ins.logic.patches.length}</strong>
           </span>
           <ProgressBar done={done} total={items.length} label={`${done}/${items.length} 정복`} />
+          {ins.midi.kind === 'pitched' && (
+            <a className="btn small" href={href('project', `solo-${ins.id}`, 'intent')}>
+              이 악기 실습 코스
+            </a>
+          )}
           {store.overview?.capabilities.finder && (
             <button className="btn small" onClick={() => void api.open(ins.id)}>
               Finder에서 폴더 열기

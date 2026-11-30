@@ -323,6 +323,58 @@ await check('journey: reopen un-completes a checklist step', async () => {
   if (j.history[j.history.length - 1]?.action !== 'reopen' || (await labOf()).checklist.sounds !== false) throw new Error('reopen not applied');
 });
 
+// ── 실습 코스 ──────────────────────────────────────────────
+const { ENSEMBLES, projectFromTemplate, ensembleProjectId, soloProjectId, ProjectSchema } = await import('../shared/course');
+const { ProjectResponseSchema } = await import('../shared/api');
+
+await check('course: every ensemble preset is playable', async () => {
+  for (const e of ENSEMBLES) {
+    for (const p of e.score.parts) {
+      const i = lookup(p.instrument);
+      if (!i || !isPitched(i)) throw new Error(`${e.id}: unknown instrument ${p.instrument}`);
+      if (!patternsFor(i).some((x) => x.id === p.pattern)) throw new Error(`${e.id}: ${i.id} cannot play ${p.pattern}`);
+    }
+    const c = compile(e.score, lookup);
+    if (c.notes.length === 0) throw new Error(`${e.id}: no notes`);
+    for (const n of c.notes) {
+      const part = e.score.parts[n.part];
+      const i = part ? lookup(part.instrument) : undefined;
+      if (!i || n.midi < i.range.lowMidi || n.midi > i.range.highMidi) throw new Error(`${e.id}: ${n.midi} out of range`);
+    }
+  }
+  return `${ENSEMBLES.length} presets`;
+});
+await check('course: project lifecycle (create · stage · upload · overview · undo)', async () => {
+  const id = ensembleProjectId('cinematic');
+  const fresh = projectFromTemplate(id, lookup, 80);
+  if (!fresh) throw new Error('template missing');
+  await get(ProjectSchema, `/api/projects/${id}`, json('PUT', fresh));
+  const again = await get(ProjectSchema, `/api/projects/${id}`, json('PUT', { ...fresh, title: 'should not overwrite' }));
+  if (again.title !== fresh.title) throw new Error('PUT overwrote an existing project');
+  await get(ProjectSchema, `/api/projects/${id}/stages/intent`, json('PUT', { done: true, note: '비 오는 밤' }));
+  const fd = new FormData();
+  fd.append('files', new Blob([new Uint8Array([1, 2])], { type: 'audio/wav' }), '테이크 1.wav');
+  const up = await get(UploadResponseSchema, `/api/projects/${id}/upload?stage=generate`, { method: 'POST', body: fd });
+  if (up.saved[0] !== 'generate/테이크 1.wav') throw new Error(JSON.stringify(up.saved));
+  const r = await get(ProjectResponseSchema, `/api/projects/${id}`);
+  if (r.project?.stages.intent?.done !== true || r.files.length !== 1) throw new Error(JSON.stringify(r));
+  const served = await fetch(`${base}/files/projects/${id}/generate/${encodeURIComponent('테이크 1.wav')}`);
+  if (served.status !== 200) throw new Error(`file not served ${served.status}`);
+  const o = await get(OverviewResponseSchema, '/api/overview');
+  if (o.projects[id]?.intent !== true) throw new Error('overview missing project stage');
+  await post('/api/history/undo');
+  if ((await get(ProjectResponseSchema, `/api/projects/${id}`)).files.length !== 0) throw new Error('upload undo failed');
+});
+await check('course: ▶ complete marks a project stage', async () => {
+  const id = ensembleProjectId('cinematic');
+  const { JourneySchema } = await import('../shared/schema');
+  await get(JourneySchema, '/api/journey', json('POST', { state: {}, event: { action: 'done', path: 'course:ensemble', key: `pr:${id}:generate` }, effects: { projectStage: { id, stage: 'generate', done: true } }, label: 'smoke' }));
+  const r = await get(ProjectResponseSchema, `/api/projects/${id}`);
+  if (r.project?.stages.generate?.done !== true) throw new Error('stage not marked');
+  if (!projectFromTemplate(soloProjectId('viola'), lookup, 80)) throw new Error('solo template missing');
+  if (projectFromTemplate(soloProjectId('drum-kit'), lookup, 80)) throw new Error('unpitched solo should not exist');
+});
+
 // ── 비밀번호 게이트 (클러스터 배포) ─────────────────────────
 const gated = createApp({ password: 'smoke-pw' }).listen(0, '127.0.0.1');
 await new Promise<void>((r) => gated.once('listening', () => r()));

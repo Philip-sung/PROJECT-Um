@@ -23,7 +23,7 @@ export function ExploreTab({ ins, data, refresh, prompt }: TabProps) {
                 <CopyBox label="Style" text={e.style} limit={1000} rows={5} />
                 <CopyBox label="Exclude" text={exclude} rows={2} />
                 <button className="btn small" onClick={() => setEvaluating({ style: e.style, exclude })}>
-                  + 생성 기록
+                  ＋ 결과 저장
                 </button>
               </article>
             );
@@ -32,7 +32,7 @@ export function ExploreTab({ ins, data, refresh, prompt }: TabProps) {
       </Section>
 
       {evaluating && (
-        <Section title="심화 탐구 생성 기록">
+        <Section title="심화 탐구 결과 저장">
           <GenerationForm
             ins={ins}
             test="explore"

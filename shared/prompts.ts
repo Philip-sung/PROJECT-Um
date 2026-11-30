@@ -176,6 +176,8 @@ export interface ScorePrompt {
   solo: boolean;
   /** 편성·장르와 부딪혀 Exclude에서 뺀 항목 */
   dropped: string[];
+  /** Suno Studio 채팅창에 파트(MIDI 트랙)마다 넣을 문장 */
+  studio: { label: string; text: string }[];
 }
 
 /** 편성에 실제로 들어간 악기를 빼지 않도록, 편성이 여럿이면 합주를 막는 항목을 걷어낸다. */
@@ -262,7 +264,15 @@ export function buildScorePrompt(score: Score, all: Instrument[], confusable: bo
   ].join(' ');
 
   const ex = buildScoreExclude(members, all, confusable, `${genre} ${mood}`);
-  return { style, lyrics: lines.join('\n'), exclude: ex.text, simple, solo, dropped: ex.dropped };
+  const studio = live.map((p, i) => {
+    const ins = byId.get(p.instrument);
+    const noun = ins?.suno.noun ?? p.instrument;
+    const text = [`${noun} playing this MIDI clip exactly as ${role(p.pattern)}`, ins?.suno.descriptor ?? '', `${score.bpm} BPM`, key, 'dry studio recording', 'no other instruments']
+      .filter((x) => x.length > 0)
+      .join(', ');
+    return { label: `${i + 1}. ${noun}`, text };
+  });
+  return { style, lyrics: lines.join('\n'), exclude: ex.text, simple, solo, dropped: ex.dropped, studio };
 }
 
 export const TESTS: readonly { id: TestId; code: string; ko: string; en: string; goal: string }[] = [

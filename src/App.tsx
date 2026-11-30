@@ -12,11 +12,15 @@ import { Evaluations } from './pages/Evaluations';
 import { SettingsPage } from './pages/Settings';
 import { Player } from './components/Player';
 import { HistoryControls } from './components/HistoryControls';
+import { EnvToggle } from './components/EnvToggle';
 import { HistoryPage } from './pages/HistoryPage';
+import { CoursesPage } from './pages/CoursesPage';
+import { ProjectPage } from './pages/ProjectPage';
 
 const NAV = [
   { id: '', label: '대시보드' },
   { id: 'curriculum', label: '커리큘럼' },
+  { id: 'courses', label: '실습 코스' },
   { id: 'atlas', label: 'Logic 아틀라스' },
   { id: 'quiz', label: '블라인드 테스트' },
   { id: 'evals', label: '평가 기록' },
@@ -43,12 +47,13 @@ function Shell() {
         </a>
         <nav>
           {NAV.map((n) => (
-            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') ? 'on' : '')}>
+            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') || (n.id === 'courses' && head === 'project') ? 'on' : '')}>
               {n.label}
             </a>
           ))}
         </nav>
         <HistoryControls />
+        <EnvToggle />
         <Search />
       </header>
       {head === 'i' ? (
@@ -69,6 +74,10 @@ function Shell() {
         <SettingsPage />
       ) : head === 'history' ? (
         <HistoryPage />
+      ) : head === 'courses' ? (
+        <CoursesPage />
+      ) : head === 'project' ? (
+        <ProjectPage key={a} id={a} stage={b || 'intent'} />
       ) : (
         <Home />
       )}

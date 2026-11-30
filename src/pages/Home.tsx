@@ -51,10 +51,10 @@ export function Home() {
         <div className="stat">
           <span className="stat-num">
             {month?.downloads ?? 0}
-            <small>/{settings?.monthlyDownloadBudget ?? 20}</small>
+            <small>/{settings?.monthlyDownloadBudget ?? 60}</small>
           </span>
           <span className="stat-label">이번 달 Suno 다운로드</span>
-          <ProgressBar done={month?.downloads ?? 0} total={settings?.monthlyDownloadBudget ?? 20} />
+          <ProgressBar done={month?.downloads ?? 0} total={settings?.monthlyDownloadBudget ?? 60} />
         </div>
       </div>
 

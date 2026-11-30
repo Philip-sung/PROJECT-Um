@@ -3,6 +3,8 @@ import type { CatalogResponse, InstrumentSummary, LogicResponse } from '../../sh
 import type { ChecklistId, Instrument, Journey, JourneyAction, JourneyState, JourneyUpdate, PatchNote } from '../../shared/schema';
 import { DEFAULT_ACTIVE_PATHS, JourneyStateSchema, checklistFor } from '../../shared/schema';
 import { api } from './api';
+import { ENSEMBLES, STAGES, ensembleProjectId, soloProjectId, type StageId } from '../../shared/course';
+import { isPitched } from '../../shared/score';
 import { navigate } from './router';
 import { useStore } from './store';
 
@@ -21,6 +23,10 @@ export interface Step {
   route: string[];
   check?: { instrument: string; item: ChecklistId };
   patch?: string;
+  /** 실습 코스의 한 단계 */
+  project?: { id: string; stage: StageId };
+  /** 휴대폰으로는 못 하는 영역. 모바일 환경에서 "PC 에서" 표시가 붙는다 */
+  where?: 'pc' | 'mac';
 }
 
 export interface PathDef {
@@ -36,6 +42,7 @@ interface InstrumentStepDef {
   tab: string;
   item?: ChecklistId;
   hint: string;
+  where?: 'pc' | 'mac';
 }
 
 const INSTRUMENT_STEPS: readonly InstrumentStepDef[] = [
@@ -47,8 +54,8 @@ const INSTRUMENT_STEPS: readonly InstrumentStepDef[] = [
   { id: 't4', label: 'T4 강약', tab: 't4', item: 'dynamics', hint: '셈여림 프롬프트와 강약 램프 MIDI로 세기에 따른 음색 변화를 듣는다.' },
   { id: 't5', label: 'T5 역할', tab: 't5', item: 'role', hint: '역할을 하나씩 골라 생성하고, 편곡 안에서 이 악기가 무엇을 맡는지 익힌다.' },
   { id: 'chords', label: '코드 랩', tab: 'chords', item: 'chords', hint: '코드 진행과 BPM을 정해 미리 듣고, MIDI·가이드 WAV로 Suno에 보내 코드가 지켜지는지 평가한다.' },
-  { id: 'logic', label: 'Logic 패치', tab: 'logic', item: 'logic', hint: '같은 MIDI로 패치를 바꿔 가며 듣고, 패치마다 느낌을 한 줄씩 적는다.' },
-  { id: 'mine', label: '내 연주', tab: 'mine', item: 'mine', hint: 'MIDI controller로 같은 음형을 직접 쳐서 녹음하고 올린다.' },
+  { id: 'logic', label: 'Logic 패치', tab: 'logic', item: 'logic', hint: '같은 MIDI로 패치를 바꿔 가며 듣고, 패치마다 느낌을 한 줄씩 적는다.', where: 'mac' },
+  { id: 'mine', label: '내 연주', tab: 'mine', item: 'mine', hint: 'MIDI controller로 같은 음형을 직접 쳐서 녹음하고 올린다.', where: 'mac' },
   { id: 'study', label: '스터디', tab: 'study', item: 'study', hint: '노트 템플릿을 자기 말로 채운다.' },
   { id: 'blind', label: '블라인드', tab: 'blind', item: 'blind', hint: '이 군의 오디오로 블라인드 테스트를 풀어 소리만으로 구분해 본다.' },
 ];
@@ -64,6 +71,7 @@ function instrumentSteps(ins: Instrument, extra?: (Step | null)[]): Step[] {
       hint: d.hint,
       route: d.id === 'blind' ? ['quiz', `family:${ins.family}`] : ['i', ins.id, d.tab],
       check: d.item ? { instrument: ins.id, item: d.item } : undefined,
+      where: d.where,
     }),
   );
   return [...steps, ...(extra ?? []).filter((s): s is Step => s !== null)];
@@ -134,11 +142,40 @@ export function buildPaths(catalog: CatalogResponse, logic: LogicResponse | null
       hint: hintOf.get(p.path) ?? '같은 MIDI로 들어 보고 느낌을 한 줄로 적는다. 이름만 보고 소리가 떠오르게 만드는 것이 목표다.',
       route: ['atlas', 'focus', p.path],
       patch: p.path,
+      where: 'mac',
     });
   }
   paths.push({ id: 'logic', label: 'Logic 패치 청취', desc: '설치된 Logic 패치를 하나씩 듣고 느낌을 적는다. 라이브러리를 더 받고 다시 스캔하면 경로가 늘어난다.', steps: logicSteps });
 
-  // 3) 군별 정복 — 군 개요(음역 스펙트럼) 후 군 안의 악기를 차례로
+  // 3) 실습 코스 — 의도부터 Logic 최종본까지. 프로젝트 하나가 묶음 하나다
+  const courseSteps = (id: string, title: string): Step[] =>
+    STAGES.map((st) => ({
+      key: `pr:${id}:${st.id}`,
+      segment: `pr:${id}`,
+      segmentLabel: title,
+      label: `${title} · ${st.title}`,
+      hint: st.goal,
+      route: ['project', id, st.id],
+      project: { id, stage: st.id },
+      where: st.where === 'any' ? undefined : st.where,
+    }));
+  paths.push({
+    id: 'course:ensemble',
+    label: '실습 · 앙상블 프로덕션',
+    desc: '편성 8종을 의도 → Suno → Stem·MIDI → Logic 재구성 → 믹스 → 회고까지 끝까지 만든다.',
+    steps: ENSEMBLES.flatMap((e) => courseSteps(ensembleProjectId(e.id), e.title)),
+  });
+  const soloOrder = [...new Set([...[...catalog.curriculum].sort((a, b) => a.stage - b.stage).flatMap((s) => s.instruments), ...catalog.instruments.map((i) => i.id)])]
+    .map((id) => byId.get(id))
+    .filter((i): i is Instrument => i !== undefined && isPitched(i));
+  paths.push({
+    id: 'course:solo',
+    label: '실습 · 악기별 프로덕션',
+    desc: '커리큘럼 순서로 악기 하나씩, 그 악기만으로 Suno 아이디어에서 Logic 최종본까지 만든다.',
+    steps: soloOrder.flatMap((ins) => courseSteps(soloProjectId(ins.id), `${ins.nameKo} 솔로`)),
+  });
+
+  // 4) 군별 정복 — 군 개요(음역 스펙트럼) 후 군 안의 악기를 차례로
   for (const fam of catalog.families) {
     const members = catalog.instruments.filter((i) => i.family === fam.id);
     const first = members[0];
@@ -172,6 +209,8 @@ interface DoneContext {
   marks: Map<string, 'done' | 'reopen'>;
   /** 서버 반영 전에 다음 영역을 계산할 때 방금 끝낸 영역을 완료로 친다 */
   assume: Set<string>;
+  /** 실습 코스 프로젝트별 단계 완료 */
+  projects: Record<string, Record<string, boolean>>;
 }
 
 /**
@@ -182,6 +221,7 @@ export function isDone(step: Step, ctx: DoneContext): boolean {
   if (ctx.assume.has(step.key)) return true;
   if (step.check) return ctx.summary(step.check.instrument)?.checklist[step.check.item] === true;
   if (step.patch) return ctx.notes[step.patch]?.listened === true;
+  if (step.project) return ctx.projects[step.project.id]?.[step.project.stage] === true;
   const mark = ctx.marks.get(step.key);
   if (mark) return mark === 'done';
   if (step.key.startsWith('i:') && step.key.endsWith(':overview')) {
@@ -254,6 +294,7 @@ export function routeMatches(step: Step, parts: string[]): boolean {
   if (ra === 'quiz') return a === 'quiz';
   if (ra === 'i') return a === 'i' && b === rb && (c || 'overview') === rc;
   if (ra === 'atlas') return a === 'atlas' && b === 'focus' && c === rc;
+  if (ra === 'project') return a === 'project' && b === rb && (c || 'intent') === rc;
   return a === ra && b === rb;
 }
 
@@ -288,7 +329,7 @@ export function useJourney() {
     for (const e of history) if (e.action === 'done' || e.action === 'reopen') m.set(e.key, e.action);
     return m;
   }, [history]);
-  const ctx: DoneContext = { summary, notes: logic?.notes ?? {}, marks, assume: new Set() };
+  const ctx: DoneContext = { summary, notes: logic?.notes ?? {}, marks, assume: new Set(), projects: store.overview?.projects ?? {} };
   const assuming = (key: string): DoneContext => ({ ...ctx, assume: new Set([...ctx.assume, key]) });
 
   const pathById = (id: string | null) => paths.find((p) => p.id === id);
@@ -322,7 +363,7 @@ export function useJourney() {
       try {
         const saved = await api.updateJourney(u);
         setJourney(saved);
-        if (u.effects?.checklist) {
+        if (u.effects?.checklist || u.effects?.projectStage) {
           refreshOverview();
           bumpLab();
         }
@@ -366,7 +407,11 @@ export function useJourney() {
         {
           state: plan.state,
           event: { action: 'done', path: position.path.id, key: position.step.key },
-          effects: { checklist: position.step.check, patchListened: position.step.patch },
+          effects: {
+            checklist: position.step.check,
+            patchListened: position.step.patch,
+            projectStage: position.step.project ? { ...position.step.project, done: true } : undefined,
+          },
           label: `▶ 완료 · ${position.step.label}`,
         },
         plan.position?.step ?? null,
@@ -444,7 +489,11 @@ export function useJourney() {
         {
           state: base(),
           event: { action: 'reopen', path: pathId, key },
-          effects: { checklist: step.check ? { ...step.check, done: false } : undefined, patchUnlistened: step.patch },
+          effects: {
+            checklist: step.check ? { ...step.check, done: false } : undefined,
+            patchUnlistened: step.patch,
+            projectStage: step.project ? { ...step.project, done: false } : undefined,
+          },
           label: `완료 취소 · ${step.label}`,
         },
         null,

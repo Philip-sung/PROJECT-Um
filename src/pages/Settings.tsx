@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import type { Settings } from '../../shared/schema';
-import { Section } from '../components/ui';
+import { SUNO_PLANS, SunoPlanSchema, type Settings } from '../../shared/schema';
+import { Section, Segmented } from '../components/ui';
 import { api } from '../lib/api';
+import { ENV_LABEL, useWorkEnv } from '../lib/env';
 import { useStore } from '../lib/store';
 
 export function SettingsPage() {
@@ -9,6 +10,7 @@ export function SettingsPage() {
   const [s, setS] = useState<Settings>(settings);
   const [msg, setMsg] = useState('');
   const [scanning, setScanning] = useState(false);
+  const [env, setEnv] = useWorkEnv();
   useEffect(() => setS(settings), [settings]);
   useEffect(() => {
     void loadLogic().catch(() => undefined);
@@ -24,6 +26,30 @@ export function SettingsPage() {
       <header className="fam-hero">
         <h1>설정</h1>
       </header>
+      <Section title="작업 환경" sub="이 기기에서 무엇으로 작업하는지. 기기마다 따로 기억한다(휴대폰은 모바일, Windows·Mac 은 PC). 화면 맨 위에서도 바꿀 수 있다.">
+        <Segmented value={env} options={[{ id: 'pc', label: 'PC (Suno 웹 · Studio · Logic)' }, { id: 'mobile', label: '모바일 (Suno 앱)' }]} onChange={setEnv} />
+        <ul className="plain small">
+          <li>모바일: Suno 안내가 안드로이드·iOS 앱 메뉴(하단 Create · 오른쪽 위 Custom)를 기준으로 바뀐다. Sounds · MIDI 업로드 · Studio · Logic 처럼 PC 에서만 되는 단계는 "PC 에서" 표시가 붙고, ▶ 로 넘겨 두면 경로 끝에서 다시 돌아온다.</li>
+          <li>PC: Suno 웹(Create · Studio)과 Logic Pro 를 쓰는 안내가 나온다. 코드 랩은 MIDI → Studio 갈래로 시작한다.</li>
+          <li>지금 이 기기: {ENV_LABEL[env]}</li>
+        </ul>
+      </Section>
+
+      <Section title="Suno 요금제" sub="다운로드 한도와 쓸 수 있는 기능(Studio · Get MIDI)이 요금제에 따라 달라진다.">
+        <Segmented
+          value={s.sunoPlan}
+          options={SunoPlanSchema.options.map((id) => ({ id, label: SUNO_PLANS[id].label }))}
+          onChange={(v) => {
+            const plan = SunoPlanSchema.safeParse(v);
+            if (plan.success) setS({ ...s, sunoPlan: plan.data, monthlyDownloadBudget: SUNO_PLANS[plan.data].downloads });
+          }}
+        />
+        <p className="muted small">
+          {SUNO_PLANS[s.sunoPlan].label}: 월 {SUNO_PLANS[s.sunoPlan].credits.toLocaleString()} 크레딧 · 다운로드 월 {SUNO_PLANS[s.sunoPlan].downloads}곡 · 업로드 최대 {SUNO_PLANS[s.sunoPlan].uploadMinutes}
+          {SUNO_PLANS[s.sunoPlan].studio ? ' · Studio 사용(PC·태블릿, Studio 안에서 받는 파일은 다운로드 한도에 세지 않음) · 스템의 Get MIDI 10크레딧' : ''}. 바꾸면 다운로드 한도가 맞춰지고, 아래 저장을 눌러야 남는다.
+        </p>
+      </Section>
+
       <Section title="실험 기본값" sub="모든 악기 페이지의 프롬프트 생성기와 월간 예산 표시에 쓰인다.">
         <div className="grid-2">
           <label>

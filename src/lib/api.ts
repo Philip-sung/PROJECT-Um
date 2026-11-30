@@ -4,6 +4,8 @@ import {
   GenerationsResponseSchema,
   HistoryMoveResponseSchema,
   HistoryResponseSchema,
+  ProjectResponseSchema,
+  ProjectsResponseSchema,
   InstrumentLabResponseSchema,
   LogicResponseSchema,
   OkSchema,
@@ -23,6 +25,7 @@ import {
   type SlotId,
 } from '../../shared/schema';
 import type { Score } from '../../shared/score';
+import { ProjectSchema, type Project, type StageId } from '../../shared/course';
 
 const ErrorSchema = z.object({ error: z.string() });
 
@@ -97,6 +100,19 @@ export const api = {
   settings: () => request(SettingsSchema, '/api/settings'),
   logout: () => request(OkSchema, '/api/logout', { method: 'POST' }),
   history: () => request(HistoryResponseSchema, '/api/history'),
+  projects: () => request(ProjectsResponseSchema, '/api/projects'),
+  project: (id: string) => request(ProjectResponseSchema, `/api/projects/${enc(id)}`),
+  createProject: (p: Project) => request(ProjectSchema, `/api/projects/${enc(p.id)}`, json('PUT', p)),
+  saveProjectScore: (id: string, score: Score) => request(ProjectSchema, `/api/projects/${enc(id)}/score`, json('PUT', score)),
+  saveProjectIntent: (id: string, text: string) => request(ProjectSchema, `/api/projects/${enc(id)}/intent`, json('PUT', { text })),
+  saveProjectStage: (id: string, stage: StageId, patch: { done?: boolean; note?: string; links?: string[] }) =>
+    request(ProjectSchema, `/api/projects/${enc(id)}/stages/${stage}`, json('PUT', patch)),
+  uploadProject: (id: string, stage: StageId, files: File[]) => {
+    const fd = new FormData();
+    for (const f of files) fd.append('files', f, f.name);
+    return request(UploadResponseSchema, `/api/projects/${enc(id)}/upload?stage=${stage}`, { method: 'POST', body: fd });
+  },
+  trashProjectFile: (id: string, rel: string) => request(OkSchema, `/api/projects/${enc(id)}/files?rel=${enc(rel)}`, { method: 'DELETE' }),
   undo: () => request(HistoryMoveResponseSchema, '/api/history/undo', { method: 'POST' }),
   redo: () => request(HistoryMoveResponseSchema, '/api/history/redo', { method: 'POST' }),
   goTo: (seq: number) => request(HistoryMoveResponseSchema, '/api/history/goto', json('POST', { seq })),

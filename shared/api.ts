@@ -11,6 +11,7 @@ import {
   QuizLogSchema,
   SettingsSchema,
 } from './schema';
+import { ProjectSchema } from './course';
 
 export const CatalogResponseSchema = z.object({
   families: z.array(FamilySchema),
@@ -33,6 +34,8 @@ export type InstrumentSummary = z.infer<typeof InstrumentSummarySchema>;
 
 export const OverviewResponseSchema = z.object({
   instruments: z.record(z.string(), InstrumentSummarySchema),
+  /** 실습 코스 프로젝트별 단계 완료 여부 (▶ 플레이어의 완료 판정용) */
+  projects: z.record(z.string(), z.record(z.string(), z.boolean())).default({}),
   month: z.object({ label: z.string(), generations: z.number(), downloads: z.number() }),
   settings: SettingsSchema,
   libraryDir: z.string(),
@@ -118,3 +121,29 @@ export const HistoryResponseSchema = z.object({
 });
 export type HistoryResponse = z.infer<typeof HistoryResponseSchema>;
 export const HistoryMoveResponseSchema = HistoryResponseSchema.extend({ moved: z.string().nullable() });
+
+// ── 실습 코스 ───────────────────────────────────────────────
+
+export const ProjectFileSchema = z.object({
+  /** 프로젝트 폴더 기준 상대 경로 (<단계>/<파일>) */
+  rel: z.string(),
+  name: z.string(),
+  stage: z.string(),
+  size: z.number(),
+  mtime: z.string(),
+  kind: z.enum(['audio', 'midi', 'pdf', 'image', 'text', 'other']),
+});
+export type ProjectFile = z.infer<typeof ProjectFileSchema>;
+
+export const ProjectResponseSchema = z.object({ project: ProjectSchema.nullable(), files: z.array(ProjectFileSchema) });
+export type ProjectResponse = z.infer<typeof ProjectResponseSchema>;
+
+export const ProjectSummarySchema = z.object({
+  id: z.string(),
+  title: z.string(),
+  kind: z.enum(['solo', 'ensemble']),
+  template: z.string(),
+  done: z.record(z.string(), z.boolean()),
+  updatedAt: z.string(),
+});
+export const ProjectsResponseSchema = z.object({ projects: z.array(ProjectSummarySchema) });

@@ -176,7 +176,7 @@ export const ScoresSchema = z.object({
 export type Scores = z.infer<typeof ScoresSchema>;
 
 /** 코드 랩 결과가 Suno에 들어간 길 */
-export const SunoRouteSchema = z.enum(['', 'midi', 'cover', 'custom']);
+export const SunoRouteSchema = z.enum(['', 'midi', 'cover', 'custom', 'studio']);
 export type SunoRoute = z.infer<typeof SunoRouteSchema>;
 
 export const GenerationSchema = z.object({
@@ -255,12 +255,22 @@ export const QuizResultSchema = z.object({
 export const QuizLogSchema = z.array(QuizResultSchema);
 export type QuizResult = z.infer<typeof QuizResultSchema>;
 
+export const SunoPlanSchema = z.enum(['pro', 'premier']);
+export type SunoPlan = z.infer<typeof SunoPlanSchema>;
+
+/** Suno 공식 요금표 기준(2026-12). 다운로드 한도는 월 단위이고 남은 횟수는 이월되지 않는다. */
+export const SUNO_PLANS: Record<SunoPlan, { label: string; credits: number; downloads: number; studio: boolean; uploadMinutes: string }> = {
+  pro: { label: 'Pro', credits: 2500, downloads: 20, studio: false, uploadMinutes: '8분' },
+  premier: { label: 'Premier', credits: 10000, downloads: 60, studio: true, uploadMinutes: '30분' },
+};
+
 export const SettingsSchema = z.object({
   defaultBpm: z.number().int().min(40).max(200).default(80),
   dry: z.boolean().default(true),
   monthlyGenerationBudget: z.number().int().min(1).default(40),
-  monthlyDownloadBudget: z.number().int().min(1).default(20),
-  sunoModel: z.string().default('v5'),
+  monthlyDownloadBudget: z.number().int().min(1).default(60),
+  sunoModel: z.string().default('v6'),
+  sunoPlan: SunoPlanSchema.default('premier'),
 });
 export type Settings = z.infer<typeof SettingsSchema>;
 
@@ -308,6 +318,8 @@ export const JourneyUpdateSchema = z.object({
       checklist: z.object({ instrument: z.string(), item: ChecklistIdSchema, done: z.boolean().default(true) }).optional(),
       patchListened: z.string().optional(),
       patchUnlistened: z.string().optional(),
+      /** 실습 코스의 단계 완료 · 완료 취소 */
+      projectStage: z.object({ id: z.string(), stage: z.string(), done: z.boolean() }).optional(),
     })
     .default({}),
   /** 변경 기록에 남길 이름 (예: "▶ 완료 · 피아노 · Sounds") */

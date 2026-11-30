@@ -20,6 +20,8 @@ import {
 } from '../shared/schema';
 import { SLOT_DIRS, TEST_SLOTS, classifyKind } from '../shared/slots';
 import { journalArrival, journaledRename, journaledWrite, quarantine } from './history';
+import { ProjectSchema, type Project } from '../shared/course';
+import type { ProjectFile } from '../shared/api';
 import { LIB_ROOT } from './paths';
 
 export { LIB_ROOT };
@@ -217,6 +219,72 @@ export async function trashFile(ins: Instrument, rel: string): Promise<void> {
   const from = inside(instrumentDir(ins), rel);
   const stamp = new Date().toISOString().replace(/[:.]/g, '-');
   const dest = join(TRASH, `${stamp}__${ins.id}__${rel.split('/').join('__')}`);
+  await mkdir(TRASH, { recursive: true });
+  await rename(from, dest);
+  journaledRename(from, dest);
+}
+
+// ── 실습 코스 프로젝트 (library/projects/<id>/) ──────────────
+
+export function projectDir(id: string): string {
+  return inside(join(LIB_ROOT, 'projects'), id);
+}
+
+export async function readProject(id: string): Promise<Project | null> {
+  return readJsonFile(join(projectDir(id), 'project.json'), ProjectSchema.nullable(), null);
+}
+
+export async function writeProject(p: Project): Promise<Project> {
+  const next = { ...p, updatedAt: new Date().toISOString() };
+  await writeJsonFile(join(projectDir(p.id), 'project.json'), next);
+  return next;
+}
+
+export async function listProjects(): Promise<Project[]> {
+  const root = join(LIB_ROOT, 'projects');
+  if (!existsSync(root)) return [];
+  const out: Project[] = [];
+  for (const e of await readdir(root, { withFileTypes: true })) {
+    if (!e.isDirectory() || e.name.startsWith('.')) continue;
+    const p = await readProject(e.name);
+    if (p) out.push(p);
+  }
+  return out.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+}
+
+export async function listProjectFiles(id: string): Promise<ProjectFile[]> {
+  const dir = projectDir(id);
+  if (!existsSync(dir)) return [];
+  const out: ProjectFile[] = [];
+  for (const stage of await readdir(dir, { withFileTypes: true })) {
+    if (!stage.isDirectory() || stage.name.startsWith('.')) continue;
+    for (const f of await readdir(join(dir, stage.name), { withFileTypes: true })) {
+      if (!f.isFile() || f.name.startsWith('.')) continue;
+      const st = await stat(join(dir, stage.name, f.name));
+      out.push({ rel: `${stage.name}/${f.name}`, name: f.name, stage: stage.name, size: st.size, mtime: st.mtime.toISOString(), kind: classifyKind(f.name) });
+    }
+  }
+  return out.sort((a, b) => b.mtime.localeCompare(a.mtime));
+}
+
+export async function storeProjectUpload(id: string, stage: string, tmpPath: string, originalName: string): Promise<string> {
+  const dir = join(projectDir(id), stage);
+  await mkdir(dir, { recursive: true });
+  const dest = await uniquePath(dir, safeName(originalName));
+  try {
+    await rename(tmpPath, dest);
+  } catch {
+    await copyFile(tmpPath, dest);
+    await unlink(tmpPath);
+  }
+  journalArrival(dest);
+  return relative(projectDir(id), dest).split(sep).join('/');
+}
+
+export async function trashProjectFile(id: string, rel: string): Promise<void> {
+  const from = inside(projectDir(id), rel);
+  const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+  const dest = join(TRASH, `${stamp}__project-${id}__${rel.split('/').join('__')}`);
   await mkdir(TRASH, { recursive: true });
   await rename(from, dest);
   journaledRename(from, dest);

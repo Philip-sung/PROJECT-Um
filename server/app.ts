@@ -19,6 +19,7 @@ import {
 } from '../shared/schema';
 import { PatchNoteUpdateSchema, fileUrl, type InstrumentSummary } from '../shared/api';
 import { ScoreSchema, isPitched } from '../shared/score';
+import { ProjectIdSchema, ProjectSchema, STAGES, StageIdSchema, stageOf } from '../shared/course';
 import { loadCatalog, type Catalog } from './catalog';
 import { findLogicApp, isInstalled, readSnapshot, scanLogic, writeSnapshot } from './logic';
 import {
@@ -43,6 +44,12 @@ import {
   trashFile,
   writeLab,
   removeRecord,
+  listProjectFiles,
+  listProjects,
+  readProject,
+  storeProjectUpload,
+  trashProjectFile,
+  writeProject,
   writeJourney,
   writeNotes,
   writePatchNotes,
@@ -197,6 +204,9 @@ export function createApp(opts: { password?: string } = {}): express.Express {
       settings,
       libraryDir: LIB_ROOT,
       capabilities: capabilities(password.length > 0),
+      projects: Object.fromEntries(
+        (await listProjects()).map((p) => [p.id, Object.fromEntries(Object.entries(p.stages).map(([k, s]) => [k, s.done]))]),
+      ),
     });
   });
 
@@ -437,6 +447,12 @@ export function createApp(opts: { password?: string } = {}): express.Express {
         lab.checklist[checklist.item] = checklist.done;
         await writeLab(ins, lab);
       }
+      if (effects.projectStage) {
+        const ps = effects.projectStage;
+        const project = await readProject(ProjectIdSchema.parse(ps.id));
+        const stage = StageIdSchema.parse(ps.stage);
+        if (project) await writeProject({ ...project, stages: { ...project.stages, [stage]: { ...stageOf(project, stage), done: ps.done } } });
+      }
       const patch = effects.patchListened ?? effects.patchUnlistened;
       if (patch) {
         const notes = await readPatchNotes();
@@ -507,6 +523,103 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     res.json(s);
   });
 
+  // ── 실습 코스 ─────────────────────────────────────────────
+  const projectParam = (req: Request) => {
+    const id = ProjectIdSchema.safeParse(param(req, 'id'));
+    if (!id.success) throw new HttpError(400, '프로젝트 id 가 올바르지 않음');
+    return id.data;
+  };
+  const mustProject = async (id: string) => {
+    const p = await readProject(id);
+    if (!p) throw new HttpError(404, `프로젝트를 찾을 수 없음: ${id}`);
+    return p;
+  };
+
+  app.get('/api/projects', async (_req, res) => {
+    const projects = await listProjects();
+    res.json({
+      projects: projects.map((p) => ({
+        id: p.id,
+        title: p.title,
+        kind: p.kind,
+        template: p.template,
+        done: Object.fromEntries(Object.entries(p.stages).map(([k, s]) => [k, s.done])),
+        updatedAt: p.updatedAt,
+      })),
+    });
+  });
+
+  app.get('/api/projects/:id', async (req, res) => {
+    const id = projectParam(req);
+    res.json({ project: await readProject(id), files: await listProjectFiles(id) });
+  });
+
+  /** 코스를 처음 열 때 템플릿으로 만든다. 이미 있으면 그대로 돌려준다(덮어쓰지 않는다). */
+  app.put('/api/projects/:id', async (req, res) => {
+    const id = projectParam(req);
+    const input = body(ProjectSchema, req);
+    if (input.id !== id) throw new HttpError(400, 'id 불일치');
+    const existing = await readProject(id);
+    if (existing) {
+      res.json(existing);
+      return;
+    }
+    res.json(await inChange(`실습 시작 · ${input.title}`, null, () => writeProject(input)));
+  });
+
+  app.put('/api/projects/:id/score', async (req, res) => {
+    const id = projectParam(req);
+    const score = body(ScoreSchema, req);
+    const saved = await inChange('실습 · 진행 편집', `project-score:${id}`, async () => {
+      const p = await mustProject(id);
+      return writeProject({ ...p, score });
+    });
+    res.json(saved);
+  });
+
+  app.put('/api/projects/:id/intent', async (req, res) => {
+    const id = projectParam(req);
+    const { text } = body(z.object({ text: z.string().max(4000) }), req);
+    const saved = await inChange('실습 · 의도 메모', `project-intent:${id}`, async () => {
+      const p = await mustProject(id);
+      return writeProject({ ...p, intent: text });
+    });
+    res.json(saved);
+  });
+
+  app.put('/api/projects/:id/stages/:stage', async (req, res) => {
+    const id = projectParam(req);
+    const stage = StageIdSchema.parse(param(req, 'stage'));
+    const patch = body(z.object({ done: z.boolean().optional(), note: z.string().max(4000).optional(), links: z.array(z.string().max(500)).max(30).optional() }), req);
+    const title = STAGES.find((s) => s.id === stage)?.title ?? stage;
+    const label = patch.done === undefined ? `실습 · ${title} 메모` : `실습 · ${title} ${patch.done ? '완료' : '완료 취소'}`;
+    const saved = await inChange(label, patch.done === undefined ? `project-stage:${id}:${stage}` : null, async () => {
+      const p = await mustProject(id);
+      const cur = stageOf(p, stage);
+      return writeProject({ ...p, stages: { ...p.stages, [stage]: { done: patch.done ?? cur.done, note: patch.note ?? cur.note, links: patch.links ?? cur.links } } });
+    });
+    res.json(saved);
+  });
+
+  app.post('/api/projects/:id/upload', upload.array('files', 50), async (req, res) => {
+    const id = projectParam(req);
+    const stage = StageIdSchema.parse(req.query.stage);
+    const p = await mustProject(id);
+    const files = Array.isArray(req.files) ? req.files : [];
+    const saved: string[] = [];
+    await inChange(`실습 · ${p.title} · ${STAGES.find((s) => s.id === stage)?.title ?? stage} 파일 ${files.length}개 올림`, null, async () => {
+      for (const f of files) saved.push(await storeProjectUpload(id, stage, f.path, Buffer.from(f.originalname, 'latin1').toString('utf8')));
+    });
+    res.json({ saved });
+  });
+
+  app.delete('/api/projects/:id/files', async (req, res) => {
+    const id = projectParam(req);
+    const rel = z.string().min(1).parse(req.query.rel);
+    await inChange(`실습 · 파일 삭제 (${rel.split('/').pop() ?? rel})`, null, () => trashProjectFile(id, rel));
+    res.json({ ok: true });
+  });
+
   // ── 변경 기록 · 되돌리기 · 복원 지점 · 초기화 ──────────────
   const afterHistory = async () => {
     const cat = await getCatalog();
@@ -561,7 +674,12 @@ export function createApp(opts: { password?: string } = {}): express.Express {
         await removeRecord(join(instrumentDir(ins), 'notes.md'));
       });
     } else if (scope === 'progress') {
-      await inChange('초기화 · 학습 진행 (체크리스트 · ▶ 플레이어 · Logic 들어 봤음)', null, async () => {
+      await inChange('초기화 · 학습 진행 (체크리스트 · ▶ 플레이어 · Logic 들어 봤음 · 실습 코스 단계)', null, async () => {
+        for (const p of await listProjects()) {
+          if (Object.values(p.stages).some((s) => s.done)) {
+            await writeProject({ ...p, stages: Object.fromEntries(Object.entries(p.stages).map(([k, s]) => [k, { ...s, done: false }])) });
+          }
+        }
         for (const ins of cat.instruments) {
           if (!existsSync(join(instrumentDir(ins), 'lab.json'))) continue;
           const lab = await readLab(ins);
