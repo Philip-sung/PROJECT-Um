@@ -11,7 +11,11 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "scan:logic": "tsx scripts/scan-logic.ts",
     "validate": "tsx scripts/validate-catalog.ts",
-    "smoke": "tsx scripts/smoke.ts"
+    "smoke": "tsx scripts/smoke.ts",
+    "kube:secrets": "kubectl create secret generic um-env --from-env-file=.env.production --dry-run=client -o yaml | kubectl apply -f -",
+    "kube:deploy:all": "pnpm run kube:secrets && kubectl apply -f k8s/ && kubectl rollout restart deployment um-deployment",
+    "kube:status": "kubectl get deployment um-deployment && kubectl get pod -l app=um-pod && kubectl get svc um-service && kubectl get pvc um-pvc && kubectl get ingress um-ingress --ignore-not-found",
+    "kube:logs": "kubectl logs -l app=um-pod --tail=200 -f"
   },
   "engines": {
     "node": ">=20.19.0"

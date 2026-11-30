@@ -36,6 +36,7 @@ export const OverviewResponseSchema = z.object({
   month: z.object({ label: z.string(), generations: z.number(), downloads: z.number() }),
   settings: SettingsSchema,
   libraryDir: z.string(),
+  capabilities: z.object({ finder: z.boolean(), logicScan: z.boolean(), auth: z.boolean() }),
 });
 export type OverviewResponse = z.infer<typeof OverviewResponseSchema>;
 

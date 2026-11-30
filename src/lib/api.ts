@@ -26,6 +26,8 @@ const ErrorSchema = z.object({ error: z.string() });
 
 async function request<S extends z.ZodType>(schema: S, url: string, init?: RequestInit): Promise<z.output<S>> {
   const res = await fetch(url, init);
+  // 세션이 끝났으면 서버의 로그인 화면으로 보낸다. 로컬 실행(비밀번호 없음)에서는 401이 오지 않는다.
+  if (res.status === 401 && !url.startsWith('/api/login')) window.location.assign('/login');
   const data: unknown = await res.json().catch(() => null);
   if (!res.ok) {
     const e = ErrorSchema.safeParse(data);
@@ -81,6 +83,7 @@ export const api = {
   journey: () => request(JourneySchema, '/api/journey'),
   updateJourney: (u: JourneyUpdate) => request(JourneySchema, '/api/journey', json('POST', u)),
   settings: () => request(SettingsSchema, '/api/settings'),
+  logout: () => request(OkSchema, '/api/logout', { method: 'POST' }),
   saveSettings: (s: Settings) => request(SettingsSchema, '/api/settings', json('PUT', s)),
 };
 

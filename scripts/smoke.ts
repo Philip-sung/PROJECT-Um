@@ -248,6 +248,44 @@ await check('score MIDI · prompt agree on chords and tempo', async () => {
   return `dropped: ${p.dropped.join(', ')}`;
 });
 
+// ── 비밀번호 게이트 (클러스터 배포) ─────────────────────────
+const gated = createApp({ password: 'smoke-pw' }).listen(0, '127.0.0.1');
+await new Promise<void>((r) => gated.once('listening', () => r()));
+const gAddr: AddressInfo | string | null = gated.address();
+const gBase = `http://127.0.0.1:${gAddr && typeof gAddr === 'object' ? gAddr.port : 0}`;
+await check('auth: health is open, API and files are closed', async () => {
+  if ((await fetch(`${gBase}/api/health`)).status !== 200) throw new Error('health');
+  if ((await fetch(`${gBase}/api/catalog`)).status !== 401) throw new Error('catalog not gated');
+  if ((await fetch(`${gBase}/files/x.wav`)).status !== 401) throw new Error('files not gated');
+  const page = await fetch(`${gBase}/`, { redirect: 'manual' });
+  if (page.status !== 302 || page.headers.get('location') !== '/login') throw new Error(`page ${page.status}`);
+});
+await check('auth: wrong password rejected, right one opens a session', async () => {
+  const bad = await fetch(`${gBase}/api/login`, json('POST', { password: 'nope' }));
+  if (bad.status !== 401) throw new Error(`bad ${bad.status}`);
+  const ok = await fetch(`${gBase}/api/login`, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'X-Forwarded-Proto': 'https' }, body: 'password=smoke-pw', redirect: 'manual' });
+  const cookie = ok.headers.get('set-cookie') ?? '';
+  if (ok.status !== 303 || !/um_session=/.test(cookie) || !/HttpOnly/i.test(cookie) || !/Secure/i.test(cookie)) throw new Error(`${ok.status} ${cookie}`);
+  const session = cookie.split(';')[0] ?? '';
+  const res = await fetch(`${gBase}/api/catalog`, { headers: { cookie: session } });
+  if (res.status !== 200) throw new Error(`with session ${res.status}`);
+  const forged = await fetch(`${gBase}/api/catalog`, { headers: { cookie: session.replace(/.$/, (c) => (c === 'A' ? 'B' : 'A')) } });
+  if (forged.status !== 401) throw new Error(`forged cookie accepted ${forged.status}`);
+});
+await check('auth: production refuses to start without UM_PASSWORD', async () => {
+  const prev = process.env.NODE_ENV;
+  process.env.NODE_ENV = 'production';
+  try {
+    createApp({ password: '' });
+    throw new Error('started without password');
+  } catch (e) {
+    if (!(e instanceof Error) || !e.message.includes('UM_PASSWORD')) throw e;
+  } finally {
+    process.env.NODE_ENV = prev;
+  }
+});
+gated.close();
+
 server.close();
 console.log(failures === 0 ? '\nall checks passed' : `\n${failures} check(s) failed`);
 console.log(`library used: ${process.env.LIBRARY_DIR}`);

@@ -103,13 +103,15 @@ export async function scanLogic(onProgress?: (done: number, total: number) => vo
       : [];
     done += 1;
     onProgress?.(done, dirs.length);
+    const requires = meta.success ? (meta.data.FileChecks ?? []) : [];
     return {
       path: relPath,
       category: parts[0] ?? '',
       folder: parts.slice(1, -1).join('/'),
       name,
       articulations: [...new Set(articulations)],
-      requires: meta.success ? (meta.data.FileChecks ?? []) : [],
+      requires,
+      installed: requires.every((f) => existsSync(f)),
     };
   });
   return {
@@ -134,7 +136,13 @@ export async function writeSnapshot(file: string, snap: LogicSnapshot): Promise<
   await writeFile(file, json, 'utf8');
 }
 
-/** 패치가 요구하는 샘플 파일이 모두 존재하면 설치된 것으로 본다. 요구 파일이 없는 패치(신스 등)는 앱 내장으로 간주. */
+const LOGIC_LIBRARY = '/Library/Application Support/Logic';
+
+/**
+ * 패치가 요구하는 샘플 파일이 모두 존재하면 설치된 것으로 본다. 요구 파일이 없는 패치(신스 등)는 앱 내장으로 간주.
+ * Logic 라이브러리가 없는 기계(클러스터)에서는 파일을 볼 수 없으므로 스캔한 Mac이 스냅샷에 남긴 기록을 믿는다.
+ */
 export function isInstalled(p: LogicPatch): boolean {
+  if (p.installed !== undefined && !existsSync(LOGIC_LIBRARY)) return p.installed;
   return p.requires.every((f) => existsSync(f));
 }

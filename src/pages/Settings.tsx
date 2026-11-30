@@ -72,9 +72,12 @@ export function SettingsPage() {
             {logic.patches.length}
           </p>
         )}
+        {overview && !overview.capabilities.logicScan && (
+          <p className="muted small">이 서버에는 Logic Pro가 없어서 다시 스캔할 수 없다. Mac에서 npm run scan:logic 으로 스냅샷을 갱신하고 배포하면 설치 여부도 함께 반영된다.</p>
+        )}
         <button
           className="btn"
-          disabled={scanning}
+          disabled={scanning || overview?.capabilities.logicScan !== true}
           onClick={async () => {
             setScanning(true);
             try {
@@ -94,10 +97,26 @@ export function SettingsPage() {
 
       <Section title="라이브러리 폴더" sub="다운로드한 Suno 결과, 내 녹음, 스터디 자료가 저장되는 곳.">
         <p className="small mono">{overview?.libraryDir}</p>
-        <button className="btn" onClick={() => void api.open()}>
-          Finder에서 열기
-        </button>
+        {overview?.capabilities.finder && (
+          <button className="btn" onClick={() => void api.open()}>
+            Finder에서 열기
+          </button>
+        )}
       </Section>
+
+      {overview?.capabilities.auth && (
+        <Section title="로그인" sub="이 기기의 세션은 90일 동안 유지된다. 비밀번호를 바꾸면 모든 기기의 세션이 끊긴다.">
+          <button
+            className="btn"
+            onClick={async () => {
+              await api.logout();
+              window.location.assign('/login');
+            }}
+          >
+            로그아웃
+          </button>
+        </Section>
+      )}
     </div>
   );
 }

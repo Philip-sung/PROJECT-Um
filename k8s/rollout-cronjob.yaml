@@ -1,0 +1,69 @@
+# 당겨오는 배포(pull deploy) — PROJECT-Tsavar 의 rollout-cronjob 과 같은 패턴.
+#
+# GitHub 에는 클러스터 자격 증명을 주지 않는다. GitHub 은 이미지를 GHCR 에 넣는 데까지만 하고,
+# 클러스터가 하루 한 번 스스로 파드를 다시 세워 그 시점의 :latest 를 받는다.
+# 성립 조건: Deployment 가 :latest 태그를 가리키고 imagePullPolicy 가 Always 다.
+#
+# 배포 전략이 Recreate 라 이미지가 그대로여도 매일 한 번 수 초의 다운타임이 생긴다. 그래서 야간 시각을 고른다.
+# 아깝다면 `kubectl delete -f k8s/rollout-cronjob.yaml` 로 지운다. 지워도 `pnpm kube:deploy:all` 이 같은 재시작을 한다.
+#
+# 켠 뒤 확인 (하루 기다리지 않고 판정한다):
+#   kubectl create job um-rollout-test --from=cronjob/um-rollout
+#   kubectl logs job/um-rollout-test
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: um-publisher
+  namespace: default
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: um-restart
+  namespace: default
+rules:
+  - apiGroups: ["apps"]
+    resources: ["deployments"]
+    verbs: ["get", "patch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: um-restart
+  namespace: default
+subjects:
+  - kind: ServiceAccount
+    name: um-publisher
+    namespace: default
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: um-restart
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: um-rollout
+  namespace: default
+spec:
+  # timeZone 필드는 쓰지 않는다 — 옛 쿠버네티스에서 apply 자체가 거부된다(클러스터의 다른 CronJob 도 명시하지 않는다).
+  # 컨트롤러가 UTC 면 13:20 KST, KST 면 04:20 KST 다. tsavar-rollout(04:00)과 겹치지 않게 20분 늦춘다.
+  schedule: "20 4 * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 2
+      template:
+        spec:
+          serviceAccountName: um-publisher
+          restartPolicy: Never
+          containers:
+            - name: kubectl
+              image: registry.k8s.io/kubectl:v1.31.0
+              command:
+                - kubectl
+                - rollout
+                - restart
+                - deployment/um-deployment

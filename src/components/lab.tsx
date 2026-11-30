@@ -103,6 +103,7 @@ export function FileList({
   empty?: string;
 }) {
   const [moving, setMoving] = useState<string | null>(null);
+  const finder = useStore().overview?.capabilities.finder === true;
   if (files.length === 0) return <Empty>{empty ?? '아직 파일이 없습니다.'}</Empty>;
   return (
     <ul className="files">
@@ -128,9 +129,11 @@ export function FileList({
                 <button className="btn small ghost" onClick={() => setMoving(moving === f.rel ? null : f.rel)} title="다른 테스트/출처로 옮기기">
                   이동
                 </button>
-                <button className="btn small ghost" onClick={() => void api.open(ins.id, f.rel)} title="Finder에서 보기">
-                  Finder
-                </button>
+                {finder && (
+                  <button className="btn small ghost" onClick={() => void api.open(ins.id, f.rel)} title="Finder에서 보기">
+                    Finder
+                  </button>
+                )}
                 <button
                   className="btn small ghost danger"
                   onClick={async () => {

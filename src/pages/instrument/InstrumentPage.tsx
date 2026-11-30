@@ -125,9 +125,11 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
             Logic 패치 <strong>{ins.logic.patches.length}</strong>
           </span>
           <ProgressBar done={done} total={items.length} label={`${done}/${items.length} 정복`} />
-          <button className="btn small" onClick={() => void api.open(ins.id)}>
-            Finder에서 폴더 열기
-          </button>
+          {store.overview?.capabilities.finder && (
+            <button className="btn small" onClick={() => void api.open(ins.id)}>
+              Finder에서 폴더 열기
+            </button>
+          )}
         </div>
       </header>
 

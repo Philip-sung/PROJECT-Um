@@ -6,7 +6,8 @@ import { ROOT, createApp, prepare } from './app';
 import { LIB_ROOT } from './library';
 
 const PORT = Number(process.env.PORT ?? 5199);
-const HOST = '127.0.0.1';
+// 로컬에서는 이 기계 밖에서 접속하지 못하게 루프백에만 붙는다. 컨테이너는 HOST=0.0.0.0 으로 연다.
+const HOST = process.env.HOST ?? '127.0.0.1';
 const PROD = process.env.NODE_ENV === 'production';
 
 await prepare();
@@ -37,7 +38,7 @@ function listen(port: number, attempts: number): void {
     console.log(`\n  🎻 Instrument Lab  ${url}`);
     console.log(`     library  ${LIB_ROOT}`);
     console.log(`     mode     ${PROD ? 'production' : 'dev (vite)'}\n`);
-    if (process.env.NO_OPEN !== '1') execFile('open', [url], () => undefined);
+    if (!PROD && process.env.NO_OPEN !== '1') execFile('open', [url], () => undefined);
   });
 }
 

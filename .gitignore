@@ -19,3 +19,8 @@ library/**/*.midi
 library/**/*.pdf
 library/.trash/
 library/.uploads/
+
+# 운영 시크릿 원본 (.env.example 만 추적한다)
+.env
+.env.*
+!.env.example

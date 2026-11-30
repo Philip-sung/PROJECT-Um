@@ -145,6 +145,8 @@ export const LogicPatchSchema = z.object({
   articulations: z.array(z.string()),
   /** 이 패치가 요구하는 샘플/악기 파일 절대 경로 (설치 여부 판정용) */
   requires: z.array(z.string()),
+  /** 스캔한 Mac에서의 설치 여부. Logic 라이브러리가 없는 서버(클러스터)는 이 기록을 쓴다 */
+  installed: z.boolean().optional(),
 });
 export type LogicPatch = z.infer<typeof LogicPatchSchema>;
 

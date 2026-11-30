@@ -1,10 +1,10 @@
 # Instrument Lab
 
-Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 로컬 학습 대시보드다. 모든 악기 페이지는 같은 템플릿을 쓰고, 채워지는 내용(정복하는 영역)만 악기마다 달라진다.
+Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다. 모든 악기 페이지는 같은 템플릿을 쓰고, 채워지는 내용(정복하는 영역)만 악기마다 달라진다. Mac에서 로컬로 띄우거나, 클러스터에 올려 `https://mzmz.monster` 웹앱으로 쓴다.
 
 ## 00 시작하기
 
-- 설치: `npm install` (Node 20.19 이상)
+- 설치: `pnpm install` (Node 20.19 이상). 이미지 빌드가 `pnpm-lock.yaml` 로 설치하므로 의존성을 바꿀 때도 pnpm 을 쓴다.
 - 실행: `npm start`
   - 브라우저가 `http://localhost:5199` 로 자동으로 열린다. 포트가 쓰이고 있으면 다음 번호로 넘어간다.
   - 자동으로 열리지 않게 하려면 `NO_OPEN=1 npm start` 로 실행한다.
@@ -138,12 +138,54 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 로컬 학습 대시�
 - `npm run scan:logic`: Logic 패치 스냅샷 갱신
 - `npm run typecheck`: TypeScript 검사
 - `npm run smoke`: 임시 폴더에서 API 전체 흐름과 코드 랩 엔진(모든 악기 × 패턴 × 박자의 음역·코드음)을 점검한다. 실제 library는 건드리지 않는다.
+- `pnpm kube:deploy:all`: 시크릿 생성, `k8s/` 적용, 파드 재시작
+- `pnpm kube:status` · `pnpm kube:logs`: 클러스터의 Deployment·Pod·Service·PVC·Ingress 상태와 로그
 - 환경 변수:
   - `PORT`: 기본 5199
+  - `HOST`: 기본 127.0.0.1. 컨테이너는 0.0.0.0
   - `LIBRARY_DIR`: 라이브러리 위치 변경
   - `NO_OPEN=1`: 브라우저 자동 열기 끄기
+  - `UM_PASSWORD`: 로그인 비밀번호. 비어 있으면 로그인 없이 열리고, 운영 모드(`NODE_ENV=production`)에서는 비어 있으면 서버가 뜨지 않는다.
 
-## 09 Suno Pro 운용 메모
+## 09 클러스터 배포 (mzmz.monster)
+
+PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스가 API, 라이브러리 파일, 빌드된 SPA를 함께 서빙하고, 기록과 업로드 파일은 PVC(노드의 `/data/um`)에 산다. 프로젝트 이름은 Um 이지만 남는 도메인 `mzmz.monster` 로 올린다.
+
+### 09.00 구성 요소
+
+- 이미지: `Dockerfile` 이 SPA를 빌드하고 서버를 tsx 로 띄운다. main 에 push 하면 `.github/workflows/build-push.yml` 이 `ghcr.io/philip-sung/um-image:latest` 로 올린다.
+- 매니페스트 (`k8s/`):
+  - `storage.yaml`: PV `um-pv`(hostPath `/data/um`, Retain)와 PVC `um-pvc`. StorageClass 는 ClusterInfra 의 `cluster-storage`.
+  - `deployment.yaml`: `um-deployment`. replicas 1, Recreate, `/api/health` 프로브, 시크릿 `um-env`.
+  - `service.yaml`: `um-service`. 80 을 파드의 5199 로 넘긴다.
+  - `rollout-cronjob.yaml`: 매일 한 번 파드를 다시 세워 그 시점의 `:latest` 를 받는 당겨오는 배포.
+- Ingress: PROJECT-ClusterInfra 의 `ingress/UmIngressResource.yaml` 이 `mzmz.monster` 를 `um-service` 로 보낸다.
+- 호스트 nginx: `nginx-config/um-proxy.conf` 와 그 README 가 VM 정문 설정과 인증서 발급 절차다.
+- 시크릿: `.env.example` 을 `.env.production` 으로 복사해 `UM_PASSWORD` 를 채운다(git 에는 들어가지 않는다).
+
+### 09.01 처음 올리는 순서
+
+1. 이미지: 이 리포의 main 에 push 하고 Actions 의 빌드가 성공했는지 본다.
+2. 노드 디렉터리: VM 에서 `sudo mkdir -p /data/um`. 없으면 PVC 가 붙지 않는다.
+3. 시크릿과 앱: `.env.production` 을 만든 뒤 `pnpm kube:deploy:all`. `pnpm kube:status` 에서 `um-pvc` 가 `Bound`, 파드가 `Running` 이면 정상이다.
+4. Ingress: PROJECT-ClusterInfra 에서 `npm run ingress:apply:um`.
+5. 정문과 인증서: `nginx-config/README.md` 의 절차(DNS 확인, conf 배치, `sudo certbot --nginx -d mzmz.monster`)를 따른다.
+6. 확인: `https://mzmz.monster/api/health` 가 `{"ok":true,...}` 를 주고, `https://mzmz.monster` 가 로그인 화면을 보이면 끝이다.
+
+### 09.02 기존 기록 옮기기
+
+- 로컬 `library/` 의 기록과 오디오를 클러스터로 옮기려면 파드에 복사한다: `kubectl cp library/. $(kubectl get pod -l app=um-pod -o jsonpath='{.items[0].metadata.name}'):/data/`
+- 노드에 직접 넣어도 된다: VM 의 `/data/um/` 에 같은 구조로 복사한 뒤 `kubectl rollout restart deployment um-deployment`.
+
+### 09.03 웹앱에서 달라지는 것
+
+- 로그인: 첫 화면이 비밀번호 화면이다. 세션은 90일 유지되고, 설정 화면에서 로그아웃한다. 비밀번호를 바꾸면(`.env.production` 수정 후 `pnpm kube:deploy:all`) 모든 기기의 세션이 끊긴다.
+- Finder: 클러스터에는 Finder가 없어서 "Finder에서 열기" 버튼이 사라진다.
+- Logic 패치: 클러스터는 Logic 라이브러리를 볼 수 없어서 설치 여부를 스냅샷의 기록으로 판단한다. Mac에서 `pnpm scan:logic` 을 돌리면 패치마다 설치 여부가 `catalog/logic-patches.json` 에 기록되고, 그 파일을 커밋해 배포하면 반영된다. 이 기록이 없는 스냅샷이면 샘플이 필요한 패치는 모두 미설치로 보인다.
+- 업로드 상한: 파일 하나에 256MiB. 정문 nginx, Ingress, 앱이 같은 값을 쓴다.
+- 백업: 클러스터의 mongodump CronJob 은 MongoDB만 받아 가므로 `/data/um` 은 백업 대상이 아니다. 노드의 디렉터리를 따로 백업한다.
+
+## 10 Suno Pro 운용 메모
 
 - Studio는 Premier 전용이므로 쓰지 않는다. Pro의 생성, Sounds, MIDI 업로드, Cover, Stem Separation과 Logic Pro를 결합한다.
 - MIDI 업로드는 2026-11-04부터 Create의 Simple Mode(v6-wild)에서 된다. Custom Mode는 아직 MIDI를 받지 않는다.

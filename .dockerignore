@@ -1,0 +1,14 @@
+# secret hygiene
+**/.env
+**/.env.*
+!**/.env.example
+
+# 개인 학습 라이브러리는 이미지가 아니라 PVC(/data)에 산다
+library
+
+# build output · 로컬 산출물
+**/node_modules
+dist
+*.log
+.git
+docs

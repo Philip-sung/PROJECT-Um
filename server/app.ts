@@ -47,6 +47,7 @@ import {
   writeSettings,
 } from './library';
 import { buildMidi, MidiKindSchema } from './midi';
+import { authGate } from './auth';
 
 export const ROOT = resolve(import.meta.dirname, '..');
 const CATALOG_DIR = join(ROOT, 'catalog');
@@ -70,12 +71,15 @@ function getCatalog(): Promise<Catalog> {
   }
   return catalogCache;
 }
-try {
-  watch(CATALOG_DIR, { recursive: true }, (_e, file) => {
-    if (file && String(file).endsWith('.json') && !String(file).includes('logic-patches')) catalogCache = null;
-  });
-} catch {
-  // recursive watch 미지원 환경 — 재시작 시 반영
+// 운영 이미지의 catalog는 바뀌지 않으므로 감시하지 않는다. 감시자의 error 이벤트는 처리기가 없으면 프로세스를 죽인다.
+if (process.env.NODE_ENV !== 'production') {
+  try {
+    watch(CATALOG_DIR, { recursive: true }, (_e, file) => {
+      if (file && String(file).endsWith('.json') && !String(file).includes('logic-patches')) catalogCache = null;
+    }).on('error', () => undefined);
+  } catch {
+    // recursive watch 미지원 환경 — 재시작 시 반영
+  }
 }
 
 let snapshotCache: LogicSnapshot | null | undefined;
@@ -107,11 +111,26 @@ function monthKey(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
 }
 
-export function createApp(): express.Express {
+/** 이 서버가 돌고 있는 기계에서 할 수 있는 일. 클러스터에는 Finder도 Logic 앱도 없다. */
+function capabilities(auth: boolean) {
+  return { finder: process.platform === 'darwin', logicScan: findLogicApp() !== null, auth };
+}
+
+export function createApp(opts: { password?: string } = {}): express.Express {
+  const password = opts.password ?? process.env.UM_PASSWORD ?? '';
+  if (process.env.NODE_ENV === 'production' && password.length === 0) {
+    throw new Error('운영 모드에는 UM_PASSWORD가 필요하다. 비밀번호 없이 공개 도메인에 업로드·삭제 API를 열 수 없다.');
+  }
   const app = express();
   app.use(express.json({ limit: '2mb' }));
+  if (password.length > 0) app.use(authGate({ password }));
 
-  const upload = multer({ dest: join(LIB_ROOT, '.uploads'), limits: { fileSize: 1024 * 1024 * 1024 } });
+  app.get('/api/health', (_req, res) => {
+    res.json({ ok: true, commit: process.env.UM_COMMIT_STAMP ?? 'dev' });
+  });
+
+  // 정문 nginx 의 client_max_body_size 와 Ingress 의 proxy-body-size(256m)가 이 값과 짝이다. 한쪽만 바꾸면 다른 쪽에서 413 으로 잘린다.
+  const upload = multer({ dest: join(LIB_ROOT, '.uploads'), limits: { fileSize: 256 * 1024 * 1024 } });
 
   // ── catalog ──────────────────────────────────────────────
   app.get('/api/catalog', async (_req, res) => {
@@ -152,6 +171,7 @@ export function createApp(): express.Express {
       month: { label: thisMonth, generations: monthGenerations, downloads: monthDownloads },
       settings,
       libraryDir: LIB_ROOT,
+      capabilities: capabilities(password.length > 0),
     });
   });
 
@@ -285,6 +305,7 @@ export function createApp(): express.Express {
 
   /** Finder에서 폴더 열기 / 파일 위치 표시 (macOS open) */
   app.post('/api/open', async (req, res) => {
+    if (!capabilities(false).finder) throw new HttpError(501, 'Finder 열기는 macOS에서 띄운 서버에서만 된다');
     const { id, rel } = body(z.object({ id: z.string().optional(), rel: z.string().optional() }), req);
     let target = LIB_ROOT;
     if (id) {
@@ -330,6 +351,7 @@ export function createApp(): express.Express {
   });
 
   app.post('/api/logic/rescan', async (_req, res) => {
+    if (!capabilities(false).logicScan) throw new HttpError(400, '이 서버에는 Logic Pro가 없다. Mac에서 npm run scan:logic 으로 스냅샷을 갱신해 배포한다.');
     const snap = await scanLogic();
     await writeSnapshot(SNAPSHOT, snap);
     snapshotCache = snap;
