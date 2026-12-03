@@ -133,6 +133,43 @@ await check('logic', async () => {
   const l = await get(LogicResponseSchema, '/api/logic');
   return `${l.patches.length} patches, ${l.patches.filter((p) => p.installed).length} installed`;
 });
+
+// ── 프롬프트 풀이와 양식 스터디 ─────────────────────────────
+const { buildTestPrompt, buildSoundsPrompt } = await import('../shared/prompts');
+const { TEST_IDS } = await import('../shared/schema');
+const { frameOptions } = await import('../shared/styles');
+await check('prompts: every T1–T5 prompt has a Korean gloss and fits the 1,000-char Styles limit, with and without each style frame', async () => {
+  let n = 0;
+  for (const i of catalog.instruments) {
+    for (const t of TEST_IDS) {
+      const frames = [null, ...frameOptions(i, t, catalog.lessons).map((f) => f.lesson.frame)];
+      const items = t === 'articulation' ? [...i.articulations.map((a) => a.id), 'tour'] : t === 'dynamics' ? i.dynamics.techniques.map((d) => d.id) : t === 'role' ? i.roles.map((r) => r.id) : [''];
+      for (const frame of frames) {
+        for (const itemId of items) {
+          const p = buildTestPrompt(i, catalog.instruments, t, { bpm: 80, dry: true, excludeConfusable: true, register: 'full', itemId, frame });
+          if (p.style.length > 1000) throw new Error(`${i.id}/${t}/${itemId}${frame ? ' (framed)' : ''}: ${p.style.length} chars`);
+          if (!p.styleKo || !p.excludeKo) throw new Error(`${i.id}/${t}: missing gloss`);
+          n++;
+        }
+      }
+    }
+    for (const kind of ['oneShot', 'loop'] as const) {
+      const s = buildSoundsPrompt(i, kind, { bpm: 90, midi: i.range.sweetLowMidi, key: 'C major' });
+      if (!s.ko || s.text.length > 1000) throw new Error(`${i.id} sounds ${kind}`);
+    }
+  }
+  return `${n} test prompts`;
+});
+await check('styles: every lesson prompt fits Suno limits and every citation opens', async () => {
+  for (const l of catalog.lessons) {
+    for (const p of l.prompts) if (p.style.length > 1000 || p.exclude.length > 1000) throw new Error(`${l.id}/${p.id} too long`);
+    for (const d of l.docs) {
+      const res = await fetch(`${base}/api/study-doc?file=${encodeURIComponent(d.file)}&section=${encodeURIComponent(d.section)}`);
+      if (res.status !== 200) throw new Error(`${l.id}: ${d.file} › ${d.section} ${res.status}`);
+    }
+  }
+  return `${catalog.units.length} units, ${catalog.lessons.length} lessons`;
+});
 await check('patch note', async () => {
   const res = await fetch(`${base}/api/logic/notes`, json('PUT', { path: 'Studio Strings/Studio Violas', note: { feel: '건조하고 가까움', listened: true } }));
   if (!res.ok) throw new Error(String(res.status));
@@ -142,9 +179,9 @@ await check('quiz pool', async () => {
   return `${q.items.length} items`;
 });
 await check('journey: done with effects', async () => {
-  const { JourneySchema } = await import('../shared/schema');
+  const { JourneySchema, DEFAULT_ACTIVE_PATHS } = await import('../shared/schema');
   const before = await get(JourneySchema, '/api/journey');
-  if (before.history.length !== 0 || before.active.join() !== 'curriculum,logic') throw new Error(JSON.stringify(before));
+  if (before.history.length !== 0 || before.active.join() !== DEFAULT_ACTIVE_PATHS.join()) throw new Error(JSON.stringify(before));
   const after = await get(
     JourneySchema,
     '/api/journey',

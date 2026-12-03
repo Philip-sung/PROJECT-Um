@@ -16,10 +16,12 @@ import { EnvToggle } from './components/EnvToggle';
 import { HistoryPage } from './pages/HistoryPage';
 import { CoursesPage } from './pages/CoursesPage';
 import { ProjectPage } from './pages/ProjectPage';
+import { LessonPage, StudyDocPage, StylesHome } from './pages/StylesPage';
 
 const NAV = [
   { id: '', label: '대시보드' },
   { id: 'curriculum', label: '커리큘럼' },
+  { id: 'styles', label: '양식 스터디' },
   { id: 'courses', label: '실습 코스' },
   { id: 'atlas', label: 'Logic 아틀라스' },
   { id: 'quiz', label: '블라인드 테스트' },
@@ -48,7 +50,7 @@ function Shell() {
         </a>
         <nav>
           {NAV.map((n) => (
-            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') || (n.id === 'courses' && head === 'project') ? 'on' : '')}>
+            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') || (n.id === 'courses' && head === 'project') || (n.id === 'styles' && head === 'style') ? 'on' : '')}>
               {n.label}
             </a>
           ))}
@@ -75,6 +77,10 @@ function Shell() {
         <SettingsPage />
       ) : head === 'history' ? (
         <HistoryPage />
+      ) : head === 'styles' ? (
+        a === 'doc' ? <StudyDocPage key={b} file={b} /> : <StylesHome />
+      ) : head === 'style' ? (
+        <LessonPage key={a} id={a} />
       ) : head === 'courses' ? (
         <CoursesPage />
       ) : head === 'project' ? (

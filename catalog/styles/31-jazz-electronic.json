@@ -1,0 +1,831 @@
+[
+  {
+    "id": "ellington-voicing",
+    "unit": "jazz",
+    "order": 1,
+    "title": "뉴올리언스와 스윙: 약음기, 뒤집힌 배치, 섹션의 riff",
+    "who": "Louis Armstrong, Duke Ellington 악단(Bubber Miley, Joe 'Tricky Sam' Nanton), Count Basie",
+    "period": "1920년대 후반–1940년 무렵",
+    "concept": "초기 뉴올리언스 재즈는 트럼펫(코넷)이 주선율을, 클라리넷이 그 위의 굽이치는 대선율(obbligato)을, 트롬본이 아래의 미끄러지는 선율을 맡아 각자의 음역과 역할을 지키며 동시에 즉흥하는 collective improvisation으로 짜였고, 암스트롱은 그 안에서 긴 독주로 이야기하는 독주자의 시대를 열었다. 1930년대 스윙 빅밴드는 트럼펫, 트롬본, 색소폰, 리듬의 네 섹션으로 나뉘었고, 섹션끼리 짧은 riff를 주고받는 call and response, 한 섹션이 화음으로 선율을 부르는 soli, 악단 전체가 터지는 shout chorus가 편곡의 기본 문법이 되었다. 엘링턴은 악단원 한 사람 한 사람의 개인적인 소리를 염두에 두고 곡을 써서 빅밴드를 작곡가의 팔레트로 만들었고, 베이시 악단은 악보 없이 머릿속으로 맞추는 head arrangement로 riff를 즉석에서 쌓았다. 이 모든 짜임은 8분음표를 길고 짧게 흔드는 swing과, 으뜸화음·버금딸림화음·딸림화음이 정해진 자리에서 바뀌는 12-bar blues 위에서 움직인다.",
+    "property": "엘링턴 악단의 마일리와 낸턴은 plunger mute로 나팔 입구를 열고 닫아 말소리 같은 '와와' 음색을 만들고 목으로 으르렁거리는 growl을 섞어, 금관이 사람 목소리처럼 말하고 울게 했다. 엘링턴은 「Mood Indigo」에서 클라리넷을 낮은 chalumeau 음역에, 약음 트롬본을 자기 음역의 꼭대기에 두어, 세 악기의 배음이 한 마이크에 함께 잡히며 어느 악기인지 알 수 없는 새 음색으로 섞이게 했다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "뉴올리언스와 스윙: 암스트롱·엘링턴·베이시" },
+      { "file": "02_화성과_대위법.md", "section": "재즈 화성" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "혼 섹션 (horn-section)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "트롬본 (trombone)" }
+    ],
+    "listen": [
+      {
+        "title": "West End Blues (1928)",
+        "by": "Louis Armstrong and His Hot Five",
+        "why": "반주 없는 트럼펫 카덴차가 빠른 하강과 상승 음형, 높은 음역의 긴 음으로 녹음을 연다. 중간에는 암스트롱의 scat과 클라리넷이 부름과 응답을 주고받고, 마지막 합주에서 트럼펫이 높은 음 하나를 몇 마디 동안 길게 지속한다. 독주자 한 사람이 합주 전체를 이끄는 힘을 듣는다."
+      },
+      {
+        "title": "East St. Louis Toodle-Oo (1920년대 후반 녹음)",
+        "by": "Duke Ellington 악단 (트럼펫 Bubber Miley)",
+        "why": "마일리의 plunger growl이 곡의 성격을 정한다. plunger mute를 열고 닫을 때 같은 음이 '와와' 하는 모음처럼 바뀌고 그 위에 목으로 으르렁거리는 growl이 섞이는, jungle style의 소리를 듣는다."
+      },
+      {
+        "title": "Mood Indigo (1930)",
+        "by": "Duke Ellington 악단",
+        "why": "약음 트럼펫, 약음 트롬본, 클라리넷의 세 악기가 첫 주제를 부른다. 클라리넷은 맨 아래 낮은 chalumeau 음역에, 트롬본은 자기 음역의 꼭대기에 놓여, 세 악기가 하나의 흐릿한 새 음색으로 섞이는 소리를 듣는다."
+      },
+      {
+        "title": "Concerto for Cootie (1940)",
+        "by": "Duke Ellington 악단 (트럼펫 Cootie Williams)",
+        "why": "한 트럼펫 주자가 열린 소리와 여러 약음기 소리를 오가며 자기 음색 팔레트를 펼친다. 약음기가 소리를 줄이는 도구라기보다 음색을 바꾸는 도구라는 것을 확인한다."
+      },
+      {
+        "title": "One O'Clock Jump (1937)",
+        "by": "Count Basie 악단",
+        "why": "Freddie Green의 기타가 매 박 짧은 화음을 고르게 치고(four to the bar), Walter Page의 베이스가 한 박에 한 음씩 걸으며, Jo Jones가 하이햇으로 가볍게 박을 지킨다. 그 위에서 섹션끼리 짧은 riff를 주고받으며 쌓여 가는 과정을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "plunger mute가 열리고 닫힐 때 같은 음이 '와와' 하는 모음처럼 바뀌는지, 그 위에 목으로 으르렁거리는 growl이 섞이는지 듣는다.",
+      "「Mood Indigo」의 첫 주제에서 세 악기를 하나씩 가려낼 수 있는지 시험한다. 클라리넷이 맨 아래에 있다는 것을 알고 다시 들으면, 세 소리가 섞여 생긴 새 음색이 어떻게 들리는지 비교할 수 있다.",
+      "베이시 악단에서 박이 어느 악기에서 나오는지 따라간다. 기타의 네 박, 베이스의 walking bass, 하이햇의 가벼운 박을 차례로 구별한다.",
+      "섹션끼리 짧은 riff를 주고받으며 소리가 쌓이다가 악단 전체가 한꺼번에 터지는 shout chorus로 넘어가는 순간을 찾는다.",
+      "Suno 결과가 현대 빅밴드 녹음처럼 번쩍이는 음향이나 박에 딱 맞춘 기계적인 스윙으로 흐르지 않았는지 확인한다. 약음기를 지시한 금관이 열린 소리로 바뀌지 않았는지, 드럼이 1930년대의 가벼운 하이햇 대신 현대 록이나 팝의 무거운 백비트를 치지 않는지도 듣는다."
+    ],
+    "frame": {
+      "en": "swing-era jazz of the late 1920s and 1930s: swung eighth notes with a laid-back feel, short bluesy riffs repeated and answered like call and response between sections, vocal, talking tones that are bent, growled or muted wherever the instrument allows, twelve-bar blues phrasing, a light, even four-beat pulse, warm, narrow vintage mono recording",
+      "ko": "1920년대 말과 1930년대 스윙 시대의 재즈다. 8분음표는 박보다 살짝 뒤에 놓이며 길고 짧게 흔들리고, 짧은 블루스 riff가 섹션끼리 부르고 대답하듯 되풀이되며 응답을 받는다. 악기가 허락하는 곳마다 음을 굽히고 으르렁거리거나 약음기를 끼워 말하는 듯한 소리를 내고, 악구는 12-bar blues를 따르며, 가볍고 고른 네 박의 박동과 따뜻하고 좁은 옛 모노 녹음을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "horn-section", "test": "timbre", "ko": "엘링턴의 「Mood Indigo」(1930)는 약음 트럼펫, 약음 트롬본, 낮은 클라리넷을 겹친 뒤집힌 배치로, 세 악기가 섞여 정체를 알 수 없는 새 음색을 만든다. 이 틀로 만들면 섹션의 음색이 악기 하나하나가 아니라 섞인 덩어리로 들리는지 확인할 수 있다." },
+      { "instrument": "horn-section", "test": "dynamics", "ko": "베이시 악단의 「April in Paris」(1955년 녹음)는 여린 합주에서 금관 전체가 한꺼번에 터지는 shout chorus로 셈여림을 크게 넘나든다. 섹션 전체가 forte로 터지는 마지막 코러스가 이 틀의 기준이다." },
+      { "instrument": "trumpet", "test": "articulation", "ko": "암스트롱의 「West End Blues」(1928)는 반주 없는 카덴차의 빠른 아르페지오, 높은 음, 자유로운 리듬으로 재즈 독주자의 시대를 열었다. 주법 테스트에서 이 틀로 첫머리 카덴차 같은 대담한 독주를 들어 본다." },
+      { "instrument": "trombone", "test": "articulation", "ko": "낸턴은 엘링턴의 「Ko-Ko」(1940)에서 plunger와 약음기를 함께 쓰고 입 모양을 바꿔, 트롬본이 'ya-ya' 하고 말하는 듯한 모음 소리를 냈다. 같은 음이 모음만 바뀌며 우는 듯 들리는지 이 틀로 확인한다." },
+      { "instrument": "trombone", "test": "role", "ko": "키드 오리는 암스트롱의 「Muskrat Ramble」(1926)에서 베이스 음들을 미끄러져 잇는 tailgate 주법으로, 뉴올리언스 합주에서 트롬본이 아래쪽 대선율을 맡는 방식을 대표했다." },
+      { "instrument": "clarinet", "test": "role", "ko": "굿맨은 「Sing, Sing, Sing」(1937)에서 크루파의 탐탐 리듬 위로 클라리넷을 높은 음역까지 몰아붙여, 클라리넷을 스윙 빅밴드의 독주 악기로 세웠다." },
+      { "instrument": "drum-kit", "test": "role", "ko": "크루파는 「Sing, Sing, Sing」(1937)에서 탐탐의 원시적인 리듬을 곡의 주인공으로 앞세워, 드러머를 반주자에서 스타 독주자로 끌어올렸다. 관악이 쉬는 동안 탐탐만으로 이어지는 리듬을 이 틀로 들어 본다." },
+      { "instrument": "alto-sax", "test": "dynamics", "ko": "호지스는 엘링턴의 「Come Sunday」(1943)에서 음 사이를 미끄러지는 portamento와 부드럽게 부풀었다 가라앉는 셈여림으로 알토를 노래하는 목소리처럼 썼다." }
+    ],
+    "instruments": ["trumpet", "trombone", "clarinet", "alto-sax", "horn-section", "drum-kit"],
+    "prompts": [
+      {
+        "id": "crossed-voicing-blues",
+        "title": "뒤집힌 배치의 느린 블루스",
+        "mode": "custom",
+        "instrument": "horn-section",
+        "style": "Slow swing-era blues ballad from around 1930, dreamy, hazy and melancholy. Only a muted trumpet, a muted trombone, a clarinet, piano, upright bass and very soft drums are playing. The theme is voiced upside down: the muted trumpet and the muted trombone move close together, the trombone pushed up near the top of its range, while the clarinet sits beneath them in its dark, hollow low chalumeau register, so the three horns blend into one strange new color. The rhythm section keeps a gentle, unhurried pulse with soft piano chords. Warm, narrow early-1930s mono recording around a single microphone. Instrumental, slow, around 80 BPM.",
+        "ko": "1930년 무렵 스윙 시대의 느린 블루스 발라드를 꿈결 같고 흐릿하며 쓸쓸한 분위기로 요청한다. 약음 트럼펫, 약음 트롬본, 클라리넷, 피아노, 업라이트 베이스, 아주 여린 드럼만 연주한다. 주제는 뒤집힌 배치로 부르게 한다. 약음 트럼펫과 약음 트롬본은 가까이 붙어 움직이되 트롬본을 자기 음역의 꼭대기 가까이 끌어올리고, 클라리넷은 그 아래 어둡고 속이 빈 낮은 chalumeau 음역에 두어, 세 관악기가 하나의 낯선 새 음색으로 섞이게 한다. 리듬 섹션은 여린 피아노 화음과 함께 서두르지 않는 부드러운 박을 지킨다. 마이크 하나 주위에서 녹음한 따뜻하고 좁은 1930년대 초 모노 음향으로 만들고, 템포는 느린 약 80 BPM 이다.",
+        "exclude": "vocals, singing, scat, saxophones, electric guitar, electric bass, organ, strings, symphony orchestra, synth pads, modern pop production, trap hi-hats, EDM drops, autotune, rock backbeat"
+      },
+      {
+        "id": "jungle-style-growl",
+        "title": "jungle style: plunger growl과 탐탐",
+        "mode": "custom",
+        "instrument": "trumpet",
+        "style": "Late-1920s Harlem jungle-style jazz, dark, smoky and menacing, in a minor key. Only a trumpet and a trombone with plunger mutes, a clarinet, an alto saxophone, piano, upright bass and a drum kit led by rumbling tom-toms are playing. The trumpet and trombone talk and cry through growling plunger mutes, opening and closing the bell for vowel-like wah-wah sounds mixed with throaty growls, over a low, insistent tom-tom groove and somber reed chords; short call-and-response phrases pass between the growling brass and the reeds. Warm, narrow late-1920s mono recording. Instrumental, medium-slow, around 100 BPM.",
+        "ko": "1920년대 말 할렘의 jungle style 재즈를 어둡고 연기 자욱하며 위협적인 단조로 요청한다. plunger mute를 낀 트럼펫과 트롬본, 클라리넷, 알토 색소폰, 피아노, 업라이트 베이스, 웅웅 울리는 탐탐이 이끄는 드럼 키트만 연주한다. 트럼펫과 트롬본은 plunger mute로 나팔 입구를 열고 닫아 모음 같은 '와와' 소리를 내고 목으로 으르렁거리는 growl을 섞어, 말하고 우는 듯이 연주한다. 그 밑에는 낮고 끈질긴 탐탐 그루브와 리드 악기들의 침울한 화음이 깔리고, 으르렁거리는 금관과 리드 악기 사이로 짧은 부름과 응답이 오간다. 따뜻하고 좁은 1920년대 말 모노 음향으로 녹음하고, 템포는 조금 느린 약 100 BPM 이다.",
+        "exclude": "vocals, singing, scat, electric guitar, electric bass, organ, strings, symphony orchestra, synth pads, congas, bongos, Latin percussion, modern pop production, trap hi-hats, EDM drops, autotune"
+      },
+      {
+        "id": "swing-riff-shout",
+        "title": "스윙 riff: 섹션끼리 부르고 대답하기",
+        "mode": "custom",
+        "instrument": "horn-section",
+        "style": "Late-1930s Kansas City swing big band playing a riff-based twelve-bar blues, buoyant, relaxed and joyful. Only a trumpet section, a trombone section, a saxophone section, piano, acoustic rhythm guitar, upright bass and drums are playing. Short bluesy riffs are traded in call and response between the saxophones and the brass, piling up chorus by chorus until the whole band explodes into a fortissimo shout chorus. The rhythm section swings four to the bar: the guitar strums a short chord on every beat, the bass walks, the hi-hat keeps light, airy time and the piano adds sparse fills. Warm late-1930s ballroom recording. Instrumental, around 168 BPM.",
+        "ko": "1930년대 말 캔자스시티 스윙 빅밴드가 riff로 짠 12-bar blues를 경쾌하고 느긋하며 즐겁게 연주하도록 요청한다. 트럼펫 섹션, 트롬본 섹션, 색소폰 섹션, 피아노, 어쿠스틱 리듬 기타, 업라이트 베이스, 드럼만 연주한다. 짧은 블루스 riff를 색소폰과 금관이 call and response로 주고받으며 코러스마다 쌓아 올리다가, 악단 전체가 fortissimo의 shout chorus로 터지게 한다. 리듬 섹션은 마디마다 네 박으로 스윙한다. 기타는 매 박 짧은 화음을 긁고, 베이스는 walking으로 걷고, 하이햇은 가볍고 공기 같은 박을 지키고, 피아노는 성긴 필을 더한다. 따뜻한 1930년대 말 무도회장 녹음으로 만들고, 템포는 약 168 BPM 이다.",
+        "exclude": "vocals, singing, scat, electric bass, organ, strings, symphony orchestra, synth pads, distortion, rock backbeat, modern pop production, trap hi-hats, EDM drops, autotune",
+        "lyrics": "[Instrumental]\n[Intro: sparse piano and rhythm section]\n[Saxophone section riff]\n[Brass section answers]\n[Sections trade riffs]\n[Riffs pile up]\n[Shout chorus: full band fortissimo]\n[End]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 riff 편곡의 흐름을 차례로 지시한다. 피아노와 리듬 섹션의 성긴 도입, 색소폰 섹션의 riff, 그에 대답하는 금관 섹션, 섹션끼리 riff를 주고받는 부분, riff가 겹겹이 쌓이는 부분, 악단 전체가 fortissimo로 터지는 shout chorus, 끝맺음 순서다."
+      }
+    ]
+  },
+  {
+    "id": "bebop",
+    "unit": "jazz",
+    "order": 2,
+    "title": "비밥: 라이드 심벌의 박과 반음계의 즉흥",
+    "who": "Charlie Parker, Dizzy Gillespie, Thelonious Monk, Bud Powell, Kenny Clarke, Max Roach",
+    "period": "1940년대",
+    "concept": "비밥은 1940년대 초 뉴욕 할렘의 Minton's Playhouse에서 열린 늦은 밤 잼 세션에서 태어나, 스윙 빅밴드의 춤곡 편곡 대신 작은 편성의 빠른 템포와 복잡한 화성 위의 즉흥을 앞세웠다. 전형적인 편성은 알토 색소폰, 트럼펫, 피아노, 콘트라베이스, 드럼의 5중주이고, 두 관악기가 유니즌으로 주제(head)를 부른 뒤 각자 같은 화음 진행 위에서 즉흥하고 다시 주제로 돌아오는 head-solos-head 형식을 따른다. 많은 곡이 기존 곡의 화음 진행 위에 새 선율을 얹은 contrafact이고, 12마디 블루스도 ii–V와 secondary dominant를 더해 화음을 촘촘하게 다시 짰다. 연주자들은 9도, 11도, 13도와 반음 내린 5도(flatted fifth)를 선율에 적극적으로 썼고, tritone substitution으로 베이스가 반음씩 미끄러지는 진행을 만들었다. 이때 정해진 리듬 섹션의 역할 분담은 오늘날 재즈의 기본 문법이 되었다.",
+    "property": "클라크는 박을 지키는 일을 큰북에서 라이드 심벌로 옮겨 심벌의 지속적인 금속 울림으로 박을 흘리고, 큰북은 불규칙한 자리에 강한 한 방을 떨어뜨리는 bombs로 썼다. 파커의 알토는 비브라토가 적은 날렵한 음색으로 빠른 8분음표 선율 속에 높은 확장음과 반음계 경과음을 엮어, 악기의 민첩함 자체를 화성을 그리는 도구로 썼다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "비밥" },
+      { "file": "02_화성과_대위법.md", "section": "재즈 화성" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "알토 색소폰 (alto-sax)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "드럼 키트 (drum-kit)" }
+    ],
+    "listen": [
+      {
+        "title": "Ko-Ko (1945)",
+        "by": "Charlie Parker",
+        "why": "노블의 「Cherokee」 화음 진행 위에서 아주 빠른 템포로 연주되는 알토 독주를 듣는다. 비브라토가 적은 날렵한 음색이 빠른 8분음표 안에 높은 확장음과 반음계 경과음을 엮는 방식을 따라간다. 엘링턴 악단의 같은 이름 곡과는 다른 곡이다."
+      },
+      {
+        "title": "Now's the Time (1945)",
+        "by": "Charlie Parker",
+        "why": "단순한 riff 주제와 블루스 독주로 비밥 블루스를 듣는다. 12마디가 한 바퀴 돌 때마다 주제와 독주가 어디서 바뀌는지 센다."
+      },
+      {
+        "title": "Ornithology (1946)",
+        "by": "Charlie Parker",
+        "why": "「How High the Moon」의 화음 진행 위에 새 선율을 얹은 contrafact다. 음들을 이어 불다가 특정 음만 세게 찍는 파커의 프레이징을 듣는다."
+      },
+      {
+        "title": "Salt Peanuts (1945)",
+        "by": "Dizzy Gillespie and Charlie Parker",
+        "why": "옥타브로 뛰는 두 음의 동기를 노래와 악기가 주고받는다. 길레스피 트럼펫의 높은 음역 질주와 날카로운 어택, 두 관악기가 유니즌으로 섞이는 소리를 듣는다."
+      },
+      {
+        "title": "'Round Midnight (1947)",
+        "by": "Thelonious Monk",
+        "why": "반음으로 부딪히는 음과 예상 밖의 쉼으로 된 멍크의 발라드를 듣는다. 틀린 듯하지만 정확하게 계산된 화음이 비밥 피아노의 또 다른 얼굴이다."
+      }
+    ],
+    "listenFor": [
+      "박이 큰북이 아니라 라이드 심벌의 금속 울림에서 흐르는지, 큰북이 불규칙한 자리에 bombs를 떨어뜨리는지 듣는다.",
+      "두 관악기가 주제를 유니즌으로 부를 때 알토와 트럼펫의 음색이 어떻게 섞이는지 듣고, 독주가 끝나고 같은 주제가 돌아오는 head-solos-head의 경계를 찾는다.",
+      "빠른 선율 속에서 반음 내린 5도 같은 긴장음과 반음계 경과음이 들리는지, 피아노가 독주자 뒤의 어느 자리에 짧은 화음을 던지는지(comping) 확인한다.",
+      "베이스가 한 박에 한 음씩 걸으며 빠르게 바뀌는 화음을 그리는지 따라간다.",
+      "Suno 결과의 스윙이 격자에 딱 맞춘 기계적인 8분음표로 굳지 않았는지, 드럼이 라이드 심벌 대신 현대 팝처럼 백비트를 세게 치지 않는지 확인한다. 리버브가 넉넉한 현대 재즈 음향이 아니라 1940년대 녹음의 건조하고 가까운 소리가 나는지도 듣는다."
+    ],
+    "frame": {
+      "en": "fast 1940s bebop: restless swung eighth-note lines, angular phrases that start and stop in unexpected places, sudden off-beat accents dropped like bombs, implied fast-moving jazz harmony with chromatic passing tones and flatted fifths, a head stated at the start and the end with improvised choruses between, dry, close small-club sound",
+      "ko": "1940년대의 빠른 비밥이다. 쉬지 않는 swing 8분음표 선율이 예상 밖의 자리에서 시작하고 끊기는 각진 악구를 그리고, 갑작스러운 엇박 강세가 bombs처럼 떨어진다. 선율은 반음계 경과음과 반음 내린 5도로 빠르게 바뀌는 재즈 화성을 암시하고, 처음과 끝에 주제(head)를 두고 그 사이에 즉흥 코러스를 두며, 작은 클럽의 건조하고 가까운 소리를 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "alto-sax", "test": "articulation", "ko": "파커는 「Ornithology」(1946)에서 빠른 8분음표 선율에 반음계 경과음과 화음 바깥의 긴장음을 촘촘히 넣고, 음들을 이어 불다가 특정 음만 세게 찍었다. 주법 테스트에서 이 틀로 비밥 알토의 프레이징을 들어 본다." },
+      { "instrument": "trumpet", "test": "register", "ko": "길레스피의 트럼펫은 높은 음역의 빠른 질주와 날카로운 어택으로 비밥 트럼펫의 기준이 되었다. 「Salt Peanuts」(1945)처럼 고음역에서 빠르게 달리는 소리가 이 틀로 살아나는지 확인한다." },
+      { "instrument": "drum-kit", "test": "role", "ko": "클라크는 박을 큰북에서 라이드 심벌로 옮기고 큰북을 불규칙한 bombs로 써서, 드럼을 시간을 지키는 장치에서 독주자와 대화하는 악기로 바꾸었다." },
+      { "instrument": "drum-kit", "test": "timbre", "ko": "로치는 빠른 템포에서도 심벌과 북의 음색을 정교하게 나누어 드럼 독주를 선율처럼 짰다. 이 틀로 만든 드럼 독주에서 심벌과 북의 색이 또렷이 갈리는지 듣는다." },
+      { "instrument": "piano", "test": "role", "ko": "파웰은 오른손으로 관악기 선율 같은 빠른 단선율을 치고 왼손으로 근음과 7도 같은 몇 음만 짧게 짚어 비밥 피아노의 기본을 만들었다." },
+      { "instrument": "upright-bass", "test": "role", "ko": "비밥의 베이스는 한 박에 한 음씩 걷는 선으로 빠르게 바뀌는 화음을 그린다. 이 틀로 만든 베이스 독주가 박을 지키면서 화음의 흐름을 들려주는지 확인한다." }
+    ],
+    "instruments": ["alto-sax", "trumpet", "upright-bass", "drum-kit", "piano"],
+    "prompts": [
+      {
+        "id": "bebop-quintet",
+        "title": "비밥 5중주: head, 알토 독주, head",
+        "mode": "custom",
+        "instrument": "alto-sax",
+        "style": "Fast mid-1940s bebop quintet in a small New York jazz club, urgent, brilliant and restless. Only an alto saxophone, a trumpet, piano, upright bass and drums are playing. Alto saxophone and trumpet state an angular unison head; then the alto solos in rapid swung eighth-note lines full of chromatic enclosures, chromatic passing tones and flatted fifths over fast-moving changes. The drummer keeps crisp ride-cymbal time with unpredictable bass drum bombs, the bass walks a note on every beat, and the piano comps with short, jagged chords. The unison head returns to close. Dry, close 1940s mono recording. Instrumental, very fast, around 240 BPM.",
+        "ko": "1940년대 중반 뉴욕의 작은 재즈 클럽에서 연주하는 빠른 비밥 5중주를 다급하고 찬란하며 들뜬 분위기로 요청한다. 알토 색소폰, 트럼펫, 피아노, 업라이트 베이스, 드럼만 연주한다. 알토 색소폰과 트럼펫이 각진 주제(head)를 유니즌으로 부른 뒤, 알토가 빠르게 바뀌는 화음 위에서 빠른 swing 8분음표 선율로 독주하며, 그 선율에 목표하는 화음음을 위아래에서 감싸며 들어가는 chromatic enclosure, 반음계 경과음, 반음 내린 5도(flatted fifth)를 가득 담는다. 드러머는 라이드 심벌로 또렷하게 박을 지키며 그 사이에 예측할 수 없는 큰북 bombs를 넣고, 베이스는 매 박 한 음씩 걷고, 피아노는 짧고 각진 화음으로 comping한다. 마지막에 유니즌 주제가 돌아와 곡을 닫는다. 건조하고 가까운 1940년대 모노 음향으로 녹음하고, 템포는 아주 빠른 약 240 BPM 이다.",
+        "exclude": "vocals, singing, scat, big band, string section, electric guitar, electric bass, organ, synth pads, easy listening, modern pop production, trap hi-hats, EDM drops, autotune, rock backbeat",
+        "lyrics": "[Instrumental]\n[Head: alto sax and trumpet in unison]\n[Alto sax solo]\n[Alto sax solo, second chorus]\n[Head out: unison]\n[End]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 head-solos-head 형식을 지시한다. 알토 색소폰과 트럼펫이 유니즌으로 부르는 주제, 알토 색소폰 독주의 첫 코러스와 둘째 코러스, 다시 유니즌으로 돌아오는 주제, 끝맺음 순서다."
+      },
+      {
+        "id": "bebop-blues-studio",
+        "title": "F 비밥 블루스 12마디 (Studio · 코드 랩)",
+        "mode": "studio",
+        "instrument": "piano",
+        "bpm": 160,
+        "key": "F major",
+        "style": "Generate a solo 1940s bebop jazz piano audio stem that plays this MIDI clip exactly, keeping every chord, note and rhythm as written, with a dry, warm small-club piano tone, crisp short attacks, a light touch and almost no sustain pedal, recorded close in a small room, with no other instruments.",
+        "ko": "1940년대 비밥 재즈 피아노 한 대의 오디오 스템을 만들어 이 MIDI 클립을 정확히 연주하게 요청한다. 모든 코드, 음, 리듬은 적힌 그대로 지킨다. 작은 클럽의 건조하고 따뜻한 피아노 음색, 또렷하고 짧은 어택, 가벼운 터치, 거의 쓰지 않는 지속 페달을 요구한다. 작은 방에서 가깝게 녹음하고, 다른 악기는 넣지 않는다.",
+        "chart": {
+          "key": "F major",
+          "meter": "4/4",
+          "bpm": 160,
+          "progression": "F7 | Bb7 | F7 | Cm7 F7 | Bb7 | Bdim7 | F7 | Am7 D7 | Gm7 | C7 | F7 D7 | Gm7 C7",
+          "ko": "F장조의 12마디 비밥 블루스다. 블루스의 뼈대인 F7(I7), Bb7(IV7), C7(V7) 사이에 ii–V와 secondary dominant를 끼워 화음을 촘촘하게 다시 짰다. 둘째 마디는 Bb7로 잠깐 다녀오고, 넷째 마디의 Cm7 F7은 다섯째 마디 Bb7을 향하는 ii–V이며, 여섯째 마디의 Bdim7은 베이스를 Bb에서 B로 반음 올려 일곱째 마디의 F7로 잇는 경과 화음이다. 여덟째 마디의 Am7 D7은 아홉째 마디 Gm7을 향하는 ii–V이고, 그 D7이 Gm7의 secondary dominant다. 아홉째와 열째 마디의 Gm7 C7은 으뜸으로 돌아가는 ii–V이고, 마지막 두 마디의 F7 D7과 Gm7 C7은 다음 바퀴의 첫 마디로 넘겨주는 turnaround다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "modal-jazz",
+    "unit": "jazz",
+    "order": 3,
+    "title": "모달 재즈와 쿨: 적은 음, 넓은 공간",
+    "who": "Miles Davis, Bill Evans, John Coltrane",
+    "period": "1949–1965년",
+    "concept": "비밥의 빠르고 뜨거운 소리 뒤에 재즈는 차분한 음색과 정교한 편곡을 앞세운 cool jazz와, 빠르게 바뀌는 화음 대신 하나의 선법 위에 오래 머무는 modal jazz로 넓어졌다. 「So What」은 D Dorian 16마디, 반음 높은 E♭ Dorian 8마디, 다시 D Dorian 8마디로 된 32마디 AABA 형식이고, 피아노와 관악기는 완전4도 셋 위에 장3도를 얹은 So What chord로 베이스의 주제에 대답한다. Dorian mode는 단음계의 여섯째 음을 올린 선법이라 단조의 어둠과 밝은 여섯째 음이 섞인 중간색을 내고, 4도로 쌓은 quartal voicing은 장조인지 단조인지 덜 분명해 열린 소리를 낸다. 빌 에반스는 근음을 베이스에게 맡기고 3도·7도·확장음으로 화음을 짚는 rootless voicing을 퍼뜨렸고, 그의 트리오는 베이스와 드럼이 독주자와 동시에 대화하는 interplay를 보여 주었다. 같은 시기 콜트레인은 장3도 간격의 세 조를 빠르게 오가는 Coltrane changes와 음을 빽빽하게 쏟아 내는 sheets of sound로 정반대의 극단을 열었다.",
+    "property": "데이비스는 Harmon mute의 가운데 관(stem)을 빼고 마이크에 아주 가까이 대고 불어, 가늘고 금속적이면서도 속삭이듯 친밀한 소리를 자기 목소리로 삼았다. 피아노의 근음 없는 화음과 4도 화음, 드럼의 브러시와 심벌은 음을 줄이고 공간을 넓혀, 적은 음과 긴 침묵이 분위기를 만들게 했다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "모달 재즈와 쿨: 마일스 데이비스·빌 에반스·콜트레인" },
+      { "file": "02_화성과_대위법.md", "section": "재즈 화성" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "트럼펫 (trumpet)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "업라이트 베이스 (upright-bass)" }
+    ],
+    "listen": [
+      {
+        "title": "So What (Kind of Blue, 1959)",
+        "by": "Miles Davis",
+        "why": "베이스가 부르는 짧은 주제에 피아노와 관악기가 4도 화음 두 개로 대답하는 첫머리를 듣는다. D Dorian에서 E♭ Dorian으로 반음 올라가는 브리지에서 소리의 색이 어떻게 바뀌는지 확인한다."
+      },
+      {
+        "title": "Blue in Green (Kind of Blue, 1959)",
+        "by": "Miles Davis and Bill Evans",
+        "why": "10마디의 짧은 순환 위에서 약음 트럼펫과 근음 없는 피아노가 아주 느리고 조용하게 대화한다. 작곡자는 데이비스로 표기되었지만, 빌 에반스가 썼거나 함께 썼다고 보는 견해가 많다."
+      },
+      {
+        "title": "Gloria's Step (Sunday at the Village Vanguard, 1961)",
+        "by": "Bill Evans Trio",
+        "why": "라파로의 베이스가 박을 걷는 대신 높은 음역으로 올라가 피아노에 응답하고, 모션의 브러시와 심벌이 시간을 흐리게 칠하는 interplay를 듣는다."
+      },
+      {
+        "title": "Giant Steps (1960)",
+        "by": "John Coltrane",
+        "why": "장3도 간격의 세 조를 빠르게 오가는 Coltrane changes 위에서 테너 색소폰이 숨 쉴 틈 없이 음을 쏟아 내는 sheets of sound를 듣는다. 화음이 오래 머무는 모달 재즈와 정반대의 극단이다."
+      },
+      {
+        "title": "My Favorite Things (1961)",
+        "by": "John Coltrane",
+        "why": "소프라노 색소폰이 단조와 장조의 긴 vamp 위에서 최면 같은 즉흥을 펼친다. 타이너의 4도 화음 반복과 존스의 셋잇단음 polyrhythm이 만드는 소용돌이를 듣는다."
+      }
+    ],
+    "listenFor": [
+      "화음이 몇 마디 동안 바뀌지 않고 머무는지 세어 보고, 반음 올라가는 브리지가 나올 때 소리의 색이 어떻게 바뀌는지 듣는다.",
+      "stemless Harmon mute를 낀 트럼펫의 가늘고 금속적인 속삭임을 열린 트럼펫 소리와 비교한다.",
+      "피아노 화음에서 근음이 들리는지, 베이스가 근음을 맡는지 확인하고, 베이스와 드럼이 반주만 하는지 독주자와 대화하는지 듣는다.",
+      "Suno 결과가 현대 스무드 재즈처럼 매끈한 리버브와 일렉트릭 악기로 흐르지 않았는지, 드럼이 브러시 대신 스틱으로 백비트를 세게 치지 않는지 확인한다. 약음 트럼펫이 열린 트럼펫이나 색소폰으로 바뀌지 않았는지도 듣는다."
+    ],
+    "frame": {
+      "en": "late-1950s cool modal jazz: an unhurried, spacious piece that rests on one Dorian mode for many bars and then shifts up a half step, few notes and long silences, open quartal and rootless harmonic colors implied rather than spelled out, soft floating swing, an intimate, melancholy late-night mood, warm close-miked late-1950s studio sound",
+      "ko": "1950년대 말의 서늘한 모달 재즈다. 서두르지 않는 넉넉한 곡이 한 Dorian 선법 위에 여러 마디 머물다 반음 위로 옮겨 가고, 음은 적고 침묵은 길다. 4도로 쌓거나 근음을 뺀 열린 화음의 색을 다 짚지 않고 암시하며, 부드럽게 떠 있는 swing, 친밀하고 쓸쓸한 깊은 밤의 분위기, 가까이 잡은 따뜻한 1950년대 말 스튜디오 음향을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "trumpet", "test": "timbre", "ko": "데이비스는 「'Round About Midnight」(1957)에서 Harmon mute의 stem을 빼고 마이크 가까이 불어, 속삭이듯 작고 금속성으로 웅웅거리는 소리를 자기 목소리로 삼았다. 음색 테스트에서 이 틀로 stemless Harmon mute의 색을 들어 본다." },
+      { "instrument": "upright-bass", "test": "role", "ko": "체임버스는 「So What」(1959)에서 베이스로 주제를 내놓고 피아노와 관악이 대답하게 했고, 라파로는 빌 에반스 트리오에서 박을 걷는 대신 피아노와 대등하게 선율로 대화했다. 이 틀로 베이스가 반주를 넘어 주제와 대화를 맡는지 확인한다." },
+      { "instrument": "piano", "test": "timbre", "ko": "빌 에반스의 rootless voicing은 근음을 베이스에게 맡기고 3도, 7도, 확장음만 짚어 맑고 겹겹이 빛나는 화음을 만든다. 이 틀로 만든 피아노에서 화음이 가볍고 투명하게 들리는지 듣는다." },
+      { "instrument": "drum-kit", "test": "role", "ko": "모션은 빌 에반스 트리오에서 브러시와 심벌로 시간을 흐리게 칠해, 드럼이 박을 세는 대신 공간의 색을 맡게 했다." }
+    ],
+    "instruments": ["trumpet", "tenor-sax", "piano", "upright-bass", "drum-kit"],
+    "prompts": [
+      {
+        "id": "dorian-vamp-muted",
+        "title": "Dorian vamp: stemless Harmon mute와 4도 화음",
+        "mode": "custom",
+        "instrument": "trumpet",
+        "style": "Cool late-1950s modal jazz in a thirty-two-bar AABA form, calm, spacious and nocturnal. Only a trumpet with a stemless Harmon mute, piano, upright bass and drums played with brushes are playing. The bass states a short questioning theme and the piano answers with two open quartal chords; the tune rests on a D Dorian vamp for sixteen bars, rises a half step to E-flat Dorian for the eight-bar bridge, then returns to D Dorian. The muted trumpet plays sparse, lyrical phrases close to the microphone, leaving long silences, while the brushes float soft swing time on the snare. Warm, intimate late-1950s studio recording. Instrumental, medium swing, around 136 BPM.",
+        "ko": "1950년대 말의 서늘한 모달 재즈를 32마디 AABA 형식으로, 차분하고 넉넉하며 밤의 분위기로 요청한다. stemless Harmon mute를 낀 트럼펫, 피아노, 업라이트 베이스, 브러시로 치는 드럼만 연주한다. 베이스가 묻는 듯한 짧은 주제를 내놓으면 피아노가 4도로 쌓은 열린 화음 두 개로 대답하고, 곡은 D Dorian vamp에 16마디 머문 뒤 8마디 브리지에서 반음 위 E♭ Dorian으로 올라갔다가 D Dorian으로 돌아온다. 약음 트럼펫은 마이크 가까이에서 성기고 서정적인 악구를 불며 긴 침묵을 남기고, 브러시는 작은북 위에서 부드럽게 떠 있는 swing 박을 흘린다. 따뜻하고 친밀한 1950년대 말 스튜디오 음향으로 녹음하고, 템포는 보통 빠르기 swing의 약 136 BPM 이다.",
+        "exclude": "vocals, singing, saxophone, electric guitar, electric bass, organ, synth pads, strings, easy listening, modern pop production, trap hi-hats, EDM drops, autotune, rock backbeat"
+      },
+      {
+        "id": "rootless-trio-ballad",
+        "title": "피아노 트리오 발라드: rootless voicing과 interplay",
+        "mode": "custom",
+        "instrument": "piano",
+        "style": "Intimate live jazz piano trio ballad from the early 1960s, tender, introspective and luminous. Only a piano, an upright bass and drums played with brushes are playing. The piano voices lush, impressionistic rootless chords built from thirds, sevenths and upper extensions, leaving the roots to the bass, and moves through smooth ii-V-I progressions beneath a lyrical, unhurried melody. The bass does more than walk: it answers the piano with melodic phrases high in its range, and the drums color the time with soft brushes and cymbal swells, so the three converse as equals. Small club with a quiet audience, warm close miking. Instrumental, slow ballad, around 66 BPM.",
+        "ko": "1960년대 초 라이브 재즈 피아노 트리오의 발라드를 다정하고 내성적이며 맑게 빛나는 분위기로 요청한다. 피아노, 업라이트 베이스, 브러시로 치는 드럼만 연주한다. 피아노는 3도, 7도, 확장음으로 쌓고 근음은 베이스에게 맡기는 풍성하고 인상주의적인 rootless voicing으로 화음을 짚으며, 서정적이고 서두르지 않는 선율 아래에서 매끄러운 ii–V–I 진행을 지나간다. 베이스는 걷기만 하지 않고 높은 음역의 선율적인 악구로 피아노에 대답하며, 드럼은 부드러운 브러시와 부풀어 오르는 심벌로 시간을 칠해, 세 악기가 대등하게 대화하게 한다. 조용한 청중이 있는 작은 클럽에서 따뜻하게 가까이 잡아 녹음하고, 템포는 느린 발라드의 약 66 BPM 이다.",
+        "exclude": "vocals, singing, saxophone, trumpet, electric guitar, electric bass, strings, organ, synth pads, easy listening, modern pop production, trap hi-hats, EDM drops, autotune"
+      },
+      {
+        "id": "dorian-vamp-studio",
+        "title": "32마디 Dorian vamp (Studio · 코드 랩)",
+        "mode": "studio",
+        "instrument": "piano",
+        "bpm": 136,
+        "key": "D minor",
+        "style": "Generate a solo cool late-1950s modal jazz piano audio stem that plays this MIDI clip exactly, keeping every chord, note and rhythm as written, with a soft, round touch, light sustain pedal, an open, airy tone and a warm, intimate late-1950s studio sound, with no other instruments.",
+        "ko": "1950년대 말 서늘한 모달 재즈 피아노 한 대의 오디오 스템을 만들어 이 MIDI 클립을 정확히 연주하게 요청한다. 모든 코드, 음, 리듬은 적힌 그대로 지킨다. 부드럽고 둥근 터치, 가볍게 쓰는 지속 페달, 열리고 공기 같은 음색, 따뜻하고 친밀한 1950년대 말 스튜디오 음향을 요구하고, 다른 악기는 넣지 않는다.",
+        "chart": {
+          "key": "D minor",
+          "meter": "4/4",
+          "bpm": 136,
+          "progression": "Dm7 | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | Ebm7 | % | % | % | % | % | % | % | Dm7 | % | % | % | % | % | % | %",
+          "ko": "D Dorian 16마디, 반음 높은 E♭ Dorian 8마디, 다시 D Dorian 8마디로 된 32마디 AABA 틀이다. 각 선법을 m7 화음 하나로 적고 마디마다 다시 치게 했으므로, 화음의 이름은 17마디와 25마디에서만 바뀐다. 코드 랩의 조에는 major와 minor만 있어 D minor로 두지만, 이 진행의 색은 단음계의 여섯째 음을 올린 Dorian에서 나온다. 화음이 오래 머무는 동안 귀가 따라갈 것은 화음의 끌림이 아니라 넓은 공간과, 반음 위로 옮겨 갈 때 바뀌는 색이다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "funk-rhythm-section",
+    "unit": "jazz",
+    "order": 4,
+    "title": "펑크의 리듬 섹션: the One과 맞물리는 짧은 음형",
+    "who": "James Brown, Clyde Stubblefield, Bootsy Collins, Larry Graham, Stevie Wonder, Herbie Hancock, The Meters",
+    "period": "1960년대 중반–1970년대",
+    "concept": "1960년대와 1970년대의 소울과 funk에서 음악의 중심은 선율과 화성에서 리듬 섹션의 groove로 옮겨 갔다. 브라운은 R&B가 강조하던 둘째 박과 넷째 박의 backbeat 대신 마디의 첫 박, 곧 the One에 모든 악기의 힘을 모았고, 화음은 하나나 둘을 오래 반복하는 vamp와 9화음 같은 밝고 긴장된 확장 화음으로 줄었다. 드럼, 전기 베이스, 전기 기타, 건반, 관악 섹션은 16분음표 격자 위에서 엇박에 놓인 짧은 음형을 하나씩 맡아, 서로의 빈자리를 채우며 맞물리는 interlocking parts를 이룬다. 다른 악기가 빠지고 드럼만 남는 break는 뒤에 힙합의 샘플링과 DJ 문화가 출발한 자리가 되었다.",
+    "property": "펑크는 Clavinet의 짧고 튕기는 어택, Rhodes의 종소리와 세게 칠 때의 bark, 엄지로 때리고 손가락으로 튕기는 슬랩 베이스, 강한 백비트 사이의 여린 ghost note처럼 악기마다 다른 어택과 감쇠, 그리고 음과 음 사이의 침묵을 그루브의 재료로 썼다. 관악 섹션과 기타마저 선율 대신 짧은 찌르기(stab)와 뮤트한 줄 위의 짧은 긁기(chicken scratch)로 타악기처럼 쓰였다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "펑크와 소울의 리듬 섹션" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "리듬·박자·템포" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "드럼 키트 (drum-kit)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "일렉트릭 베이스 (electric-bass)" }
+    ],
+    "listen": [
+      {
+        "title": "Cold Sweat (1967)",
+        "by": "James Brown",
+        "why": "화음이 거의 바뀌지 않는 대신 모든 악기가 첫 박에 힘을 모았다가 사이 공간을 짧은 음으로 채운다. 관악의 짧은 찌르기와 기타의 짧은 긁기가 베이스와 드럼 사이에 박히는 자리를 듣는다."
+      },
+      {
+        "title": "Funky Drummer (1970)",
+        "by": "James Brown (드럼 Clyde Stubblefield)",
+        "why": "다른 악기가 빠진 짧은 구간에서 드럼 혼자 그루브를 연주한다. 강한 백비트 사이를 채우는 아주 여린 ghost note를 찾는다."
+      },
+      {
+        "title": "Superstition (1972)",
+        "by": "Stevie Wonder",
+        "why": "드럼 다음에 들어오는 Clavinet 리프는 여러 파트를 겹쳐 녹음한 것이다. 16분음표로 짧게 끊어 맞물리는 튕기는 소리가 펑크 리듬 기타 같은 그루브를 건반에서 만드는 방식을 듣는다."
+      },
+      {
+        "title": "Chameleon (Head Hunters, 1973)",
+        "by": "Herbie Hancock",
+        "why": "곡을 여는 베이스 라인은 ARP Odyssey 신시사이저로 연주되었다. 그 굵고 끈적한 신스 베이스 위로 Rhodes와 Clavinet이 그루브를 쌓는 과정을 듣는다."
+      },
+      {
+        "title": "Cissy Strut (1969)",
+        "by": "The Meters",
+        "why": "드럼, 베이스, 기타, 오르간이 서로 비워 둔 자리를 채우는 듬성듬성한 그루브를 듣는다. 음이 적을수록 각 음의 어택과 그 사이의 침묵이 또렷해진다."
+      }
+    ],
+    "listenFor": [
+      "마디의 첫 박에 모든 악기의 힘이 모이는지, 그 느낌이 둘째와 넷째 박의 backbeat와 어떻게 다른지 몸으로 확인한다.",
+      "드럼, 베이스, 기타, 건반, 관악을 한 번에 하나씩 따라가며, 각 악기가 맡은 짧은 음형이 다른 악기의 빈자리를 어떻게 채우는지 듣는다.",
+      "강한 백비트 사이에서 들릴 듯 말 듯한 ghost note를 찾고, Clavinet의 짧은 튕김과 Rhodes의 종소리 같은 울림이 어택과 감쇠에서 어떻게 다른지 비교한다.",
+      "Suno 결과의 드럼이 격자에 딱 맞춘 현대 드럼 머신이나 트랩 하이햇으로 바뀌지 않았는지, 1970년대 녹음의 건조하고 가까운 드럼과 연주자의 미세한 흔들림이 살아 있는지 확인한다. 관악이 짧은 찌르기 대신 긴 선율을 부르고 있지 않은지도 듣는다."
+    ],
+    "frame": {
+      "en": "late-1960s and 1970s funk: a tight one- or two-chord groove that puts all its weight on the first beat of the bar, short syncopated figures on a sixteenth-note grid, crisp attacks and deliberate silences between notes, soft ghost notes between hard accents, bright ninth-chord color wherever the instrument plays chords, dry, close 1970s studio sound",
+      "ko": "1960년대 말과 1970년대의 펑크다. 화음 하나나 둘로 된 빈틈없는 그루브가 마디의 첫 박(the One)에 모든 무게를 싣고, 16분음표 격자 위의 짧은 엇박 음형이 이어진다. 또렷한 어택과 음 사이의 의도된 침묵, 강한 강세 사이의 여린 ghost note를 쓰고, 화음을 내는 악기라면 밝은 9화음의 색을 더하며, 건조하고 가까운 1970년대 스튜디오 음향을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "drum-kit", "test": "role", "ko": "스터블필드는 「Funky Drummer」(1970)에서 스네어의 아주 여린 ghost note와 엇박 킥을 섞은 16분음표 그루브를 연주했고, 이 break는 힙합에서 가장 많이 샘플링된 드럼 패턴의 하나가 되었다. 이 틀로 만든 드럼에서 강한 백비트 사이의 ghost note가 들리는지 확인한다." },
+      { "instrument": "electric-bass", "test": "articulation", "ko": "그레이엄은 「Thank You (Falettinme Be Mice Elf Agin)」(1969)에서 엄지로 현을 쳐 킥 드럼을, 손가락으로 현을 잡아채 스네어를 대신했고, 이것이 slap 주법이 되었다. 주법 테스트에서 이 틀로 '퉁'과 '딱'이 드럼처럼 리듬을 짜는 소리를 들어 본다." },
+      { "instrument": "electric-bass", "test": "role", "ko": "콜린스는 「Get Up (I Feel Like Being a) Sex Machine」(1970)에서 마디의 첫 박을 세게 찍고 나머지를 짧은 음과 쉼으로 비워, 펑크의 그루브가 the One을 중심으로 돌게 했다." },
+      { "instrument": "clavinet", "test": "articulation", "ko": "원더는 「Superstition」(1972)에서 여러 클라비넷 파트를 겹쳐 녹음하고, 16분음표로 짧게 끊어 맞물리는 리프로 펑크 리듬 기타 같은 그루브를 건반에서 만들었다." },
+      { "instrument": "horn-section", "test": "role", "ko": "브라운의 밴드는 「Cold Sweat」(1967)에서 혼 섹션을 선율보다 타악기처럼 써서, 짧게 끊은 화음을 리듬의 빈 곳에 정확히 꽂았다. 이 틀로 만든 혼 섹션이 긴 선율 대신 짧은 타격을 맡는지 확인한다." },
+      { "instrument": "horn-section", "test": "articulation", "ko": "타워 오브 파워의 혼 섹션은 「What Is Hip?」(1973)에서 빠른 16분음표 리프를 짧게 끊어 정확히 맞추는 연주로 펑크 혼의 기준을 세웠다. 리프의 마지막 음이 모든 악기에서 같은 순간에 끊기는지 듣는다." },
+      { "instrument": "electric-guitar", "test": "role", "ko": "로저스는 「Le Freak」(1978)에서 깨끗한 톤의 16분음표 커팅으로 기타를 화음보다 리듬을 새기는 타악기로 썼다. 왼손으로 현을 살짝 막아 나는 '칙칙' 소리와 화음이 번갈아 나는 리듬을 이 틀로 들어 본다." },
+      { "instrument": "rhodes", "test": "timbre", "ko": "원더는 「You Are the Sunshine of My Life」(1972)를 로즈 화음으로 열어, 어쿠스틱 피아노보다 둥글고 종소리 같은 음색을 소울 팝의 중심에 놓았다. 세게 치면 bark라는 거친 소리가 난다는 점도 이 틀로 함께 들어 본다." }
+    ],
+    "instruments": ["drum-kit", "electric-bass", "clavinet", "rhodes", "electric-guitar", "horn-section"],
+    "prompts": [
+      {
+        "id": "funk-on-the-one",
+        "title": "the One 위의 펑크 그루브: 악기가 하나씩 들어온다",
+        "mode": "custom",
+        "instrument": "drum-kit",
+        "style": "Tight late-1960s to early-1970s funk groove on a single dominant ninth chord, raw, sweaty and hypnotic. Only a drum kit, electric bass, electric guitar, clavinet and a horn section of trumpets and saxophones are playing. Every part is a short interlocking figure on a sixteenth-note grid, with all the weight on the first beat of the bar: the drums play a crisp backbeat with soft ghost notes on the snare, the fingered bass hits hard on the downbeat and then leaves space, the guitar scratches muted ninth chords, the clavinet answers with a syncopated staccato riff, and the horns punch short stabs. Dry, close vintage studio recording. Instrumental, around 108 BPM.",
+        "ko": "1960년대 말에서 1970년대 초의 빈틈없는 펑크 그루브를 딸림9화음 하나 위에서, 거칠고 땀에 젖은 듯하며 최면 같은 분위기로 요청한다. 드럼 키트, 일렉트릭 베이스, 일렉트릭 기타, 클라비넷, 트럼펫과 색소폰으로 된 혼 섹션만 연주한다. 모든 파트는 16분음표 격자 위에서 짧게 맞물리는 음형이고, 무게는 모두 마디의 첫 박에 떨어진다. 드럼은 스네어의 여린 ghost note를 섞은 또렷한 백비트를 치고, 손가락으로 치는 베이스는 첫 박을 세게 찍은 뒤 공간을 비우며, 기타는 뮤트한 줄 위로 9화음을 긁고, 클라비넷은 엇박의 짧은 staccato 리프로 대답하고, 혼 섹션은 짧은 찌르기를 꽂는다. 건조하고 가까운 빈티지 스튜디오 음향으로 녹음하고, 템포는 약 108 BPM 이다.",
+        "exclude": "vocals, singing, shouting, rap, synth bass, synthesizer, synth pads, strings, drum machine, electronic drums, trap hi-hats, EDM drops, autotune, modern pop production, heavy distortion",
+        "lyrics": "[Instrumental]\n[Drums alone: ghost-note groove]\n[Bass enters on the One]\n[Guitar enters: scratchy ninth chords]\n[Clavinet enters]\n[Full groove with horn stabs]\n[Break: drums only]\n[Full groove returns]\n[End]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 악기를 하나씩 쌓아 interlocking parts를 귀로 나눠 듣게 한다. ghost note가 든 드럼 혼자의 그루브, the One에 들어오는 베이스, 뮤트한 9화음을 긁는 기타, 클라비넷, 짧은 관악 찌르기가 더해진 전체 그루브, 드럼만 남는 break, 다시 전체 그루브, 끝맺음 순서다."
+      },
+      {
+        "id": "jazz-funk-synth-bass",
+        "title": "재즈 펑크: 신시사이저 베이스와 Rhodes",
+        "mode": "custom",
+        "instrument": "rhodes",
+        "style": "Early-1970s jazz-funk, cool, sly and deeply grooving. Only a monophonic analog synth bass, a Rhodes electric piano, a clavinet and a drum kit are playing. A fat, squelchy synth bass line repeats a syncopated riff over a two-chord vamp, the drums lay down a tight sixteenth-note groove with ghost notes, and the clavinet chops short, muted chords; the Rhodes plays warm, bell-like extended chords that bark when struck hard on the accents, then takes a relaxed, bluesy solo over the vamp. Warm, dry 1970s studio sound. Instrumental, around 96 BPM.",
+        "ko": "1970년대 초의 재즈 펑크를 서늘하고 능청스러우며 깊게 그루브하는 분위기로 요청한다. 모노포닉 아날로그 신스 베이스, Rhodes 일렉트릭 피아노, 클라비넷, 드럼 키트만 연주한다. 굵고 꿀렁거리는 신스 베이스 라인이 두 화음의 vamp 위에서 엇박 리프를 되풀이하고, 드럼은 ghost note가 든 빈틈없는 16분음표 그루브를 깔며, 클라비넷은 뮤트한 짧은 화음을 잘게 끊어 친다. Rhodes는 따뜻하고 종 같은 확장 화음을 치다가 강세에서 세게 치면 bark를 내고, 이어 vamp 위에서 느긋하고 블루지한 독주를 한다. 따뜻하고 건조한 1970년대 스튜디오 음향으로 녹음하고, 템포는 약 96 BPM 이다.",
+        "exclude": "vocals, singing, rap, bass guitar, horn section, saxophone, guitar, strings, synth pads, modern drum machine, trap hi-hats, EDM drops, autotune, modern pop production"
+      },
+      {
+        "id": "funky-break-loop",
+        "title": "펑키 드럼 브레이크 두 마디 (Sounds Loop)",
+        "mode": "loop",
+        "instrument": "drum-kit",
+        "bpm": 100,
+        "style": "A seamless 2-bar loop of a funky drum break on a dry, close-miked 1970s acoustic drum kit: a tight sixteenth-note groove with a crisp backbeat on the snare, very soft ghost notes on the snare between the accents, syncopated off-beat kick drums, and steady closed hi-hats with one open hi-hat at the end of the second bar, played by a human drummer with a slight push and pull against the grid, no other instruments.",
+        "ko": "1970년대의 건조하게 가까이 잡은 어쿠스틱 드럼 키트로 펑키한 드럼 브레이크 두 마디를 끊김 없이 반복되는 루프로 요청한다. 스네어의 또렷한 백비트, 강세 사이 스네어의 아주 여린 ghost note, 엇박에 놓인 킥, 고르게 닫힌 하이햇과 둘째 마디 끝에서 한 번 열리는 하이햇으로 빈틈없는 16분음표 그루브를 짠다. 사람 드러머가 격자에 맞서 살짝 밀고 당기며 치게 하고, 다른 악기는 넣지 않는다."
+      }
+    ]
+  },
+  {
+    "id": "musique-concrete-tape",
+    "unit": "electronic-film",
+    "order": 1,
+    "title": "구체음악과 초기 전자음악: 테이프가 악기가 되다",
+    "who": "Pierre Schaeffer, Karlheinz Stockhausen, Edgard Varèse, Delia Derbyshire, The Beatles",
+    "period": "1948–1960년대",
+    "concept": "1948년 파리의 방송 기술자 셰페르는 기차 소리를 녹음해 자르고 반복하고 이어 붙인 「Étude aux chemins de fer」를 라디오로 내보내고, 녹음된 실제 소리로 만든 이런 음악을 musique concrète라고 불렀다. 쾰른의 WDR 스튜디오는 반대로 사인파 발진기 같은 전자 장치로 소리를 처음부터 합성하는 elektronische Musik을 추구했고, 슈톡하우젠은 「Gesang der Jünglinge」에서 두 방향을 하나로 합쳤다. tape loop와 splicing은 테이프를 고리로 이어 같은 소리를 반복하거나 잘라 붙여 새 순서를 만드는 기법이고, 테이프 속도를 바꾸면 음높이와 길이가 함께 바뀐다. 셰페르가 제안한 reduced listening은 소리의 출처를 잊고 소리의 모양과 질감 자체를 듣는 방식이다. 신시사이저가 나오기 전 BBC Radiophonic Workshop의 더비셔는 「Doctor Who」 주제곡을 음 하나하나 테이프로 자르고 붙이고 속도를 바꾸어 만들었고, 건반마다 녹음 테이프를 재생하는 Mellotron은 1960년대 록에 유령 같은 플루트와 현의 소리를 들여왔다.",
+    "property": "구체음악과 초기 전자음악은 녹음 매체 자체를 악기로 삼아, 테이프를 자르고 고리로 잇고 속도를 바꾸어 소리의 음높이, 길이, 어택을 다시 빚었다. Mellotron은 한 음을 약 8초까지만 지속하는 테이프와 그 속도가 흔들리며 만드는 일렁임을, 실제 악기와 다른 유령 같은 음색으로 썼다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "구체음악과 초기 전자음악" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "엔벨로프와 잔향" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "멜로트론 (mellotron)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "전자악기의 음색 설계" }
+    ],
+    "listen": [
+      {
+        "title": "Étude aux chemins de fer (1948)",
+        "by": "Pierre Schaeffer",
+        "why": "증기기관차의 바퀴, 기적, 증기 소리가 반복되며 리듬이 된다. 셰페르는 처음에 테이프가 아니라 레코드판의 홈을 고리처럼 닫아 같은 소리를 돌렸다. 기차라는 출처를 잊고 소리의 모양과 리듬만 들어 본다."
+      },
+      {
+        "title": "Gesang der Jünglinge (1956)",
+        "by": "Karlheinz Stockhausen",
+        "why": "소년의 노랫소리를 녹음한 것과 전자적으로 합성한 소리가 섞여, 말소리와 음과 잡음이 하나의 연속선 위에 놓인다. 소년의 목소리가 전자음 속으로 녹아드는 순간을 찾는다."
+      },
+      {
+        "title": "Poème électronique (1958)",
+        "by": "Edgard Varèse",
+        "why": "브뤼셀 박람회 필립스관의 수백 개 스피커를 따라 공간을 움직이도록 만든 테이프 작품이다. 소음과 음과 목소리가 충돌하는 소리를 듣는다."
+      },
+      {
+        "title": "Doctor Who theme (1963)",
+        "by": "Ron Grainer 작곡, Delia Derbyshire 구현",
+        "why": "뜯은 줄의 소리, 백색 소음, 시험용 발진기의 음을 녹음한 뒤 음 하나하나를 테이프로 자르고 붙이고 속도를 바꾸어 만든 주제곡이다. 꿀렁거리는 베이스와 미끄러지는 선율이 모두 손으로 오린 테이프에서 나온다는 것을 알고 듣는다."
+      },
+      {
+        "title": "Strawberry Fields Forever (1967)",
+        "by": "The Beatles",
+        "why": "첫머리의 Mellotron 플루트는 실제 플루트보다 흐릿하고 흔들리는 소리로 곡의 몽환적인 색을 정한다. 음높이의 출렁임과 부드러운 어택을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "기차 소리의 출처를 잊고 소리의 모양, 리듬, 질감만 들을 수 있는지 시험한다. 셰페르는 이런 듣기를 reduced listening이라고 불렀다.",
+      "테이프나 고리의 속도가 바뀔 때 음높이와 길이가 함께 바뀌는지, 고리로 이은 소리가 어떻게 리듬이 되는지 듣는다.",
+      "Mellotron 플루트가 실제 플루트와 어떻게 다른지, 음높이의 출렁임과 흐릿한 어택을 비교한다.",
+      "Suno 결과가 현대 신시사이저와 EDM 드럼으로 다듬은 매끈한 전자음악으로 흐르지 않았는지 확인한다. 테이프 잡음, 잘라 붙인 이음매, 속도 변화가 들려야 하고, Mellotron 대신 깨끗한 디지털 플루트나 현이 나오지 않았는지도 듣는다."
+    ],
+    "frame": {
+      "en": "early tape-studio electronic music of the 1950s and 1960s: a sound shaped by hand on magnetic tape, short figures looped, spliced into new orders, slowed down and sped up so that pitch and length change together, simple sine-like oscillator tones, wobbling tape flutter, hiss and audible splices, an eerie, otherworldly mood, vintage mono broadcast sound",
+      "ko": "1950년대와 1960년대 초기 테이프 스튜디오의 전자음악이다. 소리는 자기 테이프 위에서 손으로 빚어지고, 짧은 음형이 고리로 반복되고, 새 순서로 잘라 붙여지고, 느려지고 빨라지며 음높이와 길이가 함께 바뀐다. 단순한 사인파 같은 발진기 음, 일렁이는 테이프 떨림, 쉬익 하는 잡음과 들리는 이음매, 섬뜩하고 이 세상 것이 아닌 분위기, 옛 모노 방송 음향을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "mellotron", "test": "timbre", "ko": "비틀스의 「Strawberry Fields Forever」(1967) 인트로에서 폴 매카트니가 연주한 멜로트론 플루트는 실제 플루트보다 흐릿하고 흔들리는 소리로 곡의 몽환적인 색을 정했다. 이 틀로 테이프 재생 음색의 흐릿한 어택과 출렁임을 들어 본다." },
+      { "instrument": "mellotron", "test": "role", "ko": "무디 블루스의 「Nights in White Satin」(1967)에서 핀더는 멜로트론 현으로 노래 아래를 두텁게 채워, 관현악 없이도 장대한 교향악적 록의 배경을 만들었다." },
+      { "instrument": "mellotron", "test": "dynamics", "ko": "킹 크림슨의 「Epitaph」(1969)는 멜로트론 현을 절정마다 크게 쌓아, 테이프 악기의 출렁이는 음정이 오히려 비장한 무게를 더하게 했다." },
+      { "instrument": "synth-lead", "test": "timbre", "ko": "더비셔가 테이프로 구현한 「Doctor Who」 주제곡(1963)의 미끄러지는 선율은 시험용 발진기의 단순한 음을 오리고 속도를 바꾸어 만든 소리다. 이 틀로 만든 신스 리드에서 사인파에 가까운 맑고 섬뜩한 음색이 들리는지 확인한다." }
+    ],
+    "instruments": ["mellotron", "synth-lead", "synth-pad"],
+    "prompts": [
+      {
+        "id": "railway-concrete-collage",
+        "title": "기차 소리의 구체음악 콜라주",
+        "mode": "custom",
+        "instrument": "synth-pad",
+        "style": "Musique concrète collage in the manner of a late-1940s and 1950s Paris radio studio, experimental, mechanical and hypnotic. Only recorded real-world sounds are used: steam locomotive wheels clattering over rail joints, hissing steam, whistles, clanking couplings and factory machines. Short fragments are looped as locked record grooves and tape loops into repeating rhythmic cells, spliced into new orders, sped up into high chatter, slowed down into deep rumbles and played backwards, so the ear hears the shape and rhythm of each sound rather than its source. Crackling vintage mono recording with tape hiss. Instrumental, free time.",
+        "ko": "1940년대 말과 1950년대 파리 방송 스튜디오 방식의 musique concrète 콜라주를 실험적이고 기계적이며 최면 같은 분위기로 요청한다. 녹음된 실제 소리만 쓰며, 그 소리는 이음매를 넘는 증기기관차 바퀴의 덜컹거림, 쉭쉭거리는 증기, 기적, 철컥거리는 연결기, 공장 기계 소리다. 짧은 조각들을 레코드판의 닫힌 홈과 tape loop로 반복해 리듬 단위로 만들고, 새 순서로 잘라 붙이고, 빠르게 돌려 높은 재잘거림으로, 느리게 돌려 깊은 웅웅거림으로 바꾸고, 거꾸로 재생해, 귀가 소리의 출처보다 소리 하나하나의 모양과 리듬을 듣게 한다. 지직거리는 옛 모노 녹음에 테이프 잡음을 두고, 박이 정해지지 않은 자유로운 시간으로 흐르게 한다.",
+        "exclude": "vocals, singing, melody instruments, piano, guitar, strings, orchestra, synthesizer, synth pads, drum kit, drum machine, steady beat, bass drop, EDM drops, ambient pad, cinematic score, modern pop production"
+      },
+      {
+        "id": "radiophonic-theme",
+        "title": "1960년대 라디오포닉 주제곡: 발진기와 테이프",
+        "mode": "custom",
+        "instrument": "synth-lead",
+        "style": "Early-1960s radiophonic electronic theme built entirely by hand in an early tape studio, eerie, propulsive and otherworldly. Only sine-wave test oscillators, filtered white noise and the recorded twang of a single plucked string are used. A galloping bass ostinato, assembled note by note from spliced tape, pulses under a high, gliding oscillator melody that swoops between notes with wide vibrato, while white-noise swooshes rise and fall like wind; every note is cut, joined and speed-changed on tape. Vintage mono broadcast sound with tape hiss. Instrumental, around 140 BPM.",
+        "ko": "1960년대 초 초기 테이프 스튜디오에서 전부 손으로 만든 라디오포닉 전자음악 주제곡을 섬뜩하고 앞으로 밀고 나가며 이 세상 것이 아닌 분위기로 요청한다. 사인파 시험용 발진기, 필터를 건 백색 소음, 뜯은 줄 하나를 녹음한 소리만 쓴다. 테이프를 잘라 붙여 음 하나하나 조립한 질주하는 베이스 ostinato가 박동하고, 그 위로 높은 발진기 선율이 넓은 비브라토와 함께 음 사이를 미끄러지며, 백색 소음의 쉭쉭거림이 바람처럼 오르내린다. 모든 음은 테이프로 자르고 잇고 속도를 바꾼 소리로 만든다. 쉬익 하는 테이프 잡음이 있는 옛 모노 방송 음향으로 녹음하고, 템포는 약 140 BPM 이다.",
+        "exclude": "vocals, singing, drum kit, drum machine, electric guitar, strings, orchestra, piano, polyphonic synth pads, supersaw, trap hi-hats, EDM drops, modern pop production"
+      },
+      {
+        "id": "tape-flute-intro",
+        "title": "사이키델릭 인트로: 테이프 재생 플루트",
+        "mode": "custom",
+        "instrument": "mellotron",
+        "style": "Late-1960s psychedelic rock intro, dreamy, hazy and slightly unsettling. At first only a Mellotron tape-replay keyboard playing its flute voice is heard; later a soft bass guitar and slow, heavy drums join. The Mellotron flute plays a gentle, wistful melody and wobbly chords whose pitch wavers with the tape's speed flutter, every note soft in the attack and held no longer than about eight seconds as the tape runs out, so it sounds ghostly rather than like a real flute. Warm late-1960s analog studio sound with a little tape saturation. Instrumental, around 84 BPM.",
+        "ko": "1960년대 말 사이키델릭 록의 인트로를 몽환적이고 흐릿하며 조금 불안한 분위기로 요청한다. 처음에는 플루트 음색을 내는 Mellotron 테이프 재생 건반만 들리고, 나중에 부드러운 베이스 기타와 느리고 무거운 드럼이 들어온다. Mellotron 플루트는 부드럽고 애틋한 선율과 흔들리는 화음을 연주하며, 그 음높이는 테이프의 속도 떨림에 따라 출렁인다. 모든 음은 어택이 부드럽고 테이프가 다 풀리므로 약 8초보다 길게 지속되지 않아, 실제 플루트가 아니라 유령 같은 소리로 들린다. 테이프 포화가 조금 섞인 따뜻한 1960년대 말 아날로그 스튜디오 음향으로 녹음하고, 템포는 약 84 BPM 이다.",
+        "exclude": "vocals, singing, orchestral woodwinds, orchestra, string section, synth pads, polyphonic synthesizer, drum machine, electronic drums, trap hi-hats, EDM drops, autotune, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "moog-synthesis",
+    "unit": "electronic-film",
+    "order": 2,
+    "title": "신시사이저의 시대: 음색을 설계하는 악기",
+    "who": "Robert Moog(악기 설계), Wendy Carlos, Tangerine Dream, Kraftwerk, Giorgio Moroder, Vangelis",
+    "period": "1960년대 중반–1980년대 초",
+    "concept": "1960년대 중반 모그와 부클라가 거의 같은 시기에 만든 voltage control 방식의 모듈러 신시사이저는 발진기, 필터, 증폭기, 엔벨로프 같은 모듈을 케이블로 이어 소리를 만들게 해, 음색을 악기에 고정된 성질에서 연주자가 설계하는 대상으로 바꾸었다. subtractive synthesis에서는 모든 배음을 담은 톱니파나 홀수 배음만 담은 사각파를 저역 통과 필터로 깎아 음색을 만들고, ADSR envelope가 소리의 시간 모양을, LFO가 주기적인 흔들림을 정한다. 카를로스의 「Switched-On Bach」(1968)는 한 번에 한 음만 내는 신시사이저로 바흐의 성부를 하나씩 녹음해 겹치며 성부마다 다른 음색을 설계해, 서로 다른 음색이 성부를 구별해 준다는 대위법의 원리를 전자음으로 실현했다. 그래서 푸가의 subject와 countersubject가 위아래 자리를 바꿔도 귀가 각 선을 놓치지 않는다. 1970년대에는 step sequencer가 짧은 음형을 기계적으로 반복하고 필터가 그 밝기를 천천히 바꾸는 베를린 학파의 소리, 시퀀서 베이스의 디스코, 표현력 있는 폴리포닉 신시사이저의 금관 같은 패드가 대중음악과 영화음악의 중심으로 들어왔다.",
+    "property": "신시사이저의 시대는 필터의 cutoff와 resonance, 엔벨로프의 attack과 release를 손잡이로 연속해서 움직여, 같은 음형을 밝게도 어둡게도, 뜯는 pluck에서 천천히 피어나는 pad로도 바꿀 수 있다는 전자음의 성질을 처음으로 작곡의 재료로 썼다. 모노포닉 리드의 glide와 피치 휠, 누르는 세기와 압력에 따라 음색이 변하는 폴리포닉 건반은 전자음에 손의 표현을 되돌려 주었다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "신시사이저의 시대" },
+      { "file": "02_화성과_대위법.md", "section": "푸가의 해부" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "전자악기의 음색 설계" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "신스 리드 (synth-lead)" }
+    ],
+    "listen": [
+      {
+        "title": "Switched-On Bach (1968)",
+        "by": "Wendy Carlos",
+        "why": "Brandenburg Concerto No. 3에서 성부들이 서로 다른 전자 음색으로 얽힌다. 음색이 성부를 구별하는 도구가 되는 방식을 듣는다."
+      },
+      {
+        "title": "Phaedra (1974)",
+        "by": "Tangerine Dream",
+        "why": "시퀀서가 짧은 음형을 기계적으로 반복하고, 그 위로 Mellotron과 신시사이저의 긴 음색이 흐른다. 필터가 천천히 열리고 닫히며 같은 음형이 밝아지고 어두워지는 대목을 듣는다."
+      },
+      {
+        "title": "Trans-Europe Express (1977)",
+        "by": "Kraftwerk",
+        "why": "단순한 신시사이저 선율과 전자 드럼이 기차 바퀴 같은 기계적 반복을 만든다. 전자음의 차가움 자체가 미학이 되는 소리를 듣는다."
+      },
+      {
+        "title": "I Feel Love (1977)",
+        "by": "Donna Summer (Giorgio Moroder 제작)",
+        "why": "거의 모든 소리를 신시사이저로 만들었다. 모그 신시사이저의 빠른 시퀀서 베이스가 지연(delay)과 겹쳐 쉬지 않는 질주를 만드는 방식을 듣는다."
+      },
+      {
+        "title": "Blade Runner 영화음악 (1982)",
+        "by": "Vangelis",
+        "why": "야마하 CS-80의 금관 같은 패드가 누르는 세기와 압력에 따라 밝아지고, 리본 컨트롤러로 굽힌 음이 깊은 잔향 속으로 퍼진다. End Titles에서 화음이 밝아지고 휘는 대목을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "필터 cutoff가 열리고 닫힐 때 같은 음형이 밝아지고 어두워지는 변화를 따라간다.",
+      "성부마다 다른 음색이 대위법의 선을 어떻게 갈라 주는지, 주제가 다시 들어올 때마다 어떤 음색으로 들리는지 듣는다.",
+      "시퀀서의 기계적인 반복과, glide나 피치 휠이나 누르는 압력으로 사람이 손으로 굽히는 음이 어떻게 다르게 들리는지 비교한다.",
+      "attack과 release가 바뀌면 같은 음이 pluck에서 pad로 어떻게 바뀌는지 듣는다.",
+      "Suno 결과가 현대 EDM의 supersaw 리드, 사이드체인 펌핑, 트랩 드럼으로 흐르지 않았는지 확인한다. 1970년대 아날로그 신시사이저의 조금 흔들리는 음정, 따뜻한 필터, 테이프 녹음의 질감이 기준이다."
+    ],
+    "frame": {
+      "en": "1970s analog synthesizer music: one voltage-controlled patch built by subtractive synthesis, a sawtooth or square wave carved by a resonant low-pass filter whose cutoff slowly opens and closes, a clear envelope shaping every note, gentle LFO movement, slight analog pitch drift, clean melodic lines or repeating sequencer patterns, warm 1970s tape-studio sound",
+      "ko": "1970년대 아날로그 신시사이저 음악이다. 하나의 voltage control 패치를 subtractive synthesis로 짜, 톱니파나 사각파를 공명이 있는 저역 통과 필터로 깎고 그 cutoff를 천천히 열고 닫는다. 또렷한 엔벨로프가 음마다 모양을 잡고 LFO가 부드럽게 흔들며, 아날로그 특유의 미세한 음높이 흔들림, 깔끔한 선율이나 되풀이되는 시퀀서 음형, 따뜻한 1970년대 테이프 스튜디오 음향을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "synth-lead", "test": "articulation", "ko": "카를로스는 「Switched-On Bach」(1968)에서 한 번에 한 음만 내는 모그 모듈러 신시사이저로 바흐의 성부를 한 줄씩 녹음해 겹치고, 성부마다 다른 음색을 설계해 대위법을 색으로 구별했다. 주법 테스트에서 이 틀로 음마다 또렷이 빚은 성부 하나를 들어 본다." },
+      { "instrument": "synth-lead", "test": "timbre", "ko": "에머슨은 「Lucky Man」(1970)의 끝에 모그 신시사이저로 portamento가 걸린 독주를 즉흥으로 넣어, 굵고 미끄러지는 신스 리드를 록에 널리 알렸다." },
+      { "instrument": "synth-bass", "test": "role", "ko": "모로더는 「I Feel Love」(1977)에서 모그 모듈러의 시퀀서로 16분음표 베이스를 기계처럼 반복시켜, 생연주 베이스 없이 전자음만으로 댄스곡의 바닥을 깔았다." },
+      { "instrument": "synth-pluck", "test": "role", "ko": "탠저린 드림은 「Phaedra」(1974)에서 시퀀서가 쉬지 않고 반복하는 음형 위에 패드와 효과음을 겹쳐, 시퀀서 아르페지오가 곡의 맥박이 되는 베를린 학파의 소리를 만들었다. 이 틀로 긴 시퀀서 음형이 필터 변화로 천천히 색을 바꾸는지 듣는다." },
+      { "instrument": "synth-pad", "test": "timbre", "ko": "반젤리스는 「Blade Runner」(1982)에서 야마하 CS-80의 polyphonic aftertouch와 리본 컨트롤러로 누르는 힘에 따라 음색과 음높이를 흔들어, 금관 같기도 하고 현 같기도 한 거대한 패드를 만들었다." },
+      { "instrument": "synth-pad", "test": "role", "ko": "반젤리스는 「Chariots of Fire」(1981)에서 피아노가 같은 음형을 되풀이하는 위로 신시사이저의 넓고 밝은 화음이 선율을 부르며 부풀게 해, 전자음만으로 영화의 서사를 끌고 갔다." }
+    ],
+    "instruments": ["synth-lead", "synth-bass", "synth-pad", "synth-pluck"],
+    "prompts": [
+      {
+        "id": "modular-counterpoint",
+        "title": "모듈러 신시사이저로 연주한 바로크 두 성부 대위법",
+        "mode": "custom",
+        "instrument": "synth-lead",
+        "style": "Baroque two-voice counterpoint performed on a vintage analog modular synthesizer, late-1960s electronic studio recording, bright, playful and precise. Only two monophonic synthesizer voices are playing, each with its own designed timbre: a reedy square-wave voice above and a round, filtered sawtooth voice below. The upper voice states a short, lively fugue subject, the lower voice answers it in the dominant a fourth below while the upper voice continues with a countersubject, and the two lines weave through sequential episodes in related keys to a firm final cadence, every note crisply shaped by a short envelope. Dry, close analog tape sound. Instrumental, around 100 BPM.",
+        "ko": "빈티지 아날로그 모듈러 신시사이저로 연주한 바로크 두 성부 대위법을 1960년대 말 전자음악 스튜디오 녹음으로, 밝고 장난스러우며 정확하게 요청한다. 각자 설계한 음색을 가진 모노포닉 신시사이저 두 성부만 연주하며, 위 성부는 리드 악기 같은 사각파 음색이고 아래 성부는 필터로 둥글게 다듬은 톱니파 음색이다. 위 성부가 짧고 활기찬 푸가 subject를 내놓으면 아래 성부가 4도 아래 딸림조에서 answer로 받고 그동안 위 성부는 countersubject를 이어 가며, 두 선은 관계조를 지나는 sequence의 episode를 거쳐 단단한 마지막 종지에 이른다. 모든 음은 짧은 엔벨로프로 또렷하게 빚는다. 건조하고 가까운 아날로그 테이프 음향으로 녹음하고, 템포는 약 100 BPM 이다.",
+        "exclude": "vocals, singing, drums, drum machine, beat, bass drop, harpsichord, organ, piano, strings, orchestra, pads, heavy reverb, supersaw, EDM, trap hi-hats, modern pop production"
+      },
+      {
+        "id": "berlin-school-sequencer",
+        "title": "베를린 학파: 시퀀서 아르페지오와 느린 필터 스윕",
+        "mode": "custom",
+        "instrument": "synth-pluck",
+        "style": "Mid-1970s Berlin-school electronic music, hypnotic, cosmic and slowly unfolding. Only analog synthesizers and a tape-replay string keyboard are playing. A step sequencer drives a repeating sixteenth-note arpeggio in a minor key while its resonant low-pass filter opens and closes very slowly across the whole piece, so the same pattern gradually brightens and darkens; a deep sequenced bass pulses beneath, and long slow-attack pads and wobbly tape-replay strings drift above. Warm analog studio sound with tape echo and deep reverb. Instrumental, around 120 BPM.",
+        "ko": "1970년대 중반 베를린 학파의 전자음악을 최면 같고 우주적이며 천천히 펼쳐지는 분위기로 요청한다. 아날로그 신시사이저들과 테이프 재생 현 건반만 연주한다. step sequencer가 단조의 16분음표 아르페지오를 되풀이하며 곡을 끌고 가고, 그 공명 저역 통과 필터가 곡 전체에 걸쳐 아주 천천히 열리고 닫혀 같은 음형이 서서히 밝아지고 어두워진다. 그 밑에서는 깊은 시퀀서 베이스가 맥박치고, 위로는 느린 attack의 긴 패드와 흔들리는 테이프 재생 현이 떠다닌다. 테이프 에코와 깊은 잔향이 있는 따뜻한 아날로그 스튜디오 음향으로 녹음하고, 템포는 약 120 BPM 이다.",
+        "exclude": "vocals, singing, drum kit, drum machine, beat, percussion, guitar, piano, orchestra, supersaw, sidechain pumping, dubstep wobble, EDM drops, trap hi-hats, modern pop production"
+      },
+      {
+        "id": "noir-brass-pad",
+        "title": "누아르의 금관 패드: 표현력 있는 폴리포닉 스웰",
+        "mode": "custom",
+        "instrument": "synth-pad",
+        "style": "Early-1980s noir science-fiction film cue, melancholy, rain-soaked and vast. Only one expressive polyphonic analog synthesizer with a brassy pad patch is playing, over a deep low drone from the same instrument. Slow, wide chords swell and brighten as the keys are pressed harder, then soften, with expressive pitch bends from a ribbon controller, while a slow, mournful melody glides over long-held harmonies; long attacks and very long releases dissolve into deep reverb. Wide, cinematic analog stereo sound. Instrumental, slow, around 60 BPM.",
+        "ko": "1980년대 초 누아르 SF 영화의 한 장면 음악을 쓸쓸하고 비에 젖었으며 광활한 분위기로 요청한다. 금관 같은 패드 음색을 가진 표현력 있는 폴리포닉 아날로그 신시사이저 한 대만, 같은 악기로 낸 깊은 저음 지속음 위에서 연주한다. 느리고 넓은 화음은 건반을 세게 누를수록 부풀고 밝아졌다가 다시 누그러지고, 리본 컨트롤러로 표현력 있게 음을 굽히며, 느리고 애절한 선율이 길게 지속되는 화음 위를 미끄러진다. 긴 attack과 아주 긴 release가 깊은 잔향 속으로 녹아든다. 넓고 영화적인 아날로그 스테레오 음향으로 녹음하고, 템포는 느린 약 60 BPM 이다.",
+        "exclude": "vocals, singing, drums, drum machine, percussion, orchestra, string section, trumpets, French horns, piano, guitar, saxophone, EDM drops, trap hi-hats, epic trailer percussion, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "drum-machine-dance",
+    "unit": "electronic-film",
+    "order": 3,
+    "title": "드럼 머신과 전자 댄스음악: 격자 위의 기계 그루브",
+    "who": "Afrika Bambaataa, Frankie Knuckles, Larry Heard, Phuture, Juan Atkins, Derrick May, Kevin Saunderson",
+    "period": "1980년대",
+    "concept": "1980년대 초 일본 Roland가 내놓은 드럼 머신 TR-808과 베이스 머신 TB-303은 원래 의도와 다른 곳에서 새 음악을 낳았고, 시카고와 디트로이트의 젊은 음악가들이 이 값싼 기계들로 house와 techno를 만들었다. 드럼 머신은 한 마디를 16칸으로 나눈 격자에 소리를 찍는 step sequencing으로, 리듬을 악보가 아니라 격자 위의 패턴으로 생각하게 했다. house와 techno의 바탕인 four-on-the-floor는 매 박의 베이스 드럼 위에 엇박의 열린 하이햇과 둘째·넷째 박의 손뼉이나 작은북을 얹고, swing quantize와 accent, slide 같은 기능이 기계 패턴에 표정을 준다. 곡은 필터를 천천히 열고 닫고 악기를 빼고 더해 긴장을 쌓았다 터뜨리는 filter sweep과 build-up으로 짜인다.",
+    "property": "드럼 머신의 소리는 매번 똑같고 박은 기계처럼 정확하며, 각 소리의 음높이, 감쇠, 음색을 손잡이로 조절할 수 있다. 사인파에 가까운 808 베이스 드럼의 긴 감쇠는 북을 낮은 베이스 음처럼 들리게 하고, TB-303의 필터 cutoff와 resonance를 연주 중에 돌리면 같은 패턴이 꿀렁거리고 꽥꽥거리는 acid 소리로 계속 변한다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "드럼 머신과 전자 댄스음악" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "엔벨로프와 잔향" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "드럼 머신 (drum-machine)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "신스 베이스 (synth-bass)" }
+    ],
+    "listen": [
+      {
+        "title": "Planet Rock (1982)",
+        "by": "Afrika Bambaataa & the Soulsonic Force",
+        "why": "TR-808의 킥과 손뼉과 카우벨이 맞물리는 기계 그루브 위에 크라프트베르크의 「Trans-Europe Express」 선율을 끌어와 얹었다. 힙합과 일렉트로의 출발점이 된 808 리듬을 듣는다."
+      },
+      {
+        "title": "Sexual Healing (1982)",
+        "by": "Marvin Gaye",
+        "why": "TR-808의 부드러운 킥과 손뼉이 소울 발라드의 박이 된다. 곡 내내 이어지는 둥근 킥에서 드럼 머신도 관능적이고 따뜻한 그루브를 낼 수 있음을 듣는다."
+      },
+      {
+        "title": "Acid Tracks (1987)",
+        "by": "Phuture",
+        "why": "TB-303의 베이스 패턴은 거의 그대로인데 필터의 cutoff와 resonance를 손으로 돌려 소리가 계속 날카로워지고 꿀렁거린다. acid house를 연 그 변화의 과정을 듣는다."
+      },
+      {
+        "title": "Strings of Life (1987)",
+        "by": "Derrick May (Rhythim Is Rhythim)",
+        "why": "빠른 피아노 화음과 현악 같은 찌르기가 박동하는 리듬 위에서 폭발한다. 크라프트베르크의 전자음과 펑크의 리듬을 결합한 디트로이트 테크노를 듣는다."
+      },
+      {
+        "title": "Can You Feel It (1986)",
+        "by": "Larry Heard (Mr. Fingers)",
+        "why": "따뜻한 신시사이저 패드와 단순한 베이스 라인으로 deep house의 기준이 된 곡이다. 적은 재료가 반복 속에서 공간을 만드는 방식을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "베이스 드럼의 감쇠가 짧은지 긴지, 음높이가 들리는지 비교한다. 808의 킥은 북이라기보다 낮은 베이스 음처럼 들린다.",
+      "하이햇과 손뼉이 16칸 격자의 어느 칸에 놓여 그루브를 만드는지 세어 본다.",
+      "acid 베이스 패턴의 음이 거의 그대로인데 필터의 움직임만으로 소리가 어떻게 달라지는지 따라간다.",
+      "기계적으로 정확한 박과 swing을 준 박이 어떻게 다르게 느껴지는지 비교한다.",
+      "Suno 결과가 현대 EDM의 사이드체인 펌핑, 거대한 drop, 트랩 하이햇 롤로 흐르지 않았는지, 아날로그 드럼 머신 대신 실제 드럼 키트나 현대의 샘플 킥이 나오지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "1980s Chicago house and Detroit techno: a machine-precise pattern programmed on a sixteen-step grid and repeated hypnotically, small changes of accent, slide and filter cutoff slowly transforming the same loop, a four-on-the-floor pulse felt throughout, raw analog machine tones, a dry warehouse-club mix with a little reverb",
+      "ko": "1980년대 시카고 하우스와 디트로이트 테크노다. 16칸 격자에 프로그래밍한 기계처럼 정확한 패턴이 최면처럼 되풀이되고, accent, slide, 필터 cutoff의 작은 변화가 같은 루프를 천천히 바꾼다. 곡 내내 four-on-the-floor의 박동이 느껴지고, 거친 아날로그 기계 음색과 잔향이 조금 있는 건조한 창고 클럽의 믹스를 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "drum-machine", "test": "role", "ko": "밤바타와 소울소닉 포스의 「Planet Rock」(1982)은 TR-808의 리듬 위에 크라프트베르크의 선율을 빌려, 힙합과 일렉트로의 출발점이 된 기계 그루브를 만들었다. 이 틀로 808의 킥과 손뼉과 카우벨이 맞물리는 리듬을 들어 본다." },
+      { "instrument": "drum-machine", "test": "timbre", "ko": "마빈 게이는 「Sexual Healing」(1982)에서 TR-808의 부드러운 킥과 손뼉을 소울 발라드의 박으로 써서, 드럼 머신도 관능적이고 따뜻한 그루브를 낼 수 있음을 보였다." },
+      { "instrument": "drum-machine", "test": "dynamics", "ko": "필 콜린스는 「In the Air Tonight」(1981)에서 Roland CR-78의 여린 리듬 패턴으로 긴장을 오래 쌓은 뒤, 게이트 리버브를 건 실제 드럼 필을 크게 터뜨려 대비를 만들었다." },
+      { "instrument": "synth-bass", "test": "timbre", "ko": "퓨처는 「Acid Tracks」(1987)에서 TB-303의 필터 cutoff와 resonance를 연주 중에 손으로 돌려, 같은 음형이 꿈틀거리며 꽥꽥거리는 acid house의 소리를 만들었다. 음색 테스트에서 이 틀로 필터 조작에 따라 날카로워지는 반복 음형을 들어 본다." }
+    ],
+    "instruments": ["drum-machine", "synth-bass", "synth-lead"],
+    "prompts": [
+      {
+        "id": "analog-drum-machine-loop",
+        "title": "아날로그 드럼 머신 패턴 두 마디 (Sounds Loop)",
+        "mode": "loop",
+        "instrument": "drum-machine",
+        "bpm": 118,
+        "style": "A seamless 2-bar loop of an early-1980s analog drum-machine pattern: a booming, sine-like 808-style kick with a long, deep decay that sounds almost like a bass note, crisp, bright handclaps on beats two and four, ticking closed hi-hats in sixteenth notes with a few accents, and one dry cowbell figure, all programmed with machine-exact timing on a sixteen-step grid, no other instruments.",
+        "ko": "1980년대 초 아날로그 드럼 머신 패턴 두 마디를 끊김 없이 반복되는 루프로 요청한다. 사인파에 가까운 둥근 808식 킥은 길고 깊게 감쇠해 거의 베이스 음처럼 들리고, 둘째와 넷째 박에는 또렷하고 밝은 손뼉이 놓인다. 16분음표로 똑딱이는 닫힌 하이햇에 몇 개의 강세를 주고, 건조한 카우벨 음형 하나를 더한다. 모든 소리는 16칸 격자 위에 기계처럼 정확한 타이밍으로 찍고, 다른 악기는 넣지 않는다."
+      },
+      {
+        "id": "detroit-techno-strings",
+        "title": "디트로이트 테크노: 현악 패드와 찌르기",
+        "mode": "custom",
+        "instrument": "drum-machine",
+        "style": "Late-1980s Detroit techno, euphoric yet melancholy, futuristic and driving. Only analog drum machines, a synth bass and synthesizer string pads and stabs are playing. A punchy four-on-the-floor kick drives the track with off-beat open hi-hats, claps and tight snare rolls; above it, bright string-like synthesizer chords stab in syncopated bursts and swell into lush string pads, while a pulsing synth bass locks with the kick. Small changes of pattern and filter build tension and then release it. Raw, warm late-1980s club mix. Instrumental, around 126 BPM.",
+        "ko": "1980년대 말 디트로이트 테크노를 들뜨면서도 쓸쓸하고, 미래적이며 몰아치는 분위기로 요청한다. 아날로그 드럼 머신, 신스 베이스, 신시사이저 현 패드와 찌르기만 연주한다. 단단하게 때리는 four-on-the-floor 킥이 엇박의 열린 하이햇, 손뼉, 촘촘한 스네어 롤과 함께 곡을 몰고, 그 위에서 현악 같은 밝은 신시사이저 화음이 엇박으로 터지듯 찌르다가 풍성한 현 패드로 부풀며, 맥박치는 신스 베이스가 킥과 맞물린다. 패턴과 필터의 작은 변화가 긴장을 쌓았다가 풀어 준다. 거칠고 따뜻한 1980년대 말 클럽 믹스로 만들고, 템포는 약 126 BPM 이다.",
+        "exclude": "vocals, singing, rap, live drum kit, acoustic drums, guitar, orchestra, violins, supersaw, sidechain pumping, dubstep wobble, EDM drops, trap hi-hats, autotune, modern pop production"
+      },
+      {
+        "id": "acid-bassline",
+        "title": "acid 베이스 라인: 꿀렁거리는 공명 필터",
+        "mode": "custom",
+        "instrument": "synth-bass",
+        "style": "Mid-1980s Chicago acid house, raw, hypnotic and squelchy. Only an analog bass synthesizer and an analog drum machine are playing. A sixteen-step bass line repeats almost unchanged, with accents and slides between notes, while the cutoff and resonance of its resonant low-pass filter are turned by hand throughout, so the same pattern bubbles, squelches and screams; beneath it the drum machine plays a steady four-on-the-floor kick, claps and ticking hi-hats. Dry, raw warehouse-club sound. Instrumental, around 120 BPM.",
+        "ko": "1980년대 중반 시카고 acid house를 거칠고 최면 같으며 꿀렁거리는 분위기로 요청한다. 아날로그 베이스 신시사이저와 아날로그 드럼 머신만 연주한다. 16단계 베이스 라인이 accent와 음 사이의 slide를 품고 거의 바뀌지 않은 채 되풀이되는 동안, 공명 저역 통과 필터의 cutoff와 resonance를 내내 손으로 돌려 같은 패턴이 보글거리고 꿀렁거리다 비명처럼 날카로워지게 한다. 그 밑에서 드럼 머신은 고른 four-on-the-floor 킥, 손뼉, 똑딱이는 하이햇을 친다. 건조하고 거친 창고 클럽 음향으로 만들고, 템포는 약 120 BPM 이다.",
+        "exclude": "vocals, singing, rap, live drum kit, acoustic drums, guitar, piano, strings, orchestra, synth pads, supersaw, sidechain pumping, dubstep wobble, EDM drops, trap hi-hats, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "ambient-eno",
+    "unit": "electronic-film",
+    "order": 4,
+    "title": "앰비언트: 길이가 다른 고리와 공간의 음악",
+    "who": "Brian Eno, Harold Budd, Hiroshi Yoshimura",
+    "period": "1975–1983년",
+    "concept": "ambient music라는 이름은 이노가 1978년 음반 「Ambient 1: Music for Airports」에서 붙였고, 그는 앰비언트 음악이 주의 깊게 들어도 흘려들어도 모두 성립해야 한다고 썼다. 이노는 모든 음을 정하는 대신 길이가 다른 테이프 고리나 지연 장치 같은 체계를 만들어 두고 그 체계가 음악을 계속 만들어 내게 했으며, 이 방식에 뒤에 generative music이라는 이름을 붙였다. 길이가 서로 맞지 않는 고리를 겹치면 전체 패턴이 처음으로 돌아올 때까지 아주 긴 시간이 걸려, 반복이 반복처럼 들리지 않는다. 앰비언트는 대개 화음이 아주 천천히 바뀌고 5음음계나 온음계의 부드러운 협화음을 써서, 뚜렷한 박이나 긴장과 해결이 거의 없다. 일본 kankyō ongaku(환경음악)를 대표하는 요시무라의 「Music for Nine Post Cards」(1982)는 짧고 단순한 건반 음형을 넓은 간격으로 반복해 음악을 공간의 일부로 만들었다.",
+    "property": "앰비언트는 잔향, 지연(delay)과 feedback, 느린 attack, 긴 release처럼 소리의 시간적 성질 자체를 음악의 재료로 삼았다. 싱잉볼처럼 가까운 높이의 배음들이 천천히 맥놀이하는 소리는 화음이 바뀌지 않아도 소리 안에서 무언가가 계속 움직이게 한다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "앰비언트" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "엔벨로프와 잔향" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "신스 패드 (synth-pad)" },
+      { "file": "06_세계음악과_동양음악.md", "section": "티베트 불교 의례와 이른바 싱잉볼" }
+    ],
+    "listen": [
+      {
+        "title": "Discreet Music (1975)",
+        "by": "Brian Eno",
+        "why": "신시사이저로 연주한 길이가 다른 두 짧은 선율이 두 대의 테이프 녹음기로 만든 긴 지연 장치를 지나며 되풀이되고 겹친다. 작곡가가 손을 뗀 뒤에도 음악이 천천히 스스로 변해 가는 과정을 듣는다."
+      },
+      {
+        "title": "Ambient 1: Music for Airports — 1/1 (1978)",
+        "by": "Brian Eno",
+        "why": "길이가 서로 다른 테이프 고리에 담긴 느린 피아노 음들이 동시에 돌아, 고리가 돌 때마다 음의 조합이 달라진다. 같은 순간이 거의 되풀이되지 않는 것을 확인한다."
+      },
+      {
+        "title": "An Ending (Ascent) (1983)",
+        "by": "Brian Eno",
+        "why": "「Apollo: Atmospheres and Soundtracks」에 실린 곡으로, 타악기도 박도 없이 부드러운 신시사이저 화음이 느리게 피어나 긴 잔향 속으로 사라진다. attack과 release만으로 만든 무중력의 곡선을 듣는다."
+      },
+      {
+        "title": "Ambient 2: The Plateaux of Mirror (1980)",
+        "by": "Harold Budd and Brian Eno",
+        "why": "아주 부드럽게 친 피아노 음들이 잔향과 지연 처리로 길게 번져, 음과 음 사이가 울림으로 채워진다. 그 울림을 걷어 내면 무엇이 남을지 상상하며 듣는다."
+      },
+      {
+        "title": "Music for Nine Post Cards (1982)",
+        "by": "Hiroshi Yoshimura",
+        "why": "미술관 공간을 위해 만든 일본 kankyō ongaku의 대표작이다. 짧고 단순한 건반 음형이 넓은 간격을 두고 반복되며 공간의 일부가 되는 방식을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "같은 소리의 조합이 다시 나오는지, 고리가 돌 때마다 조금씩 다른 조합이 되는지 귀로 추적한다.",
+      "음의 attack과 release가 얼마나 긴지, 잔향과 지연을 걷어 내면 무엇이 남을지 상상해 본다.",
+      "배경으로 흘려들을 때와 집중해서 들을 때 같은 음악이 어떻게 다르게 들리는지 두 번 들어 비교한다.",
+      "싱잉볼의 긴 울림 안에서 가까운 배음들이 천천히 맥놀이하는 소리를 찾는다.",
+      "Suno 결과에 비트, 드럼, 영화음악식 고조, 현대 앰비언트 팝의 보컬 조각이 끼어들지 않았는지 확인한다. 화음이 너무 자주 바뀌거나 긴장과 해결을 만들지 않는지, 싱잉볼과 패드가 상투적인 명상 음악으로 흐르지 않는지도 듣는다."
+    ],
+    "frame": {
+      "en": "late-1970s and early-1980s ambient music: a few soft tones repeating in loops of different lengths that drift in and out of phase so that no moment exactly repeats, slow attacks or gently struck notes left to ring, very long releases and reverb tails, tape-delay echoes, wide silences, slow consonant pentatonic or diatonic harmony, no beat, no tension, no climax",
+      "ko": "1970년대 말과 1980년대 초의 앰비언트다. 몇 개의 부드러운 음이 길이가 서로 다른 고리 속에서 되풀이되며 위상이 어긋났다 맞았다 해, 어떤 순간도 똑같이 되풀이되지 않는다. 느린 attack이나 살며시 쳐서 울리게 둔 음, 아주 긴 release와 잔향 꼬리, 테이프 지연의 메아리, 넓은 침묵, 느리게 움직이는 5음음계나 온음계의 협화음을 갖추고, 박도 긴장도 절정도 없다."
+    },
+    "showcase": [
+      { "instrument": "synth-pad", "test": "role", "ko": "이노는 「An Ending (Ascent)」(1983)에서 박이 없는 느린 화음 패드만으로 곡을 지어, 패드를 배경이 아니라 음악의 주인공으로 세웠다. 이 틀로 화음이 바뀌는 순간이 거의 느껴지지 않게 겹쳐 넘어가는지 듣는다." },
+      { "instrument": "piano", "test": "timbre", "ko": "버드는 이노와 함께 만든 「Ambient 2: The Plateaux of Mirror」(1980)에서 아주 부드럽게 친 피아노 음을 잔향과 지연으로 길게 번지게 해, 음과 음 사이를 울림으로 채웠다." },
+      { "instrument": "piano", "test": "role", "ko": "「Music for Airports」의 「1/1」(1978)에서 피아노는 선율을 이끄는 대신, 길이가 다른 테이프 고리에 담긴 몇 개의 느린 음으로 공간의 일부가 된다." },
+      { "instrument": "singing-bowls", "test": "timbre", "ko": "싱잉볼은 서로 가까운 높이의 배음들이 천천히 맥놀이하며 오래 지속되어, 화음이 바뀌지 않아도 소리 안에서 무언가가 계속 움직이게 한다. 앰비언트와 명상 음악에서 쓰는 이 용법은 티베트 불교 의례의 전통이 아니라 1970년대 이후의 현대적 장르다." },
+      { "instrument": "singing-bowls", "test": "articulation", "ko": "싱잉볼은 채로 쳐서 긴 잔향과 느린 맥놀이를 내거나, 가장자리를 문질러 지속음을 점점 키운다. 주법 테스트에서 이 틀로 두 주법이 만드는 어택과 지속의 차이를 비교한다." }
+    ],
+    "instruments": ["synth-pad", "piano", "singing-bowls"],
+    "prompts": [
+      {
+        "id": "phasing-piano-loops",
+        "title": "길이가 다른 고리: 위상이 어긋나는 피아노",
+        "mode": "custom",
+        "instrument": "piano",
+        "style": "Late-1970s generative ambient music, calm, spacious and weightless. Only a soft piano is playing, treated with tape delay. A handful of gentle piano notes drawn from a consonant pentatonic set each repeat on their own tape loop of a different length, so the notes drift in and out of phase and form ever-changing combinations that never quite repeat; long pauses between notes are filled by tape-delay echoes and very long reverb tails, the harmony barely moves and nothing builds to a climax. Warm, hissy analog tape sound. Instrumental, very slow and free.",
+        "ko": "1970년대 말 generative music 방식의 앰비언트를 차분하고 넉넉하며 무게 없는 분위기로 요청한다. 테이프 지연을 건 부드러운 피아노 한 대만 연주한다. 협화하는 5음음계에서 고른 몇 개의 여린 피아노 음이 저마다 길이가 다른 테이프 고리에서 되풀이되어, 음들이 위상이 어긋났다 맞았다 하며 결코 똑같이 되풀이되지 않는 조합을 계속 새로 만든다. 음 사이의 긴 쉼은 테이프 지연의 메아리와 아주 긴 잔향 꼬리가 채우고, 화음은 거의 움직이지 않으며, 어떤 것도 절정으로 쌓이지 않는다. 따뜻하고 쉬익 하는 잡음이 있는 아날로그 테이프 음향으로 녹음하고, 템포는 아주 느리고 자유롭다.",
+        "exclude": "vocals, singing, choir, drums, beat, percussion, bass, strings, guitar, synth lead, cinematic build, epic swell, lo-fi hip-hop beat, EDM, trap hi-hats, modern pop production"
+      },
+      {
+        "id": "environmental-pad-swells",
+        "title": "환경음악: 테이프 에코를 건 느린 패드 스웰",
+        "mode": "custom",
+        "instrument": "synth-pad",
+        "style": "Early-1980s Japanese environmental music (kankyō ongaku) for a quiet museum space, serene, airy and unobtrusive. Only a soft analog synthesizer pad and a gentle electric piano are playing. Slow pad chords swell in with long attacks and fade away with long releases, echoed by warm tape-delay repeats; between the swells, a short, simple electric piano figure of a few notes returns at wide intervals, leaving plenty of silence, in calm, consonant major-key harmony that changes very slowly. Soft, intimate analog sound with gentle tape echo and natural room reverb. Instrumental, very slow, around 60 BPM.",
+        "ko": "1980년대 초 일본 환경음악(kankyō ongaku)을 고요한 미술관 공간을 위한 음악으로, 평온하고 공기 같으며 나서지 않는 분위기로 요청한다. 부드러운 아날로그 신시사이저 패드와 여린 일렉트릭 피아노만 연주한다. 느린 패드 화음은 긴 attack으로 부풀어 들어왔다가 긴 release로 사라지고, 따뜻한 테이프 지연의 되풀이가 그 소리를 메아리친다. 부풂과 부풂 사이에는 몇 음으로 된 짧고 단순한 일렉트릭 피아노 음형이 넓은 간격을 두고 돌아오며 침묵을 넉넉히 남기고, 화음은 차분하게 협화하는 장조로 아주 천천히 바뀐다. 은은한 테이프 에코와 자연스러운 방 울림이 있는 부드럽고 친밀한 아날로그 음향으로 녹음하고, 템포는 아주 느린 약 60 BPM 이다.",
+        "exclude": "vocals, singing, choir, drums, beat, percussion, guitar, strings, singing bowls, wind chimes, nature sounds, flute, cinematic build, EDM, trap hi-hats, new age meditation, modern pop production"
+      },
+      {
+        "id": "singing-bowl-strike",
+        "title": "싱잉볼 한 번 치기: 맥놀이하는 배음 (Sounds One Shot)",
+        "mode": "oneshot",
+        "instrument": "singing-bowls",
+        "key": "D major",
+        "style": "A 10 second long one-shot of a single large metal singing bowl struck once with a soft padded mallet in a quiet room: a gentle, rounded attack, then a long, shimmering sustain in which closely spaced partials beat slowly against each other, so the tone seems to pulse and waver as it fades into silence, natural close recording, no other instruments.",
+        "ko": "고요한 방에서 큰 금속 싱잉볼 하나를 부드럽게 감싼 말렛으로 한 번 친 10초 길이의 원샷을 요청한다. 어택은 여리고 둥글며, 이어지는 길고 반짝이는 지속음 안에서 서로 가까운 높이의 배음들이 천천히 맥놀이해, 소리가 고동치고 일렁이며 침묵 속으로 사라지게 한다. 자연스럽게 가까이 녹음하고, 다른 악기는 넣지 않는다."
+      }
+    ]
+  },
+  {
+    "id": "film-leitmotif",
+    "unit": "electronic-film",
+    "order": 5,
+    "title": "영화음악: leitmotif와 ostinato",
+    "who": "Max Steiner, Bernard Herrmann, Ennio Morricone, John Williams",
+    "period": "1933년부터",
+    "concept": "1930년대 할리우드의 작곡가들은 후기 낭만주의 관현악과 바그너의 leitmotif를 영화로 옮겨, 인물마다 동기를 붙이고 화면의 움직임에 음악을 맞추는 방식을 세웠다. leitmotif는 인물, 장소, 감정에 붙은 짧은 동기이고, 바그너의 악극에서처럼 선율뿐 아니라 화음까지 함께 가지며, 동기의 변형이 인물의 변화와 관계를 들려준다. ostinato는 짧은 음형을 끈질기게 반복하는 기법으로, 영화음악에서 긴장, 추격, 시간의 압박을 만드는 가장 기본적인 도구다. 허먼은 동기를 짧게 줄이고 영화마다 편성을 새로 정해 심리적 긴장을 만들었고, 모리코네는 휘파람, 전기 기타, 채찍 소리 같은 비관현악적 소리로 서부 영화의 문법을 새로 썼으며, 윌리엄스는 금관의 leitmotif로 후기 낭만주의 관현악을 되살렸다. 화면 속 인물도 듣는 diegetic 소리와 관객만 듣는 non-diegetic 음악의 구별, 화면의 동작 하나하나에 음악을 맞추는 mickey-mousing도 영화음악을 읽는 기본 어휘다.",
+    "property": "영화음악은 편성을 일부러 제한하거나 바꾸는 선택 자체를 장면의 감정으로 만든다. 허먼은 「Psycho」를 현악 합주만으로 써서 높은 음역 바이올린의 찌르는 불협화음을 비명으로 만들었고, 「Jaws」는 낮은 현의 반음 두 음이 점점 빨라지고 커지는 것만으로 보이지 않는 위협을 그렸다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "영화음악" },
+      { "file": "02_화성과_대위법.md", "section": "낭만주의 반음계와 트리스탄 화음" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "현악 합주 (string-ensemble)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "호른 (french-horn)" }
+    ],
+    "listen": [
+      {
+        "title": "Psycho: The Murder (1960)",
+        "by": "Bernard Herrmann",
+        "why": "현악 합주만으로 쓴 샤워 장면에서 바이올린들이 높은 음역의 날카로운 불협화음을 찌르듯 반복해 비명 같은 소리를 내고, 이어 더 낮은 현들이 가세한다. 짧고 날카로운 활의 공격을 듣는다."
+      },
+      {
+        "title": "The Good, the Bad and the Ugly: Main Title (1966)",
+        "by": "Ennio Morricone",
+        "why": "두 음으로 된 울부짖는 동기가 주인공마다 다른 소리로 들린다. 휘파람, 울리는 전기 기타, 채찍 소리, 합창이 관현악과 섞여 사막의 서부를 그리는 방식을 듣는다."
+      },
+      {
+        "title": "Jaws: Main Title (1975)",
+        "by": "John Williams",
+        "why": "낮은 현악기가 반음 떨어진 두 음을 번갈아 반복하는 ostinato로 상어의 접근을 그린다. 두 음이 점점 빨라지고 커지며 보이지 않는 위협이 다가오는 과정을 따라간다."
+      },
+      {
+        "title": "Star Wars: Main Title (1977)",
+        "by": "John Williams",
+        "why": "금관이 터뜨리는 주제와 인물마다 붙은 leitmotif로 후기 낭만주의 관현악이 되살아났다. 금관이 터뜨리는 첫 주제의 힘을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "어떤 동기가 어떤 인물이나 장면에 붙어 있는지 적어 보고, 같은 동기가 다시 나올 때 악기나 화음이 어떻게 바뀌는지 듣는다.",
+      "「Jaws」에서 두 음의 ostinato가 빨라지는 속도와 커지는 셈여림의 곡선이 긴장을 어떻게 쌓는지 따라간다.",
+      "「Psycho」에서 현악 합주만으로 제한한 편성이 어떤 색을 만드는지, 높은 바이올린의 찌르기 뒤에 낮은 현이 들어오는 순간을 찾는다.",
+      "휘파람, 울리는 전기 기타, 채찍 소리처럼 관현악 밖의 소리가 관현악과 섞이는 경계를 듣는다.",
+      "Suno 결과가 현대 예고편 음악의 하이브리드 전자 타악기, 신스 패드, 거대한 braaam 금관 일격으로 덮이지 않았는지 확인한다. 고전 영화음악의 관현악은 실제 연주자들의 셈여림과 녹음 공간의 울림으로 긴장을 쌓는다."
+    ],
+    "frame": {
+      "en": "a classic film-score cue: a short, memorable leitmotif stated, varied and transformed as the drama unfolds, a relentless ostinato that grows faster and louder to build suspense, sudden accents and dramatic dynamic swells, late-Romantic harmony sharpened by modern dissonance, vivid storytelling gestures, rich scoring-stage sound",
+      "ko": "고전 영화음악의 한 장면 음악이다. 짧고 기억하기 쉬운 leitmotif가 제시되고, 극이 펼쳐짐에 따라 변주되고 변형되며, 끈질긴 ostinato가 점점 빨라지고 커지며 긴장을 쌓는다. 갑작스러운 강세와 극적인 셈여림의 부풂, 현대적 불협화음으로 날을 세운 후기 낭만주의 화성, 이야기를 그리는 생생한 몸짓, 영화음악 녹음 스튜디오의 풍성한 울림을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "string-ensemble", "test": "articulation", "ko": "허먼은 「Psycho」(1960)를 현악기만으로 썼고, 샤워 장면에서 바이올린이 높은 불협화음을 세게 되풀이해 찌르는 소리를 냈다. 주법 테스트에서 이 틀로 짧고 날카로운 활의 공격을 들어 본다." },
+      { "instrument": "double-bass", "test": "role", "ko": "「Jaws」(1975)에서 낮은 현악기는 반음 떨어진 두 음을 번갈아 반복하는 ostinato로 보이지 않는 위협을 맡는다. 이 틀로 만든 더블베이스가 선율 없이 두 음의 반복만으로 장면을 끌고 가는지 확인한다." },
+      { "instrument": "cello", "test": "dynamics", "ko": "「Jaws」의 두 음 ostinato는 점점 빨라지고 커지며 긴장을 쌓는다. 셈여림 테스트에서 이 틀로 첼로의 여린 반복이 거센 박동으로 커지는 곡선을 들어 본다." },
+      { "instrument": "trumpet", "test": "role", "ko": "윌리엄스의 「Star Wars」(1977)는 금관이 터뜨리는 주제와 인물마다의 leitmotif로 후기 낭만주의 관현악을 되살렸다. 이 틀로 트럼펫이 영웅의 동기를 외치는 역할을 맡는지 확인한다." },
+      { "instrument": "electric-guitar", "test": "timbre", "ko": "모리코네는 「The Good, the Bad and the Ugly」(1966)에서 울리는 전기 기타를 휘파람, 채찍 소리와 함께 관현악에 섞어 서부 영화의 소리를 새로 썼다. 이 틀로 만든 전기 기타의 울림이 넓은 사막의 공간을 그리는지 듣는다." }
+    ],
+    "instruments": ["string-ensemble", "cello", "double-bass", "french-horn", "trumpet", "electric-guitar"],
+    "prompts": [
+      {
+        "id": "semitone-ostinato",
+        "title": "다가오는 위협: 낮은 현의 반음 ostinato",
+        "mode": "custom",
+        "instrument": "double-bass",
+        "style": "1970s Hollywood suspense film cue, menacing and primal, the sense of an unseen predator closing in. Cellos and double basses play alone at first; low brass and then the full symphony orchestra join later. The low strings rock between two notes a semitone apart in a relentless ostinato that starts slow and very quiet, then grows steadily faster and louder into a pounding, driving pulse, while horns and tuba add heavy accents and the orchestra swells into a terrifying climax before cutting off abruptly. Rich scoring-stage recording. Instrumental, starting around 60 BPM and accelerating.",
+        "ko": "1970년대 할리우드 서스펜스 영화의 한 장면 음악을 위협적이고 원초적으로, 보이지 않는 포식자가 다가오는 느낌으로 요청한다. 처음에는 첼로와 더블베이스만 연주하고, 나중에 낮은 금관이, 이어 관현악 전체가 들어온다. 낮은 현은 반음 떨어진 두 음을 번갈아 끈질기게 되풀이하는 ostinato를 느리고 아주 여리게 시작해, 점점 빨라지고 커지며 쿵쾅거리고 몰아치는 박동으로 키운다. 그동안 호른과 튜바가 무거운 강세를 더하고, 관현악은 무시무시한 절정으로 부풀었다가 갑자기 끊긴다. 영화음악 녹음 스튜디오의 풍성한 울림으로 녹음하고, 템포는 약 60 BPM 에서 시작해 점점 빨라진다.",
+        "exclude": "vocals, singing, choir, synthesizer, synth pads, electronic drums, hybrid trailer percussion, braaam, sound design, electric guitar, piano, drum kit, modern pop production, EDM drops"
+      },
+      {
+        "id": "strings-only-stabs",
+        "title": "현악만의 공포: 비명 같은 찌르기",
+        "mode": "custom",
+        "instrument": "string-ensemble",
+        "style": "1960s psychological thriller film cue scored for string orchestra alone, shocking, frantic and monochrome. Only violins, violas, cellos and double basses are playing. The violins shriek in their highest register with violent, repeated downbow stabs on a harsh dissonant chord, like screams, sliding into stabbing glissandi; then the lower strings join with heavy, pounding stabs that slow down and sink into a dark, sustained low dissonance. Dry, close-miked 1960s studio sound. Instrumental, fast and frenzied, then slowing.",
+        "ko": "1960년대 심리 스릴러 영화의 한 장면 음악을 현악 합주만으로, 충격적이고 미친 듯 다급하며 흑백처럼 단색인 분위기로 요청한다. 바이올린, 비올라, 첼로, 더블베이스만 연주한다. 바이올린은 가장 높은 음역에서 거친 불협화음을 내리활로 사납게 되풀이해 찌르며 비명처럼 외치고, 그 찌르기는 날카롭게 미끄러지는 glissando로 이어진다. 이어 낮은 현이 무겁게 두드리는 찌르기로 가세하고, 그 찌르기는 느려지며 어둡게 지속되는 낮은 불협화음으로 가라앉는다. 건조하게 가까이 잡은 1960년대 스튜디오 음향으로 녹음하고, 템포는 빠르고 광란하다가 느려진다.",
+        "exclude": "vocals, singing, choir, brass, woodwinds, percussion, timpani, drum kit, piano, synthesizer, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "heroic-brass-leitmotif",
+        "title": "영웅의 leitmotif: 금관 팡파르와 관현악",
+        "mode": "custom",
+        "instrument": "trumpet",
+        "style": "Late-1970s symphonic adventure film main title in the late-Romantic tradition, heroic, bright and triumphant. A full symphony orchestra is playing, led by its brass. After a blazing opening chord, trumpets proclaim a bold fanfare leitmotif with wide upward leaps, French horns answer with a heroic theme leaping across their range, and the strings sweep beneath with rushing scales and tremolo while timpani and cymbals punctuate the cadences; the theme then returns softened and lyrical in the horns before a final fortissimo restatement. Rich concert-hall scoring-stage recording. Instrumental, around 104 BPM.",
+        "ko": "1970년대 말 후기 낭만주의 전통의 교향악적 모험 영화 메인 타이틀을 영웅적이고 밝으며 승리감 넘치게 요청한다. 금관이 이끄는 관현악 전체가 연주한다. 타오르는 첫 화음 뒤에 트럼펫이 위로 크게 도약하는 대담한 팡파르 leitmotif를 외치고, 호른이 음역을 넓게 뛰어오르는 영웅적인 주제로 대답하며, 현은 그 아래에서 몰아치는 음계와 tremolo로 휩쓸고, 팀파니와 심벌이 종지마다 마침표를 찍는다. 주제는 이어 호른에서 부드럽고 서정적으로 돌아온 뒤, 마지막에 fortissimo로 다시 울린다. 연주회장 같은 영화음악 녹음 스튜디오의 풍성한 울림으로 녹음하고, 템포는 약 104 BPM 이다.",
+        "exclude": "vocals, singing, choir, synthesizer, synth pads, electronic drums, hybrid trailer percussion, braaam, sound design, electric guitar, rock drums, drum kit, modern pop production, EDM drops"
+      }
+    ]
+  }
+]

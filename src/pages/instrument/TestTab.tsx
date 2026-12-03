@@ -1,12 +1,15 @@
 import { useMemo, useState } from 'react';
 import { MIDI_FOR_TEST, MIDI_KINDS } from '../../../shared/midi-kinds';
-import { buildTestPrompt, registerBands, TESTS, type PromptOptions } from '../../../shared/prompts';
+import { buildStudioPrompt, buildTestPrompt, registerBands, TESTS, type PromptOptions } from '../../../shared/prompts';
 import type { LibFile, PromptItem, TestId } from '../../../shared/schema';
+import { frameOptions, type FrameOption } from '../../../shared/styles';
+import { NAME_POLICY } from '../../../shared/suno';
 import { CopyBox, Section, Segmented } from '../../components/ui';
 import { FileList, GenerationForm, GenerationLog, UploadZone } from '../../components/lab';
+import { ListenList } from '../../components/Listen';
 import { midiUrl } from '../../lib/api';
 import { useStore } from '../../lib/store';
-import { navigate } from '../../lib/router';
+import { href, navigate } from '../../lib/router';
 import { cx } from '../../lib/util';
 import { api } from '../../lib/api';
 import type { TabProps } from './InstrumentPage';
@@ -27,9 +30,17 @@ export function TestTab(props: TabProps & { test: TestId }) {
   const [itemId, setItemId] = useState<string>(items[0]?.id ?? '');
   const [register, setRegister] = useState<PromptOptions['register']>('full');
   const [evaluating, setEvaluating] = useState<{ file?: string } | null>(null);
+  const frames = useMemo(() => frameOptions(ins, test, catalog.lessons), [ins, test, catalog.lessons]);
+  // 거장 양식이 있으면 그 양식으로 시작한다. Suno 는 분리된 단음보다 완성된 소품에서 악기의 성격을 더 잘 드러낸다
+  const [frameId, setFrameId] = useState<string>(frames[0]?.lesson.id ?? '');
+  const frame = frames.find((f) => f.lesson.id === frameId);
 
-  const opts: PromptOptions = { ...prompt, register, itemId };
-  const built = useMemo(() => buildTestPrompt(ins, catalog.instruments, test, opts), [ins, catalog.instruments, test, opts.bpm, opts.dry, opts.excludeConfusable, opts.register, opts.itemId]);
+  const opts: PromptOptions = { ...prompt, register, itemId, frame: frame?.lesson.frame ?? null };
+  const built = useMemo(
+    () => buildTestPrompt(ins, catalog.instruments, test, opts),
+    [ins, catalog.instruments, test, opts.bpm, opts.dry, opts.excludeConfusable, opts.register, opts.itemId, opts.frame],
+  );
+  const studio = buildStudioPrompt(ins, test, opts);
   const files = data.files.filter((f) => f.slot === test);
   const suno = files.filter((f) => f.source !== 'mine');
   const mine = files.filter((f) => f.source === 'mine');
@@ -45,7 +56,22 @@ export function TestTab(props: TabProps & { test: TestId }) {
         <TestContext test={test} props={props} />
       </Section>
 
-      <Section title="Suno 프롬프트" sub="Custom Mode · Instrumental">
+      <Section
+        title="거장 양식"
+        sub="이 속성을 깊이 쓴 작곡가·연주자·전통의 양식으로 완성된 소품을 만들게 한다. 먼저 레퍼런스를 듣고, 같은 귀로 Suno 결과를 듣는다."
+        actions={
+          frame && (
+            <a className="btn small" href={href('style', frame.lesson.id)}>
+              레슨 열기
+            </a>
+          )
+        }
+      >
+        <FramePicker frames={frames} value={frameId} onChange={setFrameId} />
+        {frame && <FrameDetail option={frame} />}
+      </Section>
+
+      <Section title="Suno 프롬프트" sub="Create · Advanced · Instrumental">
         {test === 'register' && ins.midi.kind === 'pitched' && (
           <Segmented
             value={register}
@@ -75,11 +101,11 @@ export function TestTab(props: TabProps & { test: TestId }) {
         )}
         {selected && <p className="callout">{selected.ko}</p>}
         <PromptControls value={prompt} onChange={setPrompt} />
-        <CopyBox label="Style of Music" text={built.style} limit={1000} rows={5} />
-        <CopyBox label="Exclude" text={built.exclude} rows={2} />
-        <p className="muted small">위 문장은 실험용 프롬프트다. Suno가 템포, 독주, 주법 지시를 정확히 지킨다는 보장은 없으므로 결과를 반드시 귀로 검증한다.</p>
+        <CopyBox label="Styles" text={built.style} limit={1000} rows={5} ko={built.styleKo} />
+        <CopyBox label="Exclude" text={built.exclude} rows={2} ko={built.excludeKo} />
+        <p className="muted small">Suno 가 템포·독주·주법 지시를 정확히 지킨다는 보장은 없으므로 결과를 반드시 귀로 검증한다. 프롬프트에는 거장의 이름을 넣지 않는다. {NAME_POLICY}</p>
         <details>
-          <summary>Suno에서 하는 순서</summary>
+          <summary>Suno 에서 하는 순서</summary>
           <SunoSteps mode="custom" />
         </details>
       </Section>
@@ -94,6 +120,7 @@ export function TestTab(props: TabProps & { test: TestId }) {
         }
       >
         <SunoSteps mode="midi" />
+        <CopyBox label="Studio Chat Bar" text={studio.en} rows={2} ko={studio.ko} />
       </Section>
 
       <Section title="결과물" sub="Suno 결과와 내가 직접 녹음한 것을 나란히 놓고 비교한다.">
@@ -130,6 +157,7 @@ export function TestTab(props: TabProps & { test: TestId }) {
             exclude={built.exclude}
             files={files}
             initialFile={evaluating.file}
+            lesson={frame?.lesson.id ?? ''}
             onSaved={() => {
               setEvaluating(null);
               refresh();
@@ -156,6 +184,39 @@ export function TestTab(props: TabProps & { test: TestId }) {
           <span className="muted small"> 합격 결과를 듣고, 소리만으로 특징을 설명할 수 있으면 체크한다.</span>
         </span>
       </label>
+    </div>
+  );
+}
+
+function FramePicker({ frames, value, onChange }: { frames: FrameOption[]; value: string; onChange: (id: string) => void }) {
+  return (
+    <div className="item-picker">
+      {frames.map((f) => (
+        <button key={f.lesson.id} className={cx('pick', value === f.lesson.id && 'on')} onClick={() => onChange(f.lesson.id)}>
+          <strong>
+            {f.showcase && <span className="badge pass">추천</span>} {f.lesson.title}
+          </strong>
+          <span className="muted small">
+            {f.lesson.who} · {f.lesson.period}
+          </span>
+        </button>
+      ))}
+      <button className={cx('pick', value === '' && 'on')} onClick={() => onChange('')}>
+        <strong>양식 없이 · 분리 실험</strong>
+        <span className="muted small">단음·음계로 속성만 떼어 낸다. Suno 가 약한 방식이라 비교 기준선으로만 쓴다.</span>
+      </button>
+    </div>
+  );
+}
+
+function FrameDetail({ option }: { option: FrameOption }) {
+  const { lesson, showcase } = option;
+  return (
+    <div className="frame-detail">
+      {showcase && <p className="callout ok">{showcase}</p>}
+      <p className="small">{lesson.property}</p>
+      <h4>먼저 들을 레퍼런스</h4>
+      <ListenList items={lesson.listen.slice(0, 3)} />
     </div>
   );
 }

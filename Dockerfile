@@ -31,6 +31,8 @@ RUN pnpm install --frozen-lockfile --prod
 COPY server ./server
 COPY shared ./shared
 COPY catalog ./catalog
+# 양식 스터디 레슨이 화면에서 근거 문서의 절을 펼쳐 보인다
+COPY docs/study ./docs/study
 COPY --from=builder /app/dist ./dist
 
 ENV NODE_ENV=production

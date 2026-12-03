@@ -1,3 +1,4 @@
+import { SAVE_STEP, SunoModeGuide } from '../../components/SunoGuide';
 import { useWorkEnv } from '../../lib/env';
 
 export interface PromptState {
@@ -56,8 +57,6 @@ export function EnvNote() {
   );
 }
 
-const SAVE_STEP = '결과를 듣고 아래 "결과 저장"에 남긴다. 좋은 결과만 파일로 받아 함께 올리고(Premier 월 60곡), 받지 않은 결과는 Suno 링크만 넣어도 된다.';
-
 export function SunoSteps({ mode }: { mode: 'custom' | 'sounds' | 'midi' }) {
   const [env] = useWorkEnv();
   const mobile = env === 'mobile';
@@ -65,56 +64,29 @@ export function SunoSteps({ mode }: { mode: 'custom' | 'sounds' | 'midi' }) {
     <div className="suno-steps">
       <EnvNote />
       {mode === 'sounds' ? (
-        mobile ? (
-          <>
-            <p className="callout warn">Sounds 는 Suno 앱에 없다. 공식 안내는 웹의 Create 화면 기준이다. 휴대폰 브라우저로 suno.com 을 데스크톱 사이트로 열거나, PC 에서 한다.</p>
-            <ol className="steps">
-              <li>앱만 쓸 때의 대체: 하단 가운데 Create → 오른쪽 위 Custom 을 켜고 Instrumental 을 켠다.</li>
-              <li>아래 One Shot 또는 Loop 문장을 Styles 칸에 붙여 넣고 생성한다. 단음 하나 대신 짧은 연주가 나오지만 어택과 잔향은 들을 수 있다.</li>
-              <li>{SAVE_STEP} 앱에서는 곡의 공유 → 링크 복사로 링크를 얻는다.</li>
-            </ol>
-          </>
-        ) : (
-          <ol className="steps">
-            <li>Create 화면 위쪽의 Custom 드롭다운에서 Sounds 를 고른다.</li>
-            <li>단음의 어택과 잔향은 One Shot, 반복 음형은 Loop 를 고른다. Loop 는 키와 BPM 을 함께 정한다.</li>
-            <li>아래 프롬프트를 붙여 넣고 생성한다. Sounds 는 아직 실험적 기능이라 결과가 들쭉날쭉할 수 있다.</li>
-            <li>{SAVE_STEP}</li>
-          </ol>
-        )
+        <>
+          {mobile && (
+            <p className="callout warn">
+              Sounds 는 공식 안내가 웹 Create 화면 기준이고 앱에서 된다는 안내는 없다. PC 에서 하거나, 앱에서는 Custom 의 Styles 칸에 같은 문장을 넣어 짧은 연주로 대신 듣는다. 앱에서는 곡의 공유 → 링크 복사로 링크를 얻는다.
+            </p>
+          )}
+          <div className="grid-2">
+            <SunoModeGuide mode="oneshot" compact />
+            <SunoModeGuide mode="loop" compact />
+          </div>
+          <p className="small">{SAVE_STEP}</p>
+        </>
       ) : mode === 'midi' ? (
-        mobile ? (
-          <>
-            <p className="callout warn">MIDI 업로드와 Suno Studio 는 PC(데스크톱 웹, Studio 는 화면 폭 768px 이상) 전용이다. 휴대폰이면 이 단계는 PC 에서 하거나 건너뛴다.</p>
-            <ol className="steps">
-              <li>같은 MIDI로 하는 Logic 패치 비교도 Mac 에서 한다. 아래 MIDI는 PC 에서 받는다.</li>
-            </ol>
-          </>
-        ) : (
-          <ol className="steps">
-            <li>아래 MIDI를 내려받는다.</li>
-            <li>
-              Studio(Premier): 새 프로젝트에 MIDI를 올리고, 그 MIDI 클립을 바탕으로 채팅창에서 이 악기의 오디오 스템을 만든다. 음표를 가장 정확히 따르는 길이고, Studio 안에서 받는 파일은 월 다운로드 한도에 세지 않는다.
-            </li>
-            <li>Create(빠른 길): Simple 모드의 + 메뉴 → MIDI 로 올리고 같은 Style 을 넣는다. MIDI 가 음표와 타이밍을, 문장이 음색을 정한다.</li>
-            <li>같은 MIDI를 Logic 트랙에 끌어다 놓으면 Logic 패치와 같은 음형으로 A/B 비교할 수 있다.</li>
-          </ol>
-        )
-      ) : mobile ? (
-        <ol className="steps">
-          <li>하단 가운데 Create 를 누르고, 오른쪽 위 Custom 을 켠다.</li>
-          <li>Instrumental 을 켠다. 가사 칸은 비워 둔다.</li>
-          <li>Styles 칸에 Style 을 붙여 넣는다.</li>
-          <li>Advanced options 를 열어 Exclude 칸에 Exclude 를 붙여 넣고 생성한다. 이 칸이 보이지 않으면 Style 문장의 독주 지시만으로 생성하고, 악기 순도 점수로 확인한다.</li>
-          <li>{SAVE_STEP} 앱에서는 곡의 공유 → 링크 복사로 링크를 얻는다.</li>
-        </ol>
+        <>
+          <SunoModeGuide mode="studio" compact />
+          <details>
+            <summary className="small">Studio 없이 빠르게: Simple + MIDI</summary>
+            <SunoModeGuide mode="simple-midi" compact />
+          </details>
+          <p className="small">같은 MIDI 를 Logic 트랙에 끌어다 놓으면 Logic 패치와 같은 음형으로 A/B 비교할 수 있다. {SAVE_STEP}</p>
+        </>
       ) : (
-        <ol className="steps">
-          <li>Create → Custom 모드에서 Instrumental 을 켠다. 모델은 v6(Premier 기본 선택지) 를 쓴다.</li>
-          <li>Style of Music 칸에 Style 을 붙여 넣는다.</li>
-          <li>Advanced Options → Exclude 칸에 Exclude 를 붙여 넣고 생성한다.</li>
-          <li>{SAVE_STEP}</li>
-        </ol>
+        <SunoModeGuide mode="custom" />
       )}
     </div>
   );

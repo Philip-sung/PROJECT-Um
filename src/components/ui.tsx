@@ -2,7 +2,11 @@ import { useState, type ReactNode } from 'react';
 import { copyText, cx, pct } from '../lib/util';
 import { STATUS_LABEL, type Status } from '../lib/store';
 
-export function CopyBox({ label, text, limit, rows = 4 }: { label: string; text: string; limit?: number; rows?: number }) {
+/**
+ * 복사해 붙여 넣는 영어 원문 상자. ko 를 주면 원문 위에 "이 프롬프트가 무엇을 표현하고 요구하는지"를 한국어로 보인다.
+ * 복사되는 것은 언제나 text(영어 원문)뿐이다.
+ */
+export function CopyBox({ label, text, limit, rows = 4, ko }: { label: string; text: string; limit?: number; rows?: number; ko?: ReactNode }) {
   const [copied, setCopied] = useState(false);
   const over = limit !== undefined && text.length > limit;
   return (
@@ -25,6 +29,12 @@ export function CopyBox({ label, text, limit, rows = 4 }: { label: string; text:
           {copied ? '복사됨 ✓' : '복사'}
         </button>
       </div>
+      {ko && (
+        <div className="copybox-ko">
+          <span className="copybox-ko-tag">풀이</span>
+          <div>{ko}</div>
+        </div>
+      )}
       <textarea readOnly value={text} rows={rows} onFocus={(e) => e.currentTarget.select()} />
     </div>
   );

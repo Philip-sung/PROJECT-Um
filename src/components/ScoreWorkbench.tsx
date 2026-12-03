@@ -51,7 +51,7 @@ export const ROUTE_OPTIONS: readonly { id: Route; label: string; title: string }
   { id: 'studio', label: 'MIDI → Studio (PC)', title: 'Studio 에 MIDI 를 올려 그 MIDI 를 따르는 스템을 만든다. 가장 정확하다 (Premier, PC·태블릿)' },
   { id: 'midi', label: 'MIDI → Simple (PC)', title: '음표와 타이밍을 MIDI로 고정한다 (Pro·Premier, 데스크톱 웹)' },
   { id: 'cover', label: '가이드 WAV → Cover', title: '렌더링한 음원의 선율을 지키며 스타일을 바꾼다' },
-  { id: 'custom', label: '텍스트 → Custom', title: 'Style·Lyrics 태그만으로 코드를 요청한다. 휴대폰 앱에서 바로 된다' },
+  { id: 'custom', label: '텍스트 → Advanced', title: 'Style·Lyrics 태그만으로 코드를 요청한다. 웹의 Advanced, 앱의 Custom 에서 바로 된다' },
 ];
 
 export type SaveState = 'saved' | 'pending' | 'error';
@@ -524,7 +524,7 @@ export function ScoreWorkbench({ score, setScore, saveState, anchor, stem, route
         </div>
         {route === 'studio' && (
           <>
-            {mobile && <p className="callout warn">Suno Studio 는 PC·태블릿(화면 폭 768px 이상) 전용이다. 휴대폰이면 텍스트 → Custom 갈래로 아이디어를 먼저 만들고, 이 갈래는 PC 에서 한다.</p>}
+            {mobile && <p className="callout warn">Suno Studio 는 PC·태블릿(화면 폭 768px 이상) 전용이다. 휴대폰이면 텍스트 → Advanced 갈래(앱에서는 Custom)로 아이디어를 먼저 만들고, 이 갈래는 PC 에서 한다.</p>}
             <ol className="steps">
               <li>
                 <button className="btn small" onClick={downloadMidi}>
@@ -537,13 +537,13 @@ export function ScoreWorkbench({ score, setScore, saveState, anchor, stem, route
               <li>마음에 드는 스템은 클립 우클릭 → Download .WAV, 전체는 Export → Multitrack 으로 받는다. Premier 는 Studio 안에서 받는 파일을 월 다운로드 한도에 세지 않는다.</li>
             </ol>
             {built.studio.map((s) => (
-              <CopyBox key={s.label} label={`채팅창 · ${s.label}`} text={s.text} rows={2} />
+              <CopyBox key={s.label} label={`채팅창 · ${s.label}`} text={s.text} rows={2} ko={s.ko} />
             ))}
           </>
         )}
         {route === 'midi' && (
           <>
-            {mobile && <p className="callout warn">MIDI 업로드는 데스크톱 웹에서만 된다. 휴대폰이면 텍스트 → Custom 갈래를 쓰고, 이 갈래는 PC 에서 한다.</p>}
+            {mobile && <p className="callout warn">MIDI 업로드는 데스크톱 웹에서만 된다. 휴대폰이면 텍스트 → Advanced 갈래(앱에서는 Custom)를 쓰고, 이 갈래는 PC 에서 한다.</p>}
             <ol className="steps">
               <li>
                 <button className="btn small" onClick={downloadMidi}>
@@ -553,15 +553,15 @@ export function ScoreWorkbench({ score, setScore, saveState, anchor, stem, route
               </li>
               <li>Suno 웹의 Create → Simple 모드에서 + 메뉴 → MIDI로 올리거나 파일을 끌어다 놓는다 (Pro·Premier).</li>
               <li>아래 설명을 붙여 넣고 생성한다. MIDI가 음표와 타이밍을, 설명이 음색과 연주 방식을 정한다.</li>
-              <li>MIDI는 아직 Custom Mode에서 쓸 수 없어 Exclude·Lyrics를 함께 넣을 수 없다. 악기 순도는 설명 문장으로만 지킨다.</li>
+              <li>공식 문서는 MIDI 업로드를 Simple 모드로만 안내한다. Simple 에는 Exclude·Lyrics 칸이 없으므로 악기 순도는 설명 문장으로만 지킨다.</li>
             </ol>
-            <CopyBox label="Song description (Simple Mode)" text={built.simple} rows={4} />
+            <CopyBox label="Song description (Simple Mode)" text={built.simple} rows={4} ko={built.simpleKo} />
           </>
         )}
         {route === 'cover' && (
           <>
             {!hasMelody && <p className="callout">Cover는 선율을 지키는 것이 공식 기능이고 코드 유지는 보장되지 않는다. 편성에 가이드 선율 파트를 넣어 두면 코드를 붙잡는 닻이 된다.</p>}
-            {mobile && <p className="callout warn">안드로이드 앱에서 오디오 파일을 올리는 경로는 공식 안내에 없다. 가이드 WAV 는 PC 웹에서 올리는 것이 확실하다. 휴대폰만 쓸 때는 텍스트 → Custom 갈래를 쓴다.</p>}
+            {mobile && <p className="callout warn">안드로이드 앱에서 오디오 파일을 올리는 경로는 공식 안내에 없다. 가이드 WAV 는 PC 웹에서 올리는 것이 확실하다. 휴대폰만 쓸 때는 텍스트 → Advanced 갈래(앱에서는 Custom)를 쓴다.</p>}
             <ol className="steps">
               <li>
                 <button className="btn small" onClick={() => void downloadWav()} disabled={rendering}>
@@ -573,16 +573,16 @@ export function ScoreWorkbench({ score, setScore, saveState, anchor, stem, route
               <li>Style, Lyrics, Exclude를 붙여 넣는다. Instrumental 을 켜면 가사 칸을 쓸 수 없으므로 끄고, Lyrics 첫 줄의 [Instrumental] 태그로 보컬을 막는다. Audio Influence 같은 원음 반영 옵션은 높게 둔다.</li>
               <li>Suno 안에서 듣기만 하면 월 다운로드 한도를 쓰지 않는다. 좋은 결과만 파일로 받고, 나머지는 링크만 아래 "결과 저장"에 남긴다.</li>
             </ol>
-            <CopyBox label="Style of Music" text={built.style} limit={1000} rows={3} />
-            <CopyBox label="Lyrics (구조·코드 태그)" text={built.lyrics} rows={Math.min(10, built.lyrics.split('\n').length + 1)} />
-            <CopyBox label="Exclude" text={built.exclude} rows={2} />
+            <CopyBox label="Style of Music" text={built.style} limit={1000} rows={3} ko={built.styleKo} />
+            <CopyBox label="Lyrics (구조·코드 태그)" text={built.lyrics} rows={Math.min(10, built.lyrics.split('\n').length + 1)} ko={built.lyricsKo} />
+            <CopyBox label="Exclude" text={built.exclude} rows={2} ko={built.excludeKo} />
             <Dropped items={built.dropped} />
           </>
         )}
         {route === 'custom' && (
           <>
             <ol className="steps">
-              <li>{mobile ? '앱 하단 가운데 Create → 오른쪽 위 Custom 을 켠다.' : 'Suno Create → Custom 모드로 들어간다.'}</li>
+              <li>{mobile ? '앱 하단 가운데 Create → 오른쪽 위 Custom 을 켠다(웹의 Advanced 와 같은 모드).' : 'Suno Create 화면 맨 위에서 Advanced 를 고른다(옛 이름 Custom).'}</li>
               <li>Instrumental 은 끈다. 켜면 가사 칸을 쓸 수 없는데, 코드 진행은 가사 칸의 태그로 전달된다. 보컬은 Lyrics 첫 줄의 [Instrumental] 태그와 Exclude 가 막는다.</li>
               <li>
                 {mobile
@@ -591,9 +591,9 @@ export function ScoreWorkbench({ score, setScore, saveState, anchor, stem, route
               </li>
               <li>텍스트만으로는 코드 진행을 지킬 때도 있고 아닐 때도 있다. MIDI·Cover 결과와 비교하는 기준선으로 쓴다.</li>
             </ol>
-            <CopyBox label="Style of Music" text={built.style} limit={1000} rows={3} />
-            <CopyBox label="Lyrics (구조·코드 태그)" text={built.lyrics} rows={Math.min(10, built.lyrics.split('\n').length + 1)} />
-            <CopyBox label="Exclude" text={built.exclude} rows={2} />
+            <CopyBox label="Style of Music" text={built.style} limit={1000} rows={3} ko={built.styleKo} />
+            <CopyBox label="Lyrics (구조·코드 태그)" text={built.lyrics} rows={Math.min(10, built.lyrics.split('\n').length + 1)} ko={built.lyricsKo} />
+            <CopyBox label="Exclude" text={built.exclude} rows={2} ko={built.excludeKo} />
             <Dropped items={built.dropped} />
           </>
         )}

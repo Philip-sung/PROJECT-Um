@@ -93,8 +93,12 @@ export const InstrumentSchema = z.object({
     noun: z.string(),
     /** 영어 음색 묘사 한 구절 (예: "warm, dusky alto string tone") */
     descriptor: z.string(),
+    /** descriptor 의 한국어 풀이 */
+    descriptorKo: z.string().optional(),
     /** Loop 생성용 반복 음형 묘사 (예: "repeating arpeggiated figure") */
     loop: z.string(),
+    /** loop 의 한국어 풀이 */
+    loopKo: z.string().optional(),
     /** 기본 Exclude 목록에 더할 항목 */
     excludeAdd: z.array(z.string()).default([]),
     /** 기본 Exclude 목록에서 뺄 항목 (자기 자신이 포함된 경우, 예: piano 악기에서 "piano") */
@@ -108,7 +112,11 @@ export const InstrumentSchema = z.object({
           title: z.string(),
           goal: z.string(),
           style: z.string().max(1000),
+          /** 영어 style 이 무엇을 표현하고 요구하는지 한국어로 풀어 쓴 것 */
+          ko: z.string().optional(),
           exclude: z.string().optional(),
+          /** 같은 관용구를 보여 주는, 음악사에서 모두가 인정하는 레퍼런스 */
+          ref: z.object({ title: z.string(), by: z.string() }).optional(),
         }),
       )
       .min(3),
@@ -198,6 +206,8 @@ export const GenerationSchema = z.object({
   chart: z.string().default(''),
   /** 결과가 정한 코드 진행을 지켰는가 (0 = 평가 안 함). 25점 합계와 별도로 본다. */
   chordHold: z.number().int().min(0).max(5).default(0),
+  /** 양식 스터디 레슨에서 만들었거나, T1~T5 에서 그 레슨의 양식 틀을 씌웠을 때의 레슨 id */
+  lesson: z.string().default(''),
 });
 export type Generation = z.infer<typeof GenerationSchema>;
 export const GenerationInputSchema = GenerationSchema.omit({ id: true, createdAt: true });
@@ -278,7 +288,7 @@ export type Settings = z.infer<typeof SettingsSchema>;
 // Journey — 여러 학습 경로를 ▶ 버튼 하나로 순회하기 위한 상태와 기록
 // ─────────────────────────────────────────────────────────────
 
-export const DEFAULT_ACTIVE_PATHS = ['curriculum', 'logic'];
+export const DEFAULT_ACTIVE_PATHS = ['curriculum', 'style:west', 'logic'];
 
 export const JourneyActionSchema = z.enum(['done', 'skip', 'back', 'resume', 'jump', 'switch', 'reopen']);
 export type JourneyAction = z.infer<typeof JourneyActionSchema>;

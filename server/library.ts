@@ -330,7 +330,7 @@ export function isPass(g: Generation): boolean {
 export async function exportEvaluations(instruments: Instrument[]): Promise<string> {
   const header = [
     'date', 'family', 'instrument', 'test', 'total', 'pass', 'purity', 'timbre', 'technique', 'natural', 'learning',
-    'suno_url', 'model', 'midi', 'file', 'note', 'style', 'exclude', 'route', 'chord_hold', 'chart', 'lyrics',
+    'suno_url', 'model', 'midi', 'file', 'note', 'style', 'exclude', 'route', 'chord_hold', 'chart', 'lyrics', 'lesson',
   ];
   const rows: string[] = [header.join(',')];
   for (const ins of instruments) {
@@ -341,7 +341,7 @@ export async function exportEvaluations(instruments: Instrument[]): Promise<stri
         [
           g.createdAt, ins.family, ins.id, g.test, totalScore(g), isPass(g), g.scores.purity, g.scores.timbre,
           g.scores.technique, g.scores.natural, g.scores.learning, g.sunoUrl, g.model, g.midi, g.file, g.note, g.style, g.exclude,
-          g.route, g.chordHold, g.chart, g.lyrics,
+          g.route, g.chordHold, g.chart, g.lyrics, g.lesson,
         ]
           .map(csvCell)
           .join(','),

@@ -175,7 +175,36 @@ export function buildPaths(catalog: CatalogResponse, logic: LogicResponse | null
     steps: soloOrder.flatMap((ins) => courseSteps(soloProjectId(ins.id), `${ins.nameKo} 솔로`)),
   });
 
-  // 4) 군별 정복 — 군 개요(음역 스펙트럼) 후 군 안의 악기를 차례로
+  // 4) 양식 스터디 — 서양음악사 골조와 세계·동양의 소리. 단원 하나가 묶음 하나다
+  const unitById = new Map(catalog.units.map((u) => [u.id, u]));
+  const styleSteps = (region: 'west' | 'world'): Step[] =>
+    catalog.lessons
+      .filter((l) => unitById.get(l.unit)?.region === region)
+      .map((l) => {
+        const unit = unitById.get(l.unit);
+        return {
+          key: `st:${l.id}`,
+          segment: `st:${l.unit}`,
+          segmentLabel: unit?.title ?? l.unit,
+          label: `${unit?.title ?? l.unit} · ${l.title}`,
+          hint: '레퍼런스를 먼저 듣고 근거 문서를 읽은 뒤, 프롬프트로 생성해 같은 귀로 비교한다.',
+          route: ['style', l.id],
+        };
+      });
+  paths.push({
+    id: 'style:west',
+    label: '양식 스터디 · 서양음악사',
+    desc: '중세 성가에서 영화음악까지, 소리와 악기의 속성을 깊이 쓴 거장의 양식을 시대순으로 재현하며 배운다.',
+    steps: styleSteps('west'),
+  });
+  paths.push({
+    id: 'style:world',
+    label: '양식 스터디 · 세계와 동양의 소리',
+    desc: '한국·일본·중국·인도에서 아프리카·라틴까지, 각 전통의 소리를 그 전통의 말로 배운다.',
+    steps: styleSteps('world'),
+  });
+
+  // 5) 군별 정복 — 군 개요(음역 스펙트럼) 후 군 안의 악기를 차례로
   for (const fam of catalog.families) {
     const members = catalog.instruments.filter((i) => i.family === fam.id);
     const first = members[0];
@@ -498,6 +527,13 @@ export function useJourney() {
         },
         null,
       );
+    },
+    /** 화면을 옮기지 않고 영역 하나를 완료로 기록한다 (양식 레슨 화면의 완료 버튼) */
+    markDone: (key: string) => {
+      const step = byKey.get(key);
+      if (!step) return;
+      const pathId = paths.find((p) => p.steps.some((s) => s.key === key) && state.active.includes(p.id))?.id ?? paths.find((p) => p.steps.some((s) => s.key === key))?.id ?? 'curriculum';
+      void commit({ state: base(), event: { action: 'done', path: pathId, key }, label: `완료 · ${step.label}` }, null);
     },
     isDone: (step: Step) => isDone(step, ctx),
     progress: (p: PathDef) => ({ done: p.steps.filter((s) => isDone(s, ctx)).length, total: p.steps.length }),

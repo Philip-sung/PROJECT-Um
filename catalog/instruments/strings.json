@@ -188,34 +188,43 @@
     "suno": {
       "noun": "viola",
       "descriptor": "warm, dusky alto string tone with a slightly veiled, nasal color",
+      "descriptorKo": "살짝 베일에 싸인 듯 비음 섞인 빛깔을 띤, 따뜻하고 어둑한 알토 현악 음색",
       "loop": "repeating bowed arpeggio figure across the middle strings",
+      "loopKo": "가운데 현들을 가로지르며 활로 켜는 반복 아르페지오 음형",
       "excludeAdd": [],
       "excludeRemove": [],
       "explore": [
         {
           "title": "C현의 어두운 독백",
           "goal": "비올라만 낼 수 있는 C현 저음의 쉰 듯한 질감을 집중적으로 듣는다.",
-          "style": "Solo viola lament played almost entirely on the low C and G strings, slow and dark, heavy bow pressure with a raw, husky tone, wide slow vibrato. Only one viola is playing. Dry, close-miked chamber recording, no accompaniment. Instrumental, 60 BPM."
+          "style": "Solo viola lament played almost entirely on the low C and G strings, slow and dark, heavy bow pressure with a raw, husky tone, wide slow vibrato. Only one viola is playing. Dry, close-miked chamber recording, no accompaniment. Instrumental, 60 BPM.",
+          "ko": "곡은 거의 낮은 C현과 G현에서만 연주하는 비올라 독주 애가(lament)이고, 비올라 한 대만 연주한다. 연주는 느리고 어두우며, 활을 세게 눌러 거칠고 쉰 듯한 음색을 내고 넓고 느린 vibrato를 건다. 녹음은 마이크를 가까이 댄 건조한 실내악 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다."
         },
         {
           "title": "Ponticello와 Tasto의 대비",
           "goal": "활의 접촉점 위치만으로 음색이 얼마나 극단적으로 바뀌는지 비교한다.",
-          "style": "Solo viola contemporary classical study alternating between eerie, glassy sul ponticello tremolo and soft, breathy flautando sul tasto phrases. Only one viola is playing. Close-miked, dry, no other instruments. Instrumental, slow and free tempo."
+          "style": "Solo viola contemporary classical study alternating between eerie, glassy sul ponticello tremolo and soft, breathy flautando sul tasto phrases. Only one viola is playing. Close-miked, dry, no other instruments. Instrumental, slow and free tempo.",
+          "ko": "곡은 비올라 독주를 위한 현대 클래식 연습곡(study)이고, 비올라 한 대만 연주한다. 연주는 으스스하고 유리 같은 sul ponticello tremolo와 부드럽고 숨결 섞인 flautando 음색의 sul tasto 악구를 번갈아 오간다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 느리고 자유롭다."
         },
         {
           "title": "Bartók 스타일 리듬 피치카토",
           "goal": "비올라를 타악기처럼 쓰는 피치카토·스냅 피치카토·스트럼 주법을 듣는다.",
-          "style": "Solo viola folk dance in the style of Bartók, driving rhythmic pizzicato with snap pizzicato accents and strummed chords, energetic and earthy. Only one viola is playing. Dry studio recording, no other instruments. Instrumental, 120 BPM."
+          "style": "Solo viola folk dance in an early 20th-century Hungarian modernist style, driving rhythmic pizzicato with snap pizzicato accents and strummed chords, energetic and earthy. Only one viola is playing. Dry studio recording, no other instruments. Instrumental, 120 BPM.",
+          "ko": "곡은 20세기 초 헝가리 모더니즘 양식의 비올라 독주 민속 춤곡이고, 비올라 한 대만 연주한다. 연주는 몰아붙이는 리듬의 pizzicato에 snap pizzicato(현을 들어 올렸다 놓아 지판을 때리게 하는 주법) 악센트와 기타처럼 긁는 화음을 섞으며, 힘차고 흙내음 나는 성격을 띤다. 녹음은 건조한 스튜디오 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "String Quartet No. 4, Sz. 91 — IV. Allegretto pizzicato", "by": "Béla Bartók" }
         },
         {
           "title": "바로크 무반주 모음곡",
           "goal": "현을 가로지르는 아르페지오와 더블스톱으로 독주 비올라가 화성을 혼자 만드는 방식을 듣는다.",
-          "style": "Unaccompanied solo viola baroque suite movement, flowing sixteenth-note arpeggios crossing all four strings, occasional double stops, warm natural tone, intimate room sound. Only one viola is playing. Instrumental, 90 BPM."
+          "style": "Unaccompanied solo viola baroque suite movement, flowing sixteenth-note arpeggios crossing all four strings, occasional double stops, warm natural tone, intimate room sound. Only one viola is playing. Instrumental, 90 BPM.",
+          "ko": "곡은 반주 없는 비올라 독주를 위한 바로크 모음곡의 한 악장이고, 비올라 한 대만 연주한다. 연주는 네 현을 모두 가로지르며 흐르는 16분음표 아르페지오에 이따금 더블스톱을 섞고, 따뜻하고 자연스러운 음색과 내밀한 방 울림을 들려준다. 곡은 보컬 없는 연주곡이고 템포는 90 BPM 이다.",
+          "ref": { "title": "Cello Suite No. 1 in G major, BWV 1007 — Prélude", "by": "J. S. Bach" }
         },
         {
           "title": "약음기를 낀 자장가",
           "goal": "con sordino가 비올라의 음색을 얼마나 아련하게 바꾸는지 듣는다.",
-          "style": "Solo viola lullaby played con sordino, muted, veiled and distant tone, gentle legato phrasing in the middle register, soft dynamics throughout. Only one viola is playing. Close-miked, dry, no accompaniment. Instrumental, 66 BPM."
+          "style": "Solo viola lullaby played con sordino, muted, veiled and distant tone, gentle legato phrasing in the middle register, soft dynamics throughout. Only one viola is playing. Close-miked, dry, no accompaniment. Instrumental, 66 BPM.",
+          "ko": "곡은 con sordino(약음기를 낀 상태)로 연주하는 비올라 독주 자장가이고, 비올라 한 대만 연주한다. 음색은 약음되어 베일에 싸인 듯 아득하고, 선율은 중음역에서 부드러운 legato로 이어지며 셈여림은 처음부터 끝까지 여리다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다."
         }
       ]
     },
@@ -421,34 +430,44 @@
     "suno": {
       "noun": "violin",
       "descriptor": "bright, singing soprano string tone with a brilliant, silvery top",
+      "descriptorKo": "밝고 노래하는 소프라노 현악 음색, 은빛으로 반짝이는 고음",
       "loop": "repeating spiccato arpeggio figure across the upper strings",
+      "loopKo": "위쪽 현들을 가로지르며 반복하는 spiccato 아르페지오 음형",
       "excludeAdd": ["string section", "string quartet", "orchestra"],
       "excludeRemove": [],
       "explore": [
         {
           "title": "무반주 바흐 스타일 샤콘",
           "goal": "더블스톱과 현 넘기기(string crossing)로 바이올린 혼자서 선율과 화성을 동시에 만드는 방식을 듣는다.",
-          "style": "Unaccompanied solo violin baroque chaconne in D minor, solemn and grand, rich double and triple stops, chords broken across the strings, flowing arpeggios between them. Only one violin is playing. Warm, intimate church acoustic, close-miked. Instrumental, 60 BPM."
+          "style": "Unaccompanied solo violin baroque chaconne in D minor, solemn and grand, rich double and triple stops, chords broken across the strings, flowing arpeggios between them. Only one violin is playing. Warm, intimate church acoustic, close-miked. Instrumental, 60 BPM.",
+          "ko": "곡은 반주 없는 바이올린 독주를 위한 D단조 바로크 chaconne(샤콘)이고, 바이올린 한 대만 연주한다. 연주는 엄숙하고 웅장하며, 풍성한 더블스톱과 트리플스톱, 현을 가로질러 펼쳐 내는 화음, 그 사이를 흐르는 아르페지오로 이루어진다. 녹음은 따뜻하고 내밀한 교회 울림 속에서 마이크를 가까이 댄 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
+          "ref": { "title": "Partita No. 2 in D minor, BWV 1004 — Ciaccona", "by": "J. S. Bach" }
         },
         {
           "title": "E현의 비르투오소 카프리스",
           "goal": "고음역 E현에서 스피카토·도약·빠른 음계가 얼마나 반짝이는지 듣는다.",
-          "style": "Solo violin virtuoso caprice, blazing fast scales and arpeggios high on the E string, bouncing spiccato, wide leaps, left-hand pizzicato flourishes and harmonics. Only one violin is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 140 BPM."
+          "style": "Solo violin virtuoso caprice, blazing fast scales and arpeggios high on the E string, bouncing spiccato, wide leaps, left-hand pizzicato flourishes and harmonics. Only one violin is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 140 BPM.",
+          "ko": "곡은 바이올린 독주를 위한 비르투오소 카프리스(caprice)이고, 바이올린 한 대만 연주한다. 연주는 E현 높은 곳에서 불꽃처럼 빠른 음계와 아르페지오를 몰아치고, 튀어 오르는 spiccato, 넓은 도약, 왼손 pizzicato 장식, harmonics(하모닉스)를 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 140 BPM 이다.",
+          "ref": { "title": "24 Caprices, Op. 1 — No. 24 in A minor", "by": "Niccolò Paganini" }
         },
         {
           "title": "아일랜드 피들 릴",
           "goal": "같은 악기가 민속음악에서 리듬 중심의 피들로 어떻게 달라지는지 듣는다.",
-          "style": "Solo Irish fiddle reel, lively driving bowing with rhythmic accents, cuts and rolls ornamenting the tune, bright and earthy tone with little vibrato. Only one violin is playing. Dry, close-miked session recording, no accompaniment, no bodhran. Instrumental, 112 BPM."
+          "style": "Solo Irish fiddle reel, lively driving bowing with rhythmic accents, cuts and rolls ornamenting the tune, bright and earthy tone with little vibrato. Only one violin is playing. Dry, close-miked session recording, no accompaniment, no bodhran. Instrumental, 112 BPM.",
+          "ko": "곡은 아일랜드 피들 독주 릴(reel)이고, 바이올린 한 대만 연주한다. 연주는 리듬 악센트를 넣어 활기차게 몰아가는 보잉으로 선율에 cut과 roll 장식을 얹고, vibrato를 거의 쓰지 않은 밝고 흙내음 나는 음색을 들려준다. 녹음은 마이크를 가까이 댄 건조한 세션 녹음이고 반주와 bodhran(아일랜드 프레임 드럼)은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 112 BPM 이다."
         },
         {
           "title": "차르다시의 흐느낌과 질주",
           "goal": "포르타멘토와 넓은 비브라토로 감정을 과장하는 낭만적 표현과 빠른 질주의 대비를 듣는다.",
-          "style": "Solo violin passionate gypsy-style czardas, a slow lament with wide intense vibrato and sobbing portamento slides, dramatic rubato, then a fiery fast dance with sudden runs. Only one violin is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 70 BPM rising to 150 BPM."
+          "style": "Solo violin passionate gypsy-style czardas, a slow lament with wide intense vibrato and sobbing portamento slides, dramatic rubato, then a fiery fast dance with sudden runs. Only one violin is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 70 BPM rising to 150 BPM.",
+          "ko": "곡은 집시풍의 정열적인 바이올린 독주 차르다시(czardas)이고, 바이올린 한 대만 연주한다. 연주는 넓고 강렬한 vibrato, 흐느끼는 portamento, 극적인 rubato로 느린 애가를 부른 뒤, 갑작스러운 질주가 섞인 불같이 빠른 춤곡으로 넘어간다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 70 BPM 에서 150 BPM 으로 올라간다.",
+          "ref": { "title": "Csárdás (1904)", "by": "Vittorio Monti" }
         },
         {
           "title": "Sul ponticello와 하모닉스 텍스처",
           "goal": "현대음악 주법으로 바이올린이 얼마나 차갑고 낯선 소리를 낼 수 있는지 듣는다.",
-          "style": "Solo violin contemporary experimental piece, icy sul ponticello tremolo, whistling harmonics, col legno taps and slow eerie glissandi, sparse and suspenseful. Only one violin is playing. Close-miked, dry, no other instruments. Instrumental, slow free tempo around 50 BPM."
+          "style": "Solo violin contemporary experimental piece, icy sul ponticello tremolo, whistling harmonics, col legno taps and slow eerie glissandi, sparse and suspenseful. Only one violin is playing. Close-miked, dry, no other instruments. Instrumental, slow free tempo around 50 BPM.",
+          "ko": "곡은 바이올린 독주를 위한 현대 실험 음악이고, 바이올린 한 대만 연주한다. 연주는 얼음처럼 차가운 sul ponticello tremolo, 휘파람 같은 harmonics, 활대로 현을 두드리는 col legno, 느리고 으스스한 glissando를 성기게 놓아 긴장감을 만든다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 50 BPM 안팎에서 느리고 자유롭게 움직인다."
         }
       ]
     },
@@ -652,34 +671,43 @@
     "suno": {
       "noun": "cello",
       "descriptor": "deep, warm, rich tenor-baritone string tone with a resonant, woody body",
+      "descriptorKo": "공명이 큰 나무 몸통의 울림을 지닌, 깊고 따뜻하며 풍성한 테너·바리톤 현악 음색",
       "loop": "repeating bowed arpeggio figure across the low strings",
+      "loopKo": "낮은 현들을 가로지르며 활로 켜는 반복 아르페지오 음형",
       "excludeAdd": ["string section", "orchestra"],
       "excludeRemove": [],
       "explore": [
         {
           "title": "무반주 바흐 프렐류드",
           "goal": "현을 가로지르는 아르페지오로 첼로 한 대가 화성을 만드는 방식을 듣는다.",
-          "style": "Unaccompanied solo cello baroque prelude, continuous flowing sixteenth-note arpeggios crossing all four strings, resonant open strings ringing, warm natural tone. Only one cello is playing. Intimate close-miked recording in a small wooden hall. Instrumental, 72 BPM."
+          "style": "Unaccompanied solo cello baroque prelude, continuous flowing sixteenth-note arpeggios crossing all four strings, resonant open strings ringing, warm natural tone. Only one cello is playing. Intimate close-miked recording in a small wooden hall. Instrumental, 72 BPM.",
+          "ko": "곡은 반주 없는 첼로 독주를 위한 바로크 전주곡(prelude)이고, 첼로 한 대만 연주한다. 연주는 네 현을 모두 가로지르며 끊임없이 흐르는 16분음표 아르페지오로 이어지고, 개방현이 크게 울리는 따뜻하고 자연스러운 음색을 들려준다. 녹음은 작은 목조 홀에서 마이크를 가까이 댄 내밀한 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다.",
+          "ref": { "title": "Cello Suite No. 1 in G major, BWV 1007 — Prélude", "by": "J. S. Bach" }
         },
         {
           "title": "A현의 서정적 아리아",
           "goal": "첼로가 테너 음역에서 사람의 목소리처럼 노래하는 순간을 듣는다.",
-          "style": "Solo cello romantic aria, slow heartfelt legato melody high on the A string, wide warm vibrato, expressive portamento between phrases, swelling dynamics. Only one cello is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 58 BPM."
+          "style": "Solo cello romantic aria, slow heartfelt legato melody high on the A string, wide warm vibrato, expressive portamento between phrases, swelling dynamics. Only one cello is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 58 BPM.",
+          "ko": "곡은 낭만주의 양식의 첼로 독주 아리아이고, 첼로 한 대만 연주한다. 연주는 A현 높은 음역에서 느리고 진심 어린 legato 선율을 노래하며, 넓고 따뜻한 vibrato, 악구 사이의 표현적인 portamento, 부풀어 오르는 셈여림을 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 58 BPM 이다.",
+          "ref": { "title": "Le Carnaval des animaux — XIII. Le Cygne", "by": "Camille Saint-Saëns" }
         },
         {
           "title": "록 첼로 오스티나토",
           "goal": "첼로를 리듬 악기처럼 공격적으로 쓰는 현대적 주법을 듣는다.",
-          "style": "Solo cello in a rock style, aggressive driving spiccato ostinato with heavy accents, chopped double stops like power chords, gritty bow noise, energetic and percussive. Only one cello is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 128 BPM."
+          "style": "Solo cello in a rock style, aggressive driving spiccato ostinato with heavy accents, chopped double stops like power chords, gritty bow noise, energetic and percussive. Only one cello is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 128 BPM.",
+          "ko": "곡은 록 스타일의 첼로 독주이고, 첼로 한 대만 연주한다. 연주는 강한 악센트를 실어 공격적으로 몰아붙이는 spiccato 오스티나토, 파워 코드처럼 짧게 끊어 내는 더블스톱, 거친 활 잡음을 들려주며 힘차고 타악기적이다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 드럼과 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 128 BPM 이다."
         },
         {
           "title": "피치카토 워킹 라인",
           "goal": "활을 쓰지 않는 첼로의 피치카토가 얼마나 깊고 길게 울리는지 듣는다.",
-          "style": "Solo cello pizzicato study, a walking line of plucked notes in the low and middle registers with occasional strummed chords, round resonant decay, relaxed jazzy feel. Only one cello is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 96 BPM."
+          "style": "Solo cello pizzicato study, a walking line of plucked notes in the low and middle registers with occasional strummed chords, round resonant decay, relaxed jazzy feel. Only one cello is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 96 BPM.",
+          "ko": "곡은 첼로 독주를 위한 pizzicato 연습곡(study)이고, 첼로 한 대만 연주한다. 연주는 저음역과 중음역에서 손가락으로 뜯는 워킹 라인에 이따금 긁는 화음을 섞고, 둥글게 울리며 사라지는 여운과 느긋한 재즈 느낌을 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다."
         },
         {
           "title": "어둠 속의 트레몰로와 하모닉스",
           "goal": "저음 트레몰로의 웅성거림과 하모닉스의 맑은 고음 사이의 극단적인 대비를 듣는다.",
-          "style": "Solo cello dark cinematic piece, low rumbling bowed tremolo on the C string, sudden sul ponticello swells, then fragile floating harmonics high above, suspenseful and sparse. Only one cello is playing. Close-miked, dry, no other instruments. Instrumental, slow free tempo around 50 BPM."
+          "style": "Solo cello dark cinematic piece, low rumbling bowed tremolo on the C string, sudden sul ponticello swells, then fragile floating harmonics high above, suspenseful and sparse. Only one cello is playing. Close-miked, dry, no other instruments. Instrumental, slow free tempo around 50 BPM.",
+          "ko": "곡은 어두운 영화음악풍 첼로 독주이고, 첼로 한 대만 연주한다. 연주는 C현에서 낮게 웅웅거리는 활 tremolo와 갑자기 부풀어 오르는 sul ponticello를 지나 높은 곳에 떠 있는 연약한 harmonics로 옮겨 가며, 긴장감 있고 성긴 짜임을 만든다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 50 BPM 안팎에서 느리고 자유롭게 움직인다."
         }
       ]
     },
@@ -873,34 +901,44 @@
     "suno": {
       "noun": "double bass",
       "descriptor": "deep, dark, resonant bowed bass tone with a rough, woody grain",
+      "descriptorKo": "거친 나뭇결 같은 질감을 지닌, 깊고 어두우며 크게 울리는 활 베이스 음색",
       "loop": "repeating low bowed ostinato of two alternating notes",
+      "loopKo": "두 음을 번갈아 활로 켜는 낮은 반복 오스티나토",
       "excludeAdd": ["string section", "cello", "electric bass"],
       "excludeRemove": [],
       "explore": [
         {
           "title": "말러풍 단조 독백",
           "goal": "솔로 더블베이스가 단순한 민요 선율을 연주할 때의 쓸쓸하고 쉰 듯한 음색을 듣는다.",
-          "style": "Solo double bass funeral-march lament, a simple folk melody in a minor key played arco in the upper register, thin, hoarse and melancholy, gentle vibrato. Only one double bass is playing. Close-miked, dry concert recording, no accompaniment. Instrumental, 56 BPM."
+          "style": "Solo double bass funeral-march lament, a simple folk melody in a minor key played arco in the upper register, thin, hoarse and melancholy, gentle vibrato. Only one double bass is playing. Close-miked, dry concert recording, no accompaniment. Instrumental, 56 BPM.",
+          "ko": "곡은 장송 행진곡풍의 더블베이스 독주 애가이고, 더블베이스 한 대만 연주한다. 연주는 단조의 단순한 민요 선율을 고음역에서 arco(활로 켜기)로 노래하며, 가늘고 쉰 듯하며 쓸쓸한 음색에 은은한 vibrato를 건다. 녹음은 마이크를 가까이 댄 건조한 연주회 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 56 BPM 이다.",
+          "ref": { "title": "Symphony No. 1 in D major — III. Feierlich und gemessen, ohne zu schleppen", "by": "Gustav Mahler" }
         },
         {
           "title": "지하에서 울리는 Arco 지속음",
           "goal": "가장 낮은 E현의 지속음이 음높이보다 압력으로 느껴지는 순간을 듣는다.",
-          "style": "Solo double bass playing very slow, long arco notes on the lowest E and A strings, deep subterranean drones with slow crescendos and diminuendos, audible bow grain and rosin texture. Only one double bass is playing. Dry, close-miked studio recording, no other instruments. Instrumental, 50 BPM."
+          "style": "Solo double bass playing very slow, long arco notes on the lowest E and A strings, deep subterranean drones with slow crescendos and diminuendos, audible bow grain and rosin texture. Only one double bass is playing. Dry, close-miked studio recording, no other instruments. Instrumental, 50 BPM.",
+          "ko": "곡은 더블베이스 독주이고, 더블베이스 한 대만 연주한다. 연주는 가장 낮은 E현과 A현에서 아주 느리고 긴 arco 음을 켜 땅 밑에서 울리는 듯한 깊은 지속음을 느린 crescendo와 diminuendo로 키우고 줄이며, 활의 결과 송진의 질감이 귀에 들리게 한다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 50 BPM 이다."
         },
         {
           "title": "영화음악 서스펜스 오스티나토",
           "goal": "저음 스피카토와 트레몰로가 긴장감을 쌓는 방식을 듣는다.",
-          "style": "Solo double bass cinematic suspense cue, a menacing two-note low ostinato played with heavy spiccato, gradually accelerating, then dark rumbling tremolo and growling sul ponticello swells. Only one double bass is playing. Dry, close-miked studio recording, no orchestra, no percussion. Instrumental, 90 BPM."
+          "style": "Solo double bass cinematic suspense cue, a menacing two-note low ostinato played with heavy spiccato, gradually accelerating, then dark rumbling tremolo and growling sul ponticello swells. Only one double bass is playing. Dry, close-miked studio recording, no orchestra, no percussion. Instrumental, 90 BPM.",
+          "ko": "곡은 영화음악풍 더블베이스 독주 서스펜스 큐(cue)이고, 더블베이스 한 대만 연주한다. 연주는 위협적인 두 음짜리 낮은 오스티나토를 무거운 spiccato로 켜며 점점 빨라지다가, 어둡게 웅웅거리는 tremolo와 으르렁거리며 부풀어 오르는 sul ponticello로 넘어간다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 오케스트라와 타악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 90 BPM 이다.",
+          "ref": { "title": "Jaws — Main Title (1975)", "by": "John Williams" }
         },
         {
           "title": "낭만주의 협주곡 카덴차",
           "goal": "더블베이스가 독주 악기로서 보여 주는 고음의 서정성과 하모닉스를 듣는다.",
-          "style": "Solo double bass romantic concerto cadenza, singing lyrical melody high in thumb position, sweeping runs from the lowest string to the top, flute-like harmonics, expressive vibrato. Only one double bass is playing. Close-miked concert hall recording, no accompaniment. Instrumental, free tempo around 66 BPM."
+          "style": "Solo double bass romantic concerto cadenza, singing lyrical melody high in thumb position, sweeping runs from the lowest string to the top, flute-like harmonics, expressive vibrato. Only one double bass is playing. Close-miked concert hall recording, no accompaniment. Instrumental, free tempo around 66 BPM.",
+          "ko": "곡은 낭만주의 협주곡의 더블베이스 독주 카덴차이고, 더블베이스 한 대만 연주한다. 연주는 thumb position(엄지를 지판에 올려 짚는 고음 자리)에서 노래하는 서정 선율, 가장 낮은 현에서 맨 위까지 휩쓸고 오르는 빠른 악구, 플루트 같은 harmonics, 표현적인 vibrato를 들려준다. 녹음은 마이크를 가까이 댄 콘서트홀 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 66 BPM 안팎에서 자유롭게 움직인다.",
+          "ref": { "title": "Double Bass Concerto in F-sharp minor, Op. 3", "by": "Serge Koussevitzky" }
         },
         {
           "title": "오케스트라 피치카토 왈츠",
           "goal": "오케스트라식 피치카토의 길고 둥근 여운을 재즈 피치카토와 비교해 듣는다.",
-          "style": "Solo double bass playing orchestral pizzicato in a slow waltz, one deep booming plucked note on each downbeat, round and long decay, occasional plucked melodic fills. Only one double bass is playing. Natural concert hall ambience, no other instruments. Instrumental, 84 BPM."
+          "style": "Solo double bass playing orchestral pizzicato in a slow waltz, one deep booming plucked note on each downbeat, round and long decay, occasional plucked melodic fills. Only one double bass is playing. Natural concert hall ambience, no other instruments. Instrumental, 84 BPM.",
+          "ko": "곡은 느린 왈츠이고, 더블베이스 한 대만 오케스트라식 pizzicato로 연주한다. 연주는 첫 박마다 깊게 쿵 울리는 뜯는 음을 하나씩 놓아 둥글고 긴 여운을 남기고, 이따금 뜯어서 치는 선율 장식을 끼워 넣는다. 녹음은 자연스러운 콘서트홀 울림을 살리고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 84 BPM 이다."
         }
       ]
     },
@@ -1091,34 +1129,45 @@
     "suno": {
       "noun": "string ensemble",
       "descriptor": "lush, warm, wide string section sound with smoothly blended vibrato",
+      "descriptorKo": "vibrato가 매끄럽게 섞인, 풍성하고 따뜻하며 넓게 퍼지는 현악 섹션 음색",
       "loop": "repeating spiccato ostinato under sustained chords",
+      "loopKo": "길게 지속되는 화음 아래에서 반복하는 spiccato 오스티나토",
       "excludeAdd": ["brass", "woodwinds", "choir", "harp"],
       "excludeRemove": ["ensemble", "layered instrumentation"],
       "explore": [
         {
           "title": "아다지오의 거대한 클라이맥스",
           "goal": "현악 합주가 긴 레가토만으로 거대한 클라이맥스를 쌓는 방식을 듣는다.",
-          "style": "String orchestra elegy, slow sustained legato chords and long aching melodic lines passed between violins, violas and cellos, building gradually to an intense high fortissimo climax, then sudden silence. Only one string ensemble is playing, strings only. Natural concert hall ambience. Instrumental, 52 BPM."
+          "style": "String orchestra elegy, slow sustained legato chords and long aching melodic lines passed between violins, violas and cellos, building gradually to an intense high fortissimo climax, then sudden silence. Only one string ensemble is playing, strings only. Natural concert hall ambience. Instrumental, 52 BPM.",
+          "ko": "곡은 현악 오케스트라를 위한 비가(elegy)이고, 현악 합주 하나만 연주하며 현악기 외에는 쓰지 않는다. 연주는 느리게 지속하는 legato 화음 위로 애절하고 긴 선율을 바이올린·비올라·첼로가 주고받으며 점점 쌓아 올려, 높고 강렬한 fortissimo 클라이맥스에 이른 뒤 갑자기 침묵한다. 녹음은 자연스러운 콘서트홀 울림을 살리고, 곡은 보컬 없는 연주곡으로 템포는 52 BPM 이다.",
+          "ref": { "title": "Adagio for Strings, Op. 11", "by": "Samuel Barber" }
         },
         {
           "title": "디스코 스트링",
           "goal": "Fall·스탭·빠른 상행 음계 같은 팝 현악 편곡의 어법을 듣는다.",
-          "style": "1970s disco string section, punchy staccato stabs, fast upward scale runs, dramatic long falls and soaring octave-unison lines, bright and glamorous. Only one string ensemble is playing, no drums, no bass guitar, no other instruments. Dry, close-miked studio recording. Instrumental, 118 BPM."
+          "style": "1970s disco string section, punchy staccato stabs, fast upward scale runs, dramatic long falls and soaring octave-unison lines, bright and glamorous. Only one string ensemble is playing, no drums, no bass guitar, no other instruments. Dry, close-miked studio recording. Instrumental, 118 BPM.",
+          "ko": "곡은 1970년대 디스코의 현악 섹션 연주이고, 현악 합주 하나만 연주하며 드럼·베이스 기타·다른 악기는 넣지 않는다. 연주는 펀치감 있는 staccato 스탭, 빠르게 치솟는 상행 음계, 극적으로 길게 떨어지는 fall, 높이 솟는 옥타브 유니즌 선율을 들려주며 밝고 화려하다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 118 BPM 이다.",
+          "ref": { "title": "Love's Theme (1973)", "by": "Love Unlimited Orchestra (Barry White)" }
         },
         {
           "title": "공포 영화의 비명 같은 스타카토",
           "goal": "합주의 날카로운 스타카토와 불협화음이 만드는 공포 효과를 듣는다.",
-          "style": "String ensemble horror cue, shrieking high violin stabs, dissonant clusters, a nervous low ostinato in cellos and basses, sul ponticello tremolo and sudden silences. Only one string ensemble is playing, strings only. Dry, close-miked studio recording. Instrumental, 100 BPM."
+          "style": "String ensemble horror cue, shrieking high violin stabs, dissonant clusters, a nervous low ostinato in cellos and basses, sul ponticello tremolo and sudden silences. Only one string ensemble is playing, strings only. Dry, close-miked studio recording. Instrumental, 100 BPM.",
+          "ko": "곡은 현악 합주로 연주하는 공포 영화 큐(cue)이고, 현악 합주 하나만 연주하며 현악기 외에는 쓰지 않는다. 연주는 비명처럼 날카로운 바이올린 고음 스탭, 불협화음 클러스터, 첼로와 베이스의 불안한 낮은 오스티나토, sul ponticello tremolo, 갑작스러운 침묵을 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다.",
+          "ref": { "title": "Psycho (1960) — The Murder", "by": "Bernard Herrmann" }
         },
         {
           "title": "현대 영화음악 오스티나토",
           "goal": "스피카토 오스티나토 위에 긴 화음이 쌓이는 현대 영화음악의 표준 텍스처를 듣는다.",
-          "style": "Epic cinematic string ensemble, relentless low spiccato ostinato in cellos and basses, violas adding syncopated rhythms, violins holding tense sustained chords that rise and swell, driving and heroic. Only one string ensemble is playing, no percussion, no brass. Dry scoring stage sound. Instrumental, 140 BPM."
+          "style": "Epic cinematic string ensemble, relentless low spiccato ostinato in cellos and basses, violas adding syncopated rhythms, violins holding tense sustained chords that rise and swell, driving and heroic. Only one string ensemble is playing, no percussion, no brass. Dry scoring stage sound. Instrumental, 140 BPM.",
+          "ko": "곡은 장대한 영화음악풍 현악 합주이고, 현악 합주 하나만 연주하며 타악기와 금관은 넣지 않는다. 연주는 첼로와 베이스가 쉼 없는 낮은 spiccato 오스티나토를 깔고 비올라가 당김음 리듬을 더하는 가운데, 바이올린이 팽팽하게 지속하는 화음을 점점 끌어올리고 부풀려 힘차고 영웅적으로 몰아간다. 녹음은 건조한 영화음악 녹음 스테이지(scoring stage)의 소리이고, 곡은 보컬 없는 연주곡으로 템포는 140 BPM 이다."
         },
         {
           "title": "피치카토 세레나데",
           "goal": "합주 피치카토만으로 만드는 경쾌한 점묘 질감을 듣는다.",
-          "style": "Playful string ensemble pizzicato serenade, the whole section plucking light, bouncy chords and melodies, call and response between violins and cellos, delicate and witty. Only one string ensemble is playing, no bowing, strings only. Natural chamber hall ambience. Instrumental, 108 BPM."
+          "style": "Playful string ensemble pizzicato serenade, the whole section plucking light, bouncy chords and melodies, call and response between violins and cellos, delicate and witty. Only one string ensemble is playing, no bowing, strings only. Natural chamber hall ambience. Instrumental, 108 BPM.",
+          "ko": "곡은 장난기 어린 현악 합주 pizzicato 세레나데이고, 현악 합주 하나만 활을 쓰지 않고 연주하며 현악기 외에는 쓰지 않는다. 연주는 섹션 전체가 가볍게 통통 튀는 화음과 선율을 뜯고, 바이올린과 첼로가 서로 부르고 답하며 섬세하고 재치 있게 흘러간다. 녹음은 자연스러운 실내악 홀 울림을 살리고, 곡은 보컬 없는 연주곡으로 템포는 108 BPM 이다.",
+          "ref": { "title": "Pizzicato-Polka (1869)", "by": "Johann Strauss II & Josef Strauss" }
         }
       ]
     },

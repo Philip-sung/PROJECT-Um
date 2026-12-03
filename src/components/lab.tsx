@@ -4,6 +4,7 @@ import { MIDI_KINDS } from '../../shared/midi-kinds';
 import { SLOT_DIRS, TEST_SLOTS } from '../../shared/slots';
 import { SlotIdSchema, SunoRouteSchema, type Generation, type GenerationInput, type Instrument, type LibFile, type Scores, type SlotId, type SunoRoute } from '../../shared/schema';
 import { api } from '../lib/api';
+import { href } from '../lib/router';
 import { useStore } from '../lib/store';
 import { cx, fmtDate, fmtSize } from '../lib/util';
 import { Empty } from './ui';
@@ -216,7 +217,7 @@ export const ROUTE_LABEL: Record<SunoRoute, string> = {
   '': '기록 안 함',
   midi: 'MIDI → Simple Mode',
   cover: '가이드 WAV → Cover',
-  custom: '텍스트만 → Custom Mode',
+  custom: '텍스트만 → Advanced(옛 Custom)',
   studio: 'MIDI → Studio',
 };
 
@@ -286,6 +287,8 @@ export function GenerationForm({
   files,
   initialFile,
   chords,
+  lesson,
+  lyrics,
   onSaved,
   onCancel,
 }: {
@@ -297,6 +300,10 @@ export function GenerationForm({
   initialFile?: string;
   /** 코드 랩에서 열면 Suno 경로·가사·진행 요약을 함께 기록한다 */
   chords?: { route: SunoRoute; lyrics: string; chart: string };
+  /** 양식 스터디 레슨 id (레슨에서 만들었거나 T1~T5 에 그 레슨의 양식 틀을 씌웠을 때) */
+  lesson?: string;
+  /** 레슨 프롬프트의 Lyrics 처럼 코드 랩 밖에서도 함께 남길 가사 칸 */
+  lyrics?: string;
   onSaved: () => void;
   onCancel: () => void;
 }) {
@@ -312,9 +319,10 @@ export function GenerationForm({
     scores: EMPTY_SCORES,
     note: '',
     route: chords?.route ?? '',
-    lyrics: chords?.lyrics ?? '',
+    lyrics: chords?.lyrics ?? lyrics ?? '',
     chart: chords?.chart ?? '',
     chordHold: 0,
+    lesson: lesson ?? '',
   });
   const [busy, setBusy] = useState(false);
   const [newFile, setNewFile] = useState<File | null>(null);
@@ -388,7 +396,7 @@ export function GenerationForm({
           Exclude
           <textarea rows={2} value={g.exclude} onChange={(e) => setG({ ...g, exclude: e.target.value })} />
         </label>
-        {chords && (
+        {(chords || g.lyrics) && (
           <label>
             Lyrics
             <textarea rows={4} value={g.lyrics} onChange={(e) => setG({ ...g, lyrics: e.target.value })} />
@@ -429,6 +437,16 @@ export function GenerationForm({
   );
 }
 
+function LessonBadge({ id }: { id: string }) {
+  const { catalog } = useStore();
+  const lesson = catalog.lessons.find((l) => l.id === id);
+  return (
+    <a className="badge ghost link" href={href('style', id)} title="이 결과를 만든 양식 레슨">
+      양식 · {lesson?.title ?? id}
+    </a>
+  );
+}
+
 export function GenerationLog({
   ins,
   generations,
@@ -460,6 +478,7 @@ export function GenerationLog({
                 g.midi && <span className="badge ghost">MIDI · {MIDI_KINDS.find((m) => m.id === g.midi)?.ko ?? g.midi}</span>
               )}
               {g.chordHold > 0 && <span className={cx('badge', g.chordHold >= 4 ? 'pass' : 'warn')}>코드 유지 {g.chordHold}/5</span>}
+              {g.lesson && <LessonBadge id={g.lesson} />}
               {g.sunoUrl && (
                 <a href={g.sunoUrl} target="_blank" rel="noreferrer" className="small">
                   Suno에서 열기 ↗

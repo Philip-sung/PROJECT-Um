@@ -228,8 +228,8 @@ function StageGuide({ def, project, score, onAnswerMidi }: { def: StageDef; proj
       <ol className="steps">
         <li>
           {env === 'mobile'
-            ? '휴대폰에서는 텍스트 → Custom 갈래로 Suno 앱에서 생성한다. Studio · MIDI 갈래는 PC 에서 한다.'
-            : 'PC 라면 MIDI → Studio 갈래가 음표를 가장 정확히 따른다. 빠르게 아이디어만 볼 때는 텍스트 → Custom 갈래를 쓴다.'}
+            ? '휴대폰에서는 텍스트 → Advanced 갈래로 Suno 앱(Custom)에서 생성한다. Studio · MIDI 갈래는 PC 에서 한다.'
+            : 'PC 라면 MIDI → Studio 갈래가 음표를 가장 정확히 따른다. 빠르게 아이디어만 볼 때는 텍스트 → Advanced 갈래를 쓴다.'}
         </li>
         <li>2~4번 생성해 듣고, 의도에 가장 가까운 테이크 하나를 고른다. 듣기만 하면 다운로드 한도를 쓰지 않는다.</li>
         <li>후보의 Suno 링크는 모두 아래 "테이크 링크"에 남기고, 고른 테이크만 파일로 받아 올린다.</li>

@@ -12,11 +12,14 @@ import {
   SettingsSchema,
 } from './schema';
 import { ProjectSchema } from './course';
+import { StyleLessonSchema, StyleUnitSchema } from './styles';
 
 export const CatalogResponseSchema = z.object({
   families: z.array(FamilySchema),
   instruments: z.array(InstrumentSchema),
   curriculum: z.array(CurriculumStageSchema),
+  units: z.array(StyleUnitSchema).default([]),
+  lessons: z.array(StyleLessonSchema).default([]),
 });
 export type CatalogResponse = z.infer<typeof CatalogResponseSchema>;
 

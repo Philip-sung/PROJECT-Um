@@ -158,34 +158,45 @@
     "suno": {
       "noun": "electric bass",
       "descriptor": "tight, round, punchy electric bass tone with a clear fingerstyle attack",
+      "descriptorKo": "단단하고 둥글며 펀치감 있는, 핑거스타일 어택이 또렷한 일렉트릭 베이스 음색",
       "loop": "repeating syncopated one-bar bass groove",
+      "loopKo": "한 마디 길이로 되풀이하는 당김음 베이스 groove",
       "excludeAdd": ["electric guitar", "acoustic guitar", "synth bass"],
       "excludeRemove": [],
       "explore": [
         {
           "title": "모타운 멜로딕 베이스",
           "goal": "핑거스타일과 당김음으로 노래하는 1960년대 소울 베이스를 듣는다.",
-          "style": "Solo electric bass playing a busy, melodic 1960s Motown soul line, flatwound strings, warm thumpy tone, syncopated passing tones and chromatic approach notes. Only one electric bass is playing. Dry, close-miked vintage studio recording, no drums, no other instruments. Instrumental, 100 BPM."
+          "style": "Solo electric bass playing a busy, melodic 1960s Motown soul line, flatwound strings, warm thumpy tone, syncopated passing tones and chromatic approach notes. Only one electric bass is playing. Dry, close-miked vintage studio recording, no drums, no other instruments. Instrumental, 100 BPM.",
+          "ko": "1960년대 모타운(Motown) 소울의 바쁘고 선율적인 라인을 일렉트릭 베이스 한 대만 연주한다. 플랫운드 현의 따뜻하고 둔탁한 음색으로 당김음 경과음과 반음계 접근음을 쓴다. 마이크를 가까이 댄 건조한 빈티지 스튜디오 녹음으로 드럼과 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 100 BPM이다.",
+          "ref": { "title": "What's Going On (1971)", "by": "Marvin Gaye (bass: James Jamerson)" }
         },
         {
           "title": "슬랩 펑크",
           "goal": "엄지 슬랩과 손가락 팝, 고스트 노트가 만드는 타악기 같은 그루브를 듣는다.",
-          "style": "Solo electric bass slap funk, aggressive thumb slaps and snapping finger pops, octave jumps, ghost notes and hammer-ons, bright and percussive tone. Only one electric bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 108 BPM."
+          "style": "Solo electric bass slap funk, aggressive thumb slaps and snapping finger pops, octave jumps, ghost notes and hammer-ons, bright and percussive tone. Only one electric bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 108 BPM.",
+          "ko": "slap 펑크(funk)를 일렉트릭 베이스 한 대만 연주한다. 공격적인 엄지 slap과 탁 튀는 손가락 pop, 옥타브 도약, ghost note, hammer-on을 밝고 타악기 같은 음색으로 들려준다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 108 BPM이다.",
+          "ref": { "title": "Thank You (Falettinme Be Mice Elf Agin)", "by": "Sly and the Family Stone (bass: Larry Graham)" }
         },
         {
           "title": "피크로 치는 펑크 록",
           "goal": "피크의 단단한 어택과 드라이브 걸린 앰프 톤을 듣는다.",
-          "style": "Solo electric bass punk rock part, relentless eighth-note downstrokes with a pick, gritty overdriven amp tone, aggressive and fast, simple driving root notes with short fills. Only one electric bass is playing. Dry studio recording, no guitars, no drums. Instrumental, 170 BPM."
+          "style": "Solo electric bass punk rock part, relentless eighth-note downstrokes with a pick, gritty overdriven amp tone, aggressive and fast, simple driving root notes with short fills. Only one electric bass is playing. Dry studio recording, no guitars, no drums. Instrumental, 170 BPM.",
+          "ko": "펑크 록(punk rock) 베이스 파트를 일렉트릭 베이스 한 대만 연주한다. 피크로 8분음표 다운스트로크를 쉼 없이 치고, 오버드라이브 걸린 거친 앰프 음색으로 공격적이고 빠르게 밀어붙이는 단순한 근음에 짧은 필인을 섞는다. 건조한 스튜디오 녹음으로 기타와 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 170 BPM이다.",
+          "ref": { "title": "Blitzkrieg Bop (1976)", "by": "Ramones (bass: Dee Dee Ramone)" }
         },
         {
           "title": "디스코 옥타브 그루브",
           "goal": "옥타브 도약과 쉼표로 만드는 디스코 베이스의 탄력을 듣는다.",
-          "style": "Solo electric bass disco groove, bouncing octave jumps, syncopated sixteenth notes and tight muted rests, bright fingerstyle tone, joyful and danceable. Only one electric bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 116 BPM."
+          "style": "Solo electric bass disco groove, bouncing octave jumps, syncopated sixteenth notes and tight muted rests, bright fingerstyle tone, joyful and danceable. Only one electric bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 116 BPM.",
+          "ko": "디스코 groove를 일렉트릭 베이스 한 대만 연주한다. 통통 튀는 옥타브 도약, 당김음 16분음표, 뮤트로 딱 끊은 쉼표를 밝은 핑거스타일 음색으로 연주해 즐겁고 춤추기 좋은 느낌을 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 116 BPM이다.",
+          "ref": { "title": "Good Times (1979)", "by": "Chic (bass: Bernard Edwards)" }
         },
         {
           "title": "고음역 코드와 하모닉스 솔로",
           "goal": "베이스가 높은 음역에서 코드와 하모닉스로 솔로 악기가 될 때의 소리를 듣는다.",
-          "style": "Solo electric bass ballad played as a lead instrument, chords and double stops high on the neck, chiming harmonics, melodic phrases with gentle vibrato, warm and intimate. Only one electric bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 70 BPM."
+          "style": "Solo electric bass ballad played as a lead instrument, chords and double stops high on the neck, chiming harmonics, melodic phrases with gentle vibrato, warm and intimate. Only one electric bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 70 BPM.",
+          "ko": "일렉트릭 베이스 한 대만 리드 악기가 되어 발라드를 연주한다. 넥 높은 곳에서 코드와 더블 스톱을 짚고, 종소리 같은 하모닉스와 잔잔한 비브라토를 건 선율 악구로 따뜻하고 친밀한 느낌을 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 반주는 넣지 않으며, 보컬 없는 연주곡이고 템포는 70 BPM이다."
         }
       ]
     },
@@ -369,29 +380,38 @@
     "suno": {
       "noun": "fretless bass",
       "descriptor": "smooth, singing fretless bass tone with a vocal 'mwah' growl and gliding pitch",
+      "descriptorKo": "매끄럽고 노래하는, 목소리처럼 '므와(mwah)' 하고 그르렁거리는 울림과 미끄러지는 음높이를 지닌 프렛리스 베이스 음색",
       "loop": "repeating melodic bass phrase with slides between notes",
+      "loopKo": "음 사이를 미끄러지며 되풀이하는 선율적인 베이스 악구",
       "excludeAdd": ["electric guitar", "synth bass"],
       "excludeRemove": [],
       "explore": [
         {
           "title": "하모닉스 독주",
           "goal": "프렛리스 베이스 한 대가 하모닉스로 화음과 선율을 동시에 만드는 소리를 듣는다.",
-          "style": "Solo fretless bass ballad built from chiming natural and artificial harmonics, bell-like chords ringing over soft low notes, intimate and dreamy, gentle vibrato. Only one fretless bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 66 BPM."
+          "style": "Solo fretless bass ballad built from chiming natural and artificial harmonics, bell-like chords ringing over soft low notes, intimate and dreamy, gentle vibrato. Only one fretless bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 66 BPM.",
+          "ko": "종소리처럼 울리는 자연 하모닉스와 인공 하모닉스로 지은 발라드를 프렛리스 베이스 한 대만 연주한다. 부드러운 저음 위로 종 같은 화음이 울리고, 친밀하고 몽환적인 분위기에 잔잔한 비브라토를 건다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 반주는 넣지 않으며, 보컬 없는 연주곡이고 템포는 66 BPM이다.",
+          "ref": { "title": "Portrait of Tracy (1976)", "by": "Jaco Pastorius" }
         },
         {
           "title": "목소리 같은 브리지 픽업 솔로",
           "goal": "브리지 픽업의 비음 섞인 음색과 넓은 비브라토가 만드는 노래하는 솔로를 듣는다.",
-          "style": "Solo fretless bass jazz-fusion solo on the bridge pickup, nasal horn-like singing tone, long slides, wide expressive vibrato and fast legato runs, very vocal phrasing. Only one fretless bass is playing. Dry, close-miked studio recording, no drums, no keyboards. Instrumental, 96 BPM."
+          "style": "Solo fretless bass jazz-fusion solo on the bridge pickup, nasal horn-like singing tone, long slides, wide expressive vibrato and fast legato runs, very vocal phrasing. Only one fretless bass is playing. Dry, close-miked studio recording, no drums, no keyboards. Instrumental, 96 BPM.",
+          "ko": "재즈 퓨전 솔로를 프렛리스 베이스 한 대만 브리지 픽업으로 연주한다. 비음 섞인 호른 같은 노래하는 음색으로 긴 슬라이드, 넓고 표현적인 비브라토, 빠른 레가토 런을 쓰며 사람 목소리처럼 악구를 만든다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 건반은 넣지 않으며, 보컬 없는 연주곡이고 템포는 96 BPM이다.",
+          "ref": { "title": "Donna Lee (1976)", "by": "Jaco Pastorius" }
         },
         {
           "title": "1980년대 팝 발라드 베이스",
           "goal": "프렛리스 베이스가 노래 밑에서 따뜻하게 미끄러지는 1980년대 팝 사운드를 듣는다.",
-          "style": "Solo fretless bass playing a 1980s pop ballad bass part, warm round tone, long notes that slide gently into each chord change, melodic fills with the signature mwah growl. Only one fretless bass is playing. Dry studio recording, no other instruments. Instrumental, 76 BPM."
+          "style": "Solo fretless bass playing a 1980s pop ballad bass part, warm round tone, long notes that slide gently into each chord change, melodic fills with the signature mwah growl. Only one fretless bass is playing. Dry studio recording, no other instruments. Instrumental, 76 BPM.",
+          "ko": "1980년대 팝 발라드의 베이스 파트를 프렛리스 베이스 한 대만 연주한다. 따뜻하고 둥근 음색으로 코드가 바뀔 때마다 긴 음이 부드럽게 미끄러져 들어가고, 특유의 '므와(mwah)' 하고 그르렁거리는 울림이 실린 선율적인 필인을 넣는다. 건조한 스튜디오 녹음으로 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 76 BPM이다.",
+          "ref": { "title": "Wherever I Lay My Hat (That's My Home) (1983)", "by": "Paul Young (bass: Pino Palladino)" }
         },
         {
           "title": "퓨전 16비트 그루브",
           "goal": "빠른 리듬 안에서 프렛리스의 미끄러짐과 고스트 노트가 어떻게 섞이는지 듣는다.",
-          "style": "Solo fretless bass funky fusion groove, syncopated sixteenth notes, quick slides into accents, ghost notes and short muted staccato, tight and agile. Only one fretless bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 104 BPM."
+          "style": "Solo fretless bass funky fusion groove, syncopated sixteenth notes, quick slides into accents, ghost notes and short muted staccato, tight and agile. Only one fretless bass is playing. Dry, close-miked studio recording, no drums, no other instruments. Instrumental, 104 BPM.",
+          "ko": "펑키한 퓨전 groove를 프렛리스 베이스 한 대만 연주한다. 당김음 16분음표, 강세 음으로 재빨리 미끄러져 들어가는 슬라이드, ghost note, 뮤트한 짧은 스타카토로 단단하고 민첩하게 연주한다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 104 BPM이다."
         }
       ]
     },
@@ -563,34 +583,44 @@
     "suno": {
       "noun": "upright bass",
       "descriptor": "warm, woody, round upright bass tone with a percussive pizzicato bloom",
+      "descriptorKo": "따뜻하고 나무 울림이 나며 둥근, 피치카토가 타악기처럼 터졌다 퍼지는 울림(bloom)을 지닌 업라이트 베이스 음색",
       "loop": "repeating one-bar walking bass figure",
+      "loopKo": "한 마디 길이로 되풀이하는 워킹 베이스 음형",
       "excludeAdd": ["electric bass", "guitar", "saxophone", "horns"],
       "excludeRemove": [],
       "explore": [
         {
           "title": "스윙 워킹 베이스",
           "goal": "4분음표 워킹 라인이 혼자서도 스윙을 만드는 방식을 듣는다.",
-          "style": "Solo upright bass swinging walking bass line through a jazz blues, steady quarter notes with chromatic approach tones, occasional triplet skips and dead notes, warm woody pizzicato. Only one upright bass is playing. Dry, close-miked jazz club recording, no drums, no piano. Instrumental, 132 BPM."
+          "style": "Solo upright bass swinging walking bass line through a jazz blues, steady quarter notes with chromatic approach tones, occasional triplet skips and dead notes, warm woody pizzicato. Only one upright bass is playing. Dry, close-miked jazz club recording, no drums, no piano. Instrumental, 132 BPM.",
+          "ko": "재즈 블루스 진행을 따라 swing하는 워킹 베이스 라인을 업라이트 베이스 한 대만 연주한다. 꾸준한 4분음표에 반음계 접근음을 쓰고 가끔 셋잇단으로 건너뛰는 음과 dead note를 넣으며, 따뜻한 나무 울림의 피치카토로 연주한다. 마이크를 가까이 댄 건조한 재즈 클럽 녹음으로 드럼과 피아노는 넣지 않으며, 보컬 없는 연주곡이고 템포는 132 BPM이다.",
+          "ref": { "title": "Freddie Freeloader (1959)", "by": "Miles Davis (bass: Paul Chambers)" }
         },
         {
           "title": "밍거스풍 블루스 독주",
           "goal": "깊이 당겨 뜯는 거친 피치카토와 슬라이드가 만드는 표현력을 듣는다.",
-          "style": "Solo upright bass bluesy improvisation, dramatic dig-in pizzicato, strings snapping against the fingerboard, long slides, double stops and sudden tempo changes, raw and emotional. Only one upright bass is playing. Dry, close-miked live recording, no accompaniment. Instrumental, free tempo around 80 BPM."
+          "style": "Solo upright bass bluesy improvisation, dramatic dig-in pizzicato, strings snapping against the fingerboard, long slides, double stops and sudden tempo changes, raw and emotional. Only one upright bass is playing. Dry, close-miked live recording, no accompaniment. Instrumental, free tempo around 80 BPM.",
+          "ko": "블루지한 즉흥 연주를 업라이트 베이스 한 대만 연주한다. 깊이 파고들어(dig-in) 극적으로 뜯는 피치카토에 현이 지판을 때리는 소리, 긴 슬라이드, 더블 스톱, 갑작스러운 템포 변화를 섞어 거칠고 감정적으로 연주한다. 마이크를 가까이 댄 건조한 라이브 녹음으로 반주는 넣지 않으며, 보컬 없는 연주곡이고 템포는 80 BPM 안팎으로 자유롭다.",
+          "ref": { "title": "Haitian Fight Song", "by": "Charles Mingus" }
         },
         {
           "title": "로커빌리 슬랩",
           "goal": "음과 손바닥 타격음이 번갈아 나오며 베이스가 드럼 역할까지 하는 소리를 듣는다.",
-          "style": "Solo upright bass rockabilly slap, fast driving notes alternating with percussive clicky slaps of the hand on the strings, energetic 1950s feel. Only one upright bass is playing. Dry, close-miked studio recording, no drums, no guitars. Instrumental, 168 BPM."
+          "style": "Solo upright bass rockabilly slap, fast driving notes alternating with percussive clicky slaps of the hand on the strings, energetic 1950s feel. Only one upright bass is playing. Dry, close-miked studio recording, no drums, no guitars. Instrumental, 168 BPM.",
+          "ko": "로커빌리 slap을 업라이트 베이스 한 대만 연주한다. 빠르게 밀어붙이는 음과 손으로 현을 내리쳐 딸깍거리는 타악기 같은 slap을 번갈아 내며, 1950년대의 힘찬 느낌을 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 기타는 넣지 않으며, 보컬 없는 연주곡이고 템포는 168 BPM이다.",
+          "ref": { "title": "Rock This Town (1981)", "by": "Stray Cats (bass: Lee Rocker)" }
         },
         {
           "title": "라틴 툼바오",
           "goal": "엇박에 미리 찍는 라틴 베이스의 리듬 감각을 듣는다.",
-          "style": "Solo upright bass Latin salsa tumbao, anticipated bass notes on the and of two and on beat four, tied over the bar line, deep round pizzicato, hypnotic and syncopated. Only one upright bass is playing. Dry studio recording, no congas, no piano. Instrumental, 170 BPM."
+          "style": "Solo upright bass Latin salsa tumbao, anticipated bass notes on the and of two and on beat four, tied over the bar line, deep round pizzicato, hypnotic and syncopated. Only one upright bass is playing. Dry studio recording, no congas, no piano. Instrumental, 170 BPM.",
+          "ko": "라틴 살사의 tumbao를 업라이트 베이스 한 대만 연주한다. 2박의 뒷박(and)과 4박에 미리 당겨 친 베이스 음이 마디선을 넘어 이어지고, 깊고 둥근 피치카토로 최면적이며 당김음이 두드러진 느낌을 낸다. 건조한 스튜디오 녹음으로 콩가와 피아노는 넣지 않으며, 보컬 없는 연주곡이고 템포는 170 BPM이다."
         },
         {
           "title": "재즈 발라드 arco와 하모닉스",
           "goal": "재즈에서도 쓰이는 활 연주와 하모닉스의 부드러운 색채를 듣는다.",
-          "style": "Solo upright bass jazz ballad, opening with a warm bowed arco melody, then soft pizzicato with long sustained notes, gentle vibrato and ringing harmonics, intimate late-night mood. Only one upright bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 60 BPM."
+          "style": "Solo upright bass jazz ballad, opening with a warm bowed arco melody, then soft pizzicato with long sustained notes, gentle vibrato and ringing harmonics, intimate late-night mood. Only one upright bass is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 60 BPM.",
+          "ko": "재즈 발라드를 업라이트 베이스 한 대만 연주한다. 활로 켜는 따뜻한 arco 선율로 시작해 부드러운 피치카토로 넘어가고, 길게 끄는 음, 잔잔한 비브라토, 울리는 하모닉스로 깊은 밤의 친밀한 분위기를 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 반주는 넣지 않으며, 보컬 없는 연주곡이고 템포는 60 BPM이다."
         }
       ]
     },

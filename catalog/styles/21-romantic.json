@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "schubert-song",
+    "unit": "romantic",
+    "order": 1,
+    "title": "슈베르트의 노래: 노래하는 선율과 장면을 그리는 반주",
+    "who": "F. Schubert, F. Mendelssohn",
+    "period": "1814–1835년",
+    "concept": "슈베르트(Franz Schubert)는 600곡이 넘는 Lied를 쓰며 피아노를 노래 뒤에 깔리는 반주가 아니라 시의 장면을 소리로 그리는 두 번째 화자로 만들었다. 「Gretchen am Spinnrade」의 16분음표 음형은 물레를, 「Erlkönig」의 셋잇단 옥타브 연타는 밤길을 달리는 말발굽을 그리며, 음으로 대상을 그리는 이 기법을 Tonmalerei라 하고, 반복되던 음형이 멈추거나 바뀌는 순간이 곧 극적 사건이 된다. Lied는 절마다 같은 선율을 되풀이하는 유절 형식(strophic form)과 시의 흐름을 따라 계속 새 음악을 붙이는 통작 형식(through-composed)으로 나뉘며, 「Erlkönig」는 통작 형식이다. 화성에서는 으뜸조에서 3도 떨어진 조로 갑자기 옮겨 가는 chromatic mediant와, 같은 으뜸음 위에서 단조가 장조로 바뀌는 순간이 슈베르트 특유의 빛과 그늘을 만든다. 멘델스존(Felix Mendelssohn)은 「Lieder ohne Worte」에서 같은 이상을 피아노 한 대에 옮겼고, 6/8박자로 흔들리는 왼손 위에서 오른손이 노래하는 바카롤(barcarolle)이 그 예다.",
+    "property": "슈베르트는 피아노의 반복 음형 하나에 장면 전체를 맡겼고, 현악 5중주 C장조 D. 956에서는 4중주에 첼로를 한 대 더해 저음의 두께와 노래하는 중음역을 함께 얻었다. 그 Adagio는 선율을 맨 위가 아니라 제2바이올린, 비올라, 제1첼로의 가운데 음역에 두고 제2첼로의 피치카토로 바닥을 짚어, 현악기의 중음역이 사람 목소리처럼 노래하는 성질을 소리의 중심에 놓는다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "슈베르트·멘델스존과 노래하는 선율" },
+      { "file": "02_화성과_대위법.md", "section": "전조와 반음계 화성" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "첼로 (cello)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "비올라 (viola)" }
+    ],
+    "listen": [
+      {
+        "title": "Erlkönig, D. 328",
+        "by": "F. Schubert (Dietrich Fischer-Dieskau, Gerald Moore)",
+        "why": "피아노 오른손이 거의 처음부터 끝까지 두드리는 셋잇단 옥타브가 질주와 공포로 들리는 것을 듣는다. 한 가수가 음역과 음색으로 네 인물을 구별하는 방식, 아들의 외침이 나올 때마다 한층 높아지는 지점, 마지막 행 직전에 반주가 멈추는 순간을 짚는다."
+      },
+      {
+        "title": "Gretchen am Spinnrade, D. 118",
+        "by": "F. Schubert",
+        "why": "오른손의 16분음표가 물레바퀴를, 왼손이 발판을 그린다. 그레트헨이 연인의 입맞춤을 떠올리는 절정에서 음형이 멈췄다가 머뭇거리며 다시 도는 대목을 듣는다."
+      },
+      {
+        "title": "Schwanengesang, D. 957 — No. 4 Ständchen",
+        "by": "F. Schubert",
+        "why": "피아노가 끊어 치는 화음으로 세레나데에 흔히 쓰던 기타나 류트의 뜯는 소리를 흉내 내고, 노래가 한 구절을 끝내면 그 끝을 메아리처럼 받는다. D단조로 시작한 노래가 D장조로 밝아지는 순간도 짚는다."
+      },
+      {
+        "title": "String Quintet in C major, D. 956 — I. Allegro ma non troppo, II. Adagio",
+        "by": "F. Schubert",
+        "why": "제1악장에서 E♭장조로 옮겨 가 두 첼로가 3도로 겹쳐 노래하는 둘째 주제를 듣고, Adagio에서 제2첼로의 피치카토 위에 떠 있는 가운데 성부의 긴 선율과 그 위에서 흩뿌려지는 제1바이올린의 조각을 듣는다."
+      },
+      {
+        "title": "Arpeggione Sonata in A minor, D. 821 — I. Allegro moderato",
+        "by": "F. Schubert",
+        "why": "줄이 여섯 개이고 프렛이 있는, 지금은 사라진 활 현악기를 위해 쓴 곡을 첼로로 연주할 때 생기는 음역의 긴장을 듣는다. 첫 악장 주제가 첼로 중음역에서 노래하다가 높은 음역으로 올라가는 지점을 짚는다."
+      }
+    ],
+    "listenFor": [
+      "반주 음형이 무엇을 그리는지 한 문장으로 말해 본다. 물레, 말발굽, 뜯는 세레나데 반주처럼 음형 하나가 곡 전체의 장면을 정하는지 확인한다.",
+      "반복되던 음형이 멈추거나 바뀌는 순간에 무슨 일이 일어나는지 듣는다.",
+      "선율이 맨 위가 아니라 가운데 성부에 있을 때 소리가 어떻게 따뜻하고 두꺼워지는지 듣는다.",
+      "조가 3도로 옮겨 가거나 단조가 장조로 바뀌는 순간 빛이 어떻게 바뀌는지 짚는다.",
+      "Suno 결과에서 첼로가 바이올린이나 사람 목소리로 바뀌지 않았는지, 피아노 반주가 기타나 하프, 신스 패드로 바뀌지 않았는지, 첼로가 첫 몇 마디 뒤에 사라지지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "an early-Romantic song without words: a long-breathed melody that phrases and breathes like a singer, in simple balanced verses, with a small repeated figure woven between the phrases to paint a scene, sudden glowing shifts to a third-related key and a bittersweet turn from minor to major, warm and intimate",
+      "ko": "초기 낭만주의의 가사 없는 노래. 가수처럼 악구를 짓고 숨 쉬며 길게 이어지는 선율이 단순하고 균형 잡힌 절로 노래하고, 악구 사이에 짧은 반복 음형을 엮어 장면을 그리며, 3도 관계의 조로 갑자기 빛나듯 옮겨 가고 단조에서 장조로 씁쓸하고 달콤하게 바뀌며, 따뜻하고 친밀하다."
+    },
+    "showcase": [
+      { "instrument": "cello", "test": "register", "ko": "Arpeggione 소나타 D. 821을 첼로로 연주하면 원래 악기의 음역을 따라가느라 높은 음역의 노래와 빠른 아르페지오를 오래 다뤄야 한다. 첫 악장 주제가 중음역에서 높은 음역으로 올라갈 때 생기는 긴장을 듣는다." },
+      { "instrument": "cello", "test": "role", "ko": "현악 5중주 D. 956에서 두 첼로는 역할을 나눈다. 제1악장의 둘째 주제에서는 두 첼로가 3도로 겹쳐 노래하고, Adagio에서는 제1첼로가 가운데 성부의 선율을, 제2첼로가 피치카토 베이스를 맡는다." },
+      { "instrument": "viola", "test": "role", "ko": "현악 5중주 D. 956의 Adagio에서 비올라는 제2바이올린, 제1첼로와 함께 가운데 음역의 느리고 긴 선율을 지속한다. 안쪽 성부가 곧 선율이 되는 비올라의 역할을 듣는다." },
+      { "instrument": "violin", "test": "role", "ko": "현악 5중주 D. 956의 Adagio에서 제1바이올린은 선율을 맡지 않고 가운데 성부 위에서 짧은 조각을 흩뿌린다. 맨 위 악기가 장식으로 물러날 때의 역할을 듣는다." },
+      { "instrument": "piano", "test": "articulation", "ko": "「Erlkönig」의 피아노 오른손은 빠른 셋잇단 옥타브를 거의 쉬지 않고 연타하고, 「Ständchen」의 피아노는 끊어 치는 화음으로 뜯는 악기를 흉내 낸다. 같은 피아노가 발음 방식만으로 질주와 세레나데를 그리는 것을 듣는다." },
+      { "instrument": "piano", "test": "role", "ko": "「Gretchen am Spinnrade」에서 피아노 오른손은 물레바퀴를, 왼손은 발판을 밟는 움직임을 그린다. 반주가 장면을 그리는 두 번째 화자가 되는 역할을 듣는다." }
+    ],
+    "instruments": ["cello", "viola", "violin", "piano"],
+    "prompts": [
+      {
+        "id": "cello-serenade",
+        "title": "첼로 세레나데: 뜯는 반주를 흉내 내는 피아노 위의 노래",
+        "mode": "custom",
+        "instrument": "cello",
+        "style": "Early-Romantic serenade for cello and piano in the manner of a German art song without words, 1820s, tender, wistful and intimate. Only one cello and one piano are playing. The cello sings a long-breathed, vocal melody in its warm tenor register with gentle vibrato and seamless bow changes, breathing between phrases like a singer. The piano imitates a plucked serenade accompaniment with short, dry, detached chords on the offbeats over soft low notes, and echoes the end of each cello phrase. Midway the minor key brightens into the major. Intimate salon, close and warm. Instrumental, gently lilting triple meter, around 69 BPM, D minor turning to D major.",
+        "ko": "1820년대 초기 낭만주의의 첼로와 피아노 세레나데를 독일 예술가곡을 가사 없이 부르는 듯한 양식으로, 다정하고 애틋하며 친밀하게 요청한다. 첼로 한 대와 피아노 한 대만 연주한다. 첼로는 따뜻한 테너 음역에서 숨이 긴 노래 같은 선율을 부드러운 비브라토와 이음매 없는 활 바꿈으로 부르고, 가수처럼 악구 사이에서 숨을 쉰다. 피아노는 여린 낮은 음 위 여린 박에 짧고 건조하게 끊은 화음을 놓아 뜯는 세레나데 반주를 흉내 내고, 첼로 악구의 끝을 메아리처럼 받는다. 중간에서 단조가 장조로 밝아진다. 친밀한 살롱의 따뜻한 울림으로 가깝게 녹음하고, 템포는 부드럽게 흔들리는 3박자로 약 69 BPM, 조는 D단조에서 D장조로 바뀐다.",
+        "exclude": "vocals, singing, choir, guitar, lute, harp, violin, viola, orchestra, string section, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "quintet-adagio",
+        "title": "5중주 Adagio: 피치카토 위의 가운데 성부",
+        "mode": "custom",
+        "instrument": "viola",
+        "style": "Early-Romantic string quintet slow movement with two cellos, 1820s, serene, suspended and deeply inward. Only two violins, one viola and two cellos are playing. A slow, long-breathed melody sits in the middle of the texture, sustained by the second violin, the viola and the first cello moving together in warm close harmony, while the second cello plucks a quiet pizzicato line at the very bottom and the first violin scatters brief, sighing fragments above. Very soft, hushed and almost motionless, glowing major harmony with sudden shifts to third-related chords. Warm chamber hall, natural and close. Instrumental, very slow, around 48 BPM, E major.",
+        "ko": "1820년대 초기 낭만주의의, 첼로 두 대가 있는 현악 5중주의 느린 악장을 평온하고 떠 있는 듯하며 깊이 내면적인 분위기로 요청한다. 바이올린 두 대, 비올라 한 대, 첼로 두 대만 연주한다. 느리고 숨이 긴 선율이 짜임의 한가운데에 놓여 제2바이올린, 비올라, 제1첼로가 따뜻하고 가까운 화음으로 함께 움직이며 지속하고, 제2첼로는 맨 아래에서 조용한 피치카토를 뜯으며, 제1바이올린은 그 위에서 짧고 한숨 같은 조각을 흩뿌린다. 소리는 아주 여리고 숨죽인 채 거의 멈춘 듯하며, 화성은 빛나는 장조에 3도 관계 화음으로의 갑작스러운 이동을 섞는다. 따뜻한 실내악 홀에서 자연스럽고 가깝게 녹음하고, 템포는 아주 느린 약 48 BPM, 조는 E장조다.",
+        "exclude": "vocals, singing, choir, piano, double bass, orchestra, harp, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "chopin-piano",
+    "unit": "romantic",
+    "order": 2,
+    "title": "쇼팽의 피아노: 노래하는 야상곡과 엇갈린 강세의 마주르카",
+    "who": "F. Chopin",
+    "period": "1830–1840년대",
+    "concept": "쇼팽(Frédéric Chopin)은 거의 피아노만을 위해 곡을 쓰며, 해머가 줄을 친 순간부터 소리가 줄어드는 감쇠 악기로 이탈리아 오페라의 bel canto 선율을 노래하게 만들었다. 야상곡(nocturne)은 필드(John Field)에게서 이어받은 틀로, 왼손이 지속 페달에 묶인 넓은 펼침화음으로 바닥을 깔고 오른손이 노래하며, 선율이 돌아올 때마다 fioritura라 부르는 빠른 꾸밈음 무리가 늘어난다. 쇼팽의 rubato는 제자들이 전한 바에 따르면 왼손의 박을 비교적 지키고 오른손 선율이 그 위에서 앞서거나 늦는 방식이어서, 전체 템포가 함께 흔들리는 것과 구별해 들어야 한다. 마주르카는 3박자지만 강세가 둘째 박이나 셋째 박에 오는 일이 많고, 장조 선율의 넷째 음을 반음 올린 Lydian fourth와 왼손의 빈 5도 drone이 폴란드 시골 춤과 백파이프의 소리를 불러온다.",
+    "property": "쇼팽은 지속 페달이 낮은 베이스음을 붙잡아 두는 동안 한 옥타브를 훌쩍 넘게 펼친 왼손 음들이 하나의 화음으로 섞이게 하고, 빨리 사라지는 피아노 소리를 장식음으로 다시 살려 선율이 끊기지 않고 노래하게 했다. 그는 가벼운 건반과 맑고 섬세한 음색의 Pleyel 피아노와 살롱의 작은 공간을 전제로 셈여림과 음색을 설계했다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "쇼팽의 피아노" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "리듬·박자·템포" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "음계와 선법" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "피아노 (piano)" }
+    ],
+    "listen": [
+      {
+        "title": "Nocturne in E-flat major, Op. 9 No. 2",
+        "by": "F. Chopin",
+        "why": "12/8박자의 단순한 선율이 돌아올 때마다 장식이 늘어나는 지점과, 페달로 묶은 왼손의 넓은 펼침화음을 듣는다. 왼손이 박을 지키는 동안 오른손이 늘어지고 당겨지는 rubato도 따라간다."
+      },
+      {
+        "title": "Nocturne in D-flat major, Op. 27 No. 2",
+        "by": "F. Chopin",
+        "why": "페달로 묶은 왼손 위에서 선율이 3도와 6도로 겹쳐 두 성악가의 이중창처럼 들리는 대목을 듣는다."
+      },
+      {
+        "title": "Étude in A-flat major, Op. 25 No. 1 \"Aeolian Harp\"",
+        "by": "F. Chopin",
+        "why": "빠른 아르페지오 전체가 흐린 울림이 되고, 오른손 새끼손가락이 짚는 꼭대기 음만 선율로 떠오르는 짜임을 듣는다."
+      },
+      {
+        "title": "Mazurka in B-flat major, Op. 7 No. 1",
+        "by": "F. Chopin",
+        "why": "3박자 안에서 강세가 첫 박이 아니라 둘째 박이나 셋째 박으로 옮겨 가는 순간을 찾아 세어 보고, 왼손이 춤의 박을 어떻게 받치는지 듣는다."
+      },
+      {
+        "title": "Prelude in D-flat major, Op. 28 No. 15",
+        "by": "F. Chopin",
+        "why": "A♭음 하나가 빗방울처럼 반복되다가, 어두운 중간부에서 G♯으로 이름만 바뀌어 계속 울린다. 같은 음이 주변 화성에 따라 색을 바꾸는 소리를 듣는다."
+      }
+    ],
+    "listenFor": [
+      "왼손 베이스음이 페달로 얼마나 오래 남는지, 넓게 펼친 왼손 음들이 하나의 화음으로 섞이는지 듣는다.",
+      "오른손이 박보다 앞서거나 늦을 때 왼손이 박을 지키는지 확인한다.",
+      "선율이 돌아올 때마다 늘어나는 장식음이 감쇠하는 소리를 어떻게 메우는지 듣는다.",
+      "마주르카에서 강세가 둘째 박이나 셋째 박에 떨어지는 순간과, 장조 선율의 넷째 음이 반음 올라가 낯설게 반짝이는 순간을 찾는다.",
+      "Suno 결과에 현악 반주나 신스 패드가 끼어들지 않았는지, 피아노가 하프나 오르골 같은 소리로 바뀌지 않았는지, 마주르카가 첫 박만 무거운 평범한 왈츠로 흘러가지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a Romantic salon nocturne: a singing, bel canto melody on top that grows more ornate with each return, a flowing broken-chord accompaniment spread wide and held together by the sustain pedal, expressive rubato in the melody over a steady bass, soft silvery tone",
+      "ko": "낭만주의 살롱 야상곡. 맨 위에서 bel canto처럼 노래하는 선율이 돌아올 때마다 장식이 늘어나고, 아래에서는 넓게 펼친 분산화음 반주가 지속 페달로 묶여 흐르며, 선율은 꾸준한 베이스 위에서 rubato로 밀고 당기고, 음색은 부드럽고 은빛이 난다."
+    },
+    "showcase": [
+      { "instrument": "piano", "test": "articulation", "ko": "Nocturne Op. 9 No. 2에서 쇼팽은 왼손의 넓은 아르페지오를 페달로 이어 화음의 울림을 깔고, 그 위에서 오른손이 bel canto 가수처럼 장식음을 뿌리며 노래하게 했다. 주제가 돌아올 때마다 화려해지는 오른손 장식을 듣는다." },
+      { "instrument": "piano", "test": "timbre", "ko": "Étude Op. 25 No. 1에서는 빠른 아르페지오 전체가 흐린 울림이 되고 꼭대기 음만 선율로 떠오른다. 빠른 음형 자체가 음색이 되는 피아노 소리를 듣는다." },
+      { "instrument": "piano", "test": "role", "ko": "Nocturne Op. 27 No. 2에서 피아노 한 대는 왼손의 넓은 펼침화음으로 반주와 화성의 바닥을, 오른손으로 3도와 6도로 겹친 이중창을 맡는다. 페달이 두 역할을 하나의 울림으로 묶는 방식을 듣는다." },
+      { "instrument": "piano", "test": "register", "ko": "Polonaise in A-flat major, Op. 53의 중간부에서 왼손은 하강하는 옥타브 음형을 오래 반복해 말발굽이나 행진처럼 몰아친다. 낮은 음역 옥타브의 무게를 듣는다." }
+    ],
+    "instruments": ["piano"],
+    "prompts": [
+      {
+        "id": "nocturne",
+        "title": "야상곡: 페달로 묶은 왼손 위의 bel canto",
+        "mode": "custom",
+        "instrument": "piano",
+        "style": "Romantic solo piano nocturne, 1830s Paris salon, dreamy, tender and melancholic. Only one piano is playing. The right hand sings a long bel canto melody that returns several times, each time more richly ornamented with fioritura runs, turns and trills that fill the decay of the held notes. The left hand spreads wide broken chords across more than an octave, held together by the sustain pedal so the low notes keep ringing. Expressive rubato: the melody pushes ahead and lingers while the left-hand pulse stays steady. Soft, silvery tone, intimate salon, close-miked. Instrumental, gently swaying 12/8, around 50 BPM, E-flat major.",
+        "ko": "1830년대 파리 살롱의 낭만주의 독주 피아노 야상곡을 꿈꾸듯 다정하고 우수에 찬 분위기로 요청한다. 피아노 한 대만 연주한다. 오른손은 여러 번 돌아오는 긴 bel canto 선율을 부르고, 돌아올 때마다 fioritura 음형, 턴, 트릴로 더 풍성하게 장식해 길게 끄는 음의 감쇠를 메운다. 왼손은 한 옥타브를 넘게 넓은 분산화음을 펼치고, 지속 페달이 이 음들을 묶어 낮은 음이 계속 울리게 한다. rubato는 표현적으로 하되 선율이 앞서 나가거나 머무는 동안 왼손의 박은 꾸준히 지킨다. 부드럽고 은빛 나는 음색으로 친밀한 살롱에서 가깝게 녹음하고, 템포는 부드럽게 흔들리는 12/8박자로 약 50 BPM, 조는 E♭장조다.",
+        "exclude": "vocals, singing, choir, strings, orchestra, harp, music box, synth pads, electronic drums, hybrid trailer percussion, jazz, modern pop production"
+      },
+      {
+        "id": "mazurka",
+        "title": "마주르카: 둘째 박의 강세와 Lydian fourth",
+        "mode": "custom",
+        "instrument": "piano",
+        "style": "Romantic solo piano mazurka, a stylized Polish village dance in triple meter, 1830s, wistful and proud with rustic flashes. Only one piano is playing. Heavy accents fall on the second or third beat of the bar instead of the first, with dotted rhythms that make the dance limp and stamp. In a brighter rustic episode the left hand holds bare open-fifth drones that hum like a folk drone, while the major-key melody raises its fourth degree for a strange, bright Lydian glint; a melancholic minor refrain returns around it. Supple rubato, intimate salon, close-miked. Instrumental, moderate dance pace, around 126 BPM in three, A minor with an episode in C major.",
+        "ko": "1830년대 낭만주의 독주 피아노 마주르카를, 폴란드 시골 춤을 다듬은 3박자 춤곡으로 애틋하고 당당하며 이따금 시골의 거친 빛이 번뜩이게 요청한다. 피아노 한 대만 연주한다. 마디의 강세를 첫 박이 아니라 둘째 박이나 셋째 박에 무겁게 두고, 부점 리듬으로 춤이 절뚝이며 발을 구르게 한다. 더 밝은 시골풍 에피소드에서는 왼손이 민속 지속음처럼 웅웅거리는 빈 5도 drone을 붙잡고, 장조 선율은 넷째 음을 반음 올려 낯설고 밝은 Lydian의 반짝임을 내며, 그 둘레에서 우수 어린 단조 후렴이 돌아온다. 유연한 rubato와 친밀한 살롱의 울림으로 가깝게 녹음하고, 템포는 보통 빠르기의 춤으로 3박자 약 126 BPM, 조는 A단조에 C장조 에피소드를 둔다.",
+        "exclude": "vocals, singing, choir, bagpipes, accordion, violin, strings, orchestra, drums, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "virtuoso-paganini-liszt",
+    "unit": "romantic",
+    "order": 3,
+    "title": "파가니니와 리스트: 기교가 곧 음색이 되는 비르투오소",
+    "who": "N. Paganini, F. Liszt",
+    "period": "1820–1853년",
+    "concept": "파가니니(Niccolò Paganini)는 활을 줄 위에서 튀게 하는 ricochet, 줄을 살짝 건드려 피리 같은 소리를 내는 harmonics, 두 줄 이상을 동시에 긋는 double stops, 활을 쥔 채 왼손 손가락으로 줄을 뜯는 왼손 피치카토를 「24 Caprices」, Op. 1에 몰아넣었고, Caprice No. 24는 짧은 주제와 열한 개의 변주와 피날레로 같은 주제를 기법마다 다른 음색으로 바꾼다. 리스트(Franz Liszt)는 1832년 파리에서 파가니니를 듣고 피아노에서 같은 일을 하기로 결심해 「Grandes études de Paganini」와 「Transcendental Études」로 피아노 기교의 한계를 다시 그었고, 피아니스트 혼자 무대를 채우는 recital을 정착시켰다. Hungarian Rhapsody No. 2는 18세기 말 헝가리 군대의 신병 모집 춤에서 나온 verbunkos 양식을 따라 느리고 장식적인 lassan에서 점점 빨라지는 friska로 나아가며, 화성단음계의 넷째 음을 반음 올려 증2도가 두 번 생기는 Hungarian minor가 그 색을 만든다. 리스트는 헝가리 민속 음악과 로마(집시) 악단의 연주 양식을 같은 것으로 여겼고, 이 이해는 20세기의 민요 채집 연구로 수정되었다는 점도 알고 듣는다.",
+    "property": "비르투오소 양식의 기교는 속도 경쟁이 아니라 악기의 물리적 한계를 건드려 새 음색을 끌어내는 일이다. 파가니니는 바이올린의 활, 줄, 왼손이 만드는 소리의 종류를 하나씩 전시했고, 리스트는 개량된 건반 메커니즘으로 수월해진 빠른 같은 음 반복을 종소리로, 높은 음역의 빠른 트레몰로를 줄을 채로 치는 cimbalom의 소리로 바꿨다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "파가니니와 리스트의 비르투오소" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "음계와 선법" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "바이올린 (violin)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "피아노 (piano)" }
+    ],
+    "listen": [
+      {
+        "title": "24 Caprices, Op. 1 — No. 24 in A minor",
+        "by": "N. Paganini",
+        "why": "한 주제가 기법의 변주로 바뀌는 방식을 듣는다. 활로 긋는 음과 왼손 피치카토를 섞은 변주, 3도와 10도와 옥타브의 겹음 변주에서 같은 주제의 음색이 어떻게 바뀌는지 짚는다."
+      },
+      {
+        "title": "24 Caprices, Op. 1 — No. 1 in E major",
+        "by": "N. Paganini",
+        "why": "네 줄을 가로지르며 튀는 ricochet 아르페지오가 처음부터 만드는 반짝임을 듣는다."
+      },
+      {
+        "title": "Grandes études de Paganini, S. 141 — No. 3 \"La campanella\"",
+        "by": "F. Liszt",
+        "why": "오른손이 높은 D♯음을 거듭 치며 그 사이를 넓게 도약하는 대목에서, 같은 음의 반복이 종소리로 바뀌는 것을 듣는다."
+      },
+      {
+        "title": "Hungarian Rhapsody No. 2, S. 244 No. 2",
+        "by": "F. Liszt",
+        "why": "느리고 장식적인 lassan에서 점점 빨라지는 friska로 넘어갈 때 템포와 음색이 함께 바뀌는 것을 듣고, friska의 높은 음역 트레몰로가 cimbalom을 흉내 내는 소리를 짚는다."
+      },
+      {
+        "title": "Transcendental Étude No. 4 \"Mazeppa\", S. 139",
+        "by": "F. Liszt",
+        "why": "양손이 번갈아 화음을 몰아치는 질주에서 피아노 한 대가 끌어내는 관현악 같은 음량을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "바이올린 소리가 활에서 나는지, 왼손 피치카토에서 나는지, harmonics에서 나는지 구별해 듣는다.",
+      "같은 음이 빠르게 반복될 때 피아노의 타건 하나하나가 또렷하게 들리는지 확인한다.",
+      "lassan에서 friska로 넘어갈 때 템포와 음색이 어떻게 함께 바뀌는지, 증2도가 있는 선율이 어디서 들리는지 짚는다.",
+      "Suno 결과의 화려함이 실제로 어떤 기법의 소리인지 이름을 붙여 본다. 이름을 붙일 수 없는 빠른 음표만 있다면 비르투오소 양식이 재현되지 않은 것이다.",
+      "Suno 결과에서 독주 바이올린 뒤에 관현악이나 피아노 반주가 끼어들지 않았는지, 피아노 랩소디에 실제 cimbalom이나 바이올린, 신스 패드가 덧붙지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a Romantic virtuoso showpiece: one bold theme transformed through a chain of variations, each built on a single dazzling technique (bouncing or rapidly repeated notes, ringing harmonics or bell-like high notes, double notes, sweeping leaps across the whole range), a slow ornamented introduction that bursts into a fast dance, brilliant concert-hall display",
+      "ko": "낭만주의 비르투오소 연주회용 소품. 대담한 주제 하나가 변주의 사슬을 거치며 바뀌고, 변주마다 하나의 눈부신 기법(튀거나 빠르게 반복되는 음, 울리는 harmonics나 종 같은 높은 음, 겹음, 전체 음역을 가로지르는 도약)을 중심에 두며, 장식적인 느린 서주가 빠른 춤으로 터져 나가고, 연주회장의 화려한 전시를 담는다."
+    },
+    "showcase": [
+      { "instrument": "violin", "test": "articulation", "ko": "파가니니는 Caprice No. 1에서 활을 튀기며 네 줄을 가로지르는 ricochet 아르페지오를, Caprice No. 24의 한 변주에서 왼손 pizzicato를 썼다. 활이 튀는 연속음과 왼손이 현을 뜯는 마른 음을 구별해 듣는다." },
+      { "instrument": "violin", "test": "timbre", "ko": "Caprice No. 9는 높은 음역의 부드러운 겹음으로 플루트를, 낮은 줄의 겹음으로 호른을 흉내 내며 사냥 장면을 그린다. 같은 바이올린이 음역과 겹음만으로 다른 악기의 음색을 빌리는 것을 듣는다." },
+      { "instrument": "piano", "test": "register", "ko": "리스트는 La campanella(S. 141 No. 3)에서 오른손이 높은 D♯을 종처럼 되풀이하며 큰 도약을 거듭하게 해, 고음역의 맑고 빨리 사라지는 소리를 종소리로 바꿨다. 높은 음역에서 반복되는 D♯을 듣는다." },
+      { "instrument": "piano", "test": "timbre", "ko": "Hungarian Rhapsody No. 2의 friska에서 높은 음역의 빠른 트레몰로와 같은 음 반복은 줄을 채로 쳐서 소리 내는 cimbalom을 흉내 낸다. 피아노가 다른 악기의 음색을 빌리는 순간을 듣는다." },
+      { "instrument": "piano", "test": "dynamics", "ko": "Transcendental Étude No. 4 \"Mazeppa\"에서 양손 옥타브와 화음의 연타는 피아노 한 대에서 관현악의 음량을 끌어낸다. 세게 칠수록 커질 뿐 아니라 밝아지는 피아노의 음색 변화를 함께 듣는다." },
+      { "instrument": "hammered-dulcimer", "test": "timbre", "ko": "Hungarian Rhapsody No. 2의 friska에서 피아노가 흉내 내는 cimbalom은 hammered dulcimer 계열의 악기다. 해머드 덜시머로 높은 음역의 빠른 트레몰로를 들어 보고, 채로 치는 금속 줄의 원래 소리와 리스트의 피아노 흉내를 비교한다." }
+    ],
+    "instruments": ["violin", "piano", "hammered-dulcimer"],
+    "prompts": [
+      {
+        "id": "caprice-variations",
+        "title": "카프리스 변주: 변주마다 하나의 기법",
+        "mode": "custom",
+        "instrument": "violin",
+        "style": "Romantic virtuoso caprice for unaccompanied violin, theme and variations, 1820s, daring, fiery and diabolical. Only one violin is playing. A short, crisp theme is followed by variations, each built on one technique: bouncing ricochet arpeggios across all four strings, left-hand pizzicato plucked between bowed notes, high flute-like harmonics, rich double stops in thirds and tenths, then wide leaps in octaves, closing with a brilliant finale. Bright, focused tone, wide dynamics, close concert-hall recording. Instrumental, quick and driving, around 112 BPM, A minor.",
+        "ko": "1820년대 낭만주의 비르투오소의 무반주 바이올린 카프리스를 주제와 변주로, 대담하고 불같으며 악마적인 분위기로 요청한다. 바이올린 한 대만 연주한다. 짧고 또렷한 주제 뒤로 변주가 이어지고, 변주마다 하나의 기법을 중심에 둔다. 네 줄을 가로질러 튀는 ricochet 아르페지오, 활로 긋는 음 사이에서 뜯는 왼손 피치카토, 피리 같은 높은 harmonics, 3도와 10도의 풍부한 double stops, 옥타브의 넓은 도약을 차례로 들려주고 화려한 피날레로 맺는다. 밝고 초점 있는 음색과 넓은 셈여림으로 연주회장에서 가깝게 녹음하고, 템포는 빠르게 몰아가는 약 112 BPM, 조는 A단조다.",
+        "exclude": "vocals, singing, choir, piano, orchestra, string section, guitar, harpsichord, synth pads, electronic drums, hybrid trailer percussion, modern pop production",
+        "lyrics": "[Instrumental]\n[Theme: short and crisp]\n[Variation: ricochet arpeggios across the strings]\n[Variation: left-hand pizzicato]\n[Variation: flute-like harmonics]\n[Variation: double stops in thirds and tenths]\n[Variation: octaves and wide leaps]\n[Finale: brilliant and fast]\n[End]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 변주마다 보여 줄 기법을 지시한다. 짧고 또렷한 주제, 현을 가로질러 튀는 ricochet 아르페지오 변주, 왼손 피치카토 변주, 피리 같은 harmonics 변주, 3도와 10도의 double stops 변주, 옥타브와 넓은 도약의 변주, 빠르고 화려한 피날레, 끝맺음 순서다."
+      },
+      {
+        "id": "hungarian-rhapsody",
+        "title": "헝가리 랩소디: 느린 lassan에서 빠른 friska로",
+        "mode": "custom",
+        "instrument": "piano",
+        "style": "Romantic virtuoso piano rhapsody in Hungarian verbunkos style, mid-19th century, proud and brooding, then wild and festive. Only one concert grand piano is playing. It opens with a slow, free lassan: a dark melody in the Hungarian minor scale with augmented seconds, heavy rolled chords and ornamental flourishes like an improvised cadenza. Then a fast friska begins softly and keeps accelerating, with rapid high-register tremolos and repeated notes that imitate a struck folk zither, stamping left-hand chords and thunderous octaves. Grand romantic concert hall. Instrumental, starting slow around 60 BPM and accelerating to a breakneck dance, C-sharp minor.",
+        "ko": "19세기 중엽 낭만주의 비르투오소의 피아노 랩소디를 헝가리 verbunkos 양식으로, 처음에는 당당하고 침울하게, 나중에는 거칠고 축제처럼 요청한다. 콘서트 그랜드 피아노 한 대만 연주한다. 곡은 느리고 자유로운 lassan으로 열리며, 증2도가 있는 Hungarian minor 음계의 어두운 선율과 무겁게 굴린 화음, 즉흥 카덴차 같은 장식 음형을 쓴다. 이어 빠른 friska가 여리게 시작해 쉬지 않고 빨라지고, 채로 치는 민속 현악기를 흉내 내는 높은 음역의 빠른 트레몰로와 같은 음 반복, 발을 구르는 듯한 왼손 화음, 천둥 같은 옥타브가 이어진다. 웅장한 낭만주의 연주회장의 울림으로 녹음하고, 템포는 약 60 BPM 으로 느리게 시작해 숨 가쁜 춤까지 빨라지며, 조는 C♯단조다.",
+        "exclude": "vocals, singing, choir, cimbalom, hammered dulcimer, violin, accordion, orchestra, synth pads, electronic drums, hybrid trailer percussion, modern pop production",
+        "lyrics": "[Instrumental]\n[Lassan: slow, free and ornamented]\n[Cadenza: free flourish]\n[Friska: fast dance begins softly]\n[Friska: faster, high tremolos]\n[Friska: wild and fastest]\n[End: thunderous octaves]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 verbunkos의 구성을 차례로 지시한다. 느리고 자유로운 장식의 lassan, 자유로운 카덴차, 여리게 시작하는 빠른 friska, 더 빨라지며 높은 트레몰로가 나오는 friska, 가장 빠르고 거친 friska, 천둥 같은 옥타브의 끝맺음 순서다."
+      },
+      {
+        "id": "campanella-loop",
+        "title": "종이 되는 같은 음 반복 (Sounds Loop)",
+        "mode": "loop",
+        "instrument": "piano",
+        "bpm": 100,
+        "key": "G# minor",
+        "style": "A seamless 2-bar loop of a solo concert grand piano in a Romantic virtuoso style: the right hand strikes one high note again and again like a small silver bell, leaping down and back up between the repetitions, each repeated note crisp and clearly separate, over a light minor-key accompaniment in the left hand, bright concert-hall sound, no other instruments.",
+        "ko": "낭만주의 비르투오소 양식의 콘서트 그랜드 피아노 독주를 끊김 없이 반복되는 2마디 루프로 요청한다. 오른손은 높은 음 하나를 작은 은종처럼 거듭 치고, 반복 사이사이에 아래로 뛰어내렸다가 다시 올라오며, 반복되는 음 하나하나를 또렷하게 떨어뜨린다. 왼손에는 가벼운 단조 반주를 두고, 밝은 연주회장의 소리로 녹음하며 다른 악기는 넣지 않는다."
+      }
+    ]
+  },
+  {
+    "id": "berlioz-orchestration",
+    "unit": "romantic",
+    "order": 4,
+    "title": "베를리오즈의 관현악: 음색으로 쓰는 이야기",
+    "who": "H. Berlioz",
+    "period": "1830–1844년",
+    "concept": "베를리오즈(Hector Berlioz)의 「Symphonie fantastique」, Op. 14는 사랑에 빠진 젊은 음악가가 아편에 취해 꾸는 환상이라는 줄거리를 작곡가가 직접 써서 청중에게 나눠 준 다섯 악장 교향곡으로, 음악 밖의 이야기를 따라가는 표제 음악(program music)의 대표작이다. 사랑하는 여인을 나타내는 선율 idée fixe가 다섯 악장 모두에 나타나 장면마다 악기와 아티큘레이션을 바꿔 모습을 바꾸며, 이 생각은 뒤 세대의 leitmotif와 thematic transformation으로 이어진다. 다섯 악장은 꿈, 무도회, 들판, 처형, 마녀의 밤이라는 장면으로 짜여 고전적인 4악장 교향곡의 틀을 이야기의 장면 구성으로 바꾼다. 베를리오즈는 1844년 「Grand traité d'instrumentation et d'orchestration modernes」를 출판해 악기마다의 음역, 음색, 연주 효과를 체계적으로 정리하며 관현악법(orchestration)을 독립된 지식 체계로 만들었다.",
+    "property": "베를리오즈는 무대 위의 잉글리시 호른(cor anglais)과 무대 뒤의 오보에로 거리감을, 여러 주자가 나눠 굴리는 팀파니 화음으로 먼 천둥을, 활의 나무로 줄을 두드리는 col legno로 마른 뼈 소리를 만들어 악기의 음색과 위치와 주법 자체를 장면의 재료로 썼다. 같은 idée fixe를 작고 날카로운 E♭ 클라리넷에 꾸밈음을 붙여 맡기면 성격이 정반대가 된다는 것도 그의 관현악이 보여 준다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "베를리오즈와 표제 교향곡" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "음역과 레지스터" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "안티포니와 공간 배치" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "잉글리시 호른 (english-horn)" }
+    ],
+    "listen": [
+      {
+        "title": "Symphonie fantastique, Op. 14 — III. Scène aux champs",
+        "by": "H. Berlioz",
+        "why": "무대 위 잉글리시 호른과 무대 뒤 오보에가 주고받는 목동의 노래에서 거리감을 듣고, 악장 끝에서 잉글리시 호른의 부름에 오보에 대신 네 대의 팀파니가 굴리는 먼 천둥만 대답하는 순간을 짚는다."
+      },
+      {
+        "title": "Symphonie fantastique, Op. 14 — IV. Marche au supplice",
+        "by": "H. Berlioz",
+        "why": "금관과 팀파니가 몰아가는 무거운 행진 끝에서 클라리넷이 idée fixe를 잠깐 회상하다가 관현악 전체의 강한 화음 한 번에 잘리는 순간을 듣는다."
+      },
+      {
+        "title": "Symphonie fantastique, Op. 14 — V. Songe d'une nuit du sabbat",
+        "by": "H. Berlioz",
+        "why": "E♭ 클라리넷이 꾸밈음을 붙여 깡충거리는 일그러진 idée fixe, 종소리 뒤에 낮은 금관과 바순이 부르는 Dies irae, 후반부 현의 col legno를 차례로 듣는다."
+      },
+      {
+        "title": "Harold en Italie, Op. 16 — I. Harold aux montagnes",
+        "by": "H. Berlioz",
+        "why": "하프 반주 위로 독주 비올라가 해럴드의 주제를 처음 내놓는 대목에서, 관현악과 겨루기보다 풍경을 바라보는 관찰자 같은 비올라의 어두운 음색을 듣는다."
+      },
+      {
+        "title": "Grande messe des morts, Op. 5 — II. Dies irae – Tuba mirum",
+        "by": "H. Berlioz",
+        "why": "연주 공간의 네 방향에 따로 선 금관 무리가 겹쳐 들어오며 최후의 심판의 나팔을 울리고, 여러 쌍의 팀파니가 함께 천둥을 만드는 소리를 듣는다."
+      }
+    ],
+    "listenFor": [
+      "idée fixe가 나올 때마다 어떤 악기가 맡고 성격이 어떻게 바뀌는지 적어 본다.",
+      "무대 뒤 오보에의 소리가 무대 위 잉글리시 호른과 거리감으로 구별되는지, 먼 소리가 더 흐리고 잔향이 많은지 듣는다.",
+      "팀파니가 리듬이 아니라 화음과 음색으로 쓰이는 순간, 그리고 col legno나 저음 금관의 성가처럼 소리의 질감 자체가 장면을 만드는 순간을 찾는다.",
+      "Suno 결과에 하이브리드 트레일러 타악기나 신스 패드가 덧붙지 않았는지, 마녀의 밤 장면이 영화 예고편식 북과 합창으로 흐르지 않았는지, 잉글리시 호른이 플루트나 클라리넷으로 바뀌지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a Romantic programmatic tone poem that tells a story through sound color: one recurring obsessive theme transformed in character by changes of articulation, register and dynamics, calls answered by distant echoes as if from offstage, a lyrical idea twisted into a grotesque dance, and an ominous plainchant-like line",
+      "ko": "소리의 색으로 이야기를 들려주는 낭만주의 표제 교향시. 집착처럼 되풀이되는 주제 하나가 아티큘레이션, 음역, 셈여림의 변화로 성격을 바꾸고, 부름에 무대 밖에서 오는 듯한 먼 메아리가 대답하며, 서정적인 악상이 기괴한 춤으로 일그러지고, 불길한 성가 같은 선율이 흐른다."
+    },
+    "showcase": [
+      { "instrument": "english-horn", "test": "role", "ko": "Symphonie fantastique 3악장 Scène aux champs에서 베를리오즈는 무대 위의 잉글리시 호른과 무대 밖의 오보에가 목동의 가락을 주고받게 하고, 악장 끝에서는 잉글리시 호른의 부름에 팀파니의 먼 천둥만 대답하게 했다. 대답 없는 부름 뒤에 남는 천둥을 듣는다." },
+      { "instrument": "oboe", "test": "role", "ko": "Symphonie fantastique 3악장 Scène aux champs에서 오보에는 무대 뒤에 숨어 잉글리시 호른에 대답하는 먼 목동이 된다. 같은 겹리드 계열이 가까운 소리와 먼 소리로 나뉠 때 오보에의 소리가 거리 때문에 얼마나 흐려지는지 듣는다." },
+      { "instrument": "timpani", "test": "timbre", "ko": "Symphonie fantastique 3악장 Scène aux champs의 끝에서 베를리오즈는 스펀지 머리 말렛을 지시하고 여러 팀파니 주자에게 화음을 이루는 롤을 나눠 맡겨 먼 천둥을 그렸다. 잉글리시 호른의 부름 뒤에 이어지는 낮고 흐릿한 롤을 듣는다." },
+      { "instrument": "clarinet", "test": "articulation", "ko": "Symphonie fantastique 5악장 Songe d'une nuit du sabbat에서 idée fixe는 작고 날카로운 E♭ 클라리넷이 꾸밈음을 붙여 깡충거리는 춤으로 바뀐다. 같은 선율이 악기와 아티큘레이션만 바뀌어 성격이 정반대가 되는 것을 듣는다." },
+      { "instrument": "clarinet", "test": "role", "ko": "Symphonie fantastique 4악장 Marche au supplice의 끝에서 클라리넷은 idée fixe를 잠깐 회상하다가 관현악 전체의 강한 화음 한 번에 잘려 나간다. 독주 클라리넷이 주인공의 마지막 생각을 맡는 역할을 듣는다." },
+      { "instrument": "tuba", "test": "role", "ko": "Symphonie fantastique 5악장에서 베를리오즈는 장례 성가 Dies irae를 오피클레이드(오늘날은 튜바)와 바순의 낮은 유니즌에 맡기고 종소리를 곁들여, 마녀들의 잔치를 죽음의 의식으로 비틀었다. 종소리 뒤의 느린 성가를 듣는다." },
+      { "instrument": "tubular-bells", "test": "role", "ko": "Symphonie fantastique 5악장에서 베를리오즈는 마녀들의 잔치에 장례의 종소리를 울려, Dies irae 성가와 함께 죽음의 의식을 불러냈다. 낮고 무겁게 울리는 종소리와 그 뒤의 성가를 듣는다." }
+    ],
+    "instruments": ["english-horn", "oboe", "timpani", "clarinet", "tubular-bells", "tuba"],
+    "prompts": [
+      {
+        "id": "scene-aux-champs",
+        "title": "들판의 장면: 잉글리시 호른의 부름과 먼 오보에",
+        "mode": "custom",
+        "instrument": "english-horn",
+        "style": "Romantic programmatic symphony slow movement, a pastoral scene, 1830, lonely, open-air and uneasy. Only an English horn, an offstage oboe, soft strings and four timpani are playing, entering one at a time. The English horn calls a slow, plaintive shepherd's tune and the oboe answers from far away, softer, hazier and wrapped in reverb, like an echo across a valley. Hushed strings then enter under a long, calm melody. At the end the English horn calls again but no answer comes: only distant thunder, soft rolled chords on four timpani with sponge-headed sticks, fading into silence. Large concert hall. Instrumental, slow, around 56 BPM, F major.",
+        "ko": "1830년 낭만주의 표제 교향곡의 느린 악장을 들판의 장면으로, 외롭고 탁 트였으며 불안한 분위기로 요청한다. 잉글리시 호른, 무대 밖 오보에, 여린 현악, 팀파니 네 대만 하나씩 차례로 들어와 연주한다. 잉글리시 호른이 느리고 애처로운 목동의 가락으로 부르면, 오보에가 멀리서 더 여리고 흐리게, 잔향에 감싸인 채 골짜기 건너의 메아리처럼 대답한다. 이어 숨죽인 현악이 길고 차분한 선율 아래로 들어온다. 끝에서 잉글리시 호른이 다시 부르지만 대답은 오지 않고, 스펀지 머리 채로 팀파니 네 대가 여리게 굴리는 화음의 먼 천둥만 침묵 속으로 잦아든다. 큰 연주회장의 울림으로 녹음하고, 템포는 느린 약 56 BPM, 조는 F장조다.",
+        "exclude": "vocals, singing, choir, flute, clarinet, trumpet, brass section, drum kit, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      },
+      {
+        "id": "witches-sabbath",
+        "title": "마녀들의 밤: col legno, 작은 클라리넷, 종과 Dies irae",
+        "mode": "custom",
+        "instrument": "clarinet",
+        "style": "Romantic programmatic symphony finale, a grotesque witches' sabbath, 1830, nightmarish, mocking and frenzied. Only strings, woodwinds, tubas and tubular bells are playing, adding one color at a time. A once-lyrical theme returns as a vulgar, hopping dance on a shrill small E-flat clarinet with mocking grace notes. Funeral bells toll, tubas and bassoons intone the Dies irae plainchant slowly in low unison, and lighter woodwinds then mock the chant faster. Near the end the strings play col legno, tapping with the wood of the bow, a dry rattle like dancing bones, under a wild round dance. Large, dark concert hall. Instrumental, fast and frantic, around 132 BPM, C minor.",
+        "ko": "1830년 낭만주의 표제 교향곡의 피날레를 기괴한 마녀들의 밤으로, 악몽 같고 조롱하며 광란에 찬 분위기로 요청한다. 현악, 목관, 튜바, 튜블러 벨만 연주하고, 색을 하나씩 더해 간다. 한때 서정적이던 주제가 날카로운 작은 E♭ 클라리넷의 조롱하는 꾸밈음과 함께 천박하게 깡충거리는 춤으로 돌아온다. 이어 장례의 종이 울리고, 튜바와 바순이 낮은 유니즌으로 Dies irae 성가를 느리게 읊으며, 더 가벼운 목관이 그 성가를 빠르게 조롱한다. 끝 무렵에는 현악이 활의 나무로 줄을 두드리는 col legno로 춤추는 뼈 같은 마른 달그락거림을 내고, 그 위로 거친 원무가 몰아친다. 크고 어두운 연주회장의 울림으로 녹음하고, 템포는 빠르고 광적인 약 132 BPM, 조는 C단조다.",
+        "exclude": "vocals, singing, choir, organ, taiko, drum kit, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, horror sound effects, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "wagner-chromatic",
+    "unit": "romantic",
+    "order": 5,
+    "title": "바그너의 악극: 해결되지 않는 그리움과 금관의 합창",
+    "who": "R. Wagner",
+    "period": "1845–1876년",
+    "concept": "바그너(Richard Wagner)는 오페라를 음악, 시, 연극, 무대가 하나로 녹아든 Gesamtkunstwerk로 다시 정의하고, 아리아와 레치타티보가 번호처럼 나뉜 전통 오페라 대신 음악이 끊이지 않고 흐르는 Musikdrama를 썼다. 그 흐름을 이끄는 것은 관현악이며, 관현악은 인물과 사물과 생각에 붙은 짧은 동기, 곧 leitmotif를 엮어 무대에서 말해지지 않는 것까지 들려준다. 「Tristan und Isolde」 전주곡에서 첼로가 A에서 F로 도약한 뒤 반음씩 내려오면 목관이 F, B, D♯, G♯으로 된 Tristan chord를 울리는데, 이 화음은 반감7화음과 같은 소리를 내지만 해결 방향이 모호해 여러 기능으로 읽힌다. 화음은 E7로 옮겨 가지만 으뜸화음으로 해결되지 않고, 기대되는 도착은 거짓 종지(deceptive cadence)와 새 불협화음으로 거듭 미뤄져 오페라 맨 끝의 「Liebestod」가 B장조로 닫힐 때에야 풀린다. 반대로 「Das Rheingold」 전주곡은 E♭장3화음 하나를 136마디 동안 지속하며 짜임과 음색과 리듬의 밀도만으로 시간을 흐르게 한다.",
+    "property": "바그너는 바이로이트 축제극장의 관현악 피트를 무대 아래로 깊게 내리고 덮개로 가려, 거대한 관현악이 가수를 덮지 않으면서 하나로 녹은 부드러운 울림이 되게 했다. 그는 여러 갈래로 나뉜 바이올린의 매우 높은 피아니시모, 여덟 대의 호른이 하나씩 쌓는 펼친 화음, 베이스 트럼펫과 콘트라베이스 트롬본과 여러 대의 tuba로 아래로 넓힌 금관 합주처럼, 음역과 음색의 덩어리 자체를 극의 재료로 썼다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "바그너의 악극" },
+      { "file": "02_화성과_대위법.md", "section": "낭만주의 반음계와 트리스탄 화음" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "현악 합주 (string-ensemble)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "호른 (french-horn)" }
+    ],
+    "listen": [
+      {
+        "title": "Tristan und Isolde, WWV 90 — Prelude to Act 1",
+        "by": "R. Wagner",
+        "why": "첼로가 A에서 F로 도약한 뒤 반음씩 내려오고, 목관이 Tristan chord를 울린 다음 오보에가 반음씩 올라가며 화음이 E7로 옮겨 가는 첫 세 마디를 듣는다. 그 딸림화음이 해결되지 않고 침묵으로 끝나는 순간을 짚는다."
+      },
+      {
+        "title": "Tristan und Isolde, WWV 90 — Act 3: Mild und leise (Liebestod)",
+        "by": "R. Wagner",
+        "why": "오페라 전체를 관통한 긴장이 마지막에 B장조로 풀리는 순간을 듣고, 전주곡의 해결 없는 침묵과 비교한다."
+      },
+      {
+        "title": "Das Rheingold, WWV 86A — Prelude",
+        "by": "R. Wagner",
+        "why": "콘트라베이스의 낮은 E♭과 바순의 B♭ 지속음 위로 여덟 대의 호른이 하나씩 들어와 펼친 화음의 동기를 돌림노래처럼 쌓고, 이어 현의 흐르는 음형이 점점 빨라지며 물결이 되는 과정을 듣는다."
+      },
+      {
+        "title": "Lohengrin, WWV 75 — Prelude to Act 1",
+        "by": "R. Wagner",
+        "why": "여러 갈래로 나뉜 바이올린이 매우 높은 음역에서 피아니시모로 A장조 화음을 지속하는 첫머리와, 목관과 낮은 현과 금관이 차례로 더해져 절정에 이른 뒤 다시 높은 현으로 사라지는 끝을 듣는다."
+      },
+      {
+        "title": "Tannhäuser, WWV 70 — Overture",
+        "by": "R. Wagner",
+        "why": "서곡 끝에서 순례자의 합창 선율을 트롬본들이 세게 부는 동안 바이올린이 쉬지 않고 소용돌이치는 대목에서, 현의 빠른 음형을 뚫고 나오는 금관 코랄을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "불협화음이 해결되지 않고 다음 불협화음으로 미끄러지는 순간과, 딸림화음 뒤에 기대한 으뜸화음 대신 다른 화음이 오는 거짓 종지를 짚는다.",
+      "화성이 멈춘 채 짜임과 음색만 늘어나는 구간에서 시간 감각이 어떻게 바뀌는지 듣는다.",
+      "거대한 관현악이 한 덩어리로 녹아 들리는지, 악기가 따로따로 들리는지 비교한다.",
+      "Suno 결과가 반음계 전주곡을 하이브리드 트레일러 타악기, 합창, 신스 패드로 부풀리지 않았는지, 호른이 트럼펫이나 신스 브라스로 바뀌지 않았는지, 열려 있어야 할 화음을 성급하게 으뜸화음으로 닫지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a late-Romantic music-drama prelude: yearning chromatic lines that slide by half steps and never settle, sighing suspensions and deceptive cadences that keep postponing arrival, an endless melody swelling and ebbing in long waves, a noble chorale-like passage, and a warm, seamless, blended tone",
+      "ko": "후기 낭만주의 악극의 전주곡. 반음씩 미끄러지며 끝내 자리 잡지 않는 그리움의 반음계 선율, 도착을 계속 미루는 한숨 같은 계류음과 거짓 종지, 긴 물결처럼 부풀었다 잦아드는 끝없는 선율, 고귀한 코랄풍 대목, 따뜻하고 이음매 없이 녹아든 음색을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "string-ensemble", "test": "register", "ko": "Lohengrin 전주곡에서 바그너는 바이올린을 여러 갈래로 나누어 아주 높은 음역에서 여리게 지속시켜, 성배의 빛이 내려오는 듯한 투명한 화음을 만들었다. 저음 없이 높은 divisi만으로 시작하는 첫머리를 듣는다." },
+      { "instrument": "trombone", "test": "dynamics", "ko": "Tannhäuser 서곡 끝에서 바그너는 순례자의 합창 선율을 트롬본들에게 세게 불게 하고, 그 위로 바이올린이 쉬지 않고 소용돌이치게 했다. 현의 빠른 음형을 뚫고 나오는 트롬본의 forte를 듣는다." },
+      { "instrument": "french-horn", "test": "role", "ko": "Das Rheingold 전주곡에서 여덟 대의 호른은 낮은 지속음 위로 하나씩 들어와 E♭장3화음을 펼친 동기를 돌림노래처럼 쌓는다. 호른이 선율보다 화음과 짜임을 키우는 역할을 듣는다." },
+      { "instrument": "french-horn", "test": "timbre", "ko": "Siegfried 제2막의 긴 호른 독주는 자연 배음에 기댄 사냥 신호의 소리가 곧 영웅의 성격이 되는 대목으로, 호른 연주자들이 가장 유명한 독주로 꼽는다. 숲에 울리는 듯한 독주 호른의 둥글고 먼 음색을 듣는다." },
+      { "instrument": "tuba", "test": "role", "ko": "Der Ring des Nibelungen은 베이스 트럼펫, 콘트라베이스 트롬본, 여러 대의 tuba로 금관 합주의 음역을 아래로 넓혀, 금관이 현악 합주처럼 높은 음역부터 가장 낮은 음역까지 완전한 화음을 갖게 했다. 가장 낮은 금관이 화음의 바닥을 채우는 역할을 듣는다." }
+    ],
+    "instruments": ["string-ensemble", "french-horn", "tuba", "trombone"],
+    "prompts": [
+      {
+        "id": "tristan-prelude",
+        "title": "반음계 전주곡: 끝내 해결되지 않는 그리움",
+        "mode": "custom",
+        "instrument": "string-ensemble",
+        "style": "Late-Romantic music-drama prelude for string orchestra, mid-19th century, yearning, aching and sensual. Only a string orchestra is playing. It begins almost in silence with a lone cello phrase, a rising leap then a slow chromatic descent, answered by a hushed, unstable dissonant chord. Phrase after phrase, inner voices slide by half steps, suspensions sigh and resolve only into new dissonances, and every expected cadence slips into a deceptive one, so the harmony never comes home. The music swells in long waves with expressive portamento to a searing climax and sinks back to a quiet, unresolved close. Warm, seamless, blended hall sound. Instrumental, very slow, around 40 BPM, A minor.",
+        "ko": "19세기 중엽 후기 낭만주의 악극의 전주곡을 현악 합주로, 그리움에 애타고 관능적인 분위기로 요청한다. 현악 합주만 연주한다. 곡은 거의 침묵에서 첼로 혼자의 악구로 시작해 위로 도약한 뒤 느리게 반음씩 내려오고, 숨죽인 불안정한 불협화음이 그에 대답한다. 악구가 거듭될 때마다 안쪽 성부들이 반음씩 미끄러지고, 계류음은 한숨처럼 풀리지만 새 불협화음으로만 풀리며, 기대되는 종지는 매번 거짓 종지로 비켜 가서 화성은 끝내 집으로 돌아오지 않는다. 음악은 표현적인 portamento와 함께 긴 물결처럼 부풀어 타오르는 절정에 이르렀다가, 해결되지 않은 조용한 끝으로 가라앉는다. 따뜻하고 이음매 없이 녹아든 홀의 울림으로 녹음하고, 템포는 아주 느린 약 40 BPM, 조는 A단조다.",
+        "exclude": "vocals, singing, choir, piano, harp, organ, brass, timpani, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      },
+      {
+        "id": "rheingold-emergence",
+        "title": "한 화음에서 태어나는 세계: 저음 지속음과 호른의 돌림노래",
+        "mode": "custom",
+        "instrument": "french-horn",
+        "style": "Late-Romantic orchestral prelude on one sustained E-flat major chord, mid-19th century, primeval, mysterious, slowly awakening. Only double basses, bassoons, eight French horns and upper strings are playing, entering in that order. A faint low E-flat pedal in the double basses is joined by a soft B-flat in the bassoons. The horns enter one by one, each repeating the same rising arpeggio in overlapping canon, until the chord glows. The strings then add flowing figures that grow faster and denser like rising waves. The harmony never changes; only texture, color and motion build in one long crescendo. Warm, blended hall. Instrumental, flowing 6/8, around 60 BPM, E-flat major.",
+        "ko": "19세기 중엽 후기 낭만주의의 관현악 전주곡을 지속되는 E♭장3화음 하나 위에 세워, 태초처럼 신비롭고 천천히 깨어나는 분위기로 요청한다. 더블베이스, 바순, 호른 여덟 대, 위쪽 현악만 이 순서대로 들어와 연주한다. 더블베이스의 희미한 낮은 E♭ 지속음에 바순의 여린 B♭이 더해진다. 호른은 하나씩 들어와 저마다 같은 상행 아르페지오를 겹치는 돌림노래로 되풀이하고, 마침내 화음 전체가 빛난다. 이어 현이 흐르는 음형을 더하고, 이 음형은 솟아오르는 물결처럼 점점 빨라지고 촘촘해진다. 화성은 한 번도 바뀌지 않고 짜임, 색, 움직임만 하나의 긴 crescendo로 쌓이며, 따뜻하게 녹아든 홀의 울림으로 녹음하고, 템포는 흐르는 6/8박자로 약 60 BPM, 조는 E♭장조다.",
+        "exclude": "vocals, singing, choir, trumpet, trombone, timpani, piano, harp, organ, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production",
+        "lyrics": "[Instrumental]\n[Low E-flat pedal alone, barely audible]\n[Bassoons add the fifth]\n[First horn enters with the rising arpeggio]\n[Horns enter one by one in canon]\n[All eight horns, the chord glows]\n[Strings: flowing waves begin]\n[Waves faster and denser]\n[Full crescendo on the same chord]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 악기가 쌓이는 순서를 지시한다. 거의 들리지 않는 낮은 E♭ 지속음만의 시작, 바순이 더하는 5도, 상행 아르페지오로 들어오는 첫 호른, 돌림노래로 하나씩 들어오는 호른들, 여덟 호른이 모두 울려 화음이 빛나는 대목, 흐르는 물결을 시작하는 현, 더 빠르고 촘촘해지는 물결, 같은 화음 위의 최대 crescendo 순서다."
+      },
+      {
+        "id": "tristan-chord-studio",
+        "title": "Tristan chord와 E7 (Studio · 코드 랩)",
+        "mode": "studio",
+        "instrument": "string-ensemble",
+        "bpm": 44,
+        "key": "A minor",
+        "style": "Generate a late-Romantic string orchestra audio stem that plays this MIDI clip exactly, keeping every chord, note and rhythm as written, slow, aching and hushed, with warm blended strings, long sustained bows, an expressive swell on each dissonant chord and a soft fade into each silence, in a large, warm concert hall, with no other instruments.",
+        "ko": "후기 낭만주의 현악 합주의 오디오 스템을 만들어 이 MIDI 클립을 정확히 연주하게 요청한다. 모든 코드, 음, 리듬은 적힌 그대로 지킨다. 느리고 애타며 숨죽인 분위기로, 따뜻하게 녹아든 현, 길게 끄는 활, 불협화음마다 표현적으로 부푸는 셈여림, 침묵 앞의 부드러운 잦아듦을 요구한다. 크고 따뜻한 연주회장의 울림으로 녹음하고 다른 악기는 넣지 않는다.",
+        "chart": {
+          "key": "A minor",
+          "meter": "6/8",
+          "bpm": 44,
+          "progression": "Fm7b5 | E7 | . | NC | Fm7b5 | E7 | F | .",
+          "ko": "A단조 6/8박자의 8마디 연습 차트다. Tristan chord는 F, B, D♯, G♯이지만 소리로는 반감7화음과 같으므로 Fm7b5(F, A♭, C♭, E♭)로 적었고, 코드 랩의 음 배치는 바그너의 총보와 다를 수 있다. 첫 네 마디는 전주곡의 첫 구절처럼 Tristan chord가 딸림7화음 E7로 옮겨 가 두 마디 동안 머문 뒤 해결 없이 침묵(NC)으로 멈춘다. 뒤 네 마디는 같은 두 화음을 다시 울린 다음 E7이 기대되는 A단3화음 대신 F장3화음으로 비켜 가는 거짓 종지로 끝난다. 전주곡에서는 이 거짓 종지가 첫 구절 바로 뒤가 아니라 그 뒤의 진행을 거쳐 나오므로, 이 차트는 두 사건을 나란히 듣도록 줄여 붙인 것이다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "brahms-hemiola",
+    "unit": "romantic",
+    "order": 6,
+    "title": "브람스: 발전적 변주, hemiola, 가을빛 관악",
+    "who": "J. Brahms",
+    "period": "1865–1894년",
+    "concept": "브람스(Johannes Brahms)는 리스트와 바그너가 이끈 표제 음악과 악극의 반대편에서 이야기나 그림 없이 음악 자체의 형식과 짜임으로 의미를 만드는 absolute music의 대표가 되었고, 교향곡과 협주곡과 실내악이라는 고전의 틀을 지키면서 그 안을 촘촘한 동기 작업과 겹친 리듬으로 채웠다. 쇤베르크(Arnold Schoenberg)는 에세이 「Brahms the Progressive」에서 짧은 동기 하나를 리듬, 음정, 화성을 조금씩 바꿔 가며 쉬지 않고 발전시키는 developing variation을 브람스 음악의 핵심으로 짚었다. 브람스가 즐겨 쓴 hemiola는 3박자 두 마디를 2박자 세 마디처럼 묶어 박자가 잠시 넓어진 것처럼 들리게 하는 리듬이고, 한 성부는 둘로, 다른 성부는 셋으로 나누는 two-against-three는 짜임을 흐리고 두껍게 만든다. 1891년 클라리넷 주자 뮐펠트(Richard Mühlfeld)의 연주를 듣고 창작을 접으려던 마음을 바꿔 쓴 클라리넷 실내악 네 곡은, 한 연주자의 음색이 작곡가의 마지막 시기를 바꾼 예다.",
+    "property": "브람스는 비올라, 첼로, 호른, 클라리넷이 모이는 중음역을 두껍게 채우고 선율을 3도나 6도로 겹쳐, 화려함보다 따뜻함과 무게를 얻었다. 그는 클라리넷 낮은 chalumeau 음역의 어둡고 부드러운 소리와 높은 음역의 맑은 소리, 손으로 막은 음과 열린 음의 색이 고르지 않은 자연 호른의 소리를 악기의 개성으로 아꼈다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "브람스" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "리듬·박자·템포" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "클라리넷 (clarinet)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "호른 (french-horn)" }
+    ],
+    "listen": [
+      {
+        "title": "Clarinet Quintet in B minor, Op. 115 — II. Adagio",
+        "by": "J. Brahms",
+        "why": "클라리넷 낮은 음역의 어두운 색이 현악 4중주와 섞였다 떨어지는 것을 듣고, 가운데 부분에서 현의 떨림 위로 클라리넷이 헝가리 집시 음악의 즉흥처럼 장식적인 선율을 펼치는 대목을 짚는다."
+      },
+      {
+        "title": "Symphony No. 1 in C minor, Op. 68 — IV. Adagio – Più andante – Allegro non troppo, ma con brio",
+        "by": "J. Brahms",
+        "why": "현의 떨림 위로 호른이 알프스 목동의 부름 같은 C장조 선율을 울리고, 앞의 세 악장 동안 쉬던 트롬본이 처음으로 들어와 바순과 함께 엄숙한 코랄을 울린 뒤, 현이 넓게 노래하는 C장조 주제가 시작되는 장면 전환을 듣는다."
+      },
+      {
+        "title": "Horn Trio in E-flat major, Op. 40 — III. Adagio mesto",
+        "by": "J. Brahms",
+        "why": "자연 호른으로 연주한 녹음에서 열린 음의 밝은 소리와 손으로 막은 음의 눌린 소리가 섞여 음마다 색이 고르지 않은 것을 듣고, 애도의 Adagio mesto를 사냥 나팔 같은 6/8박자 피날레와 비교한다."
+      },
+      {
+        "title": "Clarinet Sonata No. 2 in E-flat major, Op. 120 No. 2 — I. Allegro amabile",
+        "by": "J. Brahms",
+        "why": "같은 곡을 클라리넷 판과 브람스가 직접 만든 비올라 판으로 번갈아 들으며, 첫 악장 주제가 매끈한 관 소리와 결이 거친 현 소리에서 어떻게 다른 성격이 되는지 비교한다."
+      },
+      {
+        "title": "Symphony No. 3 in F major, Op. 90 — I. Allegro con brio",
+        "by": "J. Brahms",
+        "why": "첫 주제에서 세 박의 묶음이 두 박의 묶음처럼 다시 묶여 박자가 잠시 넓어지는 hemiola를 듣는다."
+      }
+    ],
+    "listenFor": [
+      "같은 동기가 리듬, 음정, 화성을 조금씩 바꾸며 계속 이어지는지 따라가고, 반복처럼 들리는 순간에도 무엇이 바뀌었는지 짚는다.",
+      "hemiola에서 박자가 잠시 넓어지는 순간을 발로 박을 짚으며 느껴 본다.",
+      "비올라, 첼로, 호른, 클라리넷의 중음역이 겹쳐 두꺼운 소리를 만드는 대목을 찾고, 클라리넷 낮은 음역과 높은 음역의 색 차이를 구별한다.",
+      "Suno 결과에서 클라리넷이 색소폰이나 플루트로, 호른이 트럼펫으로 바뀌지 않았는지, 실내악에 피아노나 신스 패드, 영화음악식 북이 덧붙지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a late-Romantic absolute-music movement: a short motif that keeps growing and changing through developing variation, warm, autumnal and introspective, a singing line centered in the instrument's dark middle and low registers, hemiola that broadens the triple meter into larger twos, and a darker, rhapsodic, improvisatory middle section before a quiet return",
+      "ko": "후기 낭만주의 절대 음악의 한 악장. 짧은 동기 하나가 developing variation으로 계속 자라고 바뀌며, 가을빛처럼 따뜻하고 내성적이고, 노래하는 선율은 악기의 어두운 가운데와 낮은 음역에 중심을 두며, hemiola가 3박자를 더 큰 2박 묶음으로 넓히고, 더 어둡고 즉흥적인 가운데 부분을 지나 조용히 처음으로 돌아온다."
+    },
+    "showcase": [
+      { "instrument": "clarinet", "test": "timbre", "ko": "Clarinet Quintet Op. 115에서 브람스는 클라리넷이 현악 4중주와 섞였다 떨어지는 색의 변화를 섬세하게 다뤘다. 2악장 가운데 부분에서 현 위로 화려한 장식 선율이 펼쳐지는 대목을 듣는다." },
+      { "instrument": "clarinet", "test": "register", "ko": "Clarinet Quintet Op. 115는 클라리넷 낮은 chalumeau 음역의 어둡고 부드러운 소리와 높은 음역의 맑은 소리를 모두 쓴다. 음역이 바뀔 때 가을빛 같은 색이 어떻게 밝아지는지 듣는다." },
+      { "instrument": "viola", "test": "timbre", "ko": "브람스는 클라리넷 소나타 두 곡(Op. 120)을 비올라용으로도 내놓았고, 같은 선율이 비올라에서는 활의 마찰이 섞인 더 어두운 알토 소리로 바뀐다. No. 1의 첫 주제를 클라리넷판과 번갈아 들을 때의 색 차이를 듣는다." },
+      { "instrument": "french-horn", "test": "dynamics", "ko": "Symphony No. 1 Op. 68의 4악장 서주에서 브람스는 어둡게 가라앉은 관현악을 걷어 내고, 현의 tremolo 위로 호른이 알프스 목동의 부름 같은 선율을 크게 울리게 했다. 어둠을 뚫고 호른이 터져 나오는 순간을 듣는다." },
+      { "instrument": "french-horn", "test": "timbre", "ko": "Horn Trio Op. 40에서 브람스는 밸브 호른이 아니라 자연 호른을 지정했다. 열린 음은 밝고 손으로 막은 음은 어둡게 눌려 음마다 색이 고르지 않은 소리를 듣는다." },
+      { "instrument": "trombone", "test": "role", "ko": "Symphony No. 1 Op. 68의 4악장에서 앞의 세 악장 동안 쉬던 트롬본이 처음으로 들어와 바순과 함께 엄숙한 코랄을 울린다. 오래 아껴 둔 악기가 장면을 바꾸는 역할을 듣는다." },
+      { "instrument": "cello", "test": "role", "ko": "Piano Concerto No. 2 Op. 83의 3악장은 독주 첼로의 긴 선율로 시작하고, 협주곡의 독주 악기인 피아노는 한참 뒤에야 들어온다. 관현악 안의 첼로가 독주자처럼 노래하는 역할을 듣는다." }
+    ],
+    "instruments": ["clarinet", "french-horn", "viola", "cello", "trombone"],
+    "prompts": [
+      {
+        "id": "clarinet-quintet-adagio",
+        "title": "클라리넷 5중주 Adagio: 가을빛 chalumeau와 헝가리풍 가운데 부분",
+        "mode": "custom",
+        "instrument": "clarinet",
+        "style": "Late-Romantic clarinet quintet slow movement, 1890s, autumnal, tender and resigned. Only one clarinet and a string quartet are playing. The clarinet sings a long, hushed melody in its warm middle register and dark, soft low chalumeau, over soft strings whose viola and cello fill rich inner voices, the melody often doubled in thirds and sixths. In a darker, rhapsodic middle section the clarinet breaks into free, ornate, improvisatory flourishes in a Hungarian Romani style over trembling string tremolo, then the opening mood returns, quieter. Warm, close chamber recording. Instrumental, slow, around 54 BPM, B major.",
+        "ko": "1890년대 후기 낭만주의 클라리넷 5중주의 느린 악장을 가을빛처럼 다정하고 체념한 분위기로 요청한다. 클라리넷 한 대와 현악 4중주만 연주한다. 클라리넷은 따뜻한 가운데 음역과 어둡고 부드러운 낮은 chalumeau 음역에서 길고 숨죽인 선율을 노래하고, 여린 현악 가운데 비올라와 첼로가 풍부한 안쪽 성부를 채우며, 선율은 자주 3도와 6도로 겹친다. 더 어둡고 즉흥적인 가운데 부분에서 클라리넷은 떨리는 현의 tremolo 위로 헝가리 로마(집시) 양식의 자유롭고 화려한 즉흥 장식을 터뜨리고, 이어 처음의 분위기가 더 조용하게 돌아온다. 따뜻하게 가까이 잡은 실내악 녹음으로, 템포는 느린 약 54 BPM, 조는 B장조다.",
+        "exclude": "vocals, singing, choir, saxophone, flute, oboe, piano, accordion, cimbalom, orchestra, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "alphorn-chorale",
+        "title": "알프호른 같은 호른, 트롬본 코랄, 현의 찬가",
+        "mode": "custom",
+        "instrument": "french-horn",
+        "style": "Late-Romantic symphonic finale introduction, 1870s, dark and searching, then radiant and noble. Only strings, French horns, trombones and bassoons are playing, entering gradually. After a hushed, uncertain opening in the strings, a solo French horn rings out a broad alphorn-like call over shimmering string tremolo, echoing as if across mountains. Trombones, silent until now, then enter softly with bassoons in a solemn, hymn-like chorale. The horn call returns, and the strings begin a broad, songful, hymn-like theme, warm and dignified. Large warm concert hall. Instrumental, slow introduction around 60 BPM, then a steady walking pace, C major.",
+        "ko": "1870년대 후기 낭만주의 교향곡 피날레의 서주를, 어둡고 무언가를 찾는 분위기에서 빛나고 고귀한 분위기로 바뀌게 요청한다. 현악, 호른, 트롬본, 바순만 차례로 들어와 연주한다. 현의 숨죽이고 불안한 첫머리 뒤에, 떨리는 현 tremolo 위로 독주 호른이 알프호른 같은 넓은 부름을 울려 산 너머로 메아리치듯 퍼진다. 이어 그때까지 쉬던 트롬본이 바순과 함께 여리게 들어와 엄숙한 찬송가풍 코랄을 울린다. 호른 부름이 다시 돌아오고, 현이 노래하듯 넓은 찬가풍 주제를 따뜻하고 위엄 있게 시작한다. 크고 따뜻한 연주회장의 울림으로 녹음하고, 템포는 약 60 BPM 의 느린 서주에서 꾸준히 걷는 빠르기로 바뀌며, 조는 C장조다.",
+        "exclude": "vocals, singing, choir, organ, trumpet, tuba, timpani, piano, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production",
+        "lyrics": "[Instrumental]\n[Hushed, dark introduction in the strings]\n[Horn call over shimmering string tremolo]\n[Soft trombone and bassoon chorale]\n[Horn call returns]\n[Broad hymn-like string theme]\n[End]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 장면 전환의 순서를 지시한다. 현의 숨죽인 어두운 서주, 떨리는 현 tremolo 위의 호른 부름, 트롬본과 바순의 여린 코랄, 다시 돌아오는 호른 부름, 넓은 찬가풍 현의 주제, 끝맺음 순서다."
+      },
+      {
+        "id": "hemiola-waltz-loop",
+        "title": "hemiola 왈츠 (Sounds Loop)",
+        "mode": "loop",
+        "instrument": "viola",
+        "bpm": 116,
+        "key": "A major",
+        "style": "A seamless 4-bar loop of a gentle late-Romantic waltz in 3/4 for viola and cello in warm close harmony: bars one and two keep the normal one-two-three lilt with a plucked downbeat in the cello, then bars three and four regroup the six beats into three broad two-beat groups, accented on beats one and three of bar three and beat two of bar four, a hemiola that briefly stretches the meter before the loop returns, warm intimate chamber sound, no other instruments.",
+        "ko": "후기 낭만주의의 부드러운 3/4박자 왈츠를 비올라와 첼로가 따뜻하고 가까운 화음으로 연주하는 4마디 루프로, 끊김 없이 반복되게 요청한다. 첫째와 둘째 마디는 첼로가 첫 박을 뜯으며 보통의 하나-둘-셋 흔들림을 지키고, 셋째와 넷째 마디는 여섯 박을 넓은 두 박 묶음 셋으로 다시 묶어 셋째 마디의 첫째 박과 셋째 박, 넷째 마디의 둘째 박에 강세를 둔다. 이 hemiola가 박자를 잠시 늘인 뒤 루프가 처음으로 돌아온다. 따뜻하고 친밀한 실내악의 소리로 녹음하고 다른 악기는 넣지 않는다."
+      }
+    ]
+  },
+  {
+    "id": "tchaikovsky-ballet",
+    "unit": "romantic",
+    "order": 7,
+    "title": "차이콥스키의 발레: 인물을 그리는 악기의 색",
+    "who": "P. I. Tchaikovsky",
+    "period": "1876–1893년",
+    "concept": "차이콥스키(Pyotr Ilyich Tchaikovsky)는 발레 음악을 춤의 반주에서 교향악 수준의 극음악으로 끌어올렸고, 「Swan Lake」, 「The Sleeping Beauty」, 「The Nutcracker」에서 악기가 등장인물의 몸짓과 성격을 그대로 그리게 했다. 「The Nutcracker」 제2막처럼 나라와 인물의 성격을 짧은 춤곡으로 그리는 character dance는 특정 악기를 특정 인물에 붙이는 방식을 가장 잘 보여 준다. 그의 관현악은 선율 악기와 반주 악기의 음역과 음색을 확실히 나누어 선율이 늘 앞에 들리게 하므로, 지금 어떤 악기가 노래하는지 비교적 쉽게 알아들을 수 있다. 교향곡에서는 ppp보다 작은 셈여림과 fff보다 큰 셈여림을 적어 셈여림의 대비 자체를 극적 사건으로 썼고, 교향곡 6번 「Pathétique」의 5/4박자 왈츠처럼 비대칭 박자로 우아함과 불안을 함께 그렸다.",
+    "property": "차이콥스키는 맑지만 작고 빨리 사라지는 celesta의 소리에 가장 낮고 부드러운 베이스 클라리넷을 짝지어 작은 편성으로 넓은 음역을 채우고, 오보에의 가늘고 슬픈 음색을 하프와 현의 트레몰로 위에 올려 백조의 처지를 그렸다. 교향곡 4번의 스케르초에서는 현악기가 처음부터 끝까지 피치카토로만 연주해, 피치카토 현과 목관과 금관이 서로 다른 음색 덩어리로 맞서게 했다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "차이콥스키의 발레와 교향곡" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "셈여림과 음색" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "첼레스타 (celesta)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "오보에 (oboe)" }
+    ],
+    "listen": [
+      {
+        "title": "Swan Lake, Op. 20 — Act 2: Scene",
+        "by": "P. I. Tchaikovsky",
+        "why": "하프의 펼침화음과 현의 트레몰로 위로 오보에가 B단조의 백조 주제를 외롭게 부르는 소리를 듣는다. 가늘고 슬픈 오보에가 떨리는 물빛 위에 떠 있는 음색의 짝을 짚는다."
+      },
+      {
+        "title": "The Nutcracker, Op. 71 — Act 2: Dance of the Sugar Plum Fairy",
+        "by": "P. I. Tchaikovsky",
+        "why": "현의 피치카토 위에서 celesta가 사탕 요정의 선율을 맡고, 베이스 클라리넷이 낮은 음역의 짧은 하행 음형으로 대답하는 짝을 듣는다."
+      },
+      {
+        "title": "The Nutcracker, Op. 71 — Act 2: Waltz of the Flowers",
+        "by": "P. I. Tchaikovsky",
+        "why": "목관의 서주 뒤에 하프가 화음 아르페지오와 glissando로 긴 독주 카덴차를 펼치고, 카덴차가 끝나면 호른들이 왈츠 주제를 시작하는 순간을 듣는다."
+      },
+      {
+        "title": "Symphony No. 4 in F minor, Op. 36 — III. Scherzo: Pizzicato ostinato",
+        "by": "P. I. Tchaikovsky",
+        "why": "현악기가 활을 쓰지 않고 피치카토로만 연주하는 가운데 목관의 시골 춤과 멀리서 들리는 듯한 금관의 행진이 끼어들고, 끝에서 세 무리가 짧은 조각을 주고받는 대목을 듣는다."
+      },
+      {
+        "title": "Symphony No. 6 in B minor, Op. 74 \"Pathétique\" — I. Adagio – Allegro non troppo",
+        "by": "P. I. Tchaikovsky",
+        "why": "서정적인 둘째 주제가 잦아들며 바순의 마지막 음들에 pppppp가 적힌 대목과, 바로 뒤 관현악 전체의 강한 일격으로 시작하는 Allegro vivo의 대비를 듣는다. 이 몇 음을 베이스 클라리넷이 대신 부는 녹음이 많다는 점도 확인한다."
+      }
+    ],
+    "listenFor": [
+      "지금 선율을 맡은 악기가 무엇인지 바로 말할 수 있는지 확인한다.",
+      "celesta처럼 작은 소리의 악기가 어떤 편성 위에서 들리게 되는지, 반주가 얼마나 비켜 주는지 듣는다.",
+      "피치카토 현, 목관, 금관처럼 악기군이 덩어리로 대비되는 순간과, 극단적으로 여린 소리 뒤에 터지는 큰 소리를 짚는다.",
+      "Suno 결과에서 celesta가 글로켄슈필이나 오르골, 신스 벨로 바뀌지 않았는지, 오보에가 플루트나 클라리넷으로 바뀌지 않았는지, 발레 음악에 드럼이나 신스 패드가 덧붙지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a Romantic ballet character dance: a short, vivid tune whose very tone color paints one character's gestures, graceful dance rhythm such as a lilting waltz or a light tiptoeing step, sweet melancholy with falling chromatic sighs, transparent and clear, with extreme contrasts between a whisper-soft pianissimo and sudden bursts of brilliance",
+      "ko": "낭만주의 발레의 character dance. 짧고 생생한 선율의 음색 자체가 한 인물의 몸짓을 그리고, 흔들리는 왈츠나 발끝으로 걷는 듯한 가벼운 걸음 같은 우아한 춤 리듬을 타며, 반음계로 떨어지는 한숨이 있는 달콤한 우수를 띠고, 투명하고 또렷하며, 속삭이듯 여린 pianissimo와 갑자기 터지는 찬란함이 극단적으로 대비된다."
+    },
+    "showcase": [
+      { "instrument": "celesta", "test": "timbre", "ko": "The Nutcracker의 Dance of the Sugar Plum Fairy에서 차이콥스키는 파리에서 발견한 새 악기 첼레스타를 다른 러시아 작곡가들이 먼저 쓰지 않도록 비밀로 들여와, 사탕 요정의 춤을 이 악기의 맑은 종소리로 그렸다. pizzicato 현 위로 첼레스타가 부르는 주제를 듣는다." },
+      { "instrument": "oboe", "test": "role", "ko": "Swan Lake에서 차이콥스키는 백조의 주제를 현의 tremolo와 하프의 아르페지오 위에서 오보에에 맡겼다. 떨리는 현 위로 오보에가 외롭게 떠오르는 선율을 듣는다." },
+      { "instrument": "harp", "test": "articulation", "ko": "The Nutcracker의 Waltz of the Flowers에서 차이콥스키는 왈츠 앞에 하프 독주 카덴차를 두어, 화음 아르페지오와 glissando로 꽃이 피어나는 장면을 열었다. 관현악 화음 사이를 하프가 홀로 쓸어 오르내리는 카덴차를 듣는다." },
+      { "instrument": "bassoon", "test": "timbre", "ko": "Pathétique 교향곡(Op. 74)은 나뉜 더블베이스의 낮은 화음 위에서 바순이 낮은 음역으로 부르는 어두운 독주로 시작한다. 리드의 떨림이 섞인 무겁고 건조한 첫 선율을 듣는다." },
+      { "instrument": "bassoon", "test": "dynamics", "ko": "Pathétique 교향곡(Op. 74) 1악장 제시부 끝에서 차이콥스키는 바순의 마지막 음들에 pppppp를 적었고, 많은 지휘자는 이 여림을 지키려고 그 음들을 베이스 클라리넷에 맡긴다. 소리가 거의 사라지는 그 몇 음과 직후에 터지는 총주의 대비를 듣는다." },
+      { "instrument": "string-ensemble", "test": "articulation", "ko": "Symphony No. 4 Op. 36의 3악장에서 현악기는 처음부터 끝까지 활을 쓰지 않고 피치카토로만 연주한다. 현악 합주 전체가 뜯는 악기가 될 때의 짧고 가벼운 소리를 듣는다." }
+    ],
+    "instruments": ["celesta", "harp", "oboe", "string-ensemble", "bassoon", "clarinet"],
+    "prompts": [
+      {
+        "id": "sugar-plum",
+        "title": "사탕 요정의 춤: 첼레스타와 베이스 클라리넷",
+        "mode": "custom",
+        "instrument": "celesta",
+        "style": "Romantic ballet character dance, 1890s, a delicate, mysterious and sweet fairy dance. Only a celesta, a bass clarinet and pizzicato strings are playing. The celesta carries a tiptoeing minor-key melody in its clear, glassy, quickly fading bell tone, while the strings pluck a soft, steady pizzicato accompaniment so the small celesta is never covered. Between the celesta phrases the bass clarinet answers with quick, low, soft descending runs, the lowest and darkest color paired with the highest and brightest. Transparent texture, clear melody, whisper-soft dynamics. Intimate theater acoustic. Instrumental, light, moderate pace, around 76 BPM, E minor.",
+        "ko": "1890년대 낭만주의 발레의 character dance를 섬세하고 신비롭고 달콤한 요정의 춤으로 요청한다. 첼레스타, 베이스 클라리넷, 피치카토 현만 연주한다. 첼레스타가 맑고 유리 같으며 빨리 사라지는 종소리로 발끝으로 걷는 듯한 단조 선율을 맡고, 현은 여리고 꾸준한 피치카토 반주를 뜯어 작은 첼레스타 소리가 묻히지 않게 한다. 첼레스타 악구 사이마다 베이스 클라리넷이 낮고 여린 빠른 하행 음형으로 대답해, 가장 낮고 어두운 색과 가장 높고 밝은 색이 짝을 이룬다. 짜임은 투명하고 선율은 또렷하며 셈여림은 속삭이듯 여리게 하고, 친밀한 극장의 울림으로 녹음하며, 템포는 가볍고 보통 빠르기의 약 76 BPM, 조는 E단조다.",
+        "exclude": "vocals, singing, choir, glockenspiel, music box, toy piano, harp, flute, synth bells, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "pizzicato-scherzo",
+        "title": "피치카토 스케르초: 현, 목관, 금관의 세 덩어리",
+        "mode": "custom",
+        "instrument": "string-ensemble",
+        "style": "Romantic symphonic scherzo, 1870s, playful, nimble and witty. Only strings, a small woodwind group and brass are playing, as three separate blocks of color. The whole string section plays pizzicato from beginning to end, never using the bow: a fast, light, scurrying ostinato of plucked notes passed between the parts. In the middle a rustic woodwind dance on oboe, clarinet and bassoon breaks in, then a quiet brass march as if heard from far away. Near the end the three groups toss short fragments back and forth. Clear, transparent orchestral recording. Instrumental, quick, around 144 BPM, F major.",
+        "ko": "1870년대 낭만주의 교향곡의 스케르초를 장난스럽고 민첩하며 재치 있게 요청한다. 현악, 작은 목관 무리, 금관만 세 개의 따로 떨어진 색 덩어리로 연주한다. 현악 전체는 처음부터 끝까지 활을 전혀 쓰지 않고 피치카토로만 연주하며, 뜯은 음들로 된 빠르고 가볍게 종종거리는 오스티나토를 파트 사이로 주고받는다. 가운데에서는 오보에, 클라리넷, 바순의 시골풍 춤이 끼어들고, 이어 멀리서 들리는 듯한 조용한 금관의 행진이 나온다. 끝 무렵에는 세 무리가 짧은 조각을 서로 던지듯 주고받는다. 맑고 투명한 관현악 녹음으로, 템포는 빠른 약 144 BPM, 조는 F장조다.",
+        "exclude": "vocals, singing, choir, piano, harp, harpsichord, guitar, drum kit, snare drum, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "swan-theme",
+        "title": "백조의 주제: 하프와 현의 트레몰로 위의 오보에",
+        "mode": "custom",
+        "instrument": "oboe",
+        "style": "Romantic ballet scene, 1870s, a moonlit lake, haunting, sorrowful and enchanted. Only a solo oboe, a harp and a string section are playing. The harp ripples soft broken-chord arpeggios like moonlight on water and the strings shimmer in hushed tremolo, while the oboe sings a long, lonely, plaintive minor-key melody in its lyrical middle register, floating clearly above. The full strings then take up the theme with growing passion, and the oboe returns alone over the trembling strings. Clear melody, transparent accompaniment. Large theater acoustic. Instrumental, moderate, around 72 BPM, B minor.",
+        "ko": "1870년대 낭만주의 발레의 한 장면을 달빛 비친 호수로, 잊히지 않을 만큼 슬프고 마법에 걸린 분위기로 요청한다. 독주 오보에, 하프, 현악만 연주한다. 하프는 물 위의 달빛처럼 여린 분산화음 아르페지오를 일렁이고 현은 숨죽인 트레몰로로 떨며, 그 위에서 오보에가 서정적인 가운데 음역으로 길고 외롭고 애처로운 단조 선율을 또렷하게 떠올린다. 이어 현 전체가 점점 열정적으로 주제를 이어받고, 다시 떨리는 현 위에 오보에 혼자 돌아온다. 선율은 또렷하고 반주는 투명하게 두고, 큰 극장의 울림으로 녹음하며, 템포는 보통 빠르기의 약 72 BPM, 조는 B단조다.",
+        "exclude": "vocals, singing, choir, flute, clarinet, english horn, piano, celesta, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "nationalism-winds",
+    "unit": "romantic",
+    "order": 8,
+    "title": "국민악파: 민요를 부르는 목관 독주",
+    "who": "B. Smetana, A. Dvořák, E. Grieg, J. Sibelius, A. Borodin",
+    "period": "1874–1899년",
+    "concept": "19세기 후반 독일과 이탈리아 바깥의 작곡가들은 자기 나라의 민요, 춤, 풍경, 신화를 관현악에 담아 민족의 목소리를 만들려 했고, 이 흐름을 국민악파라고 부른다. 보헤미아의 스메타나(Bedřich Smetana)와 드보르자크(Antonín Dvořák), 노르웨이의 그리그(Edvard Grieg), 핀란드의 시벨리우스(Jean Sibelius), 러시아의 보로딘(Alexander Borodin)은 독일 낭만주의의 관현악 기법을 배웠지만 선율과 리듬과 선법은 민속 음악에서 가져왔다. 반음이 없는 다섯 음의 pentatonic scale, 단조에서 여섯째 음을 올린 Dorian과 장조에서 일곱째 음을 내린 Mixolydian, 백파이프를 닮은 빈 5도 drone은 먼 곳과 시골과 오래된 땅의 느낌을 만들고, 20세기 영화음악에서 풍경과 고향을 그리는 기본 어휘가 되었다. 「In the Hall of the Mountain King」처럼 같은 선율을 템포와 셈여림과 편성만 키우며 되풀이하는 구조는 화성 진행 없이 긴장을 쌓는 가장 단순하고 강력한 방법이다.",
+    "property": "민요는 한 사람이 부르는 노래이고 목동의 피리나 시골 백파이프의 소리와 이어져 있어서, 국민악파 작곡가들은 잉글리시 호른(cor anglais), 오보에, 플루트, 클라리넷의 독주에 민요풍 선율을 맡기고 그 밑에 지속음이나 약음 현 같은 단순한 반주를 깔았다. 목관 한 대의 음색이 풍경 전체를 대표하게 된 것이다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "국민악파" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "음계와 선법" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "잉글리시 호른 (english-horn)" }
+    ],
+    "listen": [
+      {
+        "title": "Symphony No. 9 in E minor, Op. 95 \"From the New World\" — II. Largo",
+        "by": "A. Dvořák",
+        "why": "금관과 목관의 낮은 화음으로 문을 연 뒤, 약음기를 단 현 위로 잉글리시 호른이 5음음계 선율을 부르는 첫 독주를 듣는다. 오보에보다 낮고 부드러운 음색이 만드는 향수를 짚는다."
+      },
+      {
+        "title": "Peer Gynt Suite No. 1, Op. 46 — I. Morning Mood",
+        "by": "E. Grieg",
+        "why": "플루트와 오보에가 5음음계적인 선율을 번갈아 주고받으며 해가 떠오르고, 현 전체가 선율을 받아 절정에 이르는 과정을 듣는다."
+      },
+      {
+        "title": "Peer Gynt Suite No. 1, Op. 46 — IV. In the Hall of the Mountain King",
+        "by": "E. Grieg",
+        "why": "바순과 낮은 현의 피치카토가 조용히 시작한 주제가 반복될 때마다 악기가 늘고 템포가 빨라지고 소리가 커져, 마지막에 관현악 전체가 광란에 이르는 과정을 듣는다."
+      },
+      {
+        "title": "The Swan of Tuonela, Op. 22 No. 2",
+        "by": "J. Sibelius",
+        "why": "약음기를 단 현이 여러 갈래로 나뉘어 지속하는 낮고 어두운 화음 위로 잉글리시 호른이 길게 휘어지는 독주를 부르고, 독주 첼로가 그에 응답하는 대목을 듣는다."
+      },
+      {
+        "title": "Má vlast — II. Vltava",
+        "by": "B. Smetana",
+        "why": "블타바강의 두 수원을 그리는 두 플루트가 물결 같은 음형으로 엮이는 첫머리와, 물줄기가 모여 바이올린이 E단조의 넓은 강 주제를 노래하는 순간을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "목관 독주가 어떤 풍경이나 인물을 대표하는지 한 문장으로 말해 본다.",
+      "선율에 반음이 없는 5음음계의 소박함이 들리는지, 지속음 위에서 넓고 멈춘 듯한 공간감이 생기는지 듣는다.",
+      "같은 선율의 반복이 템포와 셈여림과 편성만으로 긴장을 쌓는 과정을 처음부터 끝까지 따라간다.",
+      "Suno 결과에서 잉글리시 호른이 오보에나 플루트, 클라리넷으로 바뀌지 않았는지, 5음음계 선율이 막연한 동양풍 상투구로 흐르지 않았는지, 영화 예고편식 북이나 신스 패드가 덧붙지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a late-Romantic national tone-poem scene: a simple, songlike folk melody in a pentatonic or modal scale, like a shepherd's song from the homeland, long-breathed and nostalgic, phrases that echo one another and return with growing intensity, and a sense of a wide, still, open-air landscape",
+      "ko": "후기 낭만주의 국민악파 교향시의 한 장면. 5음음계나 선법으로 된 단순하고 노래 같은 민요풍 선율이 고향 목동의 노래처럼 숨 길고 향수 어리게 흐르고, 악구들이 서로 메아리치며 점점 강해져 돌아오고, 넓고 고요한 야외 풍경의 느낌을 준다."
+    },
+    "showcase": [
+      { "instrument": "english-horn", "test": "timbre", "ko": "From the New World(Op. 95)의 2악장 Largo에서 드보르자크는 주제를 금관의 느린 화음 뒤에 현의 부드러운 반주 위로 잉글리시 호른에 맡겼다. 가운데 음역에서 부르는 향수 어린 첫 선율을 듣는다." },
+      { "instrument": "english-horn", "test": "role", "ko": "The Swan of Tuonela(Op. 22 No. 2)에서 시벨리우스는 죽음의 강을 떠도는 백조의 노래를 잉글리시 호른 독주에 맡기고, 약음기를 낀 채 여러 갈래로 나뉜 현을 배경에 깔았다. 짙은 현 화음 위로 느리게 휘어지는 독주 선율을 듣는다." },
+      { "instrument": "flute", "test": "role", "ko": "Vltava 첫머리에서 두 대의 플루트가 블타바강의 두 수원이 되어, 한 플루트가 물결 같은 음형을 시작하면 다른 플루트가 엮여 들어온다. 플루트가 풍경을 그리는 역할을 듣는다." },
+      { "instrument": "oboe", "test": "timbre", "ko": "Peer Gynt 모음곡 1번의 Morning Mood에서 플루트와 오보에는 5음음계적인 선율을 번갈아 주고받으며 해가 떠오르는 장면을 그린다. 같은 악구가 숨결 섞인 플루트에서 초점이 또렷한 콧소리의 오보에로 옮겨 갈 때의 색 차이를 듣는다." },
+      { "instrument": "bassoon", "test": "role", "ko": "In the Hall of the Mountain King은 바순과 낮은 현의 피치카토가 조용히 주제를 시작하고, 같은 주제가 반복될 때마다 악기가 늘고 빨라진다. 바순이 맨 처음 낮고 건조한 소리로 오스티나토를 이끄는 역할을 듣는다." },
+      { "instrument": "string-ensemble", "test": "timbre", "ko": "The Swan of Tuonela에서 약음기를 단 현은 여러 갈래로 나뉘어 낮고 어두운 화음을 지속한다. 약음기가 밝은 배음을 깎아 낸 현악 합주의 어둡고 흐린 색을 듣는다." }
+    ],
+    "instruments": ["english-horn", "flute", "oboe", "bassoon", "string-ensemble"],
+    "prompts": [
+      {
+        "id": "largo-english-horn",
+        "title": "향수의 Largo: 약음 현 위의 잉글리시 호른",
+        "mode": "custom",
+        "instrument": "english-horn",
+        "style": "Late-Romantic symphonic largo, 1890s, nostalgic, prayerful and homesick. Only an English horn, muted strings, bassoons and soft low brass are playing. After a few slow, solemn chords in the low brass and bassoons, the English horn sings a long, simple pentatonic melody like a folk song or a spiritual, warm, veiled and gently melancholic, in its expressive middle register over hushed muted strings. The melody returns with tender variations, the strings answer softly, and the music fades back to the English horn alone. Spacious concert hall, distant and calm. Instrumental, very slow, around 46 BPM, D-flat major.",
+        "ko": "1890년대 후기 낭만주의 교향곡의 Largo를 향수 어리고 기도하듯 고향을 그리는 분위기로 요청한다. 잉글리시 호른, 약음기를 단 현, 바순, 여린 저음 금관만 연주한다. 저음 금관과 바순의 느리고 엄숙한 화음 몇 개 뒤에, 잉글리시 호른이 민요나 영가 같은 길고 단순한 5음음계 선율을 따뜻하고 베일에 싸인 듯 은은한 우수로, 표현력 있는 가운데 음역에서 숨죽인 약음 현 위에 부른다. 선율은 다정한 변화를 담아 돌아오고, 현이 여리게 대답한 뒤, 음악은 다시 잉글리시 호른 혼자로 잦아든다. 넓은 연주회장에서 멀고 고요하게 녹음하고, 템포는 아주 느린 약 46 BPM, 조는 D♭장조다.",
+        "exclude": "vocals, singing, choir, oboe, flute, clarinet, saxophone, piano, harp, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      },
+      {
+        "id": "mountain-king-ostinato",
+        "title": "산속 마왕의 오스티나토: 반복과 가속과 crescendo",
+        "mode": "custom",
+        "instrument": "bassoon",
+        "style": "Late-Romantic orchestral character piece, 1870s, sneaking and mischievous, growing into a wild frenzy. Only a symphony orchestra is playing, entering section by section, beginning with just bassoons and pizzicato cellos and basses. A short, sneaking minor-key march tune repeats over and over as an ostinato, first on tiptoe, hushed and low; with each repetition more instruments and higher registers join, the tempo speeds up and the volume swells, until the full orchestra with timpani and cymbals hurtles into a frantic, crashing climax. Repetition, acceleration and crescendo alone build the tension. Concert hall. Instrumental, starting around 70 BPM and accelerating to very fast, B minor.",
+        "ko": "1870년대 후기 낭만주의 관현악 성격 소품을 살금살금 장난스럽게 시작해 거친 광란으로 커지게 요청한다. 관현악만 연주하되 악기군별로 차례로 들어오고, 처음에는 바순과 피치카토로 뜯는 첼로와 베이스만으로 시작한다. 짧고 살금살금 걷는 단조 행진 선율이 오스티나토로 거듭 되풀이되며, 처음에는 발끝으로 걷듯 숨죽이고 낮게 시작한다. 되풀이될 때마다 더 많은 악기와 더 높은 음역이 더해지고 템포가 빨라지고 소리가 부풀어, 마침내 팀파니와 심벌즈를 갖춘 관현악 전체가 광적으로 부서지는 절정으로 내달린다. 반복과 가속과 crescendo만으로 긴장을 쌓는다. 연주회장의 울림으로 녹음하고, 템포는 약 70 BPM 에서 시작해 아주 빠르게까지 빨라지며, 조는 B단조다.",
+        "exclude": "vocals, singing, choir, electric guitar, rock, metal, drum kit, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      },
+      {
+        "id": "morning-mood",
+        "title": "아침의 목가: 플루트와 오보에가 주고받는 5음음계 선율",
+        "mode": "custom",
+        "instrument": "flute",
+        "style": "Late-Romantic pastoral orchestral scene, a sunrise, 1870s, fresh, serene and glowing. Only a flute, an oboe and strings are playing, the strings joining gradually. The flute plays a simple, rocking pentatonic phrase and the oboe answers with the same phrase, then they pass it back and forth, flute bright and breathy, oboe reedy and focused, as the light grows. The melody climbs through new keys and the full strings take it up, swelling warmly to a radiant sunrise climax, then calm returns with the flute and oboe alone. Open, airy outdoor feeling, natural concert hall. Instrumental, gently flowing 6/8, around 50 BPM, E major.",
+        "ko": "1870년대 후기 낭만주의 목가적 관현악 장면을 해돋이로, 상쾌하고 고요하며 빛나는 분위기로 요청한다. 플루트, 오보에, 현악만 연주하고, 현악은 차례로 합류한다. 플루트가 단순하게 흔들리는 5음음계 악구를 불면 오보에가 같은 악구로 대답하고, 빛이 밝아지는 동안 두 악기가 이 악구를 주고받으며 플루트는 밝고 숨결 섞인 소리로, 오보에는 리드 소리 섞인 또렷한 소리로 부른다. 선율은 새 조를 거쳐 올라가고 현 전체가 이어받아 따뜻하게 부풀며 찬란한 해돋이의 절정에 이른 뒤, 플루트와 오보에만 남은 고요로 돌아온다. 탁 트인 야외의 느낌을 살려 자연스러운 연주회장의 울림으로 녹음하고, 템포는 부드럽게 흐르는 6/8박자로 약 50 BPM, 조는 E장조다.",
+        "exclude": "vocals, singing, choir, piccolo, clarinet, english horn, recorder, piano, harp, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "rimsky-russian-color",
+    "unit": "romantic",
+    "order": 9,
+    "title": "림스키코르사코프와 무소륵스키: 러시아 관현악의 색",
+    "who": "N. Rimsky-Korsakov, M. Mussorgsky, M. Ravel (편곡)",
+    "period": "1867–1922년",
+    "concept": "1860년대 상트페테르부르크에서 발라키레프(Mily Balakirev)를 중심으로 모인 다섯 작곡가, 곧 발라키레프, 큐이(César Cui), 무소륵스키(Modest Mussorgsky), 림스키코르사코프(Nikolai Rimsky-Korsakov), 보로딘(Alexander Borodin)을 비평가 스타소프(Vladimir Stasov)는 '강력한 소집단'이라고 불렀고, 이들은 독일식 음악원 교육 대신 러시아 민요와 정교회 성가와 동방의 소리에서 러시아 음악의 길을 찾았다. 림스키코르사코프의 「Scheherazade」와 무소륵스키의 「Pictures at an Exhibition」은 같은 주제가 여러 장면 사이를 이어 주는 액자 구조를 쓰며, 첫 「Promenade」는 5/4박자와 6/4박자가 번갈아 나와 고르지 않은 걸음을 그린다. 피아노곡을 관현악으로 옮길 때 편곡자는 각 음을 어느 악기의 어떤 음역에 줄지 정하며 사실상 새로운 소리를 만들기 때문에, 무소륵스키의 피아노 원곡과 1922년 라벨(Maurice Ravel)의 관현악 편곡을 나란히 들으면 관현악법이 무엇을 하는지 드러난다. 증2도, 반음 장식, 굽이치는 독주 목관, 탬버린과 트라이앵글로 그린 '동방'의 소리, 곧 orientalism은 실제 중동 음악이라기보다 유럽이 상상한 이국의 소리라는 점을 알고 듣는다.",
+    "property": "림스키코르사코프는 악기 하나하나의 색을 선명하게 살리고 독주 악기에게 이야기를 맡겨, 하프 위의 독주 바이올린을 이야기꾼으로, 관현악 전체를 독주자들의 무대로 만들었다. 라벨의 편곡은 tuba의 무척 높고 어려운 음역, 약음기를 단 트럼펫의 가늘고 애처로운 같은 음 반복, 당시 관현악에서 드물던 알토 색소폰의 부드럽고 쓸쓸한 음색처럼 극단적인 음역과 낯선 음색 자체로 인물을 그린다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "림스키코르사코프와 무소륵스키" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "음역과 레지스터" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "바이올린 (violin)" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "튜바 (tuba)" }
+    ],
+    "listen": [
+      {
+        "title": "Scheherazade, Op. 35 — I. The Sea and Sinbad's Ship",
+        "by": "N. Rimsky-Korsakov",
+        "why": "금관과 낮은 현과 목관이 유니즌으로 무겁게 외치는 술탄의 주제 뒤에, 하프의 펼침화음 위로 독주 바이올린이 장식이 많은 가늘고 굽이치는 셰에라자드의 선율로 들어오는 순간을 듣는다."
+      },
+      {
+        "title": "Capriccio espagnol, Op. 34 — IV. Scena e canto gitano",
+        "by": "N. Rimsky-Korsakov",
+        "why": "작은북 롤 위의 금관 팡파르에 이어 독주 바이올린, 플루트, 클라리넷, 하프의 카덴차가 차례로 이어지며 악기마다 자기 소리를 한 번씩 드러내는 구조를 듣는다."
+      },
+      {
+        "title": "Pictures at an Exhibition — Promenade; The Old Castle",
+        "by": "M. Mussorgsky, orch. M. Ravel",
+        "why": "첫 「Promenade」를 독주 트럼펫이 부르고 금관 합주가 받는 소리와, 「The Old Castle」에서 낮은 지속음 위로 알토 색소폰이 음유시인의 노래를 부르는 소리를 듣는다."
+      },
+      {
+        "title": "Pictures at an Exhibition — Bydło; Samuel Goldenberg und Schmuÿle",
+        "by": "M. Mussorgsky, orch. M. Ravel",
+        "why": "「Bydło」에서 tuba가 무척 높은 음역의 독주로 무거운 달구지를 끄는 소를 그리는 긴장된 소리와, 「Samuel Goldenberg und Schmuÿle」에서 약음기를 단 트럼펫이 빠르게 같은 음을 반복하는 하소연을 듣는다."
+      },
+      {
+        "title": "Pictures at an Exhibition — The Great Gate of Kiev",
+        "by": "M. Mussorgsky, orch. M. Ravel",
+        "why": "관현악 전체의 장엄한 찬가 사이에 목관이 정교회 성가 같은 조용한 코랄을 부르고, 끝에서 종과 탐탐이 울려 대문의 종탑을 그리는 대목을 듣는다. 피아노 원곡과 번갈아 들으며 편곡이 새로 만든 소리를 비교한다."
+      }
+    ],
+    "listenFor": [
+      "독주 악기가 인물이나 화자를 맡을 때 그 악기의 음색과 음역이 성격과 어떻게 맞는지 듣는다.",
+      "같은 장면을 피아노 원곡과 라벨 편곡으로 들을 때 무엇이 새로 생기고 무엇이 사라지는지 비교한다.",
+      "약음기나 극단적인 음역이 악기의 성격을 어떻게 바꾸는지, 종소리가 실제 종에서 나는지 화성으로 흉내 낸 것인지 구별한다.",
+      "Suno 결과에서 tuba의 높은 독주가 트롬본이나 유포니움, 호른으로, 알토 색소폰이 클라리넷이나 재즈 색소폰으로 바뀌지 않았는지, 이국풍 장면에 신스 패드나 하이브리드 트레일러 타악기가 덧붙지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a Russian Romantic orchestral tale: a storyteller's solo line that is sinuous, ornate and freely rhythmic like a narrator, framed by a stern, heavy recurring motto, vivid and exotic color with augmented seconds and chromatic ornaments, a character painted by an extreme register or a muted, whining tone, and a majestic, bell-like close",
+      "ko": "러시아 낭만주의 관현악 이야기. 이야기꾼처럼 굽이치고 장식이 많으며 리듬이 자유로운 독주 선율이 엄격하고 무겁게 되풀이되는 표어 같은 주제에 액자처럼 둘러싸이고, 증2도와 반음 장식으로 생생하고 이국적인 색을 내며, 극단적인 음역이나 약음기를 단 하소연하는 음색으로 인물을 그리고, 장엄하고 종소리 같은 끝맺음으로 맺는다."
+    },
+    "showcase": [
+      { "instrument": "violin", "test": "role", "ko": "Scheherazade(Op. 35)에서 림스키코르사코프는 하프의 화음 위에서 장식적인 카덴차를 부르는 독주 바이올린에 이야기꾼 셰에라자드의 역을 맡겼다. 악장마다 돌아오는 가늘고 유연한 독주 선율을 듣는다." },
+      { "instrument": "harp", "test": "role", "ko": "Scheherazade(Op. 35)에서 하프의 펼침화음은 이야기꾼 독주 바이올린이 노래할 바닥을 깐다. 하프가 화성과 울림의 받침을 맡는 역할을 듣는다." },
+      { "instrument": "alto-sax", "test": "role", "ko": "라벨은 Pictures at an Exhibition 관현악 편곡에서 The Old Castle의 선율을 알토 색소폰 독주에 맡겨, 중세 음유시인의 쓸쓸한 노래처럼 들리게 했다. 낮은 지속음 위로 흐르는 느린 색소폰 선율을 듣는다." },
+      { "instrument": "tuba", "test": "register", "ko": "라벨은 Pictures at an Exhibition 관현악 편곡의 Bydło에서 무거운 달구지 선율을 튜바 독주의 높은 음역에 맡겨, 무거운 악기가 힘겹게 노래하는 긴장을 만들었다. 이 독주는 음역이 높아 테너 튜바나 작은 F 튜바로 불기도 한다. 다가왔다 멀어지는 셈여림 위의 튜바 선율을 듣는다." },
+      { "instrument": "trumpet", "test": "timbre", "ko": "Pictures at an Exhibition 관현악 편곡의 Samuel Goldenberg und Schmuÿle에서 가난한 슈뮐레는 약음기를 단 트럼펫의 빠른 같은 음 반복으로 그려진다. 같은 금관이라도 약음기를 달면 소리가 가늘고 애처로워지는 것을 듣는다." },
+      { "instrument": "trumpet", "test": "role", "ko": "라벨 편곡의 첫 Promenade는 독주 트럼펫이 부르고 금관 합주가 받는다. 전시장을 걷는 관람객의 발걸음을 맑은 트럼펫 독주가 여는 역할을 듣는다." },
+      { "instrument": "tubular-bells", "test": "dynamics", "ko": "라벨은 The Great Gate of Kiev의 절정에서 종과 총주를 겹쳐, 대문 앞의 장엄한 행렬이 종소리 속에서 끝나게 했다. 마지막 총주에 실린 종의 울림을 듣는다." }
+    ],
+    "instruments": ["violin", "harp", "tuba", "alto-sax", "trumpet", "tubular-bells"],
+    "prompts": [
+      {
+        "id": "storyteller-violin",
+        "title": "이야기꾼 바이올린: 무거운 유니즌 주제와 하프 위의 독주",
+        "mode": "custom",
+        "instrument": "violin",
+        "style": "Russian Romantic orchestral suite, 1880s, an exotic fairy-tale storytelling, mysterious and enchanting. Only a solo violin, a harp and an orchestra of strings, woodwinds and brass are playing. It opens with a stern, heavy theme thundered in unison by the brass, low strings and woodwinds, a cruel ruler's motto. Then the harp rolls soft, spread chords, over which the solo violin enters alone in a long, sinuous, ornate cadenza-like melody in its high register, free in rhythm, with chromatic turns and augmented seconds, a storyteller beginning her tale. The unison motto and the violin narrator alternate as a frame. Rich concert hall. Instrumental, slow and free, around 60 BPM, E minor.",
+        "ko": "1880년대 러시아 낭만주의 관현악 모음곡을 이국의 동화를 들려주는 이야기로, 신비롭고 매혹적인 분위기로 요청한다. 독주 바이올린, 하프, 그리고 현악과 목관과 금관으로 된 관현악만 연주한다. 곡은 금관, 낮은 현, 목관이 유니즌으로 우레처럼 외치는 엄격하고 무거운 주제, 곧 잔혹한 통치자의 표어로 열린다. 이어 하프가 여린 펼침화음을 굴리고, 그 위로 독주 바이올린이 홀로 들어와 높은 음역에서 길고 굽이치며 장식이 많은 카덴차 같은 선율을 자유로운 리듬과 반음 장식과 증2도로 부르며 이야기를 시작하는 화자가 된다. 유니즌 표어와 바이올린 화자가 액자처럼 번갈아 나온다. 풍부한 연주회장의 울림으로 녹음하고, 템포는 느리고 자유로운 약 60 BPM, 조는 E단조다.",
+        "exclude": "vocals, singing, choir, erhu, oud, sitar, piano, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      },
+      {
+        "id": "old-castle-saxophone",
+        "title": "옛 성의 세레나데: 지속음 위의 알토 색소폰",
+        "mode": "custom",
+        "instrument": "alto-sax",
+        "style": "Late-Romantic Russian orchestral tone picture, an old castle at dusk, melancholy, timeless and still. Only a solo alto saxophone, bassoons and strings are playing. A low, unchanging drone and a gently rocking accompaniment in the bassoons and low strings repeat beneath, while the alto saxophone sings a slow, mournful troubadour's song in a minor key, round, mellow and classical in tone with little vibrato, like a medieval minstrel under the castle walls. The song returns several times over the same drone and fades at the end. Soft, distant hall acoustic. Instrumental, slow, swaying 6/8, around 56 BPM, G-sharp minor.",
+        "ko": "후기 낭만주의 러시아의 그림 같은 관현악 소품을 해 질 녘의 옛 성으로, 쓸쓸하고 시간이 멈춘 듯 고요한 분위기로 요청한다. 독주 알토 색소폰, 바순, 현악만 연주한다. 바순과 낮은 현이 변하지 않는 낮은 지속음과 부드럽게 흔들리는 반주를 아래에서 되풀이하고, 그 위에서 알토 색소폰이 느리고 구슬픈 단조의 음유시인 노래를 성벽 아래의 중세 음유시인처럼 부르며, 음색은 둥글고 부드러운 클래식 소리에 비브라토를 적게 쓴다. 노래는 같은 지속음 위에서 여러 번 돌아오고 끝에서 잦아든다. 여리고 먼 홀의 울림으로 녹음하고, 템포는 느리게 흔들리는 6/8박자로 약 56 BPM, 조는 G♯단조다.",
+        "exclude": "vocals, singing, choir, clarinet, jazz, swing, smooth jazz, piano, drum kit, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "ox-cart-tuba",
+        "title": "무거운 달구지: 높은 음역의 튜바 독주",
+        "mode": "custom",
+        "instrument": "tuba",
+        "style": "Late-Romantic Russian orchestral tone picture, a heavy ox cart lumbering past, weary, earthy and plodding. Only a solo tuba, strings and bassoons are playing. Heavy, even, plodding chords in the low strings and bassoons mark every beat like the cart's wheels. Over them the solo tuba sings a long, sorrowful folk-like melody high in its register, strained and effortful, the sound of a heavy instrument straining at the top of its range. The cart approaches from a whisper to a loud, crushing climax, then slowly fades away into the distance. Concert hall. Instrumental, slow and heavy march in two, around 50 BPM, G-sharp minor.",
+        "ko": "후기 낭만주의 러시아의 그림 같은 관현악 소품을 무거운 소달구지가 지나가는 장면으로, 지치고 흙냄새 나며 터벅터벅 걷는 분위기로 요청한다. 독주 튜바, 현악, 바순만 연주한다. 낮은 현과 바순의 무겁고 고른 화음이 달구지 바퀴처럼 박마다 터벅터벅 찍는다. 그 위로 독주 튜바가 높은 음역에서 길고 구슬픈 민요풍 선율을 부르고, 무거운 악기가 음역 꼭대기에서 버티는 긴장되고 애쓰는 소리를 낸다. 달구지는 속삭임에서 크고 짓누르는 절정까지 다가왔다가 천천히 먼 곳으로 사라진다. 연주회장의 울림으로 녹음하고, 템포는 느리고 무거운 2박 행진으로 약 50 BPM, 조는 G♯단조다.",
+        "exclude": "vocals, singing, choir, trombone, euphonium, french horn, sousaphone, brass band, drum kit, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "saint-saens-character",
+    "unit": "romantic",
+    "order": 10,
+    "title": "생상스와 프로코피예프: 인물이 되는 악기",
+    "who": "C. Saint-Saëns, S. Prokofiev",
+    "period": "1874–1936년",
+    "concept": "생상스(Camille Saint-Saëns)는 프랑스적인 명료함과 균형을 지키면서 악기의 소리 성격을 재치 있게 극으로 만들었고, 「Le carnaval des animaux」에서는 코끼리를 가장 낮고 무거운 콘트라베이스에게, 새들을 가장 가볍고 빠른 플루트에게 맡겨 악기의 음역과 무게와 발음 방식이 곧 캐릭터라는 생각을 보여 주었다. 「Danse macabre」, Op. 40에서 독주 바이올린은 가장 높은 E현을 반음 낮춰 E♭으로 맞추는 scordatura로 열린 A현과 함께 그을 때 옥타브를 정확히 반으로 나누는 불안한 음정 tritone을 울리고, 중세에 '음악의 악마'라는 별명이 붙었던 이 음정이 죽음의 신이 바이올린을 조율하는 소리가 된다. 프로코피예프(Sergei Prokofiev)의 「Peter and the Wolf」, Op. 67은 새는 플루트, 오리는 오보에, 고양이는 클라리넷, 할아버지는 바순, 늑대는 세 대의 호른, 피터는 현악기에 맡겨, 오페라와 영화의 leitmotif를 어린이도 알아들을 수 있게 단순하게 만든 악기 캐스팅을 보여 준다. 다른 곡을 끌어와 맥락과 템포와 악기를 바꾸는 인용과 패러디, 예를 들어 「Tortues」에서 빠른 캉캉 선율을 아주 느리게 연주해 거북이를 만드는 역발상도 같은 생각에서 나온다.",
+    "property": "생상스와 프로코피예프는 악기마다 다른 음역, 무게, 발음 방식, 음색을 인물의 몸짓으로 바꿨다. 높은 음역의 빠른 트릴은 새의 날갯짓이, 클라리넷 낮은 음역의 스타카토는 고양이의 조심스러운 발걸음이, 단단한 나무 건반을 치는 실로폰의 짧고 건조한 소리는 해골의 뼈가 부딪치는 소리가 된다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "생상스와 악기의 성격 묘사" },
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "프로코피예프" },
+      { "file": "01_소리와_음악이론_기초.md", "section": "음정과 협화" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "실로폰 (xylophone)" }
+    ],
+    "listen": [
+      {
+        "title": "Danse macabre, Op. 40",
+        "by": "C. Saint-Saëns",
+        "why": "하프가 같은 D음을 열두 번 울려 자정을 알린 뒤 독주 바이올린이 tritone으로 조율된 개방현 겹음을 긋고, 춤이 무르익으면 실로폰이 뼈의 달그락거림을 내며, 절정에서 오보에가 수탉의 울음을 흉내 내는 순간까지 차례로 듣는다."
+      },
+      {
+        "title": "Le carnaval des animaux — XIII. Le cygne",
+        "by": "C. Saint-Saëns",
+        "why": "두 피아노가 물결 같은 펼침음형과 화음을 나눠 맡는 위로 첼로가 활 바꿈이 드러나지 않는 긴 legato를 부르는 소리를 듣고, 중고음역의 긴 음에 넓게 걸리는 비브라토를 짚는다."
+      },
+      {
+        "title": "Le carnaval des animaux — V. L'éléphant; XII. Fossiles",
+        "by": "C. Saint-Saëns",
+        "why": "가장 무거운 콘트라베이스가 요정 같은 음악을 인용한 왈츠를 둔하게 추는 농담과, 실로폰이 「Danse macabre」 주제를 인용하며 뼈 소리를 되살리는 농담을 듣는다."
+      },
+      {
+        "title": "Le carnaval des animaux — IV. Tortues; X. Volière",
+        "by": "C. Saint-Saëns",
+        "why": "현이 빠른 캉캉 선율을 아주 느리게 연주해 거북이를 만드는 역발상과, 플루트가 현의 떨림 위에서 빠른 트릴과 음계로 새들을 그리는 대목을 비교한다."
+      },
+      {
+        "title": "Peter and the Wolf, Op. 67",
+        "by": "S. Prokofiev",
+        "why": "첫머리에서 악기와 인물을 하나씩 소개하는 대목을 듣고 악기 소리만으로 누가 나왔는지 알아들을 수 있는지 확인한다. 늑대에게 삼켜진 오리의 오보에 주제가 마지막 행진에서 늑대 뱃속에서 들리는 대목도 짚는다."
+      }
+    ],
+    "listenFor": [
+      "각 인물에 맞춘 악기 선택이 음역, 무게, 발음 방식 가운데 무엇에 근거하는지 말해 본다.",
+      "악기 소리만 듣고 어느 인물인지 알 수 있는지, 같은 악기라도 음역과 아티큘레이션이 바뀌면 성격이 어떻게 달라지는지 듣는다.",
+      "조율을 바꾼 바이올린의 개방현 겹음에서 tritone의 불안한 울림이 들리는지 확인한다.",
+      "Suno 결과에서 인물마다 지정한 악기가 실제로 그 악기로 들리는지, 플루트가 피콜로나 신스 리드로, 실로폰이 마림바로 바뀌지 않았는지, 동화가 해설 목소리나 합창, 신스 패드로 흐르지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a Romantic orchestral character piece in which the instrument itself plays a character: a short, vivid theme whose register, weight and articulation paint one figure's gestures, witty storybook clarity, a graceful or macabre dance rhythm, playful quotation and parody, and a tune that is instantly recognizable whenever it returns",
+      "ko": "악기 자체가 인물을 연기하는 낭만주의 관현악 성격 소품. 짧고 생생한 주제의 음역, 무게, 아티큘레이션이 한 인물의 몸짓을 그리고, 재치 있고 동화책처럼 또렷하며, 우아하거나 섬뜩한 춤 리듬을 타고, 장난스러운 인용과 패러디를 섞으며, 돌아올 때마다 바로 알아들을 수 있는 선율을 갖는다."
+    },
+    "showcase": [
+      { "instrument": "cello", "test": "timbre", "ko": "Le cygne에서 생상스는 두 대의 피아노가 흐르는 아르페지오 위에서 첼로가 활 바꿈이 드러나지 않는 긴 legato를 부르게 했다. 중고음역의 긴 음에 넓게 걸리는 vibrato를 듣는다." },
+      { "instrument": "violin", "test": "timbre", "ko": "Danse macabre(Op. 40)에서 생상스는 독주 바이올린의 E현을 E♭으로 낮추는 scordatura로 개방현 A와 E♭의 tritone을 만들어, 죽음의 신이 바이올린을 조율하는 소리로 썼다. 하프의 자정 종소리 뒤에 나오는 쉰 듯한 개방현 겹음을 듣는다." },
+      { "instrument": "xylophone", "test": "timbre", "ko": "Danse macabre(Op. 40)에서 생상스는 해골들이 춤추며 뼈를 덜그럭거리는 소리를 실로폰으로 그려, 관현악에 이 악기를 들인 이른 예를 남겼다. 춤이 무르익을 때 건조하게 두드리는 실로폰 선율을 듣는다." },
+      { "instrument": "xylophone", "test": "role", "ko": "Le carnaval des animaux의 Fossiles에서 생상스는 화석을 그리며 자신의 Danse macabre 주제를 실로폰으로 인용해 뼈 소리를 농담처럼 되살렸다. 실로폰이 인용과 패러디의 주인공이 되는 첫머리 선율을 듣는다." },
+      { "instrument": "bassoon", "test": "role", "ko": "Peter and the Wolf(Op. 67)에서 프로코피예프는 할아버지를 바순에 맡겨, 투덜거리듯 무겁게 내려앉는 낮은 선율로 늙은이의 꾸지람을 그렸다. 할아버지가 피터를 꾸짖는 대목을 듣는다." },
+      { "instrument": "flute", "test": "register", "ko": "Peter and the Wolf(Op. 67)의 새는 플루트의 높은 음역에서 빠른 트릴과 도약으로 날아다닌다. 가볍고 빠른 높은 음역이 작은 새의 몸짓이 되는 것을 듣는다." },
+      { "instrument": "flute", "test": "articulation", "ko": "Le carnaval des animaux의 Volière에서 플루트는 현의 떨림 위에서 빠른 트릴과 음계로 날아다니는 새들을 그린다. 트릴과 빠른 음계의 또렷한 발음이 날갯짓으로 들리는지 듣는다." },
+      { "instrument": "clarinet", "test": "articulation", "ko": "Peter and the Wolf(Op. 67)의 고양이는 클라리넷의 낮은 음역 스타카토로 살금살금 걷는다. 부드럽고 어두운 낮은 음역과 짧게 끊는 아티큘레이션이 조심스러운 발걸음이 되는 것을 듣는다." }
+    ],
+    "instruments": ["cello", "flute", "clarinet", "bassoon", "xylophone", "violin"],
+    "prompts": [
+      {
+        "id": "swan-cello",
+        "title": "백조의 첼로: 물결 같은 피아노 위의 노래",
+        "mode": "custom",
+        "instrument": "cello",
+        "style": "Late-Romantic French character piece for cello and two pianos, 1880s, serene, graceful and gently melancholic. Only one cello and two pianos are playing. One piano ripples continuous, flowing broken-chord figures like water, the other places soft, sustained chords, while the cello glides above in a long, slow, seamless legato melody in its warm upper-middle register, bow changes hidden, with a wide, expressive vibrato on the long notes, like a swan drifting across still water. Clear and transparent, gentle dynamics, a quiet fading close. Intimate concert hall, close and warm. Instrumental, slow, flowing, around 66 BPM, G major.",
+        "ko": "1880년대 후기 낭만주의 프랑스의 첼로와 피아노 두 대를 위한 성격 소품을 평온하고 우아하며 은은하게 쓸쓸한 분위기로 요청한다. 첼로 한 대와 피아노 두 대만 연주한다. 한 피아노는 물결 같은 분산화음 음형을 끊임없이 흐르게 하고, 다른 피아노는 여리게 지속되는 화음을 놓으며, 그 위로 첼로가 따뜻한 중고음역에서 활 바꿈이 드러나지 않는 길고 느리고 이음매 없는 legato 선율로 미끄러지고, 긴 음마다 넓고 표현적인 비브라토를 걸어 고요한 물 위를 떠가는 백조처럼 들리게 한다. 소리는 맑고 투명하게, 셈여림은 부드럽게 하고 조용히 잦아드는 끝맺음을 둔다. 친밀한 연주회장에서 따뜻하게 가까이 녹음하고, 템포는 느리고 흐르는 약 66 BPM, 조는 G장조다.",
+        "exclude": "vocals, singing, choir, violin, viola, harp, strings, orchestra, synth pads, electronic drums, hybrid trailer percussion, modern pop production"
+      },
+      {
+        "id": "musical-tale",
+        "title": "음악 동화: 인물마다 다른 악기",
+        "mode": "custom",
+        "instrument": "flute",
+        "style": "Orchestral fairy tale for children, 1930s Russian style, witty, vivid and adventurous, with sudden playful key slips. Only strings, a flute, an oboe, a clarinet, a bassoon, three French horns and timpani are playing, each character introduced by its own instrument and theme. A chirping bird on high flute with fast trills and leaps; a waddling duck on a slightly nasal oboe; a sly cat on low, tiptoeing staccato clarinet; a grumpy grandfather on low, grumbling bassoon; a menacing wolf in three French horns playing dark minor chords; a bright, cheerful hero theme on the strings; gunshots as loud timpani strokes. Clear concert hall. Instrumental, lively, around 112 BPM, C major.",
+        "ko": "1930년대 러시아 양식의 어린이를 위한 관현악 동화를 재치 있고 생생하며 모험심 가득하게, 갑작스럽고 장난스러운 조 미끄러짐을 섞어 요청한다. 현악, 플루트, 오보에, 클라리넷, 바순, 호른 세 대, 팀파니만 연주하고, 인물마다 자기 악기와 주제로 소개한다. 높은 플루트의 빠른 트릴과 도약으로 지저귀는 새, 살짝 콧소리 섞인 오보에로 뒤뚱거리는 오리, 낮은 스타카토 클라리넷으로 발끝 걸음을 하는 교활한 고양이, 낮게 투덜거리는 바순의 심술궂은 할아버지, 세 호른이 어두운 단조 화음으로 부르는 위협적인 늑대, 현의 밝고 쾌활한 주인공 주제, 팀파니의 강한 타격으로 된 총소리를 차례로 들려준다. 맑은 연주회장의 울림으로 녹음하고, 템포는 활기찬 약 112 BPM, 조는 C장조다.",
+        "exclude": "vocals, singing, choir, narration, spoken word, piano, celesta, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, drum kit, modern pop production",
+        "lyrics": "[Instrumental]\n[Bird: high flute, trills and leaps]\n[Duck: oboe, waddling]\n[Cat: low staccato clarinet, tiptoeing]\n[Grandfather: grumbling bassoon]\n[Wolf: three horns, dark minor chords]\n[Hero: bright strings]\n[Hunters: timpani shots]\n[Finale: all the themes march together]",
+        "lyricsKo": "첫 줄 [Instrumental] 이 보컬을 막고, 이어지는 태그가 인물을 하나씩 등장시키는 순서를 지시한다. 높은 플루트의 트릴과 도약으로 된 새, 뒤뚱거리는 오보에의 오리, 낮은 스타카토 클라리넷으로 살금살금 걷는 고양이, 투덜거리는 바순의 할아버지, 어두운 단조 화음을 부는 세 호른의 늑대, 밝은 현의 주인공, 팀파니 타격의 사냥꾼 총소리, 모든 주제가 함께 행진하는 피날레 순서다."
+      },
+      {
+        "id": "danse-macabre",
+        "title": "자정의 죽음의 춤: 하프의 열두 번, tritone 바이올린, 실로폰의 뼈",
+        "mode": "custom",
+        "instrument": "violin",
+        "style": "Late-Romantic French symphonic poem, a macabre midnight waltz of skeletons, eerie, mocking and wild. Only a solo violin, a harp, a xylophone and an orchestra of strings, woodwinds and brass are playing. The harp strikes the same note twelve times, softly, like a clock tolling midnight. The solo violin, its top string tuned a half step down, saws a rasping tritone on two open strings, then leads a sinister waltz. As the dance whirls faster the xylophone joins with dry, clattering notes like rattling bones. At the frenzied climax an oboe crows like a rooster at dawn, the dance scatters and the violin fades away. Concert hall. Instrumental, fast waltz in three, around 150 BPM, G minor.",
+        "ko": "후기 낭만주의 프랑스 교향시를 해골들이 추는 자정의 섬뜩한 왈츠로, 기괴하고 조롱하며 거친 분위기로 요청한다. 독주 바이올린, 하프, 실로폰, 그리고 현악과 목관과 금관으로 된 관현악만 연주한다. 하프가 같은 음을 여리게 열두 번 울려 자정을 알리는 시계 종처럼 시작한다. 가장 높은 줄을 반음 낮게 조율한 독주 바이올린이 두 개방현으로 쉰 듯한 tritone을 긁듯 그은 뒤, 불길한 왈츠를 이끈다. 춤이 빨라지며 소용돌이치면 실로폰이 뼈가 달그락거리는 듯한 건조한 음으로 합류하고, 광란의 절정에서 오보에가 새벽의 수탉처럼 울면 춤은 흩어지고 바이올린이 사라진다. 연주회장의 울림으로 녹음하고, 템포는 3박자의 빠른 왈츠로 약 150 BPM, 조는 G단조다.",
+        "exclude": "vocals, singing, choir, organ, marimba, glockenspiel, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, horror sound effects, modern pop production"
+      }
+    ]
+  },
+  {
+    "id": "mahler-space",
+    "unit": "romantic",
+    "order": 11,
+    "title": "말러: 거대한 관현악과 거리의 소리",
+    "who": "G. Mahler",
+    "period": "1888–1909년",
+    "concept": "말러(Gustav Mahler)는 빈 궁정 오페라의 감독을 지낸 당대 최고의 지휘자이자, 자연의 소리, 군대 나팔, 시골 춤, 민요, 장송 행진, 찬송가를 한 교향곡 안에 끌어들인 작곡가였다. 그의 악보는 Wie ein Naturlaut(자연의 소리처럼), Schalltrichter auf(나팔을 위로 들어), '아주 먼 곳에서처럼' 같은 음색과 공간의 지시를 템포와 셈여림만큼 자세히 적는다. 무대 밖(offstage) 악기는 소리를 작게 만드는 장치가 아니라 거리와 기억의 감각을 만드는 장치이며, 멀리서 오는 소리는 높은 주파수 성분이 줄고 잔향이 늘어 멀게 들린다. 장송 행진과 시골 춤, 진지함과 조롱을 한 악장 안에서 갑자기 바꾸는 패러디, 교향곡 5번처럼 시작한 조와 다른 조로 끝나는 progressive tonality, 「Der Abschied」의 마지막처럼 장3화음에 6도음을 더해 열린 채 사라지는 added sixth chord도 그의 언어다.",
+    "property": "말러의 관현악은 거대하지만, 백 명이 넘는 관현악이 약음 콘트라베이스 한 대나 트럼펫 한 대, 또는 하프와 현만 남는 순간으로 줄어드는 대비가 그의 소리의 핵심이다. 그는 여러 옥타브에 걸친 현의 하모닉스로 공기처럼 투명한 지속음을 만들고, 콘트라베이스에게 높고 불안정한 음역을 맡겨 우스꽝스러우면서도 처량한 색을 냈으며, 악기를 무대 밖에 두어 소리 자체에 거리를 입혔다.",
+    "docs": [
+      { "file": "04_서양음악사_낭만주의에서_현대.md", "section": "말러" },
+      { "file": "02_화성과_대위법.md", "section": "낭만주의 반음계와 트리스탄 화음" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "안티포니와 공간 배치" },
+      { "file": "05_관현악법과_악기의_속성.md", "section": "더블베이스 (double-bass)" }
+    ],
+    "listen": [
+      {
+        "title": "Symphony No. 1 in D major — I. Langsam. Schleppend. Wie ein Naturlaut",
+        "by": "G. Mahler",
+        "why": "현악기가 여러 옥타브에 걸쳐 A음 하나를 아주 여리게 지속하고 바이올린이 이 음을 하모닉스로 내는 첫머리, 클라리넷이 4도 하행으로 흉내 내는 뻐꾸기, 무대 밖 먼 곳에서 트럼펫이 부는 군대 신호를 듣는다."
+      },
+      {
+        "title": "Symphony No. 1 in D major — III. Feierlich und gemessen, ohne zu schleppen",
+        "by": "G. Mahler",
+        "why": "팀파니가 두 음을 번갈아 두드리는 위에서 약음기를 단 콘트라베이스 한 대가 높은 음역으로 「Bruder Martin」을 단조로 시작하고, 다른 악기들이 차례로 돌림노래에 들어오며, 중간에 시골 악단 같은 시끄럽고 감상적인 춤이 끼어드는 대목을 듣는다."
+      },
+      {
+        "title": "Symphony No. 5 — IV. Adagietto. Sehr langsam",
+        "by": "G. Mahler",
+        "why": "관악기와 타악기를 모두 빼고 현과 하프만으로 연주하는 악장에서, 하프 아르페지오 위로 현이 길게 숨 쉬듯 부르는 첫 선율과 늦게 풀리는 계류음을 듣는다."
+      },
+      {
+        "title": "Symphony No. 5 — I. Trauermarsch",
+        "by": "G. Mahler",
+        "why": "독주 트럼펫이 셋잇단음 못갖춘마디로 시작하는 장송 팡파르로 거대한 교향곡의 문을 여는 소리를 듣는다."
+      },
+      {
+        "title": "Symphony No. 2 \"Resurrection\" — V. Im Tempo des Scherzos",
+        "by": "G. Mahler",
+        "why": "무대 밖의 호른과 트럼펫이 최후의 심판의 부름처럼 멀리서 울리고, 무대 위의 플루트와 피콜로가 새소리로 응답한 뒤, 합창이 아주 여리게 들어오는 대목을 듣는다."
+      }
+    ],
+    "listenFor": [
+      "무대 밖 악기가 무대 위 악기와 어떻게 다르게 들리는지, 먼 소리가 더 흐리고 잔향이 많은지 듣는다.",
+      "거대한 관현악이 한두 악기로 줄어드는 순간을 찾고, 그 순간 각 악기의 음색이 얼마나 또렷해지는지 짚는다.",
+      "진지한 행진과 시골 춤이 갑자기 바뀔 때 감정이 어떻게 흔들리는지, 마지막 화음이 닫히는지 열린 채 사라지는지 듣는다.",
+      "Suno 결과에서 무대 밖 트럼펫이 가까이 붙은 트럼펫으로 들리지 않는지, Adagietto에 관악기나 피아노, 신스 패드가 끼어들지 않았는지, 높은 콘트라베이스 독주가 첼로로 바뀌지 않았는지 확인한다."
+    ],
+    "frame": {
+      "en": "a vast late-Romantic symphonic movement reduced to a single voice: hushed, spacious and full of distance, a long-held note that seems to come from nature itself, calls that sound far away as if offstage, a solemn funeral march in minor that slips into a sentimental rustic dance, sighing suspensions that resolve late, and an ending that fades without fully closing",
+      "ko": "한 목소리로 줄어든 거대한 후기 낭만주의 교향곡 악장. 숨죽이고 넓으며 거리감으로 가득하고, 자연 그 자체에서 오는 듯 길게 지속되는 음, 무대 밖에서처럼 멀리 들리는 부름, 단조의 엄숙한 장송 행진이 감상적인 시골 춤으로 미끄러지는 전환, 늦게 풀리는 한숨 같은 계류음, 완전히 닫히지 않은 채 잦아드는 끝맺음을 갖춘다."
+    },
+    "showcase": [
+      { "instrument": "double-bass", "test": "register", "ko": "Symphony No. 1의 3악장에서 말러는 약음기를 낀 더블베이스 독주가 높은 음역에서 Bruder Martin(Frère Jacques)을 단조로 부르는 장송 행진으로 악장을 열고, 그 음역의 힘겨운 소리를 기괴한 장례의 색으로 썼다. 팀파니의 두 음 반복 위로 들어오는 첫 독주를 듣는다." },
+      { "instrument": "string-ensemble", "test": "timbre", "ko": "Symphony No. 5의 Adagietto에서 말러는 이 악장을 현과 하프만으로 써서 관악 없이 짙고 따뜻한 색을 만들었다. 하프 아르페지오 위로 현이 길게 숨 쉬듯 부르는 첫 선율을 듣는다." },
+      { "instrument": "string-ensemble", "test": "register", "ko": "Symphony No. 1의 첫머리에서 현악기는 여러 옥타브에 걸쳐 A음 하나를 아주 여리게 지속하고, 바이올린은 이 음을 하모닉스로 내어 공기처럼 투명한 소리를 만든다. 가장 높은 하모닉스부터 낮은 현까지 한 음이 넓게 펼쳐지는 소리를 듣는다." },
+      { "instrument": "harp", "test": "role", "ko": "Symphony No. 5의 Adagietto에서 말러는 현의 긴 선율 아래에 하프의 아르페지오를 깔아 화음이 부드럽게 맥박치며 흐르게 했다. 현이 숨을 고르는 틈마다 들리는 하프의 분산화음을 듣는다." },
+      { "instrument": "trumpet", "test": "role", "ko": "Symphony No. 1의 서주에서 말러는 트럼펫들이 아주 먼 곳(in weiter Entfernung)에서 군대 신호를 불게 했다. 무대 밖 트럼펫이 소리의 크기보다 거리와 기억을 만드는 역할을 듣는다." },
+      { "instrument": "trumpet", "test": "timbre", "ko": "Symphony No. 5는 독주 트럼펫이 셋잇단음 못갖춘마디로 시작하는 장송 팡파르로 문을 연다. 밝고 꿰뚫는 트럼펫 한 대의 음색이 거대한 교향곡의 첫 소리이자 장례의 신호가 되는 것을 듣는다." },
+      { "instrument": "clarinet", "test": "role", "ko": "Symphony No. 1의 서주에서 클라리넷은 뻐꾸기 소리를 4도 하행으로 흉내 낸다. 클라리넷이 자연의 소리를 흉내 내는 역할을 듣는다." },
+      { "instrument": "french-horn", "test": "role", "ko": "Symphony No. 5의 제3악장에서는 독주 호른이 협주곡처럼 두드러진다. 거대한 관현악 안에서 호른 한 대가 독주자로 나서는 역할을 듣는다." }
+    ],
+    "instruments": ["double-bass", "trumpet", "string-ensemble", "harp", "clarinet", "french-horn"],
+    "prompts": [
+      {
+        "id": "naturlaut",
+        "title": "자연의 소리처럼: 하모닉스 지속음, 뻐꾸기, 먼 트럼펫",
+        "mode": "custom",
+        "instrument": "trumpet",
+        "style": "Vast late-Romantic symphony introduction, 1880s, nature awakening at dawn, hushed, mysterious and spacious. Only strings, woodwinds and distant offstage trumpets are playing. The strings hold a single note, A, across many octaves at a whisper, the violins playing it in glassy harmonics like air shimmering over a meadow. Over this stillness woodwinds drop short falling-fourth figures, and a clarinet imitates a cuckoo in falling fourths. From very far away, offstage, trumpets play soft military fanfares, hazy and drenched in reverb, as if across distant hills. Very slow and dreamlike, no clear beat at first. Enormous, airy concert hall. Instrumental, very slow, around 52 BPM, D major.",
+        "ko": "1880년대 거대한 후기 낭만주의 교향곡의 서주를 새벽에 깨어나는 자연으로, 숨죽이고 신비로우며 넓은 분위기로 요청한다. 현악, 목관, 멀리 무대 밖의 트럼펫만 연주한다. 현악이 A음 하나를 여러 옥타브에 걸쳐 속삭이듯 지속하고, 바이올린은 이 음을 유리 같은 하모닉스로 내어 초원 위에서 일렁이는 공기처럼 들리게 한다. 이 고요 위로 목관이 4도로 떨어지는 짧은 음형을 던지고, 클라리넷은 4도 하행으로 뻐꾸기를 흉내 낸다. 아주 먼 무대 밖에서 트럼펫들이 먼 언덕 너머에서처럼 흐리고 잔향에 젖은 여린 군대 신호를 분다. 처음에는 또렷한 박 없이 아주 느리고 꿈같이 흐르게 하고, 거대하고 공기가 가득한 연주회장의 울림으로 녹음하며, 템포는 아주 느린 약 52 BPM, 조는 D장조다.",
+        "exclude": "vocals, singing, choir, piano, harp, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, bird sound effects, field recordings, modern pop production"
+      },
+      {
+        "id": "adagietto",
+        "title": "Adagietto: 현과 하프만의 노래",
+        "mode": "custom",
+        "instrument": "string-ensemble",
+        "style": "Late-Romantic symphonic adagietto, 1900s, tender, intimate and longing, a love song without words. Only a string orchestra and a harp are playing. The harp opens with soft, slowly spread arpeggios that keep pulsing gently underneath, and the violins sing a long, slow, deeply expressive melody that breathes in long phrases, with sighing suspensions that resolve late and warm portamento slides between notes. The strings swell to a passionate climax, then sink back to a whisper. Warm, rich, close orchestral recording. Instrumental, very slow, around 52 BPM, F major.",
+        "ko": "1900년대 후기 낭만주의 교향곡의 아다지에토를 가사 없는 사랑 노래처럼 다정하고 친밀하며 그리움에 찬 분위기로 요청한다. 현악 합주와 하프만 연주한다. 하프가 천천히 펼치는 여린 아르페지오로 시작해 그 아래에서 계속 부드럽게 맥박치고, 바이올린은 긴 악구로 숨 쉬는 길고 느리고 깊이 표현적인 선율을 부르며, 한숨 같은 계류음은 늦게 풀리고 음과 음 사이는 따뜻한 portamento로 미끄러진다. 현은 열정적인 절정까지 부풀었다가 속삭임으로 다시 가라앉는다. 따뜻하고 풍부하게 가까이 잡은 관현악 녹음으로, 템포는 아주 느린 약 52 BPM, 조는 F장조다.",
+        "exclude": "vocals, singing, choir, piano, celesta, flute, oboe, clarinet, horn, brass, timpani, drums, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      },
+      {
+        "id": "funeral-canon",
+        "title": "장송 돌림노래: 높은 음역의 약음 콘트라베이스",
+        "mode": "custom",
+        "instrument": "double-bass",
+        "style": "Late-Romantic symphonic funeral march, 1880s, an eerie minor-key canon, grotesque, sad and ironic. Only timpani, a solo muted double bass, woodwinds and upper strings are playing, entering gradually. Soft timpani alternate two notes like a muffled drumbeat. Over them the muted double bass plays a simple nursery-rhyme round in a minor key, high in its register, thin, strained and unsteady, comic and pitiful at once. Other instruments join the canon one by one, starting with a bassoon, in a gloomy procession. A noisy, sentimental village-band dance suddenly interrupts in the woodwinds, then the march returns and fades. Concert hall. Instrumental, slow, steady march, around 60 BPM, D minor.",
+        "ko": "1880년대 후기 낭만주의 교향곡의 장송 행진을 섬뜩한 단조 돌림노래로, 기괴하고 슬프며 반어적인 분위기로 요청한다. 팀파니, 약음기를 단 독주 더블베이스, 목관, 위쪽 현악만 차례로 들어와 연주한다. 여린 팀파니가 두 음을 번갈아 두드려 둔하게 덮인 북소리처럼 걷는다. 그 위로 약음기를 단 더블베이스가 단조로 바꾼 단순한 동요풍 돌림노래를 높은 음역에서 연주하며, 가늘고 힘겹고 불안정해 우스꽝스러우면서도 처량하게 들린다. 이어 바순을 시작으로 다른 악기들이 하나씩 돌림노래에 들어와 음울한 행렬을 이루고, 목관의 시끄럽고 감상적인 시골 악단풍 춤이 갑자기 끼어든 뒤 행진이 돌아와 잦아든다. 연주회장의 울림으로 녹음하고, 템포는 느리고 꾸준한 행진으로 약 60 BPM, 조는 D단조다.",
+        "exclude": "vocals, singing, choir, cello, tuba, piano, accordion, drum kit, snare drum, synth pads, electronic drums, hybrid trailer percussion, cinematic trailer drums, modern pop production"
+      }
+    ]
+  }
+]

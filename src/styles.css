@@ -285,6 +285,11 @@ audio { width: 100%; height: 36px; margin-top: 0.4rem; }
 .copybox-count { margin-left: auto; font-size: 0.74rem; color: var(--faint); font-variant-numeric: tabular-nums; }
 .copybox-count.over { color: var(--bad); }
 .copybox textarea { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.8rem; background: var(--bg); }
+.copybox-ko { display: flex; gap: 0.5rem; align-items: flex-start; font-size: 0.85rem; line-height: 1.55; background: var(--bg-2); border: 1px solid var(--line-soft); border-radius: 8px; padding: 0.45rem 0.6rem; }
+.copybox-ko-tag { flex: none; font-size: 0.7rem; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 0 0.45rem; margin-top: 0.15rem; }
+.copybox-ko p { margin: 0 0 0.3rem; }
+.copybox-ko p:last-child { margin-bottom: 0; }
+.copybox-ko ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
 .prompt-controls { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; align-items: center; font-size: 0.86rem; }
 .bpm-input { width: 4.5rem; }
 .steps { margin: 0.2rem 0; padding-left: 1.3rem; font-size: 0.88rem; display: flex; flex-direction: column; gap: 0.2rem; }
@@ -609,3 +614,25 @@ details summary { cursor: pointer; font-size: 0.86rem; color: var(--muted); }
   .course-list li { grid-template-columns: 1fr; }
 }
 .brand-icon { width: 1.5em; height: 1.5em; border-radius: 7px; vertical-align: -0.38em; margin-right: 0.4rem; }
+
+/* 양식 스터디 */
+.region { margin-top: 1.6rem; }
+.region > h2 { margin-bottom: 0.2rem; }
+.unit-block { background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius); padding: 0.9rem 1rem; margin-top: 0.8rem; }
+.unit-block h3 { margin: 0 0 0.2rem; }
+.lesson-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0.55rem; margin-top: 0.6rem; }
+.lesson-card { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.6rem 0.75rem; background: var(--bg-2); border: 1px solid var(--line-soft); border-radius: 10px; color: var(--text); }
+.lesson-card:hover { border-color: var(--accent); text-decoration: none; }
+.lesson-card.done { border-color: color-mix(in oklch, var(--ok) 60%, transparent); }
+.lesson-card .small { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.doc-section { border: 1px solid var(--line-soft); border-radius: 8px; padding: 0.45rem 0.7rem; margin-bottom: 0.45rem; background: var(--bg-2); }
+.doc-section summary { cursor: pointer; }
+.doc-section .markdown { margin-top: 0.5rem; max-height: 60vh; overflow: auto; }
+.doc-list li { margin-bottom: 0.3rem; }
+.frame-detail { margin-top: 0.6rem; }
+.frame-detail h4 { margin: 0.6rem 0 0.3rem; }
+.mode-badge { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+.sounds-fields .badge { margin-left: 0.3rem; }
+.suno-guide .steps { margin: 0.3rem 0; }
+.study-settings { margin-top: 0.4rem; }
+.study-settings summary { cursor: pointer; }

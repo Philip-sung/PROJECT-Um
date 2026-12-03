@@ -1,3 +1,5 @@
+import { lessonsFor } from '../../../shared/styles';
+import { ListenList } from '../../components/Listen';
 import { RangeKeyboard } from '../../components/Range';
 import { Section } from '../../components/ui';
 import { href, navigate } from '../../lib/router';
@@ -5,8 +7,9 @@ import { useStore } from '../../lib/store';
 import type { TabProps } from './InstrumentPage';
 
 export function OverviewTab({ ins }: TabProps) {
-  const { family, instrument } = useStore();
+  const { family, instrument, catalog } = useStore();
   const fam = family(ins.family);
+  const lessons = lessonsFor(ins.id, catalog.lessons);
   return (
     <div className="stack">
       <Section title="발음 원리" sub={fam ? `${fam.nameKo} 공통: ${fam.principle}` : undefined}>
@@ -90,13 +93,21 @@ export function OverviewTab({ ins }: TabProps) {
 
       {ins.references.length > 0 && (
         <Section title="참고 감상" sub="실제 연주로 귀를 보정하는 기준 음원. AI 결과물을 평가할 때 비교 대상으로 쓴다.">
-          <ul className="refs">
-            {ins.references.map((r) => (
-              <li key={r.title}>
-                <a href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${r.title} ${r.by}`)}`} target="_blank" rel="noreferrer">
-                  <strong>{r.title}</strong> — {r.by} ↗
-                </a>
-                <p className="muted small">{r.why}</p>
+          <ListenList items={ins.references} />
+        </Section>
+      )}
+
+      {lessons.length > 0 && (
+        <Section title="이 악기가 나오는 양식 레슨" sub="이 악기의 속성을 깊이 쓴 거장과 전통. T1~T5 의 거장 양식 틀도 여기서 나온다.">
+          <ul className="compact-list">
+            {lessons.map((l) => (
+              <li key={l.id}>
+                <a href={href('style', l.id)}>
+                  <strong>{l.title}</strong>
+                </a>{' '}
+                <span className="muted">
+                  {l.who} · {l.showcase.filter((s) => s.instrument === ins.id).map((s) => s.ko).join(' ') || l.property}
+                </span>
               </li>
             ))}
           </ul>

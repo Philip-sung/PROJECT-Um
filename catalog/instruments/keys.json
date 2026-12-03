@@ -188,7 +188,9 @@
     "suno": {
       "noun": "piano",
       "descriptor": "rich, resonant acoustic grand piano tone with a clear hammer attack and a long natural decay",
+      "descriptorKo": "또렷한 해머 어택과 길고 자연스러운 감쇠를 지닌, 풍성하고 울림이 큰 어쿠스틱 그랜드 피아노 음색",
       "loop": "repeating arpeggiated chord pattern over a steady left-hand bass note",
+      "loopKo": "왼손의 고른 베이스음 위에서 화음을 펼쳐 치며 반복하는 패턴",
       "excludeAdd": [
         "strings",
         "bass guitar"
@@ -201,27 +203,35 @@
         {
           "title": "페달 위의 낭만",
           "goal": "서스테인 페달 공명과 넓은 아르페지오가 만드는 피아노의 풍성한 울림을 듣는다.",
-          "style": "Solo piano nocturne in the Romantic style, a singing right-hand melody over wide left-hand arpeggios, rich sustain pedal resonance and expressive rubato. Only one piano is playing. Close-miked grand piano recording in a quiet concert hall, no other instruments. Instrumental, 66 BPM."
+          "style": "Solo piano nocturne in the Romantic style, a singing right-hand melody over wide left-hand arpeggios, rich sustain pedal resonance and expressive rubato. Only one piano is playing. Close-miked grand piano recording in a quiet concert hall, no other instruments. Instrumental, 66 BPM.",
+          "ko": "곡은 낭만주의 양식의 피아노 독주 야상곡(nocturne)이고, 피아노 한 대만 연주한다. 연주는 넓게 펼친 왼손 아르페지오 위에서 오른손이 노래하는 선율을 부르고, 서스테인 페달의 풍성한 공명과 표현적인 rubato를 들려준다. 녹음은 조용한 콘서트홀에서 그랜드 피아노에 마이크를 가까이 댄 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다.",
+          "ref": { "title": "Nocturne in E-flat major, Op. 9 No. 2", "by": "Frédéric Chopin" }
         },
         {
           "title": "Stride와 Boogie-woogie 왼손",
           "goal": "왼손이 베이스와 화음 사이를 뛰어다니는 리듬 주법으로 피아노 한 대가 밴드 역할을 하는 방식을 듣는다.",
-          "style": "Solo piano boogie-woogie and stride, a rolling left hand that jumps between bass notes and chords while the right hand plays bluesy riffs and fills. Only one piano is playing. Dry studio recording of an upright piano, no bass, no drums. Instrumental, 140 BPM."
+          "style": "Solo piano boogie-woogie and stride, a rolling left hand that jumps between bass notes and chords while the right hand plays bluesy riffs and fills. Only one piano is playing. Dry studio recording of an upright piano, no bass, no drums. Instrumental, 140 BPM.",
+          "ko": "곡은 부기우기와 스트라이드 양식의 피아노 독주이고, 피아노 한 대만 연주한다. 연주는 왼손이 베이스음과 화음 사이를 뛰어다니며 굴러가는 동안 오른손이 블루스풍 리프와 필(fill)을 친다. 녹음은 업라이트 피아노의 건조한 스튜디오 녹음이고 베이스와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 140 BPM 이다.",
+          "ref": { "title": "Pine Top's Boogie Woogie (1928)", "by": "Pinetop Smith" }
         },
         {
           "title": "극단적 음역 대비",
           "goal": "최저음의 천둥 같은 공명과 최고음의 짧은 반짝임을 번갈아 들어 음역별 음색 차이를 확인한다.",
-          "style": "Solo piano contemporary piece contrasting thunderous chords in the lowest octave with tiny, glittering figures at the very top of the keyboard, long pedal resonance between them. Only one piano is playing. Close-miked grand piano recording, no other instruments. Instrumental, slow free tempo around 60 BPM."
+          "style": "Solo piano contemporary piece contrasting thunderous chords in the lowest octave with tiny, glittering figures at the very top of the keyboard, long pedal resonance between them. Only one piano is playing. Close-miked grand piano recording, no other instruments. Instrumental, slow free tempo around 60 BPM.",
+          "ko": "곡은 현대음악 피아노 독주곡이고, 피아노 한 대만 연주한다. 연주는 가장 낮은 옥타브의 천둥 같은 화음과 건반 맨 위의 작고 반짝이는 음형을 대비시키고, 그 사이를 긴 페달 공명으로 잇는다. 녹음은 그랜드 피아노에 마이크를 가까이 댄 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 안팎에서 느리고 자유롭게 움직인다."
         },
         {
           "title": "재즈 발라드 보이싱",
           "goal": "텐션이 섞인 넓은 화음 보이싱과 여린 타건으로 재즈 피아노의 음색을 듣는다.",
-          "style": "Solo jazz piano ballad, lush rootless voicings with ninths and thirteenths, soft touch, gentle rubato, single-note melodic lines answered by chords. Only one piano is playing. Intimate close-miked studio recording, no bass, no drums. Instrumental, 58 BPM."
+          "style": "Solo jazz piano ballad, lush rootless voicings with ninths and thirteenths, soft touch, gentle rubato, single-note melodic lines answered by chords. Only one piano is playing. Intimate close-miked studio recording, no bass, no drums. Instrumental, 58 BPM.",
+          "ko": "곡은 재즈 피아노 독주 발라드이고, 피아노 한 대만 연주한다. 연주는 9음과 13음을 넣은 풍성한 rootless voicing(근음을 뺀 화음 배치), 여린 터치, 은은한 rubato로 단선율 악구를 치고 화음으로 답한다. 녹음은 마이크를 가까이 댄 내밀한 스튜디오 녹음이고 베이스와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 58 BPM 이다."
         },
         {
           "title": "Una corda 미니멀리즘",
           "goal": "소프트 페달과 반복 음형으로 피아노가 얼마나 여리고 내밀해질 수 있는지 듣는다.",
-          "style": "Solo piano in a quiet minimalist style, soft pedal down, gentle repeated patterns with audible key and hammer noise, extremely soft dynamics, very intimate. Only one piano is playing. Very close-miked, dry upright piano recording, no other instruments. Instrumental, 72 BPM."
+          "style": "Solo piano in a quiet minimalist style, soft pedal down, gentle repeated patterns with audible key and hammer noise, extremely soft dynamics, very intimate. Only one piano is playing. Very close-miked, dry upright piano recording, no other instruments. Instrumental, 72 BPM.",
+          "ko": "곡은 조용한 미니멀리즘 양식의 피아노 독주이고, 피아노 한 대만 연주한다. 연주는 소프트 페달을 밟은 채 부드러운 반복 음형을 치며 건반과 해머의 잡음까지 들리게 하고, 셈여림을 극도로 여리게 두어 아주 내밀하게 들린다. 녹음은 업라이트 피아노에 마이크를 아주 가까이 댄 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다.",
+          "ref": { "title": "Gymnopédie No. 1 (1888)", "by": "Erik Satie" }
         }
       ]
     },
@@ -479,7 +489,9 @@
     "suno": {
       "noun": "Rhodes electric piano",
       "descriptor": "warm, bell-like Rhodes tone with round tines that bark and growl when played hard",
+      "descriptorKo": "세게 치면 짖듯이 터지고(bark) 으르렁거리는 둥근 tine 소리를 지닌, 따뜻하고 종소리 같은 로즈 음색",
       "loop": "repeating two-chord neo-soul vamp with extended chords",
+      "loopKo": "확장 화음 두 개를 오가며 반복하는 네오 소울 vamp",
       "excludeAdd": [
         "acoustic piano",
         "bass guitar"
@@ -492,27 +504,33 @@
         {
           "title": "네오 소울 확장 화음",
           "goal": "느슨한 리듬과 확장 화음에서 Rhodes의 둥근 음색과 간간이 튀는 bark를 함께 듣는다.",
-          "style": "Solo Rhodes electric piano neo-soul improvisation, lush ninth and eleventh chords, laid-back behind-the-beat feel, soft round tines with occasional barking accents, gentle stereo tremolo. Only one Rhodes electric piano is playing. Dry, close studio recording, no drums, no bass. Instrumental, 76 BPM."
+          "style": "Solo Rhodes electric piano neo-soul improvisation, lush ninth and eleventh chords, laid-back behind-the-beat feel, soft round tines with occasional barking accents, gentle stereo tremolo. Only one Rhodes electric piano is playing. Dry, close studio recording, no drums, no bass. Instrumental, 76 BPM.",
+          "ko": "곡은 로즈 일렉트릭 피아노 독주 네오 소울 즉흥연주이고, 로즈 일렉트릭 피아노 한 대만 연주한다. 연주는 풍성한 9화음과 11화음을 박자 뒤로 느긋하게 기대는 느낌으로 치고, 부드럽고 둥근 tine 소리에 이따금 bark 악센트를 섞으며 은은한 stereo tremolo를 건다. 녹음은 가까이서 담은 건조한 스튜디오 녹음이고 드럼과 베이스는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 76 BPM 이다."
         },
         {
           "title": "펑크 bark 리프",
           "goal": "세게 칠 때 터지는 bark가 펑크 리듬을 어떻게 공격적으로 만드는지 듣는다.",
-          "style": "Solo Rhodes electric piano funk riff, hard-hitting syncopated sixteenth-note chords that bark and growl, slight amp overdrive, tight and percussive. Only one Rhodes electric piano is playing. Dry studio recording, no drums, no bass, no other instruments. Instrumental, 100 BPM."
+          "style": "Solo Rhodes electric piano funk riff, hard-hitting syncopated sixteenth-note chords that bark and growl, slight amp overdrive, tight and percussive. Only one Rhodes electric piano is playing. Dry studio recording, no drums, no bass, no other instruments. Instrumental, 100 BPM.",
+          "ko": "곡은 로즈 일렉트릭 피아노 독주 펑크 리프이고, 로즈 일렉트릭 피아노 한 대만 연주한다. 연주는 세게 내리치는 당김음 16분음표 화음이 bark처럼 터지고 으르렁거리며, 앰프 overdrive를 살짝 걸어 타이트하고 타악기적으로 울린다. 녹음은 건조한 스튜디오 녹음이고 드럼·베이스·다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다."
         },
         {
           "title": "70년대 퓨전 페이저 솔로",
           "goal": "Phaser를 거친 Rhodes 단선율 솔로로 재즈 퓨전 시대의 소리를 듣는다.",
-          "style": "Solo 1970s jazz-fusion Rhodes electric piano, fast single-note melodic runs and modal chord stabs through a swirling phaser, energetic improvisation. Only one Rhodes electric piano is playing. Vintage analog studio recording, no band. Instrumental, 120 BPM."
+          "style": "Solo 1970s jazz-fusion Rhodes electric piano, fast single-note melodic runs and modal chord stabs through a swirling phaser, energetic improvisation. Only one Rhodes electric piano is playing. Vintage analog studio recording, no band. Instrumental, 120 BPM.",
+          "ko": "곡은 1970년대 재즈 퓨전풍 로즈 일렉트릭 피아노 독주이고, 로즈 일렉트릭 피아노 한 대만 연주한다. 연주는 소용돌이치는 phaser를 거친 빠른 단선율 악구와 선법(modal) 화음 스탭으로 힘찬 즉흥연주를 펼친다. 녹음은 빈티지 아날로그 스튜디오 녹음이고 밴드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Spain (album Light as a Feather, 1973)", "by": "Chick Corea & Return to Forever" }
         },
         {
           "title": "Suitcase tremolo 발라드",
           "goal": "stereo tremolo가 좌우로 오가며 만드는 Suitcase 모델 특유의 출렁임을 듣는다.",
-          "style": "Solo Rhodes Suitcase electric piano ballad, slow sustained chords pulsing through a wide stereo tremolo, soft touch, warm and dreamy, long sustain pedal resonance. Only one Rhodes electric piano is playing. Intimate studio recording, no other instruments. Instrumental, 64 BPM."
+          "style": "Solo Rhodes Suitcase electric piano ballad, slow sustained chords pulsing through a wide stereo tremolo, soft touch, warm and dreamy, long sustain pedal resonance. Only one Rhodes electric piano is playing. Intimate studio recording, no other instruments. Instrumental, 64 BPM.",
+          "ko": "곡은 로즈 Suitcase 일렉트릭 피아노 독주 발라드이고, 로즈 일렉트릭 피아노 한 대만 연주한다. 연주는 느리게 지속하는 화음이 넓은 stereo tremolo를 타고 고동치고, 여린 터치와 긴 서스테인 페달 공명으로 따뜻하고 꿈결 같은 분위기를 만든다. 녹음은 내밀한 스튜디오 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 64 BPM 이다."
         },
         {
           "title": "Lo-fi 테이프 질감",
           "goal": "테이프의 흔들림과 부드러운 터치가 만드는 lo-fi Rhodes의 아련한 질감을 듣는다.",
-          "style": "Solo Rhodes electric piano lo-fi loop, mellow jazzy chords with gentle tape wobble and soft vinyl-like warmth, relaxed and nostalgic. Only one Rhodes electric piano is playing. Lo-fi tape recording, no drums, no beat. Instrumental, 82 BPM."
+          "style": "Solo Rhodes electric piano lo-fi loop, mellow jazzy chords with gentle tape wobble and soft vinyl-like warmth, relaxed and nostalgic. Only one Rhodes electric piano is playing. Lo-fi tape recording, no drums, no beat. Instrumental, 82 BPM.",
+          "ko": "곡은 로즈 일렉트릭 피아노 독주 lo-fi 루프이고, 로즈 일렉트릭 피아노 한 대만 연주한다. 연주는 부드러운 재즈풍 화음에 테이프가 살짝 흔들리는 wobble과 바이닐 같은 은은한 온기를 더해 느긋하고 향수 어린 분위기를 만든다. 녹음은 lo-fi 테이프 녹음이고 드럼과 비트는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 82 BPM 이다."
         }
       ]
     },
@@ -738,7 +756,9 @@
     "suno": {
       "noun": "Wurlitzer electric piano",
       "descriptor": "warm, reedy Wurlitzer tone with a short decay and a gritty bark when played hard",
+      "descriptorKo": "짧은 감쇠와 세게 칠 때 터지는 거친 bark를 지닌, 따뜻하고 리드 같은 워리처 음색",
       "loop": "repeating bouncy chord pattern with bluesy grace notes",
+      "loopKo": "블루스풍 꾸밈음을 섞어 통통 튀며 반복하는 화음 패턴",
       "excludeAdd": [
         "acoustic piano",
         "bass guitar"
@@ -751,22 +771,28 @@
         {
           "title": "Ray Charles 스타일 블루스",
           "goal": "거친 bark와 블루스 꾸밈음으로 Wurli가 소울 음악의 주인공이 되는 방식을 듣는다.",
-          "style": "Solo Wurlitzer electric piano soul-blues, gritty barking chords and bluesy right-hand licks with crushed grace notes, call-and-response between the hands, raw gospel feel. Only one Wurlitzer electric piano is playing. Vintage 1950s-style studio recording, no drums, no bass. Instrumental, 112 BPM."
+          "style": "Solo Wurlitzer electric piano soul-blues, gritty barking chords and bluesy right-hand licks with crushed grace notes, call-and-response between the hands, raw gospel feel. Only one Wurlitzer electric piano is playing. Vintage 1950s-style studio recording, no drums, no bass. Instrumental, 112 BPM.",
+          "ko": "곡은 워리처 일렉트릭 피아노 독주 소울 블루스이고, 워리처 일렉트릭 피아노 한 대만 연주한다. 연주는 거칠게 bark가 터지는 화음과 짓눌러 치는 꾸밈음(crushed grace note)을 섞은 오른손 블루스 lick을 두 손이 부르고 답하듯 주고받으며, 날것 그대로의 가스펠 느낌을 낸다. 녹음은 1950년대풍 빈티지 스튜디오 녹음이고 드럼과 베이스는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 112 BPM 이다.",
+          "ref": { "title": "What'd I Say (1959)", "by": "Ray Charles" }
         },
         {
           "title": "통통 튀는 반복 음형",
           "goal": "짧은 감쇠가 만드는 또렷한 리듬 반주를 70년대 팝 록 맥락에서 듣는다.",
-          "style": "Solo Wurlitzer electric piano playing a bouncy, repeated staccato chord pattern in steady eighth notes, slightly overdriven, cheerful 1970s pop-rock feel. Only one Wurlitzer electric piano is playing. Dry studio recording, no band, no other instruments. Instrumental, 128 BPM."
+          "style": "Solo Wurlitzer electric piano playing a bouncy, repeated staccato chord pattern in steady eighth notes, slightly overdriven, cheerful 1970s pop-rock feel. Only one Wurlitzer electric piano is playing. Dry studio recording, no band, no other instruments. Instrumental, 128 BPM.",
+          "ko": "곡은 1970년대 팝 록 느낌의 워리처 일렉트릭 피아노 독주이고, 워리처 일렉트릭 피아노 한 대만 연주한다. 연주는 고른 8분음표로 통통 튀는 staccato 화음 패턴을 되풀이하고, overdrive를 살짝 걸어 경쾌하게 울린다. 녹음은 건조한 스튜디오 녹음이고 밴드와 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 128 BPM 이다.",
+          "ref": { "title": "Dreamer (album Crime of the Century, 1974)", "by": "Supertramp" }
         },
         {
           "title": "인디 발라드 tremolo",
           "goal": "여린 터치와 tremolo가 만드는 Wurli의 따뜻하고 내밀한 음색을 듣는다.",
-          "style": "Solo Wurlitzer electric piano indie ballad, soft warm chords through a gentle tremolo, intimate and slightly melancholic, light touch throughout. Only one Wurlitzer electric piano is playing. Close, intimate home-studio recording, no other instruments. Instrumental, 70 BPM."
+          "style": "Solo Wurlitzer electric piano indie ballad, soft warm chords through a gentle tremolo, intimate and slightly melancholic, light touch throughout. Only one Wurlitzer electric piano is playing. Close, intimate home-studio recording, no other instruments. Instrumental, 70 BPM.",
+          "ko": "곡은 워리처 일렉트릭 피아노 독주 인디 발라드이고, 워리처 일렉트릭 피아노 한 대만 연주한다. 연주는 부드럽고 따뜻한 화음을 은은한 tremolo에 실어 처음부터 끝까지 가벼운 터치로 치며, 내밀하고 살짝 쓸쓸한 분위기를 만든다. 녹음은 가까이서 담은 내밀한 홈 스튜디오 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 70 BPM 이다."
         },
         {
           "title": "거친 록 Wurli",
           "goal": "앰프를 몰아붙인 Wurli가 기타처럼 공격적으로 변하는 소리를 듣는다.",
-          "style": "Solo Wurlitzer electric piano rock riff through a cranked amp, heavily overdriven, snarling chords and aggressive accents, raw and loud. Only one Wurlitzer electric piano is playing. Dry studio recording, no guitar, no drums. Instrumental, 120 BPM."
+          "style": "Solo Wurlitzer electric piano rock riff through a cranked amp, heavily overdriven, snarling chords and aggressive accents, raw and loud. Only one Wurlitzer electric piano is playing. Dry studio recording, no guitar, no drums. Instrumental, 120 BPM.",
+          "ko": "곡은 볼륨을 한껏 올린 앰프로 연주하는 워리처 일렉트릭 피아노 독주 록 리프이고, 워리처 일렉트릭 피아노 한 대만 연주한다. 연주는 overdrive를 강하게 걸어 으르렁거리는 화음과 공격적인 악센트로 거칠고 크게 울린다. 녹음은 건조한 스튜디오 녹음이고 기타와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다."
         }
       ]
     },
@@ -999,7 +1025,9 @@
     "suno": {
       "noun": "Hammond B3 organ",
       "descriptor": "warm, swirling tonewheel organ tone through a rotating Leslie speaker, with key click and percussion",
+      "descriptorKo": "키 클릭과 percussion이 섞이고 회전하는 Leslie 스피커를 거쳐 소용돌이치는, 따뜻한 톤휠 오르간 음색",
       "loop": "repeating gospel-style chord vamp with a rotating Leslie",
+      "loopKo": "회전하는 Leslie를 건 채 반복하는 가스펠풍 화음 vamp",
       "excludeAdd": [
         "pipe organ",
         "bass guitar"
@@ -1011,27 +1039,35 @@
         {
           "title": "Jimmy Smith 스타일 재즈",
           "goal": "888000000 드로바와 퍼커션, 왼손 베이스로 재즈 오르간 트리오의 소리를 혼자 듣는다.",
-          "style": "Solo Hammond B3 organ jazz in the style of Jimmy Smith, 888000000 drawbars with third-harmonic percussion, a walking bass line in the left hand and fast bluesy right-hand runs, fast Leslie on the climaxes. Only one Hammond B3 organ is playing. Dry studio recording, no drums, no guitar. Instrumental, 132 BPM."
+          "style": "Solo Hammond B3 organ jazz in the late-1950s soul-jazz style, 888000000 drawbars with third-harmonic percussion, a walking bass line in the left hand and fast bluesy right-hand runs, fast Leslie on the climaxes. Only one Hammond B3 organ is playing. Dry studio recording, no drums, no guitar. Instrumental, 132 BPM.",
+          "ko": "곡은 1950년대 후반 소울 재즈 양식의 해먼드 B3 오르간 독주 재즈이고, 해먼드 B3 오르간 한 대만 연주한다. 연주는 888000000 드로바 설정에 3배음 percussion을 더하고, 왼손의 워킹 베이스 라인 위로 오른손이 빠른 블루스풍 악구를 치며, 클라이맥스에서는 Leslie를 빠른 회전으로 바꾼다. 녹음은 건조한 스튜디오 녹음이고 드럼과 기타는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 132 BPM 이다.",
+          "ref": { "title": "Back at the Chicken Shack", "by": "Jimmy Smith" }
         },
         {
           "title": "가스펠 셔트",
           "goal": "꽉 찬 드로바, 글리산도, Leslie 가속이 만드는 가스펠 오르간의 열기를 듣는다.",
-          "style": "Solo Hammond B3 organ gospel shout, full drawbars, big glissando smears, shaking trills and rapid Leslie speed changes, intense call-and-response phrases. Only one Hammond B3 organ is playing. Live church room recording, no choir, no drums. Instrumental, 140 BPM."
+          "style": "Solo Hammond B3 organ gospel shout, full drawbars, big glissando smears, shaking trills and rapid Leslie speed changes, intense call-and-response phrases. Only one Hammond B3 organ is playing. Live church room recording, no choir, no drums. Instrumental, 140 BPM.",
+          "ko": "곡은 해먼드 B3 오르간 독주 가스펠 shout(빠르고 열광적인 가스펠 춤곡)이고, 해먼드 B3 오르간 한 대만 연주한다. 연주는 드로바를 모두 뽑은 꽉 찬 음색으로 크게 문지르는 glissando, 떨리는 trill, 빠른 Leslie 속도 전환, 강렬하게 부르고 답하는 악구를 들려준다. 녹음은 교회 공간에서 한 라이브 녹음이고 합창단과 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 140 BPM 이다."
         },
         {
           "title": "Leslie 느림과 빠름",
           "goal": "같은 화음을 붙잡은 채 Leslie 속도만 바뀔 때 생기는 소용돌이의 변화를 집중해서 듣는다.",
-          "style": "Solo Hammond B3 organ ballad holding long sustained chords while the Leslie speaker slowly ramps from slow chorale to fast tremolo and back, warm and soulful, swell pedal shaping each phrase. Only one Hammond B3 organ is playing. Close-miked rotating speaker recording, no other instruments. Instrumental, 66 BPM."
+          "style": "Solo Hammond B3 organ ballad holding long sustained chords while the Leslie speaker slowly ramps from slow chorale to fast tremolo and back, warm and soulful, swell pedal shaping each phrase. Only one Hammond B3 organ is playing. Close-miked rotating speaker recording, no other instruments. Instrumental, 66 BPM.",
+          "ko": "곡은 해먼드 B3 오르간 독주 발라드이고, 해먼드 B3 오르간 한 대만 연주한다. 연주는 긴 화음을 붙잡은 채 Leslie 스피커가 느린 chorale 속도에서 빠른 tremolo 속도로 천천히 올라갔다 되돌아오게 하고, 따뜻하고 소울풀한 음색에 swell 페달로 악구마다 셈여림을 빚는다. 녹음은 회전 스피커에 마이크를 가까이 댄 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다.",
+          "ref": { "title": "A Whiter Shade of Pale (1967)", "by": "Procol Harum" }
         },
         {
           "title": "하드 록 드라이브",
           "goal": "앰프를 몰아붙인 오르간이 기타처럼 으르렁거리는 소리를 듣는다.",
-          "style": "Solo Hammond B3 organ hard rock, heavily overdriven growling chords, fast screaming high runs and dramatic glissandos, aggressive and loud. Only one Hammond B3 organ is playing. Dry studio recording, no guitar, no drums. Instrumental, 150 BPM."
+          "style": "Solo Hammond B3 organ hard rock, heavily overdriven growling chords, fast screaming high runs and dramatic glissandos, aggressive and loud. Only one Hammond B3 organ is playing. Dry studio recording, no guitar, no drums. Instrumental, 150 BPM.",
+          "ko": "곡은 해먼드 B3 오르간 독주 하드 록이고, 해먼드 B3 오르간 한 대만 연주한다. 연주는 overdrive를 강하게 걸어 으르렁거리는 화음, 비명처럼 치솟는 빠른 고음 악구, 극적인 glissando로 공격적이고 크게 울린다. 녹음은 건조한 스튜디오 녹음이고 기타와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 150 BPM 이다.",
+          "ref": { "title": "Highway Star (album Machine Head, 1972)", "by": "Deep Purple" }
         },
         {
           "title": "레게 bubble",
           "goal": "짧은 오프비트 화음으로 리듬을 만드는 레게 오르간의 bubble 주법을 듣는다.",
-          "style": "Solo Hammond B3 organ reggae bubble pattern, short percussive off-beat chord shuffles in the classic two-handed organ bubble, clean drawbars and a slow Leslie. Only one Hammond B3 organ is playing. Dry studio recording, no drums, no bass. Instrumental, 76 BPM."
+          "style": "Solo Hammond B3 organ reggae bubble pattern, short percussive off-beat chord shuffles in the classic two-handed organ bubble, clean drawbars and a slow Leslie. Only one Hammond B3 organ is playing. Dry studio recording, no drums, no bass. Instrumental, 76 BPM.",
+          "ko": "곡은 해먼드 B3 오르간 독주 레게 bubble 패턴이고, 해먼드 B3 오르간 한 대만 연주한다. 연주는 두 손으로 치는 전형적인 오르간 bubble 방식으로 짧고 타악기적인 오프비트 화음을 셔플하고, 깨끗한 드로바 음색과 느린 Leslie를 쓴다. 녹음은 건조한 스튜디오 녹음이고 드럼과 베이스는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 76 BPM 이다."
         }
       ]
     },
@@ -1277,7 +1313,9 @@
     "suno": {
       "noun": "pipe organ",
       "descriptor": "majestic church pipe organ tone with breathy flue pipes, bright mixtures and deep pedal bass in a reverberant stone space",
+      "descriptorKo": "잔향이 긴 석조 공간에서 숨결 섞인 flue 관, 밝은 mixture, 깊은 페달 저음이 어우러지는 장엄한 교회 파이프 오르간 음색",
       "loop": "repeating Baroque arpeggio figure over a sustained pedal note",
+      "loopKo": "길게 지속되는 페달음 위에서 반복하는 바로크풍 아르페지오 음형",
       "excludeAdd": [
         "choir",
         "Hammond organ"
@@ -1289,22 +1327,29 @@
         {
           "title": "바흐 플레넘과 페달",
           "goal": "밝은 principal 합창 음색과 페달 독주로 바로크 오르간의 구조를 듣는다.",
-          "style": "Solo pipe organ Baroque toccata in the style of Bach, bright principal chorus with mixtures, rapid manual flourishes answered by a thundering pedal solo on 16-foot stops. Only one pipe organ is playing. Recorded in a large stone church with long natural reverb. Instrumental, 96 BPM."
+          "style": "Solo pipe organ Baroque toccata in the early 18th-century German style, bright principal chorus with mixtures, rapid manual flourishes answered by a thundering pedal solo on 16-foot stops. Only one pipe organ is playing. Recorded in a large stone church with long natural reverb. Instrumental, 96 BPM.",
+          "ko": "곡은 18세기 초 독일 양식의 파이프 오르간 독주 바로크 토카타(toccata)이고, 파이프 오르간 한 대만 연주한다. 연주는 mixture를 더한 밝은 principal 합창 음색으로 손건반(manual)의 빠른 장식 악구를 펼치고, 16피트 스톱의 우렁찬 페달 독주가 그에 답한다. 녹음은 긴 자연 잔향이 있는 큰 석조 교회에서 하고, 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다.",
+          "ref": { "title": "Toccata, Adagio and Fugue in C major, BWV 564 — Toccata", "by": "J. S. Bach" }
         },
         {
           "title": "프랑스 낭만주의 토카타",
           "goal": "리드 스톱까지 연 full organ의 압도적인 밝기와 쉼 없는 음형을 듣는다.",
-          "style": "Solo pipe organ French Romantic toccata, relentless sparkling right-hand figuration over powerful chords and a broad pedal melody, full organ with reeds, overwhelming and brilliant. Only one pipe organ is playing. Cathedral recording with long reverberation. Instrumental, 120 BPM."
+          "style": "Solo pipe organ French Romantic toccata, relentless sparkling right-hand figuration over powerful chords and a broad pedal melody, full organ with reeds, overwhelming and brilliant. Only one pipe organ is playing. Cathedral recording with long reverberation. Instrumental, 120 BPM.",
+          "ko": "곡은 프랑스 낭만주의 양식의 파이프 오르간 독주 토카타이고, 파이프 오르간 한 대만 연주한다. 연주는 힘찬 화음과 넓게 노래하는 페달 선율 위로 오른손이 쉼 없이 반짝이는 음형을 이어 가고, 리드 스톱까지 연 full organ으로 압도적이고 찬란하게 울린다. 녹음은 잔향이 긴 대성당 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Organ Symphony No. 5 in F minor, Op. 42 No. 1 — V. Toccata", "by": "Charles-Marie Widor" }
         },
         {
           "title": "플루트 스톱 묵상",
           "goal": "가장 여린 스톱에서 들리는 바람 소리(chiff)와 tremulant의 떨림을 가까이 듣는다.",
-          "style": "Solo pipe organ meditation on soft flute stops only, quiet sustained chords and a gentle melody with tremulant, audible wind chiff at the start of each note, calm and intimate. Only one pipe organ is playing. Small chapel recording, natural reverb. Instrumental, 60 BPM."
+          "style": "Solo pipe organ meditation on soft flute stops only, quiet sustained chords and a gentle melody with tremulant, audible wind chiff at the start of each note, calm and intimate. Only one pipe organ is playing. Small chapel recording, natural reverb. Instrumental, 60 BPM.",
+          "ko": "곡은 여린 플루트 스톱만 쓰는 파이프 오르간 독주 묵상곡이고, 파이프 오르간 한 대만 연주한다. 연주는 조용히 지속하는 화음과 tremulant(바람을 떨게 하는 장치)를 건 부드러운 선율로 이어지고, 음마다 시작에서 바람 소리(chiff)가 들리며 차분하고 내밀하다. 녹음은 작은 예배당에서 자연 잔향을 살린 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다."
         },
         {
           "title": "영화적 레지스트레이션 크레셴도",
           "goal": "스톱을 하나씩 더해 가는 오르간식 크레셴도가 만드는 거대한 고조를 듣는다.",
-          "style": "Solo pipe organ cinematic piece, a simple repeating pattern that starts on a single soft stop and grows stop by stop into full organ with 32-foot pedal, vast and awe-inspiring. Only one pipe organ is playing. Large church recording with huge reverb. Instrumental, 70 BPM."
+          "style": "Solo pipe organ cinematic piece, a simple repeating pattern that starts on a single soft stop and grows stop by stop into full organ with 32-foot pedal, vast and awe-inspiring. Only one pipe organ is playing. Large church recording with huge reverb. Instrumental, 70 BPM.",
+          "ko": "곡은 영화음악풍 파이프 오르간 독주곡이고, 파이프 오르간 한 대만 연주한다. 연주는 단순한 반복 패턴을 여린 스톱 하나로 시작해 스톱을 하나씩 더해 가며 32피트 페달까지 갖춘 full organ으로 키워, 광대하고 경외감을 불러일으킨다. 녹음은 잔향이 아주 큰 대형 교회 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 70 BPM 이다.",
+          "ref": { "title": "Interstellar (2014) — Cornfield Chase", "by": "Hans Zimmer" }
         }
       ]
     },
@@ -1540,7 +1585,9 @@
     "suno": {
       "noun": "harpsichord",
       "descriptor": "bright, crisp plucked harpsichord tone with a sparkling metallic attack and a quick decay",
+      "descriptorKo": "반짝이는 금속성 어택과 빠른 감쇠를 지닌, 밝고 바삭하게 뜯기는 하프시코드 음색",
       "loop": "repeating Baroque arpeggio figure in steady sixteenth notes",
+      "loopKo": "고른 16분음표로 반복하는 바로크풍 아르페지오 음형",
       "excludeAdd": [
         "string section",
         "cello"
@@ -1552,22 +1599,29 @@
         {
           "title": "스카를라티 반복음",
           "goal": "빠른 반복음과 손 교차에서 하프시코드의 날카로운 어택이 어떻게 리듬을 만드는지 듣는다.",
-          "style": "Solo harpsichord sonata in the style of Domenico Scarlatti, rapid repeated notes, hand crossings, bright Spanish guitar-like figures and crisp articulation. Only one harpsichord is playing. Close-miked recording in a small wooden room. Instrumental, 132 BPM."
+          "style": "Solo harpsichord sonata in the mid-18th-century Iberian court style, one-movement binary form, rapid repeated notes, hand crossings, bright Spanish guitar-like figures and crisp articulation. Only one harpsichord is playing. Close-miked recording in a small wooden room. Instrumental, 132 BPM.",
+          "ko": "곡은 18세기 중엽 이베리아 궁정 양식의 단악장 2부분 형식 하프시코드 독주 소나타이고, 하프시코드 한 대만 연주한다. 연주는 빠른 반복음, 손 교차, 스페인 기타 같은 밝은 음형, 또렷한 아티큘레이션을 들려준다. 녹음은 작은 목조 방에서 마이크를 가까이 댄 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 132 BPM 이다.",
+          "ref": { "title": "Keyboard Sonata in D minor, K. 141", "by": "Domenico Scarlatti" }
         },
         {
           "title": "프랑스 클라브생 style brisé",
           "goal": "겹쳐 울리는 펼침화음과 꾸밈음으로 페달 없이 만드는 울림을 듣는다.",
-          "style": "Solo harpsichord French Baroque piece in the style brisé, gently overlapping broken chords that ring together, elegant ornaments and graceful rubato. Only one harpsichord is playing. Intimate close-miked recording in a natural room. Instrumental, 72 BPM."
+          "style": "Solo harpsichord French Baroque piece in the style brisé, gently overlapping broken chords that ring together, elegant ornaments and graceful rubato. Only one harpsichord is playing. Intimate close-miked recording in a natural room. Instrumental, 72 BPM.",
+          "ko": "곡은 style brisé(화음을 부수어 흩어 치는 류트풍 양식)로 쓴 프랑스 바로크 하프시코드 독주곡이고, 하프시코드 한 대만 연주한다. 연주는 부드럽게 겹쳐 함께 울리는 펼침화음, 우아한 꾸밈음, 품위 있는 rubato를 들려준다. 녹음은 자연스러운 방에서 마이크를 가까이 댄 내밀한 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다.",
+          "ref": { "title": "Pièces de clavecin, 6e Ordre — Les Barricades mystérieuses", "by": "François Couperin" }
         },
         {
           "title": "레지스터 대비",
           "goal": "레지스터를 겹치고 빼는 것만으로 만드는 계단식 강약을 듣는다.",
-          "style": "Solo harpsichord concerto movement played alone, alternating full bright passages with the higher octave register added and soft echo passages on a single thin register, terraced loud and soft. Only one harpsichord is playing. Dry studio recording. Instrumental, 108 BPM."
+          "style": "Solo harpsichord concerto movement played alone, alternating full bright passages with the higher octave register added and soft echo passages on a single thin register, terraced loud and soft. Only one harpsichord is playing. Dry studio recording. Instrumental, 108 BPM.",
+          "ko": "곡은 하프시코드 혼자 연주하는 협주곡 악장이고, 하프시코드 한 대만 연주한다. 연주는 한 옥타브 위 레지스터를 더해 꽉 차고 밝은 악구와 가는 레지스터 하나로 여리게 메아리치는 악구를 번갈아, 계단식으로 크고 여린 대비(terraced dynamics)를 만든다. 녹음은 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 108 BPM 이다.",
+          "ref": { "title": "Italian Concerto in F major, BWV 971 — first movement", "by": "J. S. Bach" }
         },
         {
           "title": "Buff stop 류트 음색",
           "goal": "현에 펠트를 댄 buff stop이 하프시코드를 얼마나 부드럽고 짧게 바꾸는지 듣는다.",
-          "style": "Solo harpsichord with the buff stop engaged throughout, muted, short lute-like notes in a slow, melancholic pavane, gentle and intimate. Only one harpsichord is playing. Close-miked recording, no other instruments. Instrumental, 60 BPM."
+          "style": "Solo harpsichord with the buff stop engaged throughout, muted, short lute-like notes in a slow, melancholic pavane, gentle and intimate. Only one harpsichord is playing. Close-miked recording, no other instruments. Instrumental, 60 BPM.",
+          "ko": "곡은 느리고 우수 어린 하프시코드 독주 파반(pavane)이고, 하프시코드 한 대만 연주한다. 연주는 처음부터 끝까지 buff stop(현에 펠트를 대어 소리를 죽이는 장치)을 건 채 약음된 짧은 류트 같은 음을 부드럽고 내밀하게 이어 간다. 녹음은 마이크를 가까이 댄 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다."
         }
       ]
     },
@@ -1755,7 +1809,9 @@
     "suno": {
       "noun": "celesta",
       "descriptor": "soft, sweet bell-like celesta tone with a gentle felt-hammer attack and a short shimmering decay",
+      "descriptorKo": "펠트 해머의 부드러운 어택과 짧게 일렁이며 사라지는 감쇠를 지닌, 여리고 달콤한 종소리 같은 첼레스타 음색",
       "loop": "repeating twinkling arpeggio figure in the high register",
+      "loopKo": "고음역에서 반짝이며 반복하는 아르페지오 음형",
       "excludeAdd": [
         "glockenspiel",
         "string section",
@@ -1768,22 +1824,29 @@
         {
           "title": "사탕 요정의 춤",
           "goal": "첼레스타를 대표하는 중고음역의 맑은 스타카토 선율을 듣는다.",
-          "style": "Solo celesta in the style of Tchaikovsky's Sugar Plum Fairy, a mysterious, delicate staccato melody in the middle-high register with soft sustained chords, sweet and magical. Only one celesta is playing. Close-miked orchestral studio recording, no orchestra. Instrumental, 72 BPM."
+          "style": "Solo celesta in the style of a late 19th-century Russian ballet fairy dance, a mysterious, delicate staccato melody in the middle-high register with soft sustained chords, sweet and magical. Only one celesta is playing. Close-miked orchestral studio recording, no orchestra. Instrumental, 72 BPM.",
+          "ko": "곡은 19세기 말 러시아 발레의 요정 춤 양식으로 연주하는 첼레스타 독주이고, 첼레스타 한 대만 연주한다. 연주는 중고음역의 신비롭고 섬세한 staccato 선율에 부드럽게 지속하는 화음을 받쳐 달콤하고 마법 같은 분위기를 만든다. 녹음은 마이크를 가까이 댄 오케스트라 스튜디오 녹음이지만 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다.",
+          "ref": { "title": "The Nutcracker, Op. 71 — Dance of the Sugar Plum Fairy", "by": "Pyotr Ilyich Tchaikovsky" }
         },
         {
           "title": "영화 속 마법 아르페지오",
           "goal": "반복 아르페지오와 페달 잔향이 만드는 영화 음악식 마법의 분위기를 듣는다.",
-          "style": "Solo celesta cinematic ostinato, a mysterious minor-key arpeggio in waltz time repeated with subtle variations, twinkling and enchanting, light sustain pedal shimmer. Only one celesta is playing. Close-miked studio recording, no strings, no orchestra. Instrumental, 90 BPM."
+          "style": "Solo celesta cinematic ostinato, a mysterious minor-key arpeggio in waltz time repeated with subtle variations, twinkling and enchanting, light sustain pedal shimmer. Only one celesta is playing. Close-miked studio recording, no strings, no orchestra. Instrumental, 90 BPM.",
+          "ko": "곡은 영화음악풍 첼레스타 독주 오스티나토이고, 첼레스타 한 대만 연주한다. 연주는 왈츠 박자의 신비로운 단조 아르페지오를 미묘하게 변주하며 되풀이하고, 서스테인 페달로 가볍게 일렁이는 울림을 더해 반짝이고 매혹적으로 들린다. 녹음은 마이크를 가까이 댄 스튜디오 녹음이고 현악기와 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 90 BPM 이다.",
+          "ref": { "title": "Hedwig's Theme (Harry Potter, 2001)", "by": "John Williams" }
         },
         {
           "title": "오르골 자장가",
           "goal": "여린 셈여림과 짧은 감쇠로 첼레스타의 섬세한 소리를 가까이 듣는다.",
-          "style": "Solo celesta lullaby, a simple music-box-like melody and soft chords in a slow waltz, very gentle dynamics and short bell-like decay. Only one celesta is playing. Intimate dry recording, no other instruments. Instrumental, 66 BPM."
+          "style": "Solo celesta lullaby, a simple music-box-like melody and soft chords in a slow waltz, very gentle dynamics and short bell-like decay. Only one celesta is playing. Intimate dry recording, no other instruments. Instrumental, 66 BPM.",
+          "ko": "곡은 첼레스타 독주 자장가이고, 첼레스타 한 대만 연주한다. 연주는 느린 왈츠 위에 오르골 같은 단순한 선율과 부드러운 화음을 얹고, 아주 여린 셈여림과 짧은 종소리 같은 감쇠를 들려준다. 녹음은 내밀하고 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다."
         },
         {
           "title": "현대 음악의 색채",
           "goal": "글리산도·트레몰로·아르페지오로 첼레스타 전 음역의 색채를 탐색한다.",
-          "style": "Solo celesta contemporary piece in the style of Bartók, rippling arpeggios, quick glissandos and shimmering tremolos across the full range, mysterious and nocturnal. Only one celesta is playing. Dry close-miked recording. Instrumental, slow free tempo around 60 BPM."
+          "style": "Solo celesta contemporary piece in the 1930s Hungarian night-music style, rippling arpeggios, quick glissandos and shimmering tremolos across the full range, mysterious and nocturnal. Only one celesta is playing. Dry close-miked recording. Instrumental, slow free tempo around 60 BPM.",
+          "ko": "곡은 1930년대 헝가리의 night music(밤의 자연 소리를 그리는 음악) 양식으로 쓴 현대음악 첼레스타 독주곡이고, 첼레스타 한 대만 연주한다. 연주는 전 음역에 걸쳐 물결치는 아르페지오, 빠른 glissando, 일렁이는 tremolo를 펼쳐 신비롭고 밤의 분위기를 자아낸다. 녹음은 마이크를 가까이 댄 건조한 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 안팎에서 느리고 자유롭게 움직인다.",
+          "ref": { "title": "Music for Strings, Percussion and Celesta, Sz. 106 — III. Adagio", "by": "Béla Bartók" }
         }
       ]
     },
@@ -1972,7 +2035,9 @@
     "suno": {
       "noun": "clavinet",
       "descriptor": "snappy, funky Hohner clavinet tone with a sharp percussive attack and a dry, nasal, guitar-like twang",
+      "descriptorKo": "날카롭고 타악기 같은 어택과 건조하고 비음 섞인 기타 같은 퉁김을 지닌, 톡톡 튀고 펑키한 Hohner 클라비넷 음색",
       "loop": "repeating syncopated sixteenth-note funk riff",
+      "loopKo": "당김음을 넣어 16분음표로 반복하는 펑크 리프",
       "excludeAdd": [
         "electric guitar",
         "bass guitar"
@@ -1984,22 +2049,28 @@
         {
           "title": "Superstition식 맞물림",
           "goal": "두 손이 엇갈려 만드는 16분음표 그루브와 강약 대비를 듣는다.",
-          "style": "Solo clavinet funk in the style of Stevie Wonder, an interlocking two-handed sixteenth-note riff with snapping accents and soft ghost notes, tight and syncopated. Only one clavinet is playing. Dry, close studio recording, no drums, no bass. Instrumental, 100 BPM."
+          "style": "Solo clavinet funk in the early-1970s soul style, an interlocking two-handed sixteenth-note riff with snapping accents and soft ghost notes, tight and syncopated. Only one clavinet is playing. Dry, close studio recording, no drums, no bass. Instrumental, 100 BPM.",
+          "ko": "곡은 1970년대 초 소울 양식의 클라비넷 독주 펑크이고, 클라비넷 한 대만 연주한다. 연주는 두 손이 맞물려 만드는 16분음표 리프에 톡 끊어 치는 악센트와 여린 ghost note를 섞어 타이트하고 당김음 가득한 그루브를 만든다. 녹음은 가까이서 담은 건조한 스튜디오 녹음이고 드럼과 베이스는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다.",
+          "ref": { "title": "Superstition (album Talking Book, 1972)", "by": "Stevie Wonder" }
         },
         {
           "title": "Wah-wah 리드",
           "goal": "wah 페달이 클라비넷을 말하는 듯한 리드 악기로 바꾸는 소리를 듣는다.",
-          "style": "Solo clavinet through a wah-wah pedal, a talking, squelchy funk lead with syncopated phrases and grace-note slides, greasy and expressive. Only one clavinet is playing. Dry 1970s-style studio recording, no band. Instrumental, 108 BPM."
+          "style": "Solo clavinet through a wah-wah pedal, a talking, squelchy funk lead with syncopated phrases and grace-note slides, greasy and expressive. Only one clavinet is playing. Dry 1970s-style studio recording, no band. Instrumental, 108 BPM.",
+          "ko": "곡은 wah-wah 페달을 거친 클라비넷 독주이고, 클라비넷 한 대만 연주한다. 연주는 말하는 듯 질척하게 꿀렁이는 펑크 리드로, 당김음 악구와 꾸밈음 슬라이드를 섞어 끈적하고 표현력 있게 들린다. 녹음은 1970년대풍 건조한 스튜디오 녹음이고 밴드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 108 BPM 이다.",
+          "ref": { "title": "Higher Ground (album Innervisions, 1973)", "by": "Stevie Wonder" }
         },
         {
           "title": "뮤트 피치카토 그루브",
           "goal": "mute를 건 클라비넷의 짧고 둔탁한 소리가 만드는 리듬을 듣는다.",
-          "style": "Solo clavinet with the mute engaged, short, dull, plucky notes in a bouncing reggae-funk pattern, dry and percussive. Only one clavinet is playing. Close-miked dry recording, no other instruments. Instrumental, 92 BPM."
+          "style": "Solo clavinet with the mute engaged, short, dull, plucky notes in a bouncing reggae-funk pattern, dry and percussive. Only one clavinet is playing. Close-miked dry recording, no other instruments. Instrumental, 92 BPM.",
+          "ko": "곡은 mute 장치를 건 클라비넷 독주이고, 클라비넷 한 대만 연주한다. 연주는 짧고 둔탁하게 뜯기는 음으로 통통 튀는 레게 펑크 패턴을 만들어 건조하고 타악기적으로 울린다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 92 BPM 이다."
         },
         {
           "title": "페이저 소울 슬로 잼",
           "goal": "느린 템포에서 phaser와 여유 있는 스탭이 만드는 끈적한 질감을 듣는다.",
-          "style": "Solo clavinet slow soul jam through a swirling phaser, laid-back chord stabs and bluesy licks with lots of space, warm and greasy. Only one clavinet is playing. Vintage analog studio recording, no drums. Instrumental, 78 BPM."
+          "style": "Solo clavinet slow soul jam through a swirling phaser, laid-back chord stabs and bluesy licks with lots of space, warm and greasy. Only one clavinet is playing. Vintage analog studio recording, no drums. Instrumental, 78 BPM.",
+          "ko": "곡은 소용돌이치는 phaser를 거친 클라비넷 독주 슬로 소울 잼이고, 클라비넷 한 대만 연주한다. 연주는 느긋한 화음 스탭과 블루스풍 lick 사이에 여백을 넉넉히 두어 따뜻하고 끈적하게 들린다. 녹음은 빈티지 아날로그 스튜디오 녹음이고 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 78 BPM 이다."
         }
       ]
     },
@@ -2224,7 +2295,9 @@
     "suno": {
       "noun": "accordion",
       "descriptor": "warm, reedy accordion tone with breathing bellows dynamics and a wavering musette shimmer",
+      "descriptorKo": "바람통이 숨 쉬듯 만드는 셈여림과 물결치는 musette의 떨림을 지닌, 따뜻하고 리드 소리가 짙은 아코디언 음색",
       "loop": "repeating waltz pattern of left-hand bass and chords under a simple melody",
+      "loopKo": "단순한 선율 아래에서 왼손 베이스와 화음으로 반복하는 왈츠 패턴",
       "excludeAdd": [
         "violin",
         "guitar"
@@ -2236,22 +2309,29 @@
         {
           "title": "파리 musette 왈츠",
           "goal": "musette 레지스터의 물결치는 떨림과 빠른 꾸밈음을 왈츠 맥락에서 듣는다.",
-          "style": "Solo accordion Parisian musette waltz, wet detuned musette register, swinging melody with quick grace notes, left-hand bass and chord accompaniment, nostalgic cafe mood. Only one accordion is playing. Close-miked recording, no guitar, no violin. Instrumental, fast waltz at 160 BPM."
+          "style": "Solo accordion Parisian musette waltz, wet detuned musette register, swinging melody with quick grace notes, left-hand bass and chord accompaniment, nostalgic cafe mood. Only one accordion is playing. Close-miked recording, no guitar, no violin. Instrumental, fast waltz at 160 BPM.",
+          "ko": "곡은 파리풍 musette 왈츠를 연주하는 아코디언 독주이고, 아코디언 한 대만 연주한다. 연주는 음정을 살짝 어긋나게 겹쳐 촉촉하게 떨리는 musette 레지스터로 빠른 꾸밈음을 곁들인 스윙 선율과 왼손 베이스·화음 반주를 함께 들려주며, 향수 어린 카페 분위기를 낸다. 녹음은 마이크를 가까이 댄 녹음이고 기타와 바이올린은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 160 BPM 의 빠른 왈츠다.",
+          "ref": { "title": "Indifférence", "by": "Tony Murena & Joseph Colombo" }
         },
         {
           "title": "탱고 바람통 강세",
           "goal": "떨림 없는 레지스터와 바람통 강세가 만드는 탱고의 날카로운 긴장을 듣는다.",
-          "style": "Solo accordion tango, dry single-reed register, sharp staccato chords, punchy bellows accents and dramatic swells, dark and passionate. Only one accordion is playing. Dry studio recording, no strings, no piano. Instrumental, 116 BPM."
+          "style": "Solo accordion tango, dry single-reed register, sharp staccato chords, punchy bellows accents and dramatic swells, dark and passionate. Only one accordion is playing. Dry studio recording, no strings, no piano. Instrumental, 116 BPM.",
+          "ko": "곡은 아코디언 독주 탱고이고, 아코디언 한 대만 연주한다. 연주는 건조한 단일 리드 레지스터로 날카로운 staccato 화음, 바람통으로 찍는 펀치감 있는 악센트, 극적으로 부풀어 오르는 셈여림을 들려주며 어둡고 정열적이다. 녹음은 건조한 스튜디오 녹음이고 현악기와 피아노는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 116 BPM 이다.",
+          "ref": { "title": "Libertango (1974)", "by": "Astor Piazzolla" }
         },
         {
           "title": "Bellows shake와 숨 쉬는 화음",
           "goal": "바람통만으로 만드는 셈여림, 떨림, 방향 전환의 숨을 집중해서 듣는다.",
-          "style": "Solo accordion study of bellows technique, long chords that swell and fade with the bellows, rapid rhythmic bellows shakes and soft breathing pauses at each change of direction. Only one accordion is playing. Close-miked, dry recording. Instrumental, 80 BPM."
+          "style": "Solo accordion study of bellows technique, long chords that swell and fade with the bellows, rapid rhythmic bellows shakes and soft breathing pauses at each change of direction. Only one accordion is playing. Close-miked, dry recording. Instrumental, 80 BPM.",
+          "ko": "곡은 바람통 기법을 탐구하는 아코디언 독주 연습곡(study)이고, 아코디언 한 대만 연주한다. 연주는 바람통으로 부풀렸다 잦아들게 하는 긴 화음, 빠르고 리드미컬한 bellows shake(바람통을 빠르게 흔들어 소리를 떠는 주법), 바람통 방향이 바뀔 때마다 숨 쉬듯 두는 부드러운 쉼을 들려준다. 녹음은 마이크를 가까이 댄 건조한 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 80 BPM 이다."
         },
         {
           "title": "폴카 축제",
           "goal": "왼손 oom-pah 반주와 밝은 오른손 선율이 혼자 만드는 춤곡을 듣는다.",
-          "style": "Solo accordion polka, fast bouncing oom-pah left hand and a bright, cheerful right-hand melody with trills, festive Central European folk style. Only one accordion is playing. Dry studio recording, no tuba, no drums. Instrumental, 120 BPM."
+          "style": "Solo accordion polka, fast bouncing oom-pah left hand and a bright, cheerful right-hand melody with trills, festive Central European folk style. Only one accordion is playing. Dry studio recording, no tuba, no drums. Instrumental, 120 BPM.",
+          "ko": "곡은 중부 유럽 민속 양식의 축제풍 아코디언 독주 폴카이고, 아코디언 한 대만 연주한다. 연주는 빠르게 통통 튀는 왼손 oom-pah 반주 위로 trill을 섞은 밝고 경쾌한 오른손 선율을 들려준다. 녹음은 건조한 스튜디오 녹음이고 튜바와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Škoda lásky (Beer Barrel Polka, 1927)", "by": "Jaromír Vejvoda" }
         }
       ]
     },

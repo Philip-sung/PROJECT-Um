@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { z } from 'zod';
@@ -11,11 +12,14 @@ import {
   type LogicSnapshot,
 } from '../shared/schema';
 import { noteToMidi } from '../shared/notes';
+import { StyleLessonFileSchema, StyleUnitFileSchema, type StyleLesson, type StyleUnit } from '../shared/styles';
 
 export interface Catalog {
   families: Family[];
   instruments: Instrument[];
   curriculum: CurriculumStage[];
+  units: StyleUnit[];
+  lessons: StyleLesson[];
 }
 
 async function readJson(file: string): Promise<unknown> {
@@ -41,12 +45,37 @@ export async function loadCatalog(dir: string): Promise<Catalog> {
     if (parsed.success) instruments.push(...parsed.data);
     else errors.push(formatZodError(`instruments/${f}`, parsed.error));
   }
+
+  // 양식 스터디: styles/units.json 이 단원, 나머지 styles/*.json 은 레슨 묶음이다
+  const stylesDir = join(dir, 'styles');
+  let units: StyleUnit[] = [];
+  const lessons: StyleLesson[] = [];
+  if (existsSync(stylesDir)) {
+    const parsedUnits = StyleUnitFileSchema.safeParse(await readJson(join(stylesDir, 'units.json')));
+    if (parsedUnits.success) units = parsedUnits.data;
+    else errors.push(formatZodError('styles/units.json', parsedUnits.error));
+    const lessonFiles = (await readdir(stylesDir)).filter((f) => f.endsWith('.json') && f !== 'units.json').sort();
+    for (const f of lessonFiles) {
+      const parsed = StyleLessonFileSchema.safeParse(await readJson(join(stylesDir, f)));
+      if (parsed.success) lessons.push(...parsed.data);
+      else errors.push(formatZodError(`styles/${f}`, parsed.error));
+    }
+  }
+
   if (errors.length > 0 || !families.success || !curriculum.success) {
     throw new Error(`카탈로그 스키마 오류\n${errors.join('\n')}`);
   }
   const familyOrder = new Map(families.data.map((f) => [f.id, f.order]));
   instruments.sort((a, b) => (familyOrder.get(a.family) ?? 99) - (familyOrder.get(b.family) ?? 99));
-  return { families: [...families.data].sort((a, b) => a.order - b.order), instruments, curriculum: curriculum.data };
+  const unitOrder = new Map(units.map((u) => [u.id, u.order]));
+  lessons.sort((a, b) => (unitOrder.get(a.unit) ?? 999) - (unitOrder.get(b.unit) ?? 999) || a.order - b.order);
+  return {
+    families: [...families.data].sort((a, b) => a.order - b.order),
+    instruments,
+    curriculum: curriculum.data,
+    units: [...units].sort((a, b) => a.order - b.order),
+    lessons,
+  };
 }
 
 export interface Issue {
@@ -56,7 +85,7 @@ export interface Issue {
 }
 
 /** 스키마로 잡을 수 없는 의미 검증: 참조 무결성, 음이름↔MIDI 번호 일치, Logic 패치 경로 존재. */
-export function checkCatalog(cat: Catalog, logic: LogicSnapshot | null): Issue[] {
+export function checkCatalog(cat: Catalog, logic: LogicSnapshot | null, docs?: Map<string, Set<string>>): Issue[] {
   const issues: Issue[] = [];
   const err = (where: string, message: string) => issues.push({ level: 'error', where, message });
   const warn = (where: string, message: string) => issues.push({ level: 'warn', where, message });
@@ -115,6 +144,39 @@ export function checkCatalog(cat: Catalog, logic: LogicSnapshot | null): Issue[]
 
   for (const s of cat.curriculum) {
     for (const id of s.instruments) if (!ids.has(id)) warn(`curriculum ${s.stage}`, `악기 "${id}" 아직 없음`);
+  }
+
+  // ── 양식 스터디 ──
+  const unitIds = new Set<string>();
+  for (const u of cat.units) {
+    if (unitIds.has(u.id)) err(`unit ${u.id}`, '중복 단원 id');
+    unitIds.add(u.id);
+  }
+  const lessonIds = new Set<string>();
+  for (const l of cat.lessons) {
+    if (lessonIds.has(l.id)) err(`lesson ${l.id}`, '중복 레슨 id');
+    lessonIds.add(l.id);
+  }
+  for (const l of cat.lessons) {
+    const w = `lesson ${l.id}`;
+    if (!unitIds.has(l.unit)) err(w, `알 수 없는 단원 "${l.unit}"`);
+    for (const id of l.instruments) if (!ids.has(id)) err(w, `instruments 의 "${id}" 존재하지 않는 악기`);
+    for (const s of l.showcase) if (!ids.has(s.instrument)) err(w, `showcase 의 "${s.instrument}" 존재하지 않는 악기`);
+    if (l.contact && !lessonIds.has(l.contact)) err(w, `contact "${l.contact}" 존재하지 않는 레슨`);
+    const promptIds = new Set<string>();
+    for (const p of l.prompts) {
+      if (promptIds.has(p.id)) err(w, `프롬프트 id 중복 "${p.id}"`);
+      promptIds.add(p.id);
+      if (p.instrument && !ids.has(p.instrument)) err(w, `프롬프트 "${p.id}" 의 instrument "${p.instrument}" 존재하지 않는 악기`);
+      if (!p.instrumental && p.lyrics.trim().length === 0) warn(w, `프롬프트 "${p.id}" 는 성악인데 Lyrics 가 비어 있음`);
+    }
+    if (docs) {
+      for (const d of l.docs) {
+        const sections = docs.get(d.file);
+        if (!sections) err(w, `근거 문서 "${d.file}" 없음`);
+        else if (!sections.has(d.section)) err(w, `근거 문서 "${d.file}" 에 절 "${d.section}" 없음`);
+      }
+    }
   }
   return issues;
 }

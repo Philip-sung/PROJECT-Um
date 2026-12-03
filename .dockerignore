@@ -11,4 +11,5 @@ library
 dist
 *.log
 .git
-docs
+docs/*
+!docs/study

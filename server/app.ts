@@ -21,6 +21,7 @@ import { PatchNoteUpdateSchema, fileUrl, type InstrumentSummary } from '../share
 import { ScoreSchema, isPitched } from '../shared/score';
 import { ProjectIdSchema, ProjectSchema, STAGES, StageIdSchema, stageOf } from '../shared/course';
 import { loadCatalog, type Catalog } from './catalog';
+import { listStudyDocTitles, readDoc, readDocSection } from './docs';
 import { findLogicApp, isInstalled, readSnapshot, scanLogic, writeSnapshot } from './logic';
 import {
   LIB_ROOT,
@@ -167,6 +168,18 @@ export function createApp(opts: { password?: string } = {}): express.Express {
   // ── catalog ──────────────────────────────────────────────
   app.get('/api/catalog', async (_req, res) => {
     res.json(await getCatalog());
+  });
+
+  // 양식 스터디의 근거 문서 목록, 문서 전체, 또는 레슨이 인용한 절 하나
+  app.get('/api/study-docs', async (_req, res) => {
+    res.json({ docs: await listStudyDocTitles() });
+  });
+  app.get('/api/study-doc', async (req, res) => {
+    const q = z.object({ file: z.string().min(1).max(200), section: z.string().min(1).max(200).optional() }).safeParse(req.query);
+    if (!q.success) throw new HttpError(400, 'file 이 필요하다');
+    const markdown = q.data.section ? await readDocSection(q.data.file, q.data.section) : await readDoc(q.data.file);
+    if (markdown === null) throw new HttpError(404, `${q.data.file}${q.data.section ? ` 에서 "${q.data.section}" 절` : ''}을 찾지 못했다`);
+    res.json({ markdown });
   });
 
   app.get('/api/overview', async (_req, res) => {
