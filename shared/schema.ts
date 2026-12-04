@@ -218,14 +218,14 @@ export const ChecklistIdSchema = z.enum([
 ]);
 export type ChecklistId = z.infer<typeof ChecklistIdSchema>;
 export const CHECKLIST: readonly { id: ChecklistId; label: string; short: string }[] = [
-  { id: 'sounds', label: 'Sounds One Shot으로 단음 어택·잔향 듣기', short: 'Sounds' },
+  { id: 'sounds', label: 'Sounds One Shot으로 음역별 15초 독주 듣기', short: 'Sounds' },
   { id: 'timbre', label: 'T1 기본 음색 정복', short: 'T1 음색' },
   { id: 'register', label: 'T2 음역 정복', short: 'T2 음역' },
   { id: 'articulation', label: 'T3 주법 정복', short: 'T3 주법' },
   { id: 'dynamics', label: 'T4 강약·표현 정복', short: 'T4 강약' },
   { id: 'role', label: 'T5 음악적 역할 정복', short: 'T5 역할' },
   { id: 'chords', label: '코드 랩: 정한 코드 진행으로 Suno 결과를 만들고 코드 유지 확인', short: '코드 랩' },
-  { id: 'logic', label: 'Logic 패치 전부 듣고 느낌 메모', short: 'Logic 패치' },
+  { id: 'logic', label: 'Logic 패치 전부 듣고 느낌 메모, 단음 MIDI로 어택·잔향 듣기', short: 'Logic 패치' },
   { id: 'mine', label: 'MIDI controller로 같은 음형 직접 녹음', short: '내 연주' },
   { id: 'study', label: '스터디 노트 정리', short: '스터디' },
   { id: 'blind', label: '블라인드 테스트로 소리만 듣고 구분', short: '블라인드' },

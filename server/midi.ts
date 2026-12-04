@@ -54,6 +54,25 @@ function melody(ins: Instrument, t: Track): void {
   }
 }
 
+/** 건반을 놓은 뒤의 잔향과 댐퍼 소리까지 들리도록 음마다 길게 쉰다. */
+function single(ins: Instrument, t: Track): void {
+  const { lowMidi, highMidi, sweetLowMidi, sweetHighMidi } = ins.range;
+  const spots: [string, number][] = [
+    ['Lowest note', lowMidi],
+    ['Sweet spot center', Math.round((sweetLowMidi + sweetHighMidi) / 2)],
+    ['Highest note', highMidi],
+  ];
+  let tick = 0;
+  for (const [label, p] of spots) {
+    t.marker(tick, `${label} — held, then released`);
+    t.note(tick, p, PPQ * 8, 90);
+    tick += PPQ * 12;
+    t.marker(tick, `${label} — one short stroke`);
+    t.note(tick, p, PPQ / 4, 90);
+    tick += PPQ * 8;
+  }
+}
+
 function register(ins: Instrument, t: Track): void {
   const { lowMidi, highMidi } = ins.range;
   const tonicPc = lowMidi % 12;
@@ -145,6 +164,14 @@ function drumGroove(t: Track, bars: number, startTick: number): number {
 
 function drumkit(kind: MidiKind, t: Track): void {
   let tick = 0;
+  if (kind === 'single') {
+    for (const [label, p] of [['Kick', GM.kick], ['Snare', GM.snare], ['Floor tom', GM.tomFloor], ['High tom', GM.tomHigh], ['Closed hi-hat', GM.hhClosed], ['Open hi-hat', GM.hhOpen], ['Ride', GM.ride], ['Crash', GM.crash]] as const) {
+      t.marker(tick, `${label} — one hit`);
+      t.note(tick, p, PPQ / 2, 100);
+      tick += PPQ * 8;
+    }
+    return;
+  }
   if (kind === 'register') {
     t.marker(0, 'Kit pieces — low to high');
     for (const p of [GM.kick, GM.tomFloor, GM.tomLow, GM.tomMid, GM.tomHigh, GM.snare, GM.rim, GM.hhPedal, GM.hhClosed, GM.hhOpen, GM.ride, GM.crash]) {
@@ -187,6 +214,14 @@ function drumkit(kind: MidiKind, t: Track): void {
 function unpitched(ins: Instrument, kind: MidiKind, t: Track): void {
   const n = ins.midi.note ?? ins.range.lowMidi;
   let tick = 0;
+  if (kind === 'single') {
+    for (const [label, v] of [['Soft hit', 50], ['Strong hit', 115]] as const) {
+      t.marker(tick, `${label} — let it ring`);
+      t.note(tick, n, PPQ / 2, v);
+      tick += PPQ * 8;
+    }
+    return;
+  }
   if (kind === 'register') {
     t.marker(0, 'Mapped keys — low to high');
     for (let p = ins.range.lowMidi; p <= ins.range.highMidi; p++) {
@@ -214,6 +249,7 @@ export function buildMidi(ins: Instrument, kind: MidiKind, bpm: number): Uint8Ar
   const t = new Track(channel);
   if (ins.midi.kind === 'drumkit') drumkit(kind, t);
   else if (ins.midi.kind === 'unpitched') unpitched(ins, kind, t);
+  else if (kind === 'single') single(ins, t);
   else if (kind === 'melody') melody(ins, t);
   else if (kind === 'register') register(ins, t);
   else if (kind === 'articulation') articulation(ins, t);

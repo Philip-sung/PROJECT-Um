@@ -58,14 +58,14 @@ Suno Pro와 Logic Pro로 악기를 하나씩 정복하는 학습 대시보드다
 
 ▶ 플레이어가 아래 순서대로 데려가 준다. 각 영역에서 할 일은 다음과 같다.
 
-- Sounds: One Shot으로 최저음·중간·최고음 단음을 듣는다. 음 하나의 속성은 곡이 아니라 Sounds 로 듣는다.
+- Sounds: One Shot으로 낮은·가운데·높은 음역의 약 15초 독주를 만들어 음역마다 달라지는 음색을 듣는다. Suno 는 단음을 만들지 않으므로 음 하나의 속성은 Logic 패치 탭의 단음 MIDI 로 듣는다.
 - T1~T5: 탭 맨 위의 "거장 양식"에서 양식 틀을 고르고(추천이 앞에 온다), 먼저 들을 레퍼런스를 들은 뒤 Styles와 Exclude를 복사해 Suno Create의 Advanced(옛 이름 Custom)에서 생성한다.
   - "양식 없이 · 분리 실험"을 고르면 예전의 단음·음계 프롬프트가 나온다. Suno 가 약한 방식이라 비교 기준선으로만 쓴다.
   - 좋은 결과만 내려받아 탭의 "Suno 결과" 칸에 끌어다 놓는다.
   - 내려받지 않은 결과도 Suno URL과 점수를 "생성 기록"에 남긴다.
   - 합격 기준은 총점 20점 이상, 악기 순도 4점 이상이다.
 - MIDI: 탭의 MIDI를 받아 Suno Studio에 올리고 Chat Bar 문장으로 그 음을 그대로 연주하는 스템을 만든다. Studio 없이 빠르게 하려면 Simple 모드에 올린다. 같은 MIDI를 Logic 트랙에 놓고 같은 음형으로 비교한다.
-- Logic 패치: 같은 MIDI로 패치를 바꿔 가며 듣고 bounce를 올리고 느낌을 한 줄로 적는다.
+- Logic 패치: 단음 MIDI로 음 하나의 어택·감쇠·잔향을 듣고, 같은 MIDI로 패치를 바꿔 가며 듣고 bounce를 올리고 느낌을 한 줄로 적는다.
 - 내 연주: 같은 음형을 MIDI controller로 직접 쳐서 녹음하고 "내 녹음" 칸에 올린다.
 - 코드 랩: 진행을 정해 Suno에 세 갈래로 보내고, 결과마다 코드 유지 점수를 남긴다.
 - 스터디: 노트 템플릿을 자기 말로 채운다.
@@ -276,7 +276,7 @@ PROJECT-Tsavar 와 같은 단일 이미지 구조다. Express 한 프로세스�
   - Advanced Options: Exclude, Weirdness(50% 가 보통), Style Influence, Variety(v6), Max Mode, Duration 슬라이더(최대 8분)가 있다.
   - 양식 재현 권장값: Variety 끔, Styles 칸의 마술봉(Style Augmentation) 쓰지 않음, Style Influence 는 Strong 쪽, Weirdness 30~50%, Duration 1분 30초~2분 30초.
 - 산출물: Create 한 번에 2곡, 10 크레딧. 길이를 정하지 않으면 보통 2~4분이 나온다(비공식 관측).
-- Sounds: Create 화면 맨 위의 Sounds. Type(One Shot · Loop), BPM, Key 칸이 있고 길이 칸은 없어 문장에 초 수나 마디 수를 적는다. 한 번에 샘플 2개가 나온다. 원샷은 2초 안팎으로 짧게 나오는 경향이 있다(비공식). 휴대폰 앱 지원은 공식 안내에 없다.
+- Sounds: Create 화면 맨 위의 Sounds. Type(One Shot · Loop), BPM, Key 칸이 있고 길이 칸은 없어 문장에 초 수나 마디 수를 적는다. 한 번에 샘플 2개가 나온다. 원샷도 단음이 아니라 약 15초짜리 짧은 트랙이 나온다(사용자 실측, 2026-12-04). Suno 가 만드는 가장 작은 단위는 약 15초 독주 선율로 보인다. 휴대폰 앱 지원은 공식 안내에 없다.
 - Studio: Premier 에서 쓴다. 화면 폭 768px 이상(PC·태블릿) 전용이고 Chrome 을 권한다. MIDI 클립을 프롬프트로 써서 그 음을 연주하는 오디오 스템을 만든다. Split Stems 는 스템당 10 크레딧(Advanced Split 은 Premier 전용), Get MIDI 는 10 크레딧이다. Studio 안에서 받는 파일은 다운로드 한도에 세지 않는다.
 - MIDI 업로드(Create): 데스크톱 웹의 Simple 모드에서 된다. 공식 문서는 Simple 만 설명한다.
 - 휴대폰 앱(안드로이드): 하단 가운데 Create, 오른쪽 위 Custom 에서 Styles · Advanced options · Instrumental 을 쓴다. 파일 업로드 · 다운로드 위치는 공식 안내에 없다. 그래서 받은 파일은 PC 에서 올리고, 휴대폰에서는 곡의 공유 메뉴에서 링크를 복사해 남긴다.

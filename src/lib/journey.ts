@@ -47,14 +47,14 @@ interface InstrumentStepDef {
 
 const INSTRUMENT_STEPS: readonly InstrumentStepDef[] = [
   { id: 'overview', label: '개요', tab: 'overview', hint: '발음 원리·음역·음색·헷갈리는 악기 구분법을 읽고, 참고 감상을 한 곡 듣는다.' },
-  { id: 'sounds', label: 'Sounds', tab: 'sounds', item: 'sounds', hint: 'One Shot으로 최저음·가운데·최고음 단음을 만들어 어택과 잔향을 듣는다.' },
+  { id: 'sounds', label: 'Sounds', tab: 'sounds', item: 'sounds', hint: 'One Shot으로 낮은·가운데·높은 음역의 15초 독주를 만들어 음역마다 달라지는 음색을 듣는다.' },
   { id: 't1', label: 'T1 음색', tab: 't1', item: 'timbre', hint: 'Style과 Exclude를 복사해 Suno에서 생성하고, 결과를 듣고 25점 평가를 남긴다.' },
   { id: 't2', label: 'T2 음역', tab: 't2', item: 'register', hint: '저·중·고 음역 프롬프트로 생성해 음역마다 음색이 어떻게 바뀌는지 듣는다.' },
   { id: 't3', label: 'T3 주법', tab: 't3', item: 'articulation', hint: '주법을 하나씩 골라 생성하고, 같은 주법을 Logic Articulation Set으로도 들어 본다.' },
   { id: 't4', label: 'T4 강약', tab: 't4', item: 'dynamics', hint: '셈여림 프롬프트와 강약 램프 MIDI로 세기에 따른 음색 변화를 듣는다.' },
   { id: 't5', label: 'T5 역할', tab: 't5', item: 'role', hint: '역할을 하나씩 골라 생성하고, 편곡 안에서 이 악기가 무엇을 맡는지 익힌다.' },
   { id: 'chords', label: '코드 랩', tab: 'chords', item: 'chords', hint: '코드 진행과 BPM을 정해 미리 듣고, MIDI·가이드 WAV로 Suno에 보내 코드가 지켜지는지 평가한다.' },
-  { id: 'logic', label: 'Logic 패치', tab: 'logic', item: 'logic', hint: '같은 MIDI로 패치를 바꿔 가며 듣고, 패치마다 느낌을 한 줄씩 적는다.', where: 'mac' },
+  { id: 'logic', label: 'Logic 패치', tab: 'logic', item: 'logic', hint: '단음 MIDI로 음 하나의 어택과 잔향을 듣고, 같은 MIDI로 패치를 바꿔 가며 패치마다 느낌을 한 줄씩 적는다.', where: 'mac' },
   { id: 'mine', label: '내 연주', tab: 'mine', item: 'mine', hint: 'MIDI controller로 같은 음형을 직접 쳐서 녹음하고 올린다.', where: 'mac' },
   { id: 'study', label: '스터디', tab: 'study', item: 'study', hint: '노트 템플릿을 자기 말로 채운다.' },
   { id: 'blind', label: '블라인드', tab: 'blind', item: 'blind', hint: '이 군의 오디오로 블라인드 테스트를 풀어 소리만으로 구분해 본다.' },

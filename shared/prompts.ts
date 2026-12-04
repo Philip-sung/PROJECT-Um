@@ -298,20 +298,7 @@ export function buildTestPrompt(ins: Instrument, all: Instrument[], test: TestId
   };
 }
 
-/**
- * Sounds 에는 길이 칸이 없어 공식 안내대로 문장에 초 수를 적는다. 감쇠가 긴 악기일수록 여운까지 담기게 길게 잡는다.
- * 원샷은 짧게 잘려 나오는 경향이 있어(비공식 관측) 지속음 악기도 3초 아래로 내리지 않는다.
- */
-const ONE_SHOT_SECONDS_BY_FAMILY: Record<string, number> = {
-  strings: 3, woodwinds: 3, brass: 3, keys: 4, plucked: 4, bass: 3, mallets: 5, percussion: 2, world: 4, electronic: 3,
-};
-const ONE_SHOT_SECONDS_BY_ID: Record<string, number> = {
-  piano: 5, harp: 5, timpani: 4, taiko: 3, vibraphone: 6, 'tubular-bells': 6, celesta: 4, 'singing-bowls': 8, gamelan: 6, 'pipe-organ': 4, santoor: 5, koto: 5, gayageum: 5, guzheng: 5,
-};
-
-export function oneShotSeconds(ins: Instrument): number {
-  return ONE_SHOT_SECONDS_BY_ID[ins.id] ?? ONE_SHOT_SECONDS_BY_FAMILY[ins.family] ?? 3;
-}
+export type SoundsRegister = RegisterBand['id'];
 
 export interface SoundsPrompt {
   text: string;
@@ -328,19 +315,27 @@ function keyKoLabel(key: string): string {
   return key.replace(/ major$/, ' 장조').replace(/ minor$/, ' 단조');
 }
 
-export function buildSoundsPrompt(ins: Instrument, kind: 'oneShot' | 'loop', opts: { bpm: number; midi: number; key: string }): SoundsPrompt {
+/**
+ * Suno 는 약 15초 독주 선율보다 작은 단위를 만들지 않아서 One Shot 도 단음이 아니라 15초 독주로 요청한다.
+ * 문장 속 음 이름이 지켜진다는 근거가 없어 음역은 낱말로만 적는다.
+ */
+export function buildSoundsPrompt(ins: Instrument, kind: 'oneShot' | 'loop', opts: { bpm: number; register: SoundsRegister; key: string }): SoundsPrompt {
   const n = ins.suno.noun;
   const pitched = ins.midi.kind === 'pitched';
   if (kind === 'oneShot') {
-    const secs = oneShotSeconds(ins);
-    const note = midiToNote(opts.midi);
-    const pitch = pitched ? ` at ${note}` : '';
-    const what = pitched ? `one single ${n} note${pitch}` : `a single ${n} hit`;
+    if (!pitched) {
+      return {
+        text: `A 15 second long one-shot of a solo ${n} playing a few sparse single hits, each allowed to sound and fade away completely before the next, with silence in between: ${ins.suno.descriptor}, dry studio recording, no other instruments.`,
+        ko: `${ins.nameKo} 독주로 드문드문 친 단발 타격 몇 개를 15초 길이의 원샷으로 요청한다. 타격마다 소리가 끝까지 사라지게 두고 다음 타격 전에 침묵을 둔다. 음색은 ${descriptorKo(ins)}. 건조한 스튜디오 녹음에 다른 악기는 넣지 않는다.`,
+        type: 'One Shot',
+      };
+    }
+    const word = REGISTER_WORD[opts.register];
     return {
-      text: `A ${secs} second long one-shot of ${what}: ${ins.suno.descriptor}, natural attack with the full decay and release, dry studio recording, no other instruments.`,
-      ko: `${ins.nameKo} ${pitched ? `단음 하나(${note})` : '단발 타격 하나'}를 ${secs}초 길이의 원샷으로 요청한다. 음색은 ${descriptorKo(ins)}. 자연스러운 어택과 끝까지 이어지는 감쇠·여운을 살리고, 건조한 스튜디오 녹음에 다른 악기는 넣지 않는다.`,
+      text: `A 15 second long one-shot of a solo ${n} playing a few slow, sparse notes in its ${word.en} register, each allowed to sound and fade away completely before the next, with silence in between: ${ins.suno.descriptor}, ${opts.key}, dry studio recording, no other instruments.`,
+      ko: `${ins.nameKo} 독주로 ${word.ko} 음역에서 느리게 드문드문 낸 음 몇 개를 15초 길이의 원샷으로 요청한다. 음마다 소리가 끝까지 사라지게 두고 다음 음 전에 침묵을 둔다. 음색은 ${descriptorKo(ins)}. ${keyKoLabel(opts.key)}, 건조한 스튜디오 녹음, 다른 악기 없음.`,
       type: 'One Shot',
-      key: pitched ? `${note.replace(/-?\d+$/, '')} major` : undefined,
+      key: opts.key,
     };
   }
   const loopKo = ins.suno.loopKo ?? ins.suno.loop;

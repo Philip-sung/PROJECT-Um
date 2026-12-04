@@ -81,12 +81,12 @@
       },
       {
         "id": "pyeongyeong-stroke",
-        "title": "편경 한 번 (Sounds One Shot): 흔들리지 않는 돌의 음높이",
+        "title": "편경 몇 번 (Sounds One Shot): 흔들리지 않는 돌의 음높이",
         "mode": "oneshot",
         "instrument": "gayageum",
         "key": "Eb major",
-        "style": "A 4 second long one-shot of a single stroke on a Korean pyeongyeong stone chime: one L-shaped slab of stone hung in a wooden frame, struck once with a horn-headed mallet, a hard, clean attack, then a clear, glassy ringing tone at a fixed, steady pitch near E-flat that never bends or wavers, faint inharmonic overtones fading away, quiet open-air courtyard, no other instruments.",
-        "ko": "편경 단발 타격 하나를 4초 길이의 원샷으로 요청한다. 나무 틀에 매단 ㄱ자 모양 돌 한 장을 뿔로 만든 채(각퇴)로 한 번 쳐서 단단하고 깨끗한 attack 을 내고, 이어 E♭ 근처의 고정된 음높이로 맑게 울리되 음높이가 휘거나 흔들리지 않게 한다. 정수배에 놓이지 않는 희미한 부분음이 함께 사라지게 하고, 조용한 야외 마당의 공기 속에서 녹음하며, 다른 악기는 넣지 않는다."
+        "style": "A 15 second long one-shot of a solo Korean pyeongyeong stone chime: one L-shaped slab of stone hung in a wooden frame, struck a few times, slowly and far apart, with a horn-headed mallet, each stroke a hard, clean attack, then a clear, glassy ringing tone at a fixed, steady pitch near E-flat that never bends or wavers, faint inharmonic overtones fading away before the next stroke, quiet open-air courtyard, no other instruments.",
+        "ko": "편경 독주를 15초 길이의 원샷으로 요청한다. 나무 틀에 매단 ㄱ자 모양 돌 한 장을 뿔로 만든 채(각퇴)로 몇 번 천천히 멀찍이 떨어뜨려 친다. 칠 때마다 단단하고 깨끗한 attack 을 내고, 이어 E♭ 근처의 고정된 음높이로 맑게 울리되 음높이가 휘거나 흔들리지 않게 한다. 정수배에 놓이지 않는 희미한 부분음이 다음 타격 전에 사라지게 하고, 조용한 야외 마당의 공기 속에서 녹음하며, 다른 악기는 넣지 않는다."
       }
     ]
   },
@@ -426,12 +426,12 @@
       },
       {
         "id": "sho-aitake",
-        "title": "shō 의 aitake 하나 (Sounds One Shot)",
+        "title": "shō 의 aitake 이어 듣기 (Sounds One Shot)",
         "mode": "oneshot",
         "instrument": "koto",
         "key": "E minor",
-        "style": "A 6 second long one-shot of one sustained aitake cluster on a Japanese sho mouth organ: five or six bamboo pipes sounding together as a cluster of seconds, fourths and fifths high in the register, entering softly, then holding a clear, even, shimmering free-reed tone like a band of light, never resolving, and fading, quiet imperial hall air, no other instruments.",
-        "ko": "일본 shō 의 aitake 음 덩어리 하나를 6초 길이의 원샷으로 요청한다. 대나무 관 대여섯 개가 함께 울려 높은 음역에서 2도·4도·5도가 겹친 cluster 를 이루고, 부드럽게 들어와 빛의 띠처럼 맑고 고르게 반짝이는 free reed 소리로 머물다가, 해결하지 않은 채 사라진다. 조용한 궁중 전각의 공기 속에서 녹음하고 다른 악기는 넣지 않는다."
+        "style": "A 15 second long one-shot of a solo Japanese sho mouth organ playing two or three slow aitake clusters in a row: five or six bamboo pipes sounding together as clusters of seconds, fourths and fifths high in the register, each entering softly, holding a clear, even, shimmering free-reed tone like a band of light, never resolving, then shifting quietly to the next, quiet imperial hall air, no other instruments.",
+        "ko": "일본 shō 독주로 aitake 음 덩어리 두세 개를 천천히 이어 부는 15초 길이의 원샷을 요청한다. 대나무 관 대여섯 개가 함께 울려 높은 음역에서 2도·4도·5도가 겹친 cluster 를 이루고, 덩어리마다 부드럽게 들어와 빛의 띠처럼 맑고 고르게 반짝이는 free reed 소리로 머물다가, 해결하지 않은 채 조용히 다음 덩어리로 옮겨 간다. 조용한 궁중 전각의 공기 속에서 녹음하고 다른 악기는 넣지 않는다."
       }
     ]
   },

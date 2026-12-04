@@ -154,8 +154,10 @@ await check('prompts: every T1–T5 prompt has a Korean gloss and fits the 1,000
       }
     }
     for (const kind of ['oneShot', 'loop'] as const) {
-      const s = buildSoundsPrompt(i, kind, { bpm: 90, midi: i.range.sweetLowMidi, key: 'C major' });
-      if (!s.ko || s.text.length > 1000) throw new Error(`${i.id} sounds ${kind}`);
+      for (const register of ['low', 'mid', 'high'] as const) {
+        const s = buildSoundsPrompt(i, kind, { bpm: 90, register, key: 'C major' });
+        if (!s.ko || s.text.length > 1000) throw new Error(`${i.id} sounds ${kind} ${register}`);
+      }
     }
   }
   return `${n} test prompts`;

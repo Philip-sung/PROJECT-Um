@@ -73,12 +73,12 @@
       },
       {
         "id": "timpani-roll-oneshot",
-        "title": "팀파니 롤 하나 (Sounds One Shot)",
+        "title": "팀파니 롤의 부풂과 잦아듦 (Sounds One Shot)",
         "mode": "oneshot",
         "instrument": "timpani",
         "key": "Eb major",
-        "style": "A 6 second long one-shot of a single orchestral timpani roll on the tonic note of a copper kettledrum, played with soft felt mallets in a Classical symphony hall: the roll begins at a whisper, swells evenly to a thunderous fortissimo and dies away again into silence, natural hall reverb, no other instruments.",
-        "ko": "고전주의 교향악 홀에서 부드러운 펠트 말렛으로 구리 케틀드럼의 으뜸음 하나를 굴리는 관현악 팀파니 롤을 6초 길이의 원샷으로 요청한다. 롤은 속삭이듯 시작해 천둥 같은 fortissimo까지 고르게 부풀었다가 다시 침묵으로 잦아든다. 자연스러운 홀 잔향을 살리고 다른 악기는 넣지 않는다."
+        "style": "A 15 second long one-shot of a solo orchestral timpani on the tonic note of a copper kettledrum, played with soft felt mallets in a Classical symphony hall: two separate rolls on the same note, each beginning at a whisper, swelling evenly to a thunderous fortissimo and dying away again into silence, with a moment of silence between them, natural hall reverb, no other instruments.",
+        "ko": "고전주의 교향악 홀에서 부드러운 펠트 말렛으로 구리 케틀드럼의 으뜸음을 굴리는 관현악 팀파니 독주를 15초 길이의 원샷으로 요청한다. 같은 음에서 롤을 두 번 따로 하고, 롤마다 속삭이듯 시작해 천둥 같은 fortissimo까지 고르게 부풀었다가 다시 침묵으로 잦아들며, 두 롤 사이에는 잠깐의 침묵을 둔다. 자연스러운 홀 잔향을 살리고 다른 악기는 넣지 않는다."
       }
     ]
   },

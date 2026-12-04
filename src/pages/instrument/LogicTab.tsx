@@ -73,7 +73,7 @@ export function LogicTab({ ins, data, refresh, prompt }: TabProps) {
         </ul>
       </Section>
 
-      <Section title="비교용 MIDI" sub="같은 MIDI를 패치만 바꿔 가며 재생하면 음색 차이만 남는다. Studio Strings·Studio Horns의 Sustain 셈여림은 Mod Wheel(CC1)로 조절된다.">
+      <Section title="비교용 MIDI" sub="같은 MIDI를 패치만 바꿔 가며 재생하면 음색 차이만 남는다. 음 하나의 어택·감쇠·잔향은 Suno 가 만들지 않으므로 단음 MIDI로 여기서 듣는다. Studio Strings·Studio Horns의 Sustain 셈여림은 Mod Wheel(CC1)로 조절된다.">
         <div className="midi-grid">
           {MIDI_KINDS.map((m) => (
             <a key={m.id} className="midi-card" href={midiUrl(ins.id, m.id, prompt.bpm)} download>
@@ -103,7 +103,7 @@ export function LogicTab({ ins, data, refresh, prompt }: TabProps) {
         />
         <span>
           <strong>Logic 패치 정복</strong>
-          <span className="muted small"> 모든 패치를 같은 MIDI로 듣고, 이름만 보고 소리를 떠올릴 수 있으면 체크한다.</span>
+          <span className="muted small"> 모든 패치를 같은 MIDI로 듣고, 단음 MIDI로 들은 음 하나의 어택과 잔향을 말로 설명할 수 있으며, 이름만 보고 소리를 떠올릴 수 있으면 체크한다.</span>
         </span>
       </label>
     </div>

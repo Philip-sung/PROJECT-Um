@@ -28,8 +28,8 @@ export interface SunoModeInfo {
 }
 
 /**
- * 2026-12-03 에 help.suno.com · suno.com/blog · release notes · 요금표로 확인한 내용.
- * 공식 문서에 없는 수치(Sounds 길이, 일반 곡 길이, Sounds 크레딧)는 비공식 관측이라고 밝혀 둔다.
+ * docs/study/07_Suno_운용_가이드.md 의 기준일에 help.suno.com · suno.com/blog · release notes · 요금표로 확인한 내용.
+ * 공식 문서에 없는 수치(일반 곡 길이, Sounds 크레딧)는 비공식 관측, Sounds 길이는 사용자 실측이라고 밝혀 둔다.
  */
 export const SUNO_MODES: Record<SunoMode, SunoModeInfo> = {
   custom: {
@@ -55,14 +55,14 @@ export const SUNO_MODES: Record<SunoMode, SunoModeInfo> = {
   oneshot: {
     id: 'oneshot',
     label: 'Sounds · One Shot',
-    bestFor: '음 하나, 타격 하나의 어택·감쇠·잔향. 음악 없이 소리 자체를 듣는 단계다.',
-    output: '한 번에 샘플 2개. 길이 칸이 없어서 문장에 "4 second long" 처럼 적는다. 원샷은 2초 안팎으로 짧게 나오는 경향이 있고, 요청한 길이는 보장되지 않는다(비공식 관측).',
+    bestFor: '약 15초 독주로 듣는 악기 소리의 첫인상과 음역별 음색. 음 하나의 어택·감쇠·잔향은 여기서 얻을 수 없고 Logic 의 단음 MIDI 로 듣는다.',
+    output: '한 번에 샘플 2개. 단음 하나가 아니라 약 15초짜리 짧은 트랙이 나온다(사용자 실측). 길이 칸이 없어서 문장에 "15 second long" 처럼 적는다.',
     cost: '공식 표기 없음. 출시 때 샘플 생성당 2 크레딧으로 알려졌다(비공식).',
     where: 'pc',
     steps: [
       'Create 화면 맨 위에서 Sounds 를 고른다(출시 때는 Custom 드롭다운 안에 있었다).',
-      'Type 을 One Shot 으로 둔다. Key 칸은 음높이가 있는 악기면 그 음이 속한 조로 둔다.',
-      'One Shot 원문을 붙여 넣고 생성한다. 너무 짧거나 길면 문장의 초 수를 바꿔 다시 만든다.',
+      'Type 을 One Shot 으로 둔다. Key 칸은 음높이가 있는 악기면 원문에 적힌 조와 똑같이 맞춘다.',
+      'One Shot 원문을 붙여 넣고 생성한다.',
     ],
   },
   loop: {

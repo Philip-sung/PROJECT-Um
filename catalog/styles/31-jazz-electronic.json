@@ -733,12 +733,12 @@
       },
       {
         "id": "singing-bowl-strike",
-        "title": "싱잉볼 한 번 치기: 맥놀이하는 배음 (Sounds One Shot)",
+        "title": "싱잉볼 한두 번 치기: 맥놀이하는 배음 (Sounds One Shot)",
         "mode": "oneshot",
         "instrument": "singing-bowls",
         "key": "D major",
-        "style": "A 10 second long one-shot of a single large metal singing bowl struck once with a soft padded mallet in a quiet room: a gentle, rounded attack, then a long, shimmering sustain in which closely spaced partials beat slowly against each other, so the tone seems to pulse and waver as it fades into silence, natural close recording, no other instruments.",
-        "ko": "고요한 방에서 큰 금속 싱잉볼 하나를 부드럽게 감싼 말렛으로 한 번 친 10초 길이의 원샷을 요청한다. 어택은 여리고 둥글며, 이어지는 길고 반짝이는 지속음 안에서 서로 가까운 높이의 배음들이 천천히 맥놀이해, 소리가 고동치고 일렁이며 침묵 속으로 사라지게 한다. 자연스럽게 가까이 녹음하고, 다른 악기는 넣지 않는다."
+        "style": "A 15 second long one-shot of a solo large metal singing bowl in a quiet room, struck with a soft padded mallet only once or twice and left to ring: a gentle, rounded attack, then a long, shimmering sustain in which closely spaced partials beat slowly against each other, so the tone seems to pulse and waver as it fades into silence, natural close recording, no other instruments.",
+        "ko": "고요한 방에서 큰 금속 싱잉볼 하나를 부드럽게 감싼 말렛으로 한두 번만 치고 울리게 두는 15초 길이의 원샷을 요청한다. 어택은 여리고 둥글며, 이어지는 길고 반짝이는 지속음 안에서 서로 가까운 높이의 배음들이 천천히 맥놀이해, 소리가 고동치고 일렁이며 침묵 속으로 사라지게 한다. 자연스럽게 가까이 녹음하고, 다른 악기는 넣지 않는다."
       }
     ]
   },
