@@ -35,7 +35,7 @@ export const SUNO_MODES: Record<SunoMode, SunoModeInfo> = {
   custom: {
     id: 'custom',
     label: 'Create · Advanced',
-    bestFor: '양식·악구·편성을 갖춘 완성된 곡. 양식 스터디와 T1~T5 의 기본 길이다.',
+    bestFor: '양식·악구·편성을 갖춘 완성된 곡. 다섯 단계의 거장 예시와 기준 프롬프트가 쓰는 기본 길이다.',
     output: '한 번에 2곡. 길이는 Duration 슬라이더로 정하고 최대 8분이다. 슬라이더를 두지 않으면 보통 2~4분이 나온다(비공식 관측).',
     cost: '2곡에 10 크레딧. Max Mode 를 켜면 더 든다.',
     where: 'any',

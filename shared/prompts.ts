@@ -65,9 +65,9 @@ export interface PromptOptions {
   dry: boolean;
   /** 혼동 악기(confusedWith)의 이름을 Exclude에 자동 추가 */
   excludeConfusable: boolean;
-  /** T2: full | low | mid | high */
+  /** 음역 단계: full | low | mid | high */
   register: 'full' | 'low' | 'mid' | 'high';
-  /** T3/T4/T5에서 고른 항목 id. 'tour' 는 전체 순회 */
+  /** 주법·강약·역할의 항목 id. 거장 양식 틀을 씌울 때 비우면 그 양식이 즐겨 쓰는 주법·셈여림·역할을 요구한다 */
   itemId: string;
   /** 거장 양식의 틀. 있으면 분리 실험 대신 그 양식의 완성된 소품으로 요청한다 */
   frame?: { en: string; ko: string } | null;
@@ -257,6 +257,12 @@ function testBody(ins: Instrument, test: TestId, opts: PromptOptions): Bilingual
           };
     }
     case 'articulation': {
+      if (framed && opts.itemId === '') {
+        return {
+          en: `Let the playing techniques this style is known for carry the piece, each one clearly audible on the ${n}.`,
+          ko: '이 양식이 즐겨 쓰는 연주 기법이 곡을 끌고 가게 하고, 기법마다 이 악기에서 또렷이 들리게 한다.',
+        };
+      }
       if (opts.itemId === 'tour') {
         const names = ins.articulations.map((a) => a.name.toLowerCase()).join(', then ');
         return {
@@ -277,10 +283,22 @@ function testBody(ins: Instrument, test: TestId, opts: PromptOptions): Bilingual
           };
     }
     case 'dynamics': {
+      if (framed && opts.itemId === '') {
+        return {
+          en: 'Shape the piece with wide dynamic contrasts, from pianissimo to fortissimo, with swells and accents, so the change of tone color with loudness is clearly audible.',
+          ko: 'pianissimo 에서 fortissimo 까지 넓은 셈여림 대비와 부풀림, 악센트로 곡을 빚어, 세기에 따라 음색이 바뀌는 것이 또렷이 들리게 한다.',
+        };
+      }
       const d = ins.dynamics.techniques.find((x) => x.id === opts.itemId) ?? ins.dynamics.techniques[0];
       return d ? { en: sentence(d.suno), ko: `「${d.name}」 강약 표현을 요구한다. ${d.ko}` } : NONE;
     }
     case 'role': {
+      if (framed && opts.itemId === '') {
+        return {
+          en: `Play the part the ${n} takes in this style, performed alone so its function in the texture is clearly audible.`,
+          ko: '이 양식에서 이 악기가 맡는 파트를 혼자 연주해, 짜임새 속에서 맡는 역할이 또렷이 들리게 한다.',
+        };
+      }
       const r = ins.roles.find((x) => x.id === opts.itemId) ?? ins.roles[0];
       return r ? { en: sentence(r.suno), ko: `편곡 속 「${r.name}」 역할을 혼자 연주해 달라고 요구한다. ${r.ko}` } : NONE;
     }
@@ -348,7 +366,7 @@ export function buildSoundsPrompt(ins: Instrument, kind: 'oneShot' | 'loop', opt
   };
 }
 
-/** T1~T5 의 MIDI 를 Studio 에 올렸을 때 Chat Bar 에 넣을 문장 */
+/** 단계 MIDI 를 Studio 에 올렸을 때 Chat Bar 에 넣을 문장 */
 export function buildStudioPrompt(ins: Instrument, test: TestId, opts: Pick<PromptOptions, 'bpm' | 'itemId'>): Bilingual {
   const n = ins.suno.noun;
   const art = test === 'articulation' ? ins.articulations.find((a) => a.id === opts.itemId) : undefined;
@@ -518,9 +536,9 @@ export function buildScorePrompt(score: Score, all: Instrument[], confusable: bo
 }
 
 export const TESTS: readonly { id: TestId; code: string; ko: string; en: string; goal: string }[] = [
-  { id: 'timbre', code: 'T1', ko: '기본 음색', en: 'Timbre', goal: '단음과 짧은 음형으로 소리 자체(어택·지속·감쇠)를 관찰한다.' },
-  { id: 'register', code: 'T2', ko: '음역', en: 'Register', goal: '저음부터 고음까지 올라가며 음역마다 음색이 어떻게 변하는지 듣는다.' },
+  { id: 'timbre', code: 'T1', ko: '음색', en: 'Timbre', goal: '무엇이 진동해서 이 소리가 나는지 알고, 이 악기 본래의 음색과 어택·지속·감쇠를 귀에 붙인다.' },
+  { id: 'register', code: 'T2', ko: '음역', en: 'Register', goal: '낮은 음역에서 높은 음역까지 옮겨 가며 음역마다 음색이 어떻게 변하는지 듣는다.' },
   { id: 'articulation', code: 'T3', ko: '주법', en: 'Articulation', goal: '이 악기 고유의 연주 기법을 하나씩 분리해서 듣는다.' },
   { id: 'dynamics', code: 'T4', ko: '강약·표현', en: 'Dynamics', goal: '같은 음형을 여리게부터 세게까지 연주해 셈여림에 따른 음색 변화를 듣는다.' },
-  { id: 'role', code: 'T5', ko: '음악적 역할', en: 'Musical Role', goal: '편곡 안에서 이 악기가 맡는 역할(선율·화성·리듬)을 혼자 연주시켜 듣는다.' },
+  { id: 'role', code: 'T5', ko: '역할', en: 'Musical Role', goal: '편곡 안에서 이 악기가 맡는 역할(선율·화성·리듬)을 듣는다.' },
 ];

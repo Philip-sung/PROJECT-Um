@@ -16,12 +16,10 @@ import { EnvToggle } from './components/EnvToggle';
 import { HistoryPage } from './pages/HistoryPage';
 import { CoursesPage } from './pages/CoursesPage';
 import { ProjectPage } from './pages/ProjectPage';
-import { LessonPage, StudyDocPage, StylesHome } from './pages/StylesPage';
 
 const NAV = [
   { id: '', label: '대시보드' },
   { id: 'curriculum', label: '커리큘럼' },
-  { id: 'styles', label: '양식 스터디' },
   { id: 'courses', label: '실습 코스' },
   { id: 'atlas', label: 'Logic 아틀라스' },
   { id: 'quiz', label: '블라인드 테스트' },
@@ -40,7 +38,7 @@ export function App() {
 
 function Shell() {
   const parts = useRoute();
-  const [head = '', a = '', b = ''] = parts;
+  const [head = '', a = '', b = '', c = ''] = parts;
   return (
     <>
       <header className="topbar">
@@ -50,7 +48,7 @@ function Shell() {
         </a>
         <nav>
           {NAV.map((n) => (
-            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') || (n.id === 'courses' && head === 'project') || (n.id === 'styles' && head === 'style') ? 'on' : '')}>
+            <a key={n.id} href={href(...(n.id ? [n.id] : []))} className={cx(head === n.id || (n.id === 'curriculum' && head === 'compare') || (n.id === 'courses' && head === 'project') ? 'on' : '')}>
               {n.label}
             </a>
           ))}
@@ -60,7 +58,7 @@ function Shell() {
         <Search />
       </header>
       {head === 'i' ? (
-        <InstrumentPage key={a} id={a} tab={b || 'overview'} />
+        <InstrumentPage key={a} id={a} tab={b || 't1'} sub={c} />
       ) : head === 'family' ? (
         <FamilyPage id={a} />
       ) : head === 'curriculum' ? (
@@ -77,10 +75,6 @@ function Shell() {
         <SettingsPage />
       ) : head === 'history' ? (
         <HistoryPage />
-      ) : head === 'styles' ? (
-        a === 'doc' ? <StudyDocPage key={b} file={b} /> : <StylesHome />
-      ) : head === 'style' ? (
-        <LessonPage key={a} id={a} />
       ) : head === 'courses' ? (
         <CoursesPage />
       ) : head === 'project' ? (

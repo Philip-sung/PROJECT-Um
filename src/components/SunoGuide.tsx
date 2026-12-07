@@ -41,17 +41,46 @@ export function SunoModeGuide({ mode, lyrics, compact }: { mode: SunoMode; lyric
   );
 }
 
-export function StudySettings() {
+/**
+ * 프롬프트 바로 아래에 두는 Suno 순서. 붙여 넣을 원문이 바로 위에 있으므로 모드 설명·비용은 빼고 순서만 보인다.
+ * 화면 맨 위의 PC / 모바일 선택에 따라 순서가 바뀐다.
+ */
+export function ModeSteps({ mode }: { mode: SunoMode }) {
+  const [env] = useWorkEnv();
+  const m = SUNO_MODES[mode];
+  const mobile = env === 'mobile';
+  const steps = mobile && m.mobile ? m.mobile : m.steps;
+  return (
+    <div className="mode-steps">
+      <p className="small">
+        <strong>Suno 에서 하는 순서</strong> <ModeBadge mode={mode} />
+      </p>
+      {mobile && !m.mobile && <p className="callout warn small">이 모드는 휴대폰 앱에서 할 수 없다. PC 웹에서 한다.</p>}
+      <ol className="steps small">
+        {steps.map((s) => (
+          <li key={s}>{s}</li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+/** open 이면 접지 않고 목록만 보인다. 단계 화면의 만들기 준비 페이지처럼 이 설정을 읽는 것이 그 자리의 할 일일 때 쓴다 */
+export function StudySettings({ open = false }: { open?: boolean }) {
+  const list = (
+    <ul className="compact-list">
+      {STUDY_SETTINGS.map((s) => (
+        <li key={s.name}>
+          <strong>{s.name}</strong>: {s.value} <span className="muted small">{s.why}</span>
+        </li>
+      ))}
+    </ul>
+  );
+  if (open) return list;
   return (
     <details className="study-settings">
       <summary className="small">양식 재현용 권장 설정 (Advanced Options)</summary>
-      <ul className="compact-list">
-        {STUDY_SETTINGS.map((s) => (
-          <li key={s.name}>
-            <strong>{s.name}</strong>: {s.value} <span className="muted small">{s.why}</span>
-          </li>
-        ))}
-      </ul>
+      {list}
     </details>
   );
 }

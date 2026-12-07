@@ -3,8 +3,9 @@ import { TestIdSchema, type Instrument, type TestId } from './schema';
 import { SunoModeSchema } from './suno';
 
 // ─────────────────────────────────────────────────────────────
-// 양식 스터디 — 소리와 악기의 속성을 깊이 쓴 작곡가·연주자·전통의 양식을 재현하며 배운다.
-// 레슨 하나는 근거 문서(docs/study)의 절을 인용하고, 먼저 들을 레퍼런스와 Suno 프롬프트를 함께 가진다.
+// 거장 양식 — 소리와 악기의 속성을 깊이 쓴 작곡가·연주자·전통의 양식.
+// 따로 공부하는 화면은 없고, 레슨의 showcase 가 악기 페이지의 한 단계에 예시로 들어간다.
+// 음악사(concept · docs)는 그 예시의 배경으로만 접어 둔다.
 // ─────────────────────────────────────────────────────────────
 
 const kebab = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'kebab-case id');
@@ -69,10 +70,20 @@ export const StyleLessonSchema = z.object({
   /** 생성 전에 먼저 듣는, 음악사에서 모두가 인정하는 레퍼런스 */
   listen: z.array(z.object({ title: z.string(), by: z.string(), why: z.string() })).min(2),
   listenFor: z.array(z.string()).min(3),
-  /** T1~T5 독주 프롬프트에 씌우는 양식 틀. 다른 악기 없이 독주로 성립해야 한다 */
+  /** 악기 단계 프롬프트에 씌우는 양식 틀. 다른 악기 없이 독주로 성립해야 한다 */
   frame: z.object({ en: z.string().min(1).max(420), ko: z.string().min(1) }),
-  /** 이 양식이 특히 잘 보여 주는 악기 × 테스트 */
-  showcase: z.array(z.object({ instrument: kebab, test: TestIdSchema, ko: z.string() })).default([]),
+  /** 이 양식을 예시로 쓰는 악기와 단계. 악기 하나에 한 단계만 둔다 */
+  showcase: z
+    .array(
+      z.object({
+        instrument: kebab,
+        test: TestIdSchema,
+        ko: z.string(),
+        /** listen 가운데 이 악기의 이 속성이 실제로 들리는 연주의 위치. 비면 앞의 둘 */
+        listen: z.array(z.number().int().min(0)).default([]),
+      }),
+    )
+    .default([]),
   instruments: z.array(kebab).min(1),
   /** 세계 음악 레슨이 서양음악사의 어느 레슨과 만나는가 */
   contact: kebab.optional(),
@@ -83,29 +94,82 @@ export type StyleLesson = z.infer<typeof StyleLessonSchema>;
 export const StyleUnitFileSchema = z.array(StyleUnitSchema);
 export const StyleLessonFileSchema = z.array(StyleLessonSchema);
 
-export function promptInstrument(lesson: StyleLesson, prompt: StylePrompt): string {
-  return prompt.instrument ?? lesson.instruments[0] ?? '';
-}
+/** 한 단계에 두는 예시의 최대 개수. 검증이 이 수를 넘는 카탈로그를 막는다 */
+export const MAX_STAGE_EXAMPLES = 3;
 
-/** 이 악기가 등장하는 레슨 (showcase 로만 등장해도 포함) */
-export function lessonsFor(insId: string, lessons: readonly StyleLesson[]): StyleLesson[] {
-  return lessons.filter((l) => l.instruments.includes(insId) || l.showcase.some((s) => s.instrument === insId));
-}
-
-export interface FrameOption {
-  lesson: StyleLesson;
-  /** 이 악기 × 이 테스트를 특히 잘 보여 준다고 레슨이 밝힌 경우의 설명 */
-  showcase?: string;
+export interface Recording {
+  title: string;
+  by: string;
+  why?: string;
 }
 
 /**
- * T1~T5 에서 고를 양식 틀. 이 악기 × 이 테스트의 showcase 가 있는 레슨을 앞에 두고,
- * 나머지는 시대순(레슨 순서)으로 잇는다.
+ * 악기 한 단계의 예시 하나: 먼저 들을 연주와, 그것을 Suno 로 재현하는 길.
+ * - lesson: 거장 양식. 단계 프롬프트에 그 양식의 틀(frame)을 씌운다
+ * - prompt: 이 악기에만 있는 예시. 고정된 프롬프트가 있다
+ * - listen: 듣기만 하는 기준 연주. 단계의 기준 프롬프트로 만들어 비교한다
  */
-export function frameOptions(ins: Instrument, test: TestId, lessons: readonly StyleLesson[]): FrameOption[] {
-  const mine = lessonsFor(ins.id, lessons);
-  const hit = (l: StyleLesson) => l.showcase.find((s) => s.instrument === ins.id && s.test === test);
-  const first = mine.filter((l) => hit(l)).map((lesson) => ({ lesson, showcase: hit(lesson)?.ko }));
-  const rest = mine.filter((l) => !hit(l)).map((lesson) => ({ lesson }));
-  return [...first, ...rest];
+export interface StageExample {
+  key: string;
+  kind: 'lesson' | 'prompt' | 'listen';
+  title: string;
+  byline: string;
+  /** 이 악기의 이 단계에서 무엇을 듣는가 */
+  why: string;
+  listen: Recording[];
+  frame?: StyleLesson['frame'];
+  prompt?: { style: string; ko?: string; exclude?: string };
+  lesson?: StyleLesson;
+}
+
+/** 레슨의 레퍼런스 설명은 양식 전체를 두고 쓴 것이라, 이 악기에서 들을 것을 적은 showcase 문장과 겹친다. 제목과 연주자만 쓴다 */
+function lessonRecordings(lesson: StyleLesson, picks: readonly number[]): Recording[] {
+  const chosen = picks.map((i) => lesson.listen[i]).filter((r): r is StyleLesson['listen'][number] => r !== undefined);
+  return (chosen.length > 0 ? chosen : lesson.listen.slice(0, 2)).map((r) => ({ title: r.title, by: r.by }));
+}
+
+/** 악기 한 단계의 예시. 거장 양식 → 이 악기의 예시 → 기준 연주 순으로 잇는다 */
+export function stageExamples(ins: Instrument, test: TestId, lessons: readonly StyleLesson[]): StageExample[] {
+  const fromLessons = lessons.flatMap((lesson): StageExample[] => {
+    const s = lesson.showcase.find((x) => x.instrument === ins.id && x.test === test);
+    if (!s) return [];
+    return [
+      {
+        key: `lesson:${lesson.id}`,
+        kind: 'lesson',
+        title: lesson.title,
+        byline: `${lesson.who}, ${lesson.period}`,
+        why: s.ko,
+        listen: lessonRecordings(lesson, s.listen),
+        frame: lesson.frame,
+        lesson,
+      },
+    ];
+  });
+  const fromInstrument = ins.suno.examples
+    .filter((e) => e.test === test)
+    .map(
+      (e): StageExample => ({
+        key: `example:${e.title}`,
+        kind: 'prompt',
+        title: e.title,
+        byline: e.ref?.by ?? '',
+        why: e.goal,
+        listen: e.ref ? [{ title: e.ref.title, by: e.ref.by }] : [],
+        prompt: { style: e.style, ko: e.ko, exclude: e.exclude },
+      }),
+    );
+  const fromReferences = ins.references
+    .filter((r) => r.test === test)
+    .map(
+      (r): StageExample => ({
+        key: `ref:${r.title}`,
+        kind: 'listen',
+        title: r.title,
+        byline: r.by,
+        why: r.why,
+        listen: [{ title: r.title, by: r.by }],
+      }),
+    );
+  return [...fromLessons, ...fromInstrument, ...fromReferences];
 }

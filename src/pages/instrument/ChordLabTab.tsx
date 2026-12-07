@@ -15,7 +15,7 @@ export function ChordLabTab(props: TabProps) {
   if (!isPitched(props.ins)) {
     return (
       <Section title="코드 랩">
-        <Empty>음높이가 없는 악기라 코드 진행을 연주할 수 없다. 리듬 테스트는 T1~T5와 MIDI 템플릿에서 한다.</Empty>
+        <Empty>음높이가 없는 악기라 코드 진행을 연주할 수 없다. 리듬은 음색에서 역할까지의 다섯 단계와 MIDI 템플릿에서 듣는다.</Empty>
       </Section>
     );
   }

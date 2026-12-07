@@ -139,10 +139,7 @@
       }
     ],
     "references": [
-      { "title": "Concertino for Marimba, Op. 21", "by": "Paul Creston", "why": "마림바를 독주 악기로 오케스트라 앞에 세운 초기 대표작으로, 롤로 노래하는 느린 악장과 빠른 기교를 함께 들을 수 있다." },
-      { "title": "Michi", "by": "Keiko Abe", "why": "현대 마림바 독주곡의 고전으로, 저음역의 깊은 울림과 화려한 기교를 함께 들을 수 있다." },
-      { "title": "Six Marimbas", "by": "Steve Reich", "why": "마림바 여러 대가 짧은 음형을 겹치며 미니멀리즘의 최면적인 흐름을 만든다. 마림바 음색이 쌓일 때의 질감을 들을 수 있다." },
-      { "title": "Under My Thumb", "by": "The Rolling Stones", "why": "Brian Jones의 마림바 리프가 곡 전체를 끌고 가는 대표적인 팝·록 사례다." }
+      { "title": "Six Marimbas", "by": "Steve Reich", "why": "마림바 여러 대가 짧은 음형을 겹치며 미니멀리즘의 최면적인 흐름을 만든다. 마림바 음색이 쌓일 때의 질감을 들을 수 있다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "marimba",
@@ -152,22 +149,9 @@
       "loopKo": "말렛 네 개로 되풀이하는 당김음 아르페지오 패턴",
       "excludeAdd": ["vibraphone", "steel drums"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
-          "title": "Reich 스타일 미니멀리즘",
-          "goal": "같은 음형이 조금씩 어긋나며 반복될 때 마림바의 어택이 만드는 리듬 질감을 듣는다.",
-          "style": "Solo marimba minimalist piece in the style of 1970s American pulse-based process music, steady interlocking sixteenth-note patterns that slowly shift and phase, hypnotic and bright. Only one marimba is playing. Instrumental, dry close-miked recording, no other instruments. 132 BPM.",
-          "ko": "1970년대 미국의 펄스 기반 프로세스 음악(process music) 양식을 따른 미니멀리즘 곡을 마림바 한 대만 연주한다. 서로 맞물린 16분음표 패턴이 꾸준히 이어지다 천천히 어긋나며 위상이 밀려(phase), 최면적이고 밝은 느낌을 낸다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않고, 템포는 132 BPM이다.",
-          "ref": { "title": "Music for 18 Musicians (1976)", "by": "Steve Reich" }
-        },
-        {
-          "title": "4-mallet 롤 코랄",
-          "goal": "부드러운 실 말렛의 롤이 마림바를 오르간처럼 지속되는 악기로 바꾸는 과정을 듣는다.",
-          "style": "Solo concert marimba chorale with soft yarn mallets, slow four-mallet rolls creating sustained, organ-like chords in the warm low register. Only one marimba is playing. Instrumental, natural concert-hall recording, no other instruments. 56 BPM.",
-          "ko": "코랄을 콘서트 마림바 한 대만 부드러운 실(yarn) 말렛으로 연주한다. 말렛 네 개로 느리게 굴리는 롤이 따뜻한 저음역에서 오르간처럼 지속되는 화음을 만든다. 보컬 없는 연주곡으로 콘서트홀의 자연스러운 울림을 담은 녹음이며 다른 악기는 넣지 않고, 템포는 56 BPM이다.",
-          "ref": { "title": "Concertino for Marimba, Op. 21 (1940)", "by": "Paul Creston" }
-        },
-        {
+          "test": "register",
           "title": "현대 독주곡의 대비",
           "goal": "깊은 저음, dead stroke, 고음 장식을 오가며 마림바 음역 전체의 성격 차이를 듣는다.",
           "style": "Solo concert marimba virtuoso piece, rapid four-mallet runs, sudden dead strokes and accents, booming low-register bass notes against bright high flourishes. Only one marimba is playing. Instrumental, close-miked studio recording. 112 BPM.",
@@ -175,6 +159,22 @@
           "ref": { "title": "Michi", "by": "Keiko Abe" }
         },
         {
+          "test": "register",
+          "title": "최저 옥타브의 공명",
+          "goal": "콘서트 마림바만 가진 최저 옥타브의 깊고 긴 공명관 울림을 듣는다.",
+          "style": "Solo marimba exploring its lowest octave with soft mallets, deep, booming woody tones and a long resonator hum, slow and meditative. Only one marimba is playing. Instrumental, dry close-miked recording. 60 BPM.",
+          "ko": "마림바 한 대만 부드러운 말렛으로 가장 낮은 옥타브를 탐구한다. 깊고 쿵 울리는 나무 음색과 공명관의 긴 울림(hum)으로 느리고 명상적인 느낌을 낸다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 녹음이며, 템포는 60 BPM이다."
+        },
+        {
+          "test": "articulation",
+          "title": "4-mallet 롤 코랄",
+          "goal": "부드러운 실 말렛의 롤이 마림바를 오르간처럼 지속되는 악기로 바꾸는 과정을 듣는다.",
+          "style": "Solo concert marimba chorale with soft yarn mallets, slow four-mallet rolls creating sustained, organ-like chords in the warm low register. Only one marimba is playing. Instrumental, natural concert-hall recording, no other instruments. 56 BPM.",
+          "ko": "코랄을 콘서트 마림바 한 대만 부드러운 실(yarn) 말렛으로 연주한다. 말렛 네 개로 느리게 굴리는 롤이 따뜻한 저음역에서 오르간처럼 지속되는 화음을 만든다. 보컬 없는 연주곡으로 콘서트홀의 자연스러운 울림을 담은 녹음이며 다른 악기는 넣지 않고, 템포는 56 BPM이다.",
+          "ref": { "title": "Concertino for Marimba, Op. 21 (1940)", "by": "Paul Creston" }
+        },
+        {
+          "test": "articulation",
           "title": "팝·tropical 훅",
           "goal": "딱딱한 말렛으로 친 짧고 통통 튀는 팝 마림바의 어택을 듣는다.",
           "style": "Solo marimba playing a bright, catchy syncopated pop hook, short bouncy notes with hard mallets, sunny tropical feel. Only one marimba is playing. Instrumental, dry modern studio recording, no drums, no synths. 102 BPM.",
@@ -182,10 +182,20 @@
           "ref": { "title": "Under My Thumb (1966)", "by": "The Rolling Stones (marimba: Brian Jones)" }
         },
         {
-          "title": "최저 옥타브의 공명",
-          "goal": "콘서트 마림바만 가진 최저 옥타브의 깊고 긴 공명관 울림을 듣는다.",
-          "style": "Solo marimba exploring its lowest octave with soft mallets, deep, booming woody tones and a long resonator hum, slow and meditative. Only one marimba is playing. Instrumental, dry close-miked recording. 60 BPM.",
-          "ko": "마림바 한 대만 부드러운 말렛으로 가장 낮은 옥타브를 탐구한다. 깊고 쿵 울리는 나무 음색과 공명관의 긴 울림(hum)으로 느리고 명상적인 느낌을 낸다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 녹음이며, 템포는 60 BPM이다."
+          "test": "dynamics",
+          "title": "롤로 부풀고 가라앉는 탄식",
+          "goal": "Rosauro 협주곡 2악장 Lamento에서 왼손 롤(tremolo)이 반주를 깔고 오른손이 선율을 노래할 때, 롤의 세기를 키우면 따뜻한 나무 소리가 점점 밝고 단단해지고 여리게 줄이면 공명관의 둥근 울림만 남는 변화를 듣는다.",
+          "style": "Solo marimba lament in late-20th-century Brazilian concert style, a slow mournful melody over a rolled tremolo accompaniment with soft yarn mallets, long roll crescendos swelling from a hushed, round pianissimo to a bright, woody fortissimo, then dying away to a whisper. Only one marimba is playing. Warm concert hall recording, no strings. Instrumental, 56 BPM.",
+          "ko": "곡은 20세기 후반 브라질 연주회 양식의 애가(lament)이고, 마림바 한 대만 연주한다. 연주는 부드러운 실(yarn) 말렛으로 롤(tremolo) 반주를 굴리며 느리고 구슬픈 선율을 노래하고, 숨죽인 둥근 pianissimo에서 밝고 나무 질감이 살아난 fortissimo까지 길게 부풀어 오르는 롤 크레셴도를 낸 뒤 속삭임으로 사라진다. 녹음은 따뜻한 공연장 녹음이며 현악은 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 56 BPM 이다.",
+          "ref": { "title": "Concerto for Marimba and Orchestra (1986) — II. Lamento", "by": "Ney Rosauro" }
+        },
+        {
+          "test": "role",
+          "title": "Reich 스타일 미니멀리즘",
+          "goal": "같은 음형이 조금씩 어긋나며 반복될 때 마림바의 어택이 만드는 리듬 질감을 듣는다.",
+          "style": "Solo marimba minimalist piece in the style of 1970s American pulse-based process music, steady interlocking sixteenth-note patterns that slowly shift and phase, hypnotic and bright. Only one marimba is playing. Instrumental, dry close-miked recording, no other instruments. 132 BPM.",
+          "ko": "1970년대 미국의 펄스 기반 프로세스 음악(process music) 양식을 따른 미니멀리즘 곡을 마림바 한 대만 연주한다. 서로 맞물린 16분음표 패턴이 꾸준히 이어지다 천천히 어긋나며 위상이 밀려(phase), 최면적이고 밝은 느낌을 낸다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않고, 템포는 132 BPM이다.",
+          "ref": { "title": "Music for 18 Musicians (1976)", "by": "Steve Reich" }
         }
       ]
     },
@@ -378,9 +388,7 @@
       }
     ],
     "references": [
-      { "title": "Django", "by": "The Modern Jazz Quartet", "why": "Milt Jackson이 느린 모터와 부드러운 말렛으로 따뜻하고 블루지한 비브라폰 음색을 들려준다." },
-      { "title": "Crystal Silence", "by": "Gary Burton & Chick Corea", "why": "모터를 끈 4-mallet 비브라폰의 맑은 화음과 페달링을 피아노와 나란히 비교하며 들을 수 있다." },
-      { "title": "Everybody Loves the Sunshine", "by": "Roy Ayers Ubiquity", "why": "소울 재즈에서 비브라폰이 몽환적인 화음과 선율로 곡의 분위기를 만드는 대표 예다." }
+      { "title": "Django", "by": "The Modern Jazz Quartet", "why": "Milt Jackson이 느린 모터와 부드러운 말렛으로 따뜻하고 블루지한 비브라폰 음색을 들려준다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "vibraphone",
@@ -390,27 +398,9 @@
       "loopKo": "페달을 밟은 채 말렛 네 개로 되풀이하는 화음 패턴",
       "excludeAdd": ["upright bass", "brushes"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
-          "title": "모터 On/Off 비교",
-          "goal": "같은 발라드 안에서 모터를 켠 출렁임과 끈 곧은 소리를 번갈아 듣는다.",
-          "style": "Solo vibraphone ballad alternating phrases with the motor off, pure and still, and the motor on, slow and wavering, soft yarn mallets and pedaled sustain. Only one vibraphone is playing. Instrumental, dry close-miked studio recording. 60 BPM.",
-          "ko": "발라드를 비브라폰 한 대만 연주하며, 모터를 꺼서 맑고 고요한 악구와 모터를 켜서 느리게 일렁이는 악구를 번갈아 낸다. 부드러운 실(yarn) 말렛으로 치고 페달로 소리를 길게 끈다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 스튜디오 녹음이며, 템포는 60 BPM이다."
-        },
-        {
-          "title": "활로 켠 비브라폰",
-          "goal": "어택이 사라진 순수한 금속 지속음이 어떤 질감인지 듣는다.",
-          "style": "Solo bowed vibraphone ambient piece, notes drawn out with a bass bow into pure, glassy, endlessly sustained tones, with occasional soft mallet chimes. Only one vibraphone is playing. Instrumental, spacious natural reverb recording. 50 BPM.",
-          "ko": "앰비언트 곡을 활로 켜는 비브라폰 한 대만 연주한다. 콘트라베이스 활로 음을 끌어내 맑고 유리 같은 소리가 끝없이 지속되게 하고, 이따금 부드러운 말렛으로 종소리를 울린다. 보컬 없는 연주곡으로 넓고 자연스러운 잔향을 담은 녹음이며, 템포는 50 BPM이다."
-        },
-        {
-          "title": "비밥 즉흥",
-          "goal": "빠른 단선율과 mallet dampening으로 재즈 비브라폰의 또렷한 어택을 듣는다.",
-          "style": "Solo jazz vibraphone bebop improvisation, fast swinging single-note lines with two mallets, crisp mallet dampening and bluesy phrases. Only one vibraphone is playing. Instrumental, dry close-miked recording, no bass, no drums. 180 BPM.",
-          "ko": "비밥 즉흥 연주를 재즈 비브라폰 한 대만 연주한다. 말렛 두 개로 빠르게 swing하는 단선율을 치고, 말렛으로 울림을 또렷하게 끊는 mallet dampening과 블루지한 악구를 섞는다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 녹음이며 베이스와 드럼은 넣지 않고, 템포는 180 BPM이다.",
-          "ref": { "title": "Bags' Groove", "by": "Milt Jackson" }
-        },
-        {
+          "test": "timbre",
           "title": "4-mallet 발라드",
           "goal": "페달로 겹쳐 울리는 넓은 화음과 그 위의 선율을 함께 듣는다.",
           "style": "Solo jazz vibraphone ballad with four-mallet chord voicings, lush pedaled harmony and a gentle melody on top, motor off, in the style of lyrical, pianistic 1970s chamber jazz. Only one vibraphone is playing. Instrumental, intimate studio recording, no rhythm section. 66 BPM.",
@@ -418,6 +408,37 @@
           "ref": { "title": "Crystal Silence (1973)", "by": "Gary Burton & Chick Corea" }
         },
         {
+          "test": "register",
+          "title": "낮은 페달 화음과 높은 선율",
+          "goal": "Gary Burton이 Montreux에서 반주 없이 네 개의 말렛으로 연주한 이 메들리에서, 맨 아래 옥타브에 깔아 페달로 길게 울리는 따뜻한 화음과 맨 위 옥타브에서 작고 맑게 반짝이는 선율이 같은 악기 안에서 얼마나 다른 색을 내는지 비교해 듣는다.",
+          "style": "Solo vibraphone ballad improvisation in early-1970s four-mallet jazz style, rubato, pedaled chords voiced deep in the lowest octave, warm and long-ringing, answered by a slow melody climbing into the top octave, bright, small and glassy, lingering at each extreme. Only one vibraphone is playing. Live concert hall recording, unaccompanied. Instrumental, 66 BPM.",
+          "ko": "곡은 1970년대 초 4말렛 재즈 양식의 발라드 즉흥곡이고, 비브라폰 한 대만 연주한다. 연주는 템포를 자유롭게 밀고 당기며(rubato), 가장 낮은 옥타브에 깊게 쌓은 화음을 페달로 따뜻하고 길게 울리고, 그에 답해 느린 선율이 맨 위 옥타브까지 올라가 밝고 작고 유리 같은 소리를 내며, 양 끝 음역마다 머문다. 녹음은 반주 없는 라이브 공연장 녹음이다. 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다.",
+          "ref": { "title": "Alone at Last (1971) — Moonchild / In Your Quiet Place", "by": "Gary Burton (Keith Jarrett 곡)" }
+        },
+        {
+          "test": "articulation",
+          "title": "모터 On/Off 비교",
+          "goal": "같은 발라드 안에서 모터를 켠 출렁임과 끈 곧은 소리를 번갈아 듣는다.",
+          "style": "Solo vibraphone ballad alternating phrases with the motor off, pure and still, and the motor on, slow and wavering, soft yarn mallets and pedaled sustain. Only one vibraphone is playing. Instrumental, dry close-miked studio recording. 60 BPM.",
+          "ko": "발라드를 비브라폰 한 대만 연주하며, 모터를 꺼서 맑고 고요한 악구와 모터를 켜서 느리게 일렁이는 악구를 번갈아 낸다. 부드러운 실(yarn) 말렛으로 치고 페달로 소리를 길게 끈다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 스튜디오 녹음이며, 템포는 60 BPM이다."
+        },
+        {
+          "test": "articulation",
+          "title": "활로 켠 비브라폰",
+          "goal": "어택이 사라진 순수한 금속 지속음이 어떤 질감인지 듣는다.",
+          "style": "Solo bowed vibraphone ambient piece, notes drawn out with a bass bow into pure, glassy, endlessly sustained tones, with occasional soft mallet chimes. Only one vibraphone is playing. Instrumental, spacious natural reverb recording. 50 BPM.",
+          "ko": "앰비언트 곡을 활로 켜는 비브라폰 한 대만 연주한다. 콘트라베이스 활로 음을 끌어내 맑고 유리 같은 소리가 끝없이 지속되게 하고, 이따금 부드러운 말렛으로 종소리를 울린다. 보컬 없는 연주곡으로 넓고 자연스러운 잔향을 담은 녹음이며, 템포는 50 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "여린 음과 강세 음의 색 차이",
+          "goal": "1947년 Pasadena 'Just Jazz' 콘서트의 Stardust에서 Lionel Hampton이 비브라폰 솔로를 펼칠 때, 여리게 스친 음은 빠른 모터 떨림만 부드럽게 남고 세게 내리친 강세 음은 금속성 '딩' 어택이 도드라지며 더 밝고 길게 울리는, 셈여림에 따른 색 차이를 듣는다.",
+          "style": "Solo vibraphone swing ballad in late-1940s jam-session style, opening pianissimo with soft mallets and a fast shimmering motor vibrato, then building chorus by chorus to fortissimo, hard accented strokes ringing bright and metallic, then easing back to a hushed close. Only one vibraphone is playing. Live concert hall recording. Instrumental, 72 BPM.",
+          "ko": "곡은 1940년대 후반 잼 세션 양식의 스윙 발라드이고, 비브라폰 한 대만 연주한다. 연주는 부드러운 말렛과 빠르게 반짝이는 모터 비브라토로 pianissimo에서 시작해, 코러스마다 점점 키워 fortissimo에 이르고, 세게 친 강세 음이 밝고 금속성으로 울린 뒤, 다시 숨죽인 마무리로 잦아든다. 녹음은 라이브 공연장 녹음이다. 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다.",
+          "ref": { "title": "Stardust — Just Jazz concert, Pasadena (1947)", "by": "Lionel Hampton (Hoagy Carmichael 곡)" }
+        },
+        {
+          "test": "role",
           "title": "1970년대 소울 재즈 그루브",
           "goal": "모터를 켠 따뜻한 화음과 당김음 리프로 소울 재즈 비브라폰의 분위기를 듣는다.",
           "style": "Solo vibraphone soul-jazz groove, syncopated two-mallet riffs and warm sustained chords with the motor on, laid-back 1970s feel. Only one vibraphone is playing. Instrumental, warm vintage studio recording, no drums, no bass. 92 BPM.",
@@ -576,11 +597,7 @@
         "tip": "글로켄슈필은 금속이라 '팅' 하고 길게 울리며 종 같은 반짝임이 있다. 실로폰은 나무라서 '딱' 하고 바로 끊긴다."
       }
     ],
-    "references": [
-      { "title": "Danse macabre, Op. 40", "by": "Camille Saint-Saëns", "why": "실로폰이 해골의 뼈가 부딪치는 소리를 묘사하는 대목으로 유명하며, 실로폰의 건조한 음색이 어떤 이미지를 만드는지 보여 준다." },
-      { "title": "Le carnaval des animaux: Fossiles", "by": "Camille Saint-Saëns", "why": "Danse macabre의 선율을 실로폰이 익살스럽게 다시 인용하는 곡으로, 짧고 경쾌한 실로폰 선율을 들을 수 있다." },
-      { "title": "Music for Strings, Percussion and Celesta, Sz. 106 (3악장)", "by": "Béla Bartók", "why": "실로폰이 한 음을 점점 빠르게 반복하며 시작하는 첫머리가 유명하다. 실로폰의 건조한 어택만으로 긴장감을 만드는 방식을 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "xylophone",
       "descriptor": "bright, dry and sharp wooden tone with a hard mallet click and a very short decay",
@@ -589,8 +606,9 @@
       "loopKo": "높은 음역에서 빠르게 되풀이하는 스타카토 음형",
       "excludeAdd": ["marimba", "orchestra"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "춤추는 해골",
           "goal": "딸깍거리는 반복음과 반음계 진행으로 실로폰의 건조하고 기괴한 색을 듣는다.",
           "style": "Solo xylophone macabre scherzo, dry rattling repeated notes, spooky chromatic runs and sudden accents that evoke dancing skeletons. Only one xylophone is playing. Instrumental, dry close-miked recording, no orchestra. 132 BPM.",
@@ -598,18 +616,37 @@
           "ref": { "title": "Danse macabre, Op. 40", "by": "Camille Saint-Saëns" }
         },
         {
-          "title": "1920년대 Novelty Ragtime",
-          "goal": "롤, double stop, 글리산도가 어우러진 실로폰 독주의 화려한 기교를 듣는다.",
-          "style": "Solo xylophone novelty ragtime, fast cheerful syncopated melody with rapid rolls, double stops and flashy glissandos, vintage 1920s style. Only one xylophone is playing. Instrumental, vintage dry recording, no piano. 144 BPM.",
-          "ko": "노벨티 래그타임(novelty ragtime)을 실로폰 한 대만 연주한다. 빠르고 명랑한 당김음 선율에 빠른 롤, 더블 스톱, 화려한 글리산도를 섞어 1920년대 빈티지 양식을 따른다. 보컬 없는 연주곡으로 빈티지풍의 건조한 녹음이며 피아노는 넣지 않고, 템포는 144 BPM이다."
+          "test": "register",
+          "title": "맨 위 음역의 새소리",
+          "goal": "Oiseaux exotiques에서 목관·글로켄슈필과 함께 새 네 종의 노래를 옮기는 간주에 귀를 두고, 실로폰이 높은 음역에서 음높이보다 '틱' 하는 타격감이 앞서는 짧고 날카로운 새소리 음형을 쪼아 대는 소리를 듣는다.",
+          "style": "Solo xylophone birdsong study in mid-20th-century French modernist style, rapid chirps, trills and darting grace-note figures perched in the very top octave above C7, where pitch turns into dry ticks, briefly answered by rounder calls dropped to the bottom octave for contrast. Only one xylophone is playing. Dry close-miked recording, no orchestra. Instrumental, 120 BPM.",
+          "ko": "곡은 20세기 중반 프랑스 모더니즘 양식의 새소리 습작이고, 실로폰 한 대만 연주한다. 연주는 빠른 지저귐, 트릴, 휙휙 날아드는 꾸밈음 음형을 C7 위 맨 꼭대기 옥타브에 올려 두어 음높이가 건조한 '틱' 소리로 바뀌게 하고, 대비를 위해 맨 아래 옥타브로 내려간 더 둥근 울음소리가 잠깐씩 답한다. 녹음은 마이크를 가까이 댄 건조한 녹음이며 오케스트라는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Oiseaux exotiques (1955–56)", "by": "Olivier Messiaen" }
         },
         {
+          "test": "articulation",
           "title": "말렛 경도 비교",
           "goal": "같은 선율을 부드러운 말렛과 딱딱한 말렛으로 연주해 어택 차이를 비교한다.",
           "style": "Solo xylophone study playing the same short melody first with soft rubber mallets, mellow and rounded, then with hard plastic mallets, sharp and piercing. Only one xylophone is playing. Instrumental, dry close-miked studio recording. 90 BPM.",
           "ko": "연습곡을 실로폰 한 대만 연주하며, 같은 짧은 선율을 먼저 부드러운 고무 말렛으로 그윽하고 둥글게 치고 다음에는 딱딱한 플라스틱 말렛으로 날카롭고 귀를 찌르게 친다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 스튜디오 녹음이며, 템포는 90 BPM이다."
         },
         {
+          "test": "articulation",
+          "title": "1920년대 Novelty Ragtime",
+          "goal": "롤, double stop, 글리산도가 어우러진 실로폰 독주의 화려한 기교를 듣는다.",
+          "style": "Solo xylophone novelty ragtime, fast cheerful syncopated melody with rapid rolls, double stops and flashy glissandos, vintage 1920s style. Only one xylophone is playing. Instrumental, vintage dry recording, no piano. 144 BPM.",
+          "ko": "노벨티 래그타임(novelty ragtime)을 실로폰 한 대만 연주한다. 빠르고 명랑한 당김음 선율에 빠른 롤, 더블 스톱, 화려한 글리산도를 섞어 1920년대 빈티지 양식을 따른다. 보컬 없는 연주곡으로 빈티지풍의 건조한 녹음이며 피아노는 넣지 않고, 템포는 144 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "ff로 오케스트라를 뚫는 강세",
+          "goal": "Firebird 모음곡의 Infernal Dance에서 오케스트라가 ff로 몰아칠 때, 잔향이 짧은 실로폰의 강세 음이 날카로운 어택만으로 금관과 현을 뚫고 또렷하게 튀어나오는 소리를 듣는다.",
+          "style": "Solo xylophone savage dance in early-20th-century Russian ballet style, sudden fortissimo hammer blows with hard mallets, syncopated accented figures that snap out over silence, contrasted with light pianissimo patter and roll crescendos that swell back to fortissimo. Only one xylophone is playing. Dry close-miked recording, no orchestra. Instrumental, 150 BPM.",
+          "ko": "곡은 20세기 초 러시아 발레 양식의 거친 춤곡이고, 실로폰 한 대만 연주한다. 연주는 딱딱한 말렛으로 갑작스러운 fortissimo 강타를 내리치고, 정적 위로 튀어나오는 당김음 강세 음형을 치며, 이를 가벼운 pianissimo 잔걸음과 다시 fortissimo로 부풀어 오르는 롤 크레셴도와 대비한다. 녹음은 마이크를 가까이 댄 건조한 녹음이며 오케스트라는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 150 BPM 이다.",
+          "ref": { "title": "The Firebird (suite) — Infernal Dance of King Kashchei", "by": "Igor Stravinsky" }
+        },
+        {
+          "test": "role",
           "title": "만화 음악",
           "goal": "짧은 스타카토와 글리산도로 동작을 묘사하는 실로폰의 익살스러운 역할을 듣는다.",
           "style": "Solo xylophone cartoon underscore, playful bouncy staccato figures, quick upward and downward glissandos, comic surprise accents. Only one xylophone is playing. Instrumental, dry studio recording, no orchestra. 120 BPM.",
@@ -767,9 +804,7 @@
       }
     ],
     "references": [
-      { "title": "Die Zauberflöte, K. 620", "by": "W. A. Mozart", "why": "Papageno의 마법 종 장면에서 글로켄슈필 계열의 종소리가 동화 같은 반짝임을 만든다." },
-      { "title": "L'apprenti sorcier", "by": "Paul Dukas", "why": "글로켄슈필이 마법에 걸린 빗자루 장면에 반짝이는 색을 더하는 대표적인 오케스트라 작품이다." },
-      { "title": "Born to Run", "by": "Bruce Springsteen", "why": "록 밴드 위에서 글로켄슈필이 리프를 겹쳐 반짝이게 하는 대표적인 팝·록 사례다." }
+      { "title": "Die Zauberflöte, K. 620", "by": "W. A. Mozart", "why": "Papageno의 마법 종 장면에서 글로켄슈필 계열의 종소리가 동화 같은 반짝임을 만든다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "glockenspiel",
@@ -779,20 +814,31 @@
       "loopKo": "높은 음역에서 반짝이며 되풀이하는 선율 음형",
       "excludeAdd": ["celesta", "music box"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "오르골 자장가",
           "goal": "플라스틱 말렛과 느린 템포에서 글로켄슈필 잔향이 겹치는 반짝임을 듣는다.",
           "style": "Solo glockenspiel lullaby, slow delicate melody with soft plastic mallets, each note ringing into the next like a music box, tender and innocent. Only one glockenspiel is playing. Instrumental, intimate close-miked recording, no celesta. 66 BPM.",
           "ko": "자장가를 글로켄슈필 한 대만 연주한다. 부드러운 플라스틱 말렛으로 느리고 섬세한 선율을 치고, 오르골처럼 음마다 다음 음까지 울림이 이어져 다정하고 순수한 느낌을 낸다. 보컬 없는 연주곡으로 마이크를 가까이 댄 아늑한 녹음이며 첼레스타는 넣지 않고, 템포는 66 BPM이다."
         },
         {
+          "test": "register",
+          "title": "맨 꼭대기로 올라간 글로켄슈필",
+          "goal": "Drumming Part III에서 글로켄슈필들이 앞 파트의 마림바보다 두 옥타브가량 높은 음역까지 올라가 맞물린 패턴을 이어 갈 때, 음이 귀를 찌를 만큼 작고 날카로워져 음높이보다 반짝이는 점처럼 들리고, 너무 높아 휘파람과 피콜로가 그 음을 받아 줘야 할 정도라는 것을 듣는다.",
+          "style": "Solo glockenspiel minimalist pattern piece in early-1970s American process style, a short interlocking figure repeated in the very top octave above C7, tiny, piercing and pinpoint-bright, then briefly dropped to the bottom octave where notes turn round and haloed, then climbing back up. Only one glockenspiel is playing. Dry close-miked recording, no other instruments. Instrumental, 120 BPM.",
+          "ko": "곡은 1970년대 초 미국 프로세스 음악 양식의 미니멀리즘 패턴 곡이고, 글로켄슈필 한 대만 연주한다. 연주는 짧게 맞물리는 음형을 C7 위 맨 꼭대기 옥타브에서 되풀이해 작고 귀를 찌르며 점처럼 밝게 울리고, 잠깐 맨 아래 옥타브로 내려가 음이 둥글고 후광이 어리게 바뀌었다가 다시 위로 올라간다. 녹음은 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Drumming (1971) — Part III", "by": "Steve Reich" }
+        },
+        {
+          "test": "articulation",
           "title": "황동 말렛 팡파르",
           "goal": "황동 말렛이 만드는 가장 밝고 날카로운 글로켄슈필 소리를 듣는다.",
           "style": "Solo glockenspiel with brass mallets playing a bright, piercing festive fanfare melody, ringing metallic tails and sharp accents. Only one glockenspiel is playing. Instrumental, dry studio recording, no orchestra. 112 BPM.",
           "ko": "밝고 귀를 찌르는 축제풍 팡파르 선율을 글로켄슈필 한 대만 황동 말렛으로 연주한다. 금속성 꼬리가 길게 울리고 강세는 날카롭다. 보컬 없는 연주곡으로 건조한 스튜디오 녹음이며 오케스트라는 넣지 않고, 템포는 112 BPM이다."
         },
         {
+          "test": "articulation",
           "title": "마법 효과음",
           "goal": "글리산도와 롤이 만드는 판타지 영화음악 특유의 반짝이는 효과를 듣는다.",
           "style": "Solo glockenspiel fantasy film cue, glittering upward glissandos, rapid twinkling rolls and sparse high notes that evoke magic and falling snow. Only one glockenspiel is playing. Instrumental, spacious natural reverb recording. 80 BPM.",
@@ -800,6 +846,15 @@
           "ref": { "title": "L'apprenti sorcier (1897)", "by": "Paul Dukas" }
         },
         {
+          "test": "dynamics",
+          "title": "여려도 위로 떠오르는 반짝임",
+          "goal": "La mer 2악장 Jeux de vagues에서 글로켄슈필이 여린 셈여림으로 물결 위 햇빛 같은 반짝임을 찍을 때, 작게 쳐도 강한 고배음 덕분에 오케스트라 위로 또렷이 떠오르는 pianissimo의 반짝임을 듣는다.",
+          "style": "Solo glockenspiel impressionist sea-scherzo, playful sparkling figures and trills struck pianissimo with soft plastic mallets, glinting like sunlight on waves, then swelling to fortissimo with brass mallets where the tone turns piercing and clangorous, then falling back to a whispering shimmer. Only one glockenspiel is playing. Intimate close-miked recording, no orchestra. Instrumental, 112 BPM.",
+          "ko": "곡은 인상주의 양식의 바다 스케르초이고, 글로켄슈필 한 대만 연주한다. 연주는 부드러운 플라스틱 말렛으로 장난스럽게 반짝이는 음형과 트릴을 pianissimo로 쳐서 물결 위 햇빛처럼 반짝이게 하고, 이어 황동(brass) 말렛으로 fortissimo까지 부풀려 소리가 귀를 찌르며 쨍그랑거리게 바뀌었다가, 다시 속삭이는 반짝임으로 잦아든다. 녹음은 마이크를 가까이 댄 아늑한 녹음이며 오케스트라는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 112 BPM 이다.",
+          "ref": { "title": "La mer — II. Jeux de vagues", "by": "Claude Debussy" }
+        },
+        {
+          "test": "role",
           "title": "인디팝 훅",
           "goal": "단순한 반복 선율 하나로 곡의 얼굴이 되는 글로켄슈필 훅을 듣는다.",
           "style": "Solo glockenspiel indie-pop hook, simple catchy repeating melody in short ringing notes, bright and nostalgic. Only one glockenspiel is playing. Instrumental, dry modern studio recording, no guitars, no drums. 118 BPM.",
@@ -944,9 +999,7 @@
       }
     ],
     "references": [
-      { "title": "Tubular Bells", "by": "Mike Oldfield", "why": "1부 끝에서 악기 이름을 차례로 소개하는 대목에 튜블러 벨이 장엄하게 등장하며, 이 악기 이름이 그대로 앨범 제목이 되었다." },
-      { "title": "Symphonie fantastique, Op. 14 (5악장)", "by": "Hector Berlioz", "why": "마녀들의 밤에 장례 종소리가 울리는 장면으로, 오늘날 연주에서는 흔히 튜블러 벨이나 큰 종으로 연주한다." },
-      { "title": "Pictures at an Exhibition: The Great Gate of Kiev (Ravel 편곡)", "by": "Modest Mussorgsky / Maurice Ravel", "why": "피날레의 장엄한 종소리 장면으로, 오케스트라 클라이맥스에서 종이 어떻게 쓰이는지 들을 수 있다." }
+      { "title": "Tubular Bells", "by": "Mike Oldfield", "why": "1부 끝에서 악기 이름을 차례로 소개하는 대목에 튜블러 벨이 장엄하게 등장하며, 이 악기 이름이 그대로 앨범 제목이 되었다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "tubular bell set",
@@ -956,32 +1009,36 @@
       "loopKo": "네 음으로 내려오며 되풀이하는 종소리 타종(peal)",
       "excludeAdd": ["church bells", "organ", "choir"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "교회 종 peal",
           "goal": "끝까지 울리며 겹치는 종소리가 만드는 장엄한 잔향의 층을 듣는다.",
           "style": "Solo tubular bells playing a slow descending church-bell peal, each note struck with a rawhide hammer and left ringing, overlapping into a shimmering wash. Only one set of tubular bells is playing. Instrumental, large stone church acoustic recording, no organ, no choir. 60 BPM.",
           "ko": "느리게 내려가는 교회 종 타종(peal)을 튜블러 벨 한 세트만 연주한다. 음마다 생가죽(rawhide) 망치로 치고 울림을 그대로 두어, 소리가 겹치며 반짝이는 울림의 물결이 된다. 보컬 없는 연주곡으로 커다란 석조 교회의 울림을 담은 녹음이며 오르간과 합창은 넣지 않고, 템포는 60 BPM이다."
         },
         {
+          "test": "register",
+          "title": "클라이맥스의 묵직한 종소리",
+          "goal": "Saturn에서 팀파니 말고는 유일한 타악기인 튜블러 벨이 시계처럼 째깍이던 주제가 fff 클라이맥스로 치달을 때 거듭 울리는데, 이때 아래쪽 음역의 종들이 교회 종처럼 묵직하게 겹치며 '왕왕' 출렁이는 맥놀이를 길게 남기는 것을 듣는다.",
+          "style": "Solo tubular bell set in the style of an early-20th-century English orchestral processional, a slow solemn pattern struck with a rawhide hammer on the lowest bells, heavy, church-like, swimming in long beating overtones, then the same pattern moved up to the top bells where it turns lighter, clearer and shorter, then back down. Only one tubular bell set is playing. Large hall recording, no orchestra. Instrumental, 54 BPM.",
+          "ko": "곡은 20세기 초 영국 관현악 행렬곡 양식이고, 튜블러 벨 한 세트만 연주한다. 연주는 느리고 엄숙한 음형을 생가죽(rawhide) 망치로 가장 낮은 종들에서 쳐서 교회 종처럼 묵직하고 길게 출렁이는 맥놀이 속에 잠기게 하고, 같은 음형을 맨 위 종들로 옮겨 더 가볍고 맑고 짧게 울린 뒤 다시 아래로 내려온다. 녹음은 커다란 홀의 울림을 담은 녹음이며 오케스트라는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 54 BPM 이다.",
+          "ref": { "title": "The Planets, Op. 32 — V. Saturn, the Bringer of Old Age", "by": "Gustav Holst" }
+        },
+        {
+          "test": "articulation",
           "title": "댐퍼 On/Off 대비",
           "goal": "끝까지 울리는 종소리와 짧게 끊은 종소리가 선율의 선명도를 어떻게 바꾸는지 비교한다.",
           "style": "Solo tubular bells study alternating fully ringing notes with sharply damped short strikes, showing the difference between let-ring and damped tones. Only one set of tubular bells is playing. Instrumental, dry close-miked studio recording. 72 BPM.",
           "ko": "연습곡을 튜블러 벨 한 세트만 연주하며, 끝까지 울리게 둔 음과 날카롭게 막아 짧게 끊은 타격을 번갈아 내 울림을 둔 소리와 막은 소리의 차이를 보여 준다. 보컬 없는 연주곡으로 마이크를 가까이 댄 건조한 스튜디오 녹음이며, 템포는 72 BPM이다."
         },
         {
+          "test": "dynamics",
           "title": "오케스트라 피날레의 타종",
           "goal": "단단한 망치로 친 fortissimo 타종에서 금속 충돌음과 긴 잔향을 듣는다.",
           "style": "Solo tubular bells playing massive, widely spaced fortissimo tolls with hard hammers, grand and ominous like the climax of a Russian orchestral finale. Only one set of tubular bells is playing. Instrumental, concert-hall recording, no orchestra. 50 BPM.",
           "ko": "튜블러 벨 한 세트만 단단한 망치로 간격을 넓게 둔 거대한 포르티시모 타종을 울린다. 러시아 관현악 피날레의 절정처럼 웅장하고 불길한 느낌을 낸다. 보컬 없는 연주곡으로 콘서트홀 녹음이며 오케스트라는 넣지 않고, 템포는 50 BPM이다.",
           "ref": { "title": "Pictures at an Exhibition: The Great Gate of Kiev", "by": "Modest Mussorgsky (orch. Maurice Ravel)" }
-        },
-        {
-          "title": "미니멀 오스티나토",
-          "goal": "반복되는 종소리 음형이 잔향과 겹치며 만드는 몽환적인 질감을 듣는다.",
-          "style": "Solo tubular bells playing a hypnotic, slowly evolving repeating ostinato in the middle register, soft hammers, notes blurring into a mysterious haze. Only one set of tubular bells is playing. Instrumental, natural room recording. 92 BPM.",
-          "ko": "가운데 음역에서 천천히 변해 가는 최면적인 반복 오스티나토를 튜블러 벨 한 세트만 연주한다. 부드러운 망치로 쳐서 음들이 번지며 신비로운 안개처럼 흐려진다. 보컬 없는 연주곡으로 방의 자연스러운 울림을 담은 녹음이며, 템포는 92 BPM이다.",
-          "ref": { "title": "Tubular Bells (1973)", "by": "Mike Oldfield" }
         }
       ]
     },

@@ -141,12 +141,7 @@
         "tip": "서양 플루트는 금속관과 키 덕분에 음색이 고르고 맑으며 음 시작에 바람 잡음이 거의 없다. 바람 소리가 음악의 일부로 들리면 샤쿠하치다."
       }
     ],
-    "references": [
-      { "title": "Tsuru no Sugomori (Nesting of the Cranes)", "by": "Traditional (Kinko-ryū honkyoku)", "why": "학의 날갯짓을 그리는 koro-koro와 tamane 같은 특수 주법이 모두 나오는 대표 honkyoku다." },
-      { "title": "Kokū (Empty Sky)", "by": "Traditional (koten honkyoku)", "why": "가장 오래된 honkyoku 가운데 하나로, 긴 숨과 침묵의 명상적 표현을 들을 수 있다." },
-      { "title": "Shika no Tōne (Distant Cry of Deer)", "by": "Traditional (honkyoku duet)", "why": "두 대의 샤쿠하치가 사슴 울음을 주고받아 meri 굽힘과 무라이키의 표현을 비교하기 좋다." },
-      { "title": "November Steps", "by": "Tōru Takemitsu", "why": "샤쿠하치와 비파가 서양 오케스트라와 만나 두 음향 세계의 차이를 극명하게 들려준다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "shakuhachi",
       "descriptor": "breathy, earthy Japanese bamboo flute tone with airy attacks and expressive pitch bends",
@@ -155,8 +150,9 @@
       "loopKo": "숨결 섞인 어택이 붙는 느린 반복 5음 음계 악구",
       "excludeAdd": ["koto", "shamisen", "western flute"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "Honkyoku 명상 독주",
           "goal": "긴 숨과 침묵, 음높이 굽힘만으로 이루어진 샤쿠하치 본연의 음악을 듣는다.",
           "style": "Solo shakuhachi Zen honkyoku meditation, long breath phrases with deep silences between them, slow meri pitch bends and occasional breathy muraiki bursts. Only one shakuhachi is playing. Close-miked, intimate temple-like room ambience, no koto. Instrumental, free slow tempo around 50 BPM.",
@@ -164,29 +160,33 @@
           "ref": { "title": "虚空 (Kokū)", "by": "古典本曲 전승 (koten honkyoku)" }
         },
         {
-          "title": "무라이키 폭발",
-          "goal": "바람 소리가 음보다 먼저 터지는 무라이키와 순음의 대비를 집중해서 듣는다.",
-          "style": "Solo shakuhachi dramatic study full of explosive muraiki attacks, rough wind noise bursting into tone, contrasted with soft pure notes. Only one shakuhachi is playing. Very close-miked, dry recording capturing the breath. Instrumental, slow free tempo around 60 BPM.",
-          "ko": "곡은 폭발적인 muraiki 어택으로 가득한 극적인 연습곡이며, 샤쿠하치 한 대만 연주한다. 연주는 거친 바람 소리가 음으로 터져 나오는 소리를 여리고 맑은 음과 대비시킨다. 녹음은 숨결까지 담도록 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 느리고 자유롭다."
+          "test": "register",
+          "title": "otsu에서 kan으로 오르는 산",
+          "goal": "곡이 낮은 otsu 음역에서 시작해 kan 음역으로 서서히 올라갔다가 다시 otsu로 내려와 끝나는 '완만한 산' 같은 곡선을 따라가며, 숨 섞인 어두운 저음이 밝고 또렷한 고음으로 바뀌는 지점을 듣는다.",
+          "style": "Solo shakuhachi modern honkyoku meditation, shaped like a gently rounded mountain. It starts in the lowest register with dark, breathy, veiled long tones and meri bends, climbs gradually phrase by phrase into the upper octave where stronger breath makes the tone bright, clear and focused, briefly touches a thin, piercing peak, then descends slowly back to the soft low register to close. Only one shakuhachi is playing. Close-miked, intimate temple-like room ambience, no koto. Instrumental, free slow tempo around 50 BPM.",
+          "ko": "곡은 완만한 산 모양으로 짜인 현대 honkyoku 명상곡이며, 고토 없이 샤쿠하치 한 대만 연주한다. 연주는 가장 낮은 음역에서 숨이 섞이고 가려진 어두운 긴 음과 meri 굽힘으로 시작해, 악구마다 조금씩 위 옥타브로 올라가 더 센 숨으로 밝고 맑고 또렷해진 소리를 내고, 가늘고 날카로운 정점을 잠깐 찍은 뒤 부드러운 낮은 음역으로 천천히 내려와 끝난다. 녹음은 가까이 마이킹하되 절 같은 친밀한 방 울림을 담고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭고 느리다.",
+          "ref": { "title": "大和楽 (Daiwagaku)", "by": "神如道 (Jin Nyodo) 작곡·연주, 1941" }
         },
         {
+          "test": "articulation",
           "title": "Meri-kari 음높이 굽힘",
           "goal": "턱의 움직임만으로 음높이와 음색이 함께 휘어지는 표현을 익힌다.",
           "style": "Solo shakuhachi melody built on expressive pitch bends, notes sinking with meri and rising with kari, slow yuri head vibrato at the ends of phrases. Only one shakuhachi is playing. Dry, close-miked studio recording. Instrumental, 56 BPM.",
           "ko": "곡은 표현적인 음높이 굽힘으로 짜인 선율이며, 샤쿠하치 한 대만 연주한다. 연주는 meri로 음을 가라앉히고 kari로 끌어올리며, 악구 끝마다 머리를 흔들어 거는 느린 yuri 비브라토를 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 56 BPM이다."
         },
         {
+          "test": "dynamics",
+          "title": "무라이키 폭발",
+          "goal": "바람 소리가 음보다 먼저 터지는 무라이키와 순음의 대비를 집중해서 듣는다.",
+          "style": "Solo shakuhachi dramatic study full of explosive muraiki attacks, rough wind noise bursting into tone, contrasted with soft pure notes. Only one shakuhachi is playing. Very close-miked, dry recording capturing the breath. Instrumental, slow free tempo around 60 BPM.",
+          "ko": "곡은 폭발적인 muraiki 어택으로 가득한 극적인 연습곡이며, 샤쿠하치 한 대만 연주한다. 연주는 거친 바람 소리가 음으로 터져 나오는 소리를 여리고 맑은 음과 대비시킨다. 녹음은 숨결까지 담도록 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 느리고 자유롭다."
+        },
+        {
+          "test": "role",
           "title": "민요 선율",
           "goal": "명상곡과 달리 노래하듯 흐르는 민요 선율에서 샤쿠하치의 서정을 듣는다.",
           "style": "Solo shakuhachi playing a lyrical Japanese folk song melody in the minyo style, gentle ornaments, finger-strike grace notes and warm vibrato. Only one shakuhachi is playing. Warm, natural room recording, no shamisen, no singer. Instrumental, 72 BPM.",
           "ko": "곡은 minyo(民謡) 양식의 서정적인 일본 민요 선율이며, 샤미센과 가수 없이 샤쿠하치 한 대만 연주한다. 연주는 부드러운 꾸밈음, 손가락으로 지공을 쳐서 내는 꾸밈음, 따뜻한 비브라토를 쓴다. 녹음은 따뜻하고 자연스러운 방 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다."
-        },
-        {
-          "title": "현대 주법",
-          "goal": "tamane·koro-koro·dai-kan 고음처럼 극단적인 주법으로 샤쿠하치의 표현 한계를 듣는다.",
-          "style": "Solo shakuhachi contemporary piece using tamane flutter-tonguing, rapid koro-koro finger trills, sudden dynamic bursts and piercing high dai-kan notes. Only one shakuhachi is playing. Close-miked, dry recording. Instrumental, 66 BPM.",
-          "ko": "곡은 현대 작품이며, 샤쿠하치 한 대만 연주한다. 연주는 tamane(혀를 굴려 거친 떨림을 얹는 flutter-tongue), 빠른 koro-koro 손가락 트릴, 갑작스러운 셈여림 폭발, 날카롭게 꿰뚫는 dai-kan 고음을 쓴다. 녹음은 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다.",
-          "ref": { "title": "November Steps", "by": "武満徹 (Takemitsu Tōru)" }
         }
       ]
     },
@@ -359,8 +359,7 @@
       }
     ],
     "references": [
-      { "title": "Call of the Valley", "by": "Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia", "why": "Hariprasad Chaurasia의 반수리를 서정적인 선율로 들을 수 있는, 인도 고전음악 입문의 대표 음반이다." },
-      { "title": "Making Music", "by": "Zakir Hussain (with Hariprasad Chaurasia, John McLaughlin, Jan Garbarek)", "why": "반수리가 기타·색소폰과 대화하며 인도 밖의 음악과 어떻게 섞이는지 보여 준다." }
+      { "title": "Making Music", "by": "Zakir Hussain (with Hariprasad Chaurasia, John McLaughlin, Jan Garbarek)", "why": "반수리가 기타·색소폰과 대화하며 인도 밖의 음악과 어떻게 섞이는지 보여 준다.", "test": "role" }
     ],
     "suno": {
       "noun": "bansuri",
@@ -370,36 +369,49 @@
       "loopKo": "미끄러짐과 꾸밈음이 붙는 반복 라가 악구",
       "excludeAdd": ["tabla", "tanpura", "sitar", "harmonium"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "저녁 라가 alap",
-          "goal": "박자 없이 한 음씩 펼치는 alap에서 meend와 andolan이 만드는 라가의 표정을 듣는다.",
-          "style": "Solo bansuri unmetered evening raga alap, long breathy notes, slow meend glides between pitches and gentle andolan oscillations, meditative and spacious. Only one bansuri is playing. Warm, close-miked recording, no tabla, no tanpura drone. Instrumental, free tempo around 50 BPM.",
-          "ko": "곡은 박자 없는 저녁 라가의 alap이며, 타블라와 탄푸라 드론 없이 반수리 한 대만 연주한다. 연주는 숨결 섞인 긴 음, 음과 음 사이를 느리게 잇는 meend, 부드럽게 흔드는 andolan을 쓰며 명상적이고 여유롭게 펼쳐진다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭다."
-        },
-        {
-          "title": "Gat과 빠른 taan",
-          "goal": "리듬 주기 위의 선율과 화려한 taan 질주로 반수리의 기교를 듣는다.",
-          "style": "Solo bansuri raga composition in a steady sixteen-beat cycle, a lyrical theme followed by dazzling fast taan runs and murki ornaments. Only one bansuri is playing. Dry studio recording, no tabla. Instrumental, 120 BPM.",
-          "ko": "곡은 일정한 16박 주기 위의 라가 작곡곡이며, 타블라 없이 반수리 한 대만 연주한다. 연주는 서정적인 주제 뒤에 눈부시게 빠른 taan 질주와 murki 꾸밈음을 잇는다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 120 BPM이다."
-        },
-        {
+          "test": "timbre",
           "title": "영화음악 선율",
           "goal": "숨 비브라토와 부드러운 꾸밈음이 만드는 달콤하고 그리운 반수리 음색을 듣는다.",
           "style": "Solo bansuri sweet Bollywood film-song melody, soft breath vibrato, delicate grace notes and expressive slides, romantic and nostalgic. Only one bansuri is playing. Warm studio recording with light natural ambience, no strings. Instrumental, 76 BPM.",
           "ko": "곡은 달콤한 볼리우드 영화 노래 선율이며, 현악기 없이 반수리 한 대만 연주한다. 연주는 부드러운 숨 비브라토, 섬세한 꾸밈음, 표현적인 미끄러짐을 쓰며 낭만적이고 그리운 느낌을 낸다. 녹음은 가벼운 자연 울림이 있는 따뜻한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 76 BPM이다."
         },
         {
+          "test": "register",
+          "title": "큰 반수리의 저음",
+          "goal": "가장 낮은 음역의 굵고 어두운 숨결을 가까이에서 듣는다.",
+          "style": "Solo large bass bansuri, very slow deep breathy notes in the lowest register, long meend glides, intimate and dark. Only one bansuri is playing. Very close-miked, dry recording capturing the breath. Instrumental, 54 BPM.",
+          "ko": "큰 저음 반수리 한 대만 연주한다. 연주는 가장 낮은 음역에서 아주 느리고 깊은 숨결 섞인 음과 긴 meend를 쓰며 친밀하고 어둡다. 녹음은 숨결까지 담도록 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 54 BPM이다."
+        },
+        {
+          "test": "register",
           "title": "목가적인 dhun",
           "goal": "가볍고 장난스러운 민요풍 선율에서 반수리의 밝은 윗음역을 듣는다.",
           "style": "Solo bansuri pastoral folk dhun, playful and light, quick murki ornaments and bright upper-register phrases, evoking a flute player in a meadow. Only one bansuri is playing. Natural room recording, no percussion. Instrumental, 96 BPM.",
           "ko": "곡은 목가적인 민요풍 dhun(가벼운 민요 선율곡)이며, 타악기 없이 반수리 한 대만 연주한다. 연주는 빠른 murki 꾸밈음과 밝은 윗음역 악구를 쓰며 장난스럽고 가볍게, 풀밭에서 피리 부는 사람을 떠올리게 한다. 녹음은 자연스러운 방 녹음이고, 보컬 없는 연주곡의 템포는 96 BPM이다."
         },
         {
-          "title": "큰 반수리의 저음",
-          "goal": "가장 낮은 음역의 굵고 어두운 숨결을 가까이에서 듣는다.",
-          "style": "Solo large bass bansuri, very slow deep breathy notes in the lowest register, long meend glides, intimate and dark. Only one bansuri is playing. Very close-miked, dry recording capturing the breath. Instrumental, 54 BPM.",
-          "ko": "큰 저음 반수리 한 대만 연주한다. 연주는 가장 낮은 음역에서 아주 느리고 깊은 숨결 섞인 음과 긴 meend를 쓰며 친밀하고 어둡다. 녹음은 숨결까지 담도록 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 54 BPM이다."
+          "test": "articulation",
+          "title": "Gat과 빠른 taan",
+          "goal": "리듬 주기 위의 선율과 화려한 taan 질주로 반수리의 기교를 듣는다.",
+          "style": "Solo bansuri raga composition in a steady sixteen-beat cycle, a lyrical theme followed by dazzling fast taan runs and murki ornaments. Only one bansuri is playing. Dry studio recording, no tabla. Instrumental, 120 BPM.",
+          "ko": "곡은 일정한 16박 주기 위의 라가 작곡곡이며, 타블라 없이 반수리 한 대만 연주한다. 연주는 서정적인 주제 뒤에 눈부시게 빠른 taan 질주와 murki 꾸밈음을 잇는다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 120 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "고요한 alap에서 불꽃 같은 질주로",
+          "goal": "alap에서 낮은 음으로 고요하게 펼쳐지던 여린 숨이, jor와 gat로 넘어가며 점점 세고 빠른 어택으로 바뀌어 소리가 밝고 단단해지는 긴 크레셴도의 흐름을 듣는다.",
+          "style": "Solo bansuri late-night raga performance that builds from stillness to fire. It opens with a slow, unmetered alap of soft, breathy low notes, barely-there swells and gentle meend, then gradually adds pulse, more breath and wider vibrato, growing louder and brighter until the tone turns firm and focused in fast tongued runs and accented taan at a vigorous climax. Only one bansuri is playing. Warm, close-miked concert recording, no tabla, no tanpura drone. Instrumental, free tempo accelerating from 50 to 160 BPM.",
+          "ko": "곡은 고요에서 불꽃으로 쌓아 올리는 늦은 밤 라가 연주이며, 타블라와 탄푸라 드론 없이 반수리 한 대만 연주한다. 연주는 숨결 섞인 여린 낮은 음, 들릴 듯 말 듯한 부풀림, 부드러운 meend로 된 느리고 박자 없는 alap으로 시작해, 차츰 박을 더하고 숨을 늘리고 vibrato를 넓히며 점점 크고 밝아지다가, 격렬한 절정에서 텅잉으로 끊는 빠른 질주와 강세 붙은 taan으로 소리가 단단하고 또렷해진다. 녹음은 따뜻하게 가까이 마이킹한 공연 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM에서 160 BPM으로 자유롭게 빨라진다.",
+          "ref": { "title": "Raga Bageshri (Live, Royal Festival Hall, 1994) — alap·jor·gat", "by": "Hariprasad Chaurasia (Navras NRCD 0043)" }
+        },
+        {
+          "test": "role",
+          "title": "저녁 라가 alap",
+          "goal": "박자 없이 한 음씩 펼치는 alap에서 meend와 andolan이 만드는 라가의 표정을 듣는다.",
+          "style": "Solo bansuri unmetered evening raga alap, long breathy notes, slow meend glides between pitches and gentle andolan oscillations, meditative and spacious. Only one bansuri is playing. Warm, close-miked recording, no tabla, no tanpura drone. Instrumental, free tempo around 50 BPM.",
+          "ko": "곡은 박자 없는 저녁 라가의 alap이며, 타블라와 탄푸라 드론 없이 반수리 한 대만 연주한다. 연주는 숨결 섞인 긴 음, 음과 음 사이를 느리게 잇는 meend, 부드럽게 흔드는 andolan을 쓰며 명상적이고 여유롭게 펼쳐진다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭다."
         }
       ]
     },
@@ -562,9 +574,7 @@
       }
     ],
     "references": [
-      { "title": "Zhegu Fei (Partridge Flying, 鹧鸪飞)", "by": "Traditional (Jiangnan), arr. Lu Chunling", "why": "남방 곡적의 부드러운 음색과 미끄러지는 꾸밈음을 들을 수 있는 대표곡이다." },
-      { "title": "Xi Xiang Feng (Happy Reunion, 喜相逢)", "by": "Feng Zicun", "why": "북방 방적의 밝은 음색과 빠른 텅잉·flutter-tongue 기교를 보여 준다." },
-      { "title": "Gu Su Xing (Strolling in Suzhou, 姑苏行)", "by": "Jiang Xianwei", "why": "곡적의 서정적이고 우아한 선율을 대표하는 곡이다." }
+      { "title": "Gu Su Xing (Strolling in Suzhou, 姑苏行)", "by": "Jiang Xianwei", "why": "곡적의 서정적이고 우아한 선율을 대표하는 곡이다.", "test": "role" }
     ],
     "suno": {
       "noun": "dizi",
@@ -574,15 +584,9 @@
       "loopKo": "꾸밈음과 미끄러짐이 붙는 반복 5음 음계 악구",
       "excludeAdd": ["guzheng", "erhu", "pipa"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "남방 곡적의 서정",
-          "goal": "낮은 곡적에서 막 버즈가 부드럽게 섞인 서정적인 음색을 듣는다.",
-          "style": "Solo dizi gentle southern Chinese melody on a low qudi flute, soft legato phrasing, light breath vibrato and graceful slides, the membrane buzz warm and subtle. Only one dizi is playing. Warm, intimate recording, no guzheng, no erhu. Instrumental, 66 BPM.",
-          "ko": "곡은 낮은 곡적(qudi)으로 부는 부드러운 중국 남방 선율이며, 구정과 얼후 없이 디즈 한 대만 연주한다. 연주는 부드러운 레가토 악구, 가벼운 숨 비브라토, 우아한 미끄러짐을 쓰고, 막 버즈를 따뜻하고 은은하게 둔다. 녹음은 따뜻하고 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다.",
-          "ref": { "title": "鹧鸪飞 (Zhegu Fei)", "by": "루춘링(陆春龄, Lu Chunling) 편곡" }
-        },
-        {
+          "test": "register",
           "title": "북방 방적의 기교",
           "goal": "높은 방적의 날카로운 음색과 빠른 텅잉·꾸밈음 기교를 듣는다.",
           "style": "Solo dizi lively northern Chinese folk tune on a high bangdi flute, bright and piercing, rapid double tonguing, sharp grace notes, slides and flutter-tongue. Only one dizi is playing. Dry studio recording, no percussion. Instrumental, 132 BPM.",
@@ -590,6 +594,7 @@
           "ref": { "title": "喜相逢 (Xi Xiang Feng)", "by": "펑쯔춘(冯子存, Feng Zicun)" }
         },
         {
+          "test": "articulation",
           "title": "새소리 흉내",
           "goal": "트릴과 flutter-tongue로 새소리를 그리는 디즈의 화려한 표현을 듣는다.",
           "style": "Solo dizi virtuosic birdsong imitation, long trills, chirping flutter-tongue, fast grace-note figures and sudden high calls. Only one dizi is playing. Natural room recording, no other instruments. Instrumental, free tempo around 90 BPM.",
@@ -597,12 +602,14 @@
           "ref": { "title": "荫中鸟 (Yinzhong Niao)", "by": "류관러(刘管乐, Liu Guanle)" }
         },
         {
+          "test": "dynamics",
           "title": "막 버즈 클로즈업",
           "goal": "셈여림에 따라 막 버즈가 커지고 작아지는 변화를 가까이에서 듣는다.",
           "style": "Solo dizi slow study focusing on the buzzing membrane, long sustained notes swelling from soft to loud so the reedy buzz grows and fades. Only one dizi is playing. Very close-miked, dry recording. Instrumental, 60 BPM.",
           "ko": "곡은 떨리는 막의 버즈에 집중하는 느린 연습곡이며, 디즈 한 대만 연주한다. 연주는 긴 지속음을 여리게 시작해 크게 부풀려, 리드 같은 버즈가 커졌다가 잦아들게 한다. 녹음은 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
         },
         {
+          "test": "role",
           "title": "무협 영화 테마",
           "goal": "넓은 도약과 미끄러짐으로 솟아오르는 디즈의 영화적 선율을 듣는다.",
           "style": "Solo dizi soaring cinematic melody in the style of a Chinese martial arts film theme, wide intervals, expressive slides and bright high notes. Only one dizi is playing. Spacious, reverberant hall recording, no orchestra. Instrumental, 80 BPM.",
@@ -758,9 +765,7 @@
         "tip": "오보에는 키가 있어 음이 계단식으로 또렷하게 바뀌고 음색이 둥글게 다듬어져 있다. 셰나이는 음 사이를 미끄러지며 훨씬 거칠고 밝다."
       }
     ],
-    "references": [
-      { "title": "Goonj Uthi Shehnai (film soundtrack)", "by": "Vasant Desai (music), Bismillah Khan (shehnai)", "why": "셰나이의 거장 Bismillah Khan의 연주가 영화 전체를 이끌어 셰나이의 서정과 기교를 모두 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "shehnai",
       "descriptor": "piercing, nasal North Indian double-reed tone with a bright flared bell and vocal-like slides",
@@ -769,31 +774,51 @@
       "loopKo": "미끄러짐과 빠른 꾸밈음이 붙는 반복 라가 악구",
       "excludeAdd": ["tabla", "harmonium", "tanpura", "oboe"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "결혼식 축제 선율",
-          "goal": "셰나이가 길조의 악기로 쓰이는 밝고 흥겨운 성격을 듣는다.",
-          "style": "Solo shehnai festive North Indian wedding melody, bright and piercing, lively rhythmic phrases with quick ornaments and joyful slides. Only one shehnai is playing. Natural outdoor-like ambience, no drums, no drone. Instrumental, 108 BPM.",
-          "ko": "곡은 흥겨운 북인도 결혼식 선율이며, 북과 드론 없이 셰나이 한 대만 연주한다. 연주는 빠른 꾸밈음과 즐거운 미끄러짐이 붙은 활기찬 리듬 악구를 쓰며 밝고 날카롭게 울린다. 녹음은 야외 같은 자연스러운 울림을 담고, 보컬 없는 연주곡의 템포는 108 BPM이다."
+          "test": "timbre",
+          "title": "애절한 영화 선율",
+          "goal": "흐느끼는 듯한 미끄러짐과 날카로운 긴 음으로 셰나이의 애절함을 듣는다.",
+          "style": "Solo shehnai plaintive film melody, sorrowful wailing slides and long piercing notes, deeply emotional. Only one shehnai is playing. Reverberant hall recording, no strings. Instrumental, 64 BPM.",
+          "ko": "곡은 애절한 영화 선율이며, 현악기 없이 셰나이 한 대만 연주한다. 연주는 슬프게 울부짖는 미끄러짐과 날카롭게 꿰뚫는 긴 음을 쓰며 깊은 감정을 담는다. 녹음은 잔향이 풍부한 홀 녹음이고, 보컬 없는 연주곡의 템포는 64 BPM이다.",
+          "ref": { "title": "Goonj Uthi Shehnai (1959 영화 음악)", "by": "Vasant Desai 작곡, Bismillah Khan 셰나이" }
         },
         {
+          "test": "register",
+          "title": "아래 옥타브에 머무는 밤의 라가",
+          "goal": "주로 아래 옥타브(mandra saptak)에서 펼쳐지는 라가 Malkauns에서, 셰나이의 낮은 음이 굵고 거친 리드 버즈로 오래 울리다가 선율이 위로 올라갈 때 귀를 찌를 듯 밝고 가늘어지는 차이를 듣는다.",
+          "style": "Solo shehnai grave late-night pentatonic raga, slow and meditative. Long phrases linger deep in the lowest register, where the double reed buzzes thick, coarse and nasal with slow heavy oscillations; then the line climbs gradually through the middle into the top of the range, where the tone turns piercing, bright and thin, before sinking back to the low notes. Only one shehnai is playing. Warm, close-miked recording, no tabla, no drone. Instrumental, free slow tempo around 50 BPM.",
+          "ko": "곡은 엄숙한 늦은 밤의 5음 라가로 느리고 명상적이며, 타블라와 드론 없이 셰나이 한 대만 연주한다. 연주는 겹리드가 굵고 거칠고 비음 섞인 버즈로 울리는 가장 낮은 음역에 긴 악구가 느리고 묵직한 흔들림과 함께 오래 머물다가, 가운데를 지나 음역 꼭대기까지 차츰 올라가 소리가 귀를 찌를 듯 밝고 가늘어진 뒤 다시 낮은 음으로 가라앉는다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭고 느리다.",
+          "ref": { "title": "Raga Malkauns (\"Shehnai - Raga Malkuns\", 앨범 Meeting A Milestone)", "by": "Ustad Bismillah Khan" }
+        },
+        {
+          "test": "articulation",
           "title": "아침 라가 alap",
           "goal": "목소리처럼 미끄러지는 meend와 느린 andolan으로 셰나이의 깊은 서정을 듣는다.",
           "style": "Solo shehnai unmetered morning raga alap, long sustained notes, deep vocal-like meend glides and slow oscillations, devotional and serene. Only one shehnai is playing. Warm, close-miked recording, no tabla, no drone. Instrumental, free tempo around 50 BPM.",
           "ko": "곡은 박자 없는 아침 라가의 alap이며, 타블라와 드론 없이 셰나이 한 대만 연주한다. 연주는 긴 지속음, 목소리 같은 깊은 meend, 느린 흔들림을 쓰며 경건하고 평온하게 흐른다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭다."
         },
         {
+          "test": "articulation",
           "title": "빠른 taan의 클라이맥스",
           "goal": "겹리드로 빠른 질주와 꾸밈음을 쏟아 내는 셰나이의 기교를 듣는다.",
           "style": "Solo shehnai raga composition building to a climax of rapid taan runs and murki ornaments, intense and virtuosic. Only one shehnai is playing. Dry studio recording, no tabla. Instrumental, 132 BPM.",
           "ko": "곡은 라가 작곡곡이며, 타블라 없이 셰나이 한 대만 연주한다. 연주는 빠른 taan 질주와 murki 꾸밈음의 클라이맥스로 쌓아 올리며 강렬하고 기교적이다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 132 BPM이다."
         },
         {
-          "title": "애절한 영화 선율",
-          "goal": "흐느끼는 듯한 미끄러짐과 날카로운 긴 음으로 셰나이의 애절함을 듣는다.",
-          "style": "Solo shehnai plaintive film melody, sorrowful wailing slides and long piercing notes, deeply emotional. Only one shehnai is playing. Reverberant hall recording, no strings. Instrumental, 64 BPM.",
-          "ko": "곡은 애절한 영화 선율이며, 현악기 없이 셰나이 한 대만 연주한다. 연주는 슬프게 울부짖는 미끄러짐과 날카롭게 꿰뚫는 긴 음을 쓰며 깊은 감정을 담는다. 녹음은 잔향이 풍부한 홀 녹음이고, 보컬 없는 연주곡의 템포는 64 BPM이다.",
-          "ref": { "title": "Goonj Uthi Shehnai (1959 영화 음악)", "by": "Vasant Desai 작곡, Bismillah Khan 셰나이" }
+          "test": "dynamics",
+          "title": "트럼펫에서 클라리넷으로 바뀌는 한 음",
+          "goal": "길게 끄는 한 음이 천천히 오르내리는 동안 리드를 무는 압력에 따라 셰나이의 음색이 트럼펫처럼 밝게 터지는 소리와 클라리넷처럼 어둡고 따뜻한 소리 사이를 오가는 변화를 듣는다.",
+          "style": "Solo shehnai classical raga recital, slow and expressive. Long held notes swell from a soft, dark, warm, almost clarinet-like tone into a loud, brassy, trumpet-bright blaze as reed pressure increases, then relax back; the color keeps shifting within a single note as it slowly glides up or down, and faster passages carry festive accented attacks. Only one shehnai is playing. Warm concert-hall recording, no tabla, no drone. Instrumental, 60 BPM.",
+          "ko": "곡은 느리고 표현이 풍부한 고전 라가 연주이며, 타블라와 드론 없이 셰나이 한 대만 연주한다. 연주는 리드를 무는 압력을 높이며 긴 지속음을 클라리넷 같은 여리고 어둡고 따뜻한 소리에서 트럼펫처럼 밝게 터지는 큰 금관 같은 소리로 부풀렸다가 다시 풀고, 한 음이 천천히 위아래로 미끄러지는 동안에도 음색이 계속 바뀌며, 빠른 대목에서는 흥겨운 강세 어택을 넣는다. 녹음은 따뜻한 공연장 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다.",
+          "ref": { "title": "Shehnai Recital (EMI)", "by": "Ustad Bismillah Khan and Party" }
+        },
+        {
+          "test": "role",
+          "title": "결혼식 축제 선율",
+          "goal": "셰나이가 길조의 악기로 쓰이는 밝고 흥겨운 성격을 듣는다.",
+          "style": "Solo shehnai festive North Indian wedding melody, bright and piercing, lively rhythmic phrases with quick ornaments and joyful slides. Only one shehnai is playing. Natural outdoor-like ambience, no drums, no drone. Instrumental, 108 BPM.",
+          "ko": "곡은 흥겨운 북인도 결혼식 선율이며, 북과 드론 없이 셰나이 한 대만 연주한다. 연주는 빠른 꾸밈음과 즐거운 미끄러짐이 붙은 활기찬 리듬 악구를 쓰며 밝고 날카롭게 울린다. 녹음은 야외 같은 자연스러운 울림을 담고, 보컬 없는 연주곡의 템포는 108 BPM이다."
         }
       ]
     },
@@ -946,9 +971,7 @@
       }
     ],
     "references": [
-      { "title": "My Heart Will Go On", "by": "Celine Dion (James Horner)", "why": "도입부의 틴 휘슬 선율이 켈트 분위기를 상징하는 가장 유명한 예다." },
-      { "title": "Concerning Hobbits", "by": "Howard Shore", "why": "《반지의 제왕》 샤이어 주제로, 틴 휘슬의 맑고 목가적인 음색을 들을 수 있다." },
-      { "title": "Feadóga Stáin", "by": "Mary Bergin", "why": "아일랜드 전통 틴 휘슬 연주의 교과서로 꼽히는 음반으로, cut·tap·roll 꾸밈음을 정확하게 들을 수 있다." }
+      { "title": "My Heart Will Go On", "by": "Celine Dion (James Horner)", "why": "도입부의 틴 휘슬 선율이 켈트 분위기를 상징하는 가장 유명한 예다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "tin whistle",
@@ -958,8 +981,16 @@
       "loopKo": "cut과 roll이 붙는 반복 아일랜드 릴(reel) 악구",
       "excludeAdd": ["bodhran", "fiddle", "acoustic guitar", "uilleann pipes"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "register",
+          "title": "로우 휘슬과 비교",
+          "goal": "한 옥타브 낮은 로우 휘슬의 숨 섞인 굵은 소리를 듣고 틴 휘슬과 음색을 비교한다.",
+          "style": "Solo low whistle, a large D low whistle playing a haunting slow melody an octave below the tin whistle, breathy and mellow with gentle slides. Only one low whistle is playing. Warm, close-miked recording, no accompaniment. Instrumental, 64 BPM.",
+          "ko": "곡은 틴 휘슬보다 한 옥타브 낮게 부는, 마음에 오래 남는 느린 선율이며, 반주 없이 큰 D조 로우 휘슬 한 대만 연주한다. 연주는 숨결 섞인 부드러운 음색에 잔잔한 미끄러짐을 쓴다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 64 BPM이다."
+        },
+        {
+          "test": "articulation",
           "title": "아일랜드 릴",
           "goal": "끊임없는 8분음표 위에서 cut과 roll이 리듬을 만드는 방식을 듣는다.",
           "style": "Solo tin whistle fast Irish reel, continuous eighth notes with crisp cuts, taps and rolls, lively session energy. Only one tin whistle is playing. Dry, close-miked recording, no bodhran, no fiddle. Instrumental, 112 BPM.",
@@ -967,6 +998,14 @@
           "ref": { "title": "Feadóga Stáin", "by": "Mary Bergin" }
         },
         {
+          "test": "articulation",
+          "title": "6/8 지그",
+          "goal": "6/8박 지그의 들썩이는 리듬과 긴 음 위의 roll을 듣는다.",
+          "style": "Solo tin whistle Irish jig in 6/8, bouncy lilting rhythm with rolls on long notes and quick cuts. Only one tin whistle is playing. Dry studio recording, no accompaniment. Instrumental, 116 BPM.",
+          "ko": "곡은 6/8박 아일랜드 지그(jig)이며, 반주 없이 틴 휘슬 한 대만 연주한다. 연주는 통통 튀며 출렁이는 리듬에 긴 음의 roll과 빠른 cut을 넣는다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 116 BPM이다."
+        },
+        {
+          "test": "dynamics",
           "title": "느린 에어",
           "goal": "박자가 자유로운 느린 선율에서 slide와 비브라토의 서정을 듣는다.",
           "style": "Solo tin whistle slow Irish air, free and mournful, long notes with gentle slides, sparse cuts and soft vibrato. Only one tin whistle is playing. Natural room ambience, no harp, no guitar. Instrumental, free slow tempo around 60 BPM.",
@@ -974,18 +1013,7 @@
           "ref": { "title": "Londonderry Air (Danny Boy)", "by": "아일랜드 전통 선율" }
         },
         {
-          "title": "6/8 지그",
-          "goal": "6/8박 지그의 들썩이는 리듬과 긴 음 위의 roll을 듣는다.",
-          "style": "Solo tin whistle Irish jig in 6/8, bouncy lilting rhythm with rolls on long notes and quick cuts. Only one tin whistle is playing. Dry studio recording, no accompaniment. Instrumental, 116 BPM.",
-          "ko": "곡은 6/8박 아일랜드 지그(jig)이며, 반주 없이 틴 휘슬 한 대만 연주한다. 연주는 통통 튀며 출렁이는 리듬에 긴 음의 roll과 빠른 cut을 넣는다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 116 BPM이다."
-        },
-        {
-          "title": "로우 휘슬과 비교",
-          "goal": "한 옥타브 낮은 로우 휘슬의 숨 섞인 굵은 소리를 듣고 틴 휘슬과 음색을 비교한다.",
-          "style": "Solo low whistle, a large D low whistle playing a haunting slow melody an octave below the tin whistle, breathy and mellow with gentle slides. Only one low whistle is playing. Warm, close-miked recording, no accompaniment. Instrumental, 64 BPM.",
-          "ko": "곡은 틴 휘슬보다 한 옥타브 낮게 부는, 마음에 오래 남는 느린 선율이며, 반주 없이 큰 D조 로우 휘슬 한 대만 연주한다. 연주는 숨결 섞인 부드러운 음색에 잔잔한 미끄러짐을 쓴다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 64 BPM이다."
-        },
-        {
+          "test": "role",
           "title": "켈트 영화 테마",
           "goal": "영화음악에서 틴 휘슬이 만드는 맑고 목가적인 분위기를 듣는다.",
           "style": "Solo tin whistle simple, heartfelt Celtic film theme melody, pure tone, gentle ornaments and singing high notes. Only one tin whistle is playing. Spacious, warm recording, no orchestra. Instrumental, 76 BPM.",
@@ -1149,11 +1177,7 @@
         "tip": "샤쿠하치는 한 관 안에서 턱과 손가락으로 음을 깊게 굽히고 거친 무라이키를 쓴다. 팬파이프는 음이 관마다 정해져 있어 굽힘이 작고 더 부드럽고 소박하다."
       }
     ],
-    "references": [
-      { "title": "El Cóndor Pasa", "by": "Daniel Alomía Robles", "why": "안데스 팬파이프 선율을 세계에 알린 대표곡이다." },
-      { "title": "The Lonely Shepherd", "by": "James Last (pan flute: Gheorghe Zamfir)", "why": "루마니아식 nai의 slide와 긴 숨 비브라토를 들을 수 있는 대표 녹음이다." },
-      { "title": "Once Upon a Time in America (soundtrack)", "by": "Ennio Morricone (pan flute: Gheorghe Zamfir)", "why": "영화음악 속에서 팬파이프가 만드는 쓸쓸하고 그리운 분위기를 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "pan flute",
       "descriptor": "breathy, hollow pan flute tone with soft airy attacks",
@@ -1162,20 +1186,9 @@
       "loopKo": "숨결 섞인 강세가 붙는 반복 5음 음계 민요 악구",
       "excludeAdd": ["charango", "acoustic guitar", "bombo drum"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "안데스 huayno",
-          "goal": "단단한 어택과 5음 음계 선율이 만드는 안데스 춤곡의 활기를 듣는다.",
-          "style": "Solo pan flute lively Andean huayno melody, breathy tongued accents, pentatonic phrases and quick ornaments, joyful mountain folk character. Only one pan flute is playing. Natural outdoor-like ambience, no charango, no guitar, no drums. Instrumental, 112 BPM.",
-          "ko": "곡은 활기찬 안데스 huayno(안데스 산악 지대의 민속 춤곡) 선율이며, 차랑고, 기타, 드럼 없이 팬파이프 한 대만 연주한다. 연주는 텅잉으로 넣는 숨결 섞인 강세, 5음 음계 악구, 빠른 꾸밈음을 쓰며 즐거운 산악 민속의 성격을 띤다. 녹음은 야외 같은 자연스러운 울림을 담고, 보컬 없는 연주곡의 템포는 112 BPM이다."
-        },
-        {
-          "title": "루마니아 doina",
-          "goal": "넓은 slide와 깊은 숨 비브라토로 노래하는 루마니아식 팬파이프를 듣는다.",
-          "style": "Solo pan flute Romanian doina, free rubato lament with wide slides up into notes, fast ornamental runs and deep breath vibrato. Only one pan flute is playing. Warm, close-miked recording, no cimbalom. Instrumental, free slow tempo around 60 BPM.",
-          "ko": "곡은 자유로운 루바토로 탄식하는 루마니아 doina(자유 리듬의 애가풍 선율)이며, 침발롬 없이 팬파이프 한 대만 연주한다. 연주는 음 속으로 넓게 미끄러져 올라가는 slide, 빠른 장식 질주, 깊은 숨 비브라토를 쓴다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 자유롭고 느리다."
-        },
-        {
+          "test": "timbre",
           "title": "쓸쓸한 목동의 선율",
           "goal": "부드러운 어택과 긴 숨 섞인 음이 만드는 영화적인 그리움을 듣는다.",
           "style": "Solo pan flute slow, lonely shepherd melody, long breathy notes with gentle vibrato, soft attacks and sliding ornaments, nostalgic and cinematic. Only one pan flute is playing. Spacious, reverberant recording, no strings. Instrumental, 66 BPM.",
@@ -1183,10 +1196,41 @@
           "ref": { "title": "The Lonely Shepherd", "by": "James Last 작곡, Gheorghe Zamfir 팬파이프" }
         },
         {
+          "test": "register",
+          "title": "새소리를 흉내 내는 높은 관",
+          "goal": "가장 짧은 관으로 몰려 올라가 새 울음을 흉내 내는 빠르고 날카로운 고음 음형이, 선율이 긴 관으로 내려올 때의 숨 섞인 부드러운 소리와 얼마나 다르게 들리는지 듣는다.",
+          "style": "Solo pan flute virtuosic Romanian folk showpiece imitating birdsong. Bright bird calls, rapid trills and cascading runs flutter on the shortest, highest pipes, sharp and whistling with a clear 'pu' attack; between them the melody drops to the long, low pipes, where the tone turns breathy, soft and hollow, then leaps back up to sparkle at the top. Only one pan flute is playing. Natural room ambience, no cimbalom, no strings. Instrumental, 132 BPM.",
+          "ko": "곡은 새소리를 흉내 내는 루마니아 민속 기교곡이며, 침발롬과 현악기 없이 팬파이프 한 대만 연주한다. 연주는 가장 짧고 높은 관에서 밝은 새 울음, 빠른 트릴, 쏟아지는 질주를 '푸' 하는 또렷한 어택과 함께 휘파람처럼 날카롭게 날리고, 그 사이사이 선율이 길고 낮은 관으로 내려가 숨 섞인 부드럽고 속 빈 소리가 된 뒤, 다시 꼭대기로 뛰어올라 반짝인다. 녹음은 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 132 BPM이다.",
+          "ref": { "title": "Ciocîrlia (종다리) — L'Extraordinaire Flûte de Pan de Gheorghe Zamfir Vol. I", "by": "Angheluș Dinicu 작곡(전승), Gheorghe Zamfir 팬파이프" }
+        },
+        {
+          "test": "articulation",
           "title": "글리산도와 오버블로",
           "goal": "관을 훑는 글리산도, 과하게 분 거친 소리, flutter-tongue처럼 팬파이프 고유의 효과를 듣는다.",
           "style": "Solo pan flute study exploring quick glissando sweeps across the pipes, overblown airy bursts and flutter-tongued notes. Only one pan flute is playing. Dry, close-miked studio recording. Instrumental, 96 BPM.",
           "ko": "곡은 연습곡이며, 팬파이프 한 대만 연주한다. 연주는 관을 빠르게 훑는 글리산도, 세게 불어 터뜨리는 바람 섞인 소리(오버블로), flutter-tongue 주법으로 낸 음을 탐구한다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 96 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "숨이 부풀고 잦아드는 애가",
+          "goal": "박자 없이 길게 끄는 음이 여린 숨으로 시작해 부풀어 오르고, 정점에서 숨 비브라토가 깊어졌다가 바람 소리 섞인 여운으로 잦아드는 셈여림 곡선과, 그 사이 단단한 어택이 끼어드는 대비를 듣는다.",
+          "style": "Solo pan flute mournful Romanian doina lament, free rhythm, slow and improvisatory. Long held notes begin pianissimo as a breathy whisper, swell to a full, ringing forte as breath pressure grows, with breath vibrato widening and deepening at each peak, then fade back into airy wind noise; occasional hard-tongued accents and quick ornaments cut through before the next soft swell. Only one pan flute is playing. Reverberant church-like ambience, no organ, no strings. Instrumental, free slow tempo around 50 BPM.",
+          "ko": "곡은 슬픈 루마니아의 애가 doina로 자유 리듬에 느리고 즉흥적이며, 오르간과 현악기 없이 팬파이프 한 대만 연주한다. 연주는 긴 지속음을 숨결 같은 pianissimo로 시작해 숨의 압력이 커지며 꽉 차게 울리는 forte로 부풀리고, 정점마다 숨 vibrato를 넓고 깊게 걸었다가 바람 소리 섞인 여운으로 다시 잦아들며, 다음 여린 부풀림 전에 이따금 단단한 텅잉 강세와 빠른 꾸밈음이 끼어든다. 녹음은 교회 같은 풍부한 잔향을 담고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭고 느리다.",
+          "ref": { "title": "Doina de jale", "by": "루마니아 전통 장송곡, Gheorghe Zamfir 팬파이프 (1976 싱글)" }
+        },
+        {
+          "test": "role",
+          "title": "안데스 huayno",
+          "goal": "단단한 어택과 5음 음계 선율이 만드는 안데스 춤곡의 활기를 듣는다.",
+          "style": "Solo pan flute lively Andean huayno melody, breathy tongued accents, pentatonic phrases and quick ornaments, joyful mountain folk character. Only one pan flute is playing. Natural outdoor-like ambience, no charango, no guitar, no drums. Instrumental, 112 BPM.",
+          "ko": "곡은 활기찬 안데스 huayno(안데스 산악 지대의 민속 춤곡) 선율이며, 차랑고, 기타, 드럼 없이 팬파이프 한 대만 연주한다. 연주는 텅잉으로 넣는 숨결 섞인 강세, 5음 음계 악구, 빠른 꾸밈음을 쓰며 즐거운 산악 민속의 성격을 띤다. 녹음은 야외 같은 자연스러운 울림을 담고, 보컬 없는 연주곡의 템포는 112 BPM이다."
+        },
+        {
+          "test": "role",
+          "title": "루마니아 doina",
+          "goal": "넓은 slide와 깊은 숨 비브라토로 노래하는 루마니아식 팬파이프를 듣는다.",
+          "style": "Solo pan flute Romanian doina, free rubato lament with wide slides up into notes, fast ornamental runs and deep breath vibrato. Only one pan flute is playing. Warm, close-miked recording, no cimbalom. Instrumental, free slow tempo around 60 BPM.",
+          "ko": "곡은 자유로운 루바토로 탄식하는 루마니아 doina(자유 리듬의 애가풍 선율)이며, 침발롬 없이 팬파이프 한 대만 연주한다. 연주는 음 속으로 넓게 미끄러져 올라가는 slide, 빠른 장식 질주, 깊은 숨 비브라토를 쓴다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 자유롭고 느리다."
         }
       ]
     },
@@ -1337,11 +1381,7 @@
         "tip": "반수리는 크기와 음역이 대금과 비슷하지만 막이 없어 버즈 없이 둥글고, 비브라토가 대금의 농음보다 좁다."
       }
     ],
-    "references": [
-      { "title": "청성곡 (Cheongseonggok)", "by": "Traditional (Korean court music)", "why": "대금 독주의 대표곡으로, 높은 역취 음역에서 청 소리가 시원하게 울리는 것을 들을 수 있다." },
-      { "title": "대금산조 이생강류 (Daegeum Sanjo, Lee Saeng-kang school)", "by": "이생강 (Lee Saeng-kang)", "why": "느린 진양조부터 빠른 자진모리까지 대금의 격정적인 표현과 시김새를 모두 들을 수 있다." },
-      { "title": "영산회상 (Yeongsan Hoesang)", "by": "Traditional (Korean court music)", "why": "정악의 대표 모음곡으로, 합주 속에서 대금이 선율을 이끄는 절제된 정악 표현을 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "Korean daegeum flute",
       "descriptor": "deep, breathy Korean bamboo flute tone with a buzzing membrane resonance and wide, slow vibrato",
@@ -1350,8 +1390,9 @@
       "loopKo": "흘러내리는 음높이 굽힘(퇴성)이 붙는 느린 반복 한국 5음 음계 악구",
       "excludeAdd": ["gayageum", "janggu", "haegeum", "geomungo"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "청성곡 풍 고음 독주",
           "goal": "세게 부는 높은 음역에서 청이 시원하게 울리는 대금 본연의 소리를 듣는다.",
           "style": "Solo Korean daegeum flute playing a slow, lofty court-music solo in the high register, strong breath making the buzzing membrane ring brightly, long sustained notes with wide slow vibrato. Only one daegeum is playing. Natural hall ambience, no gayageum, no janggu. Instrumental, free slow tempo around 48 BPM.",
@@ -1359,25 +1400,21 @@
           "ref": { "title": "청성곡 (淸聲曲)", "by": "정악 전통 (작자 미상)" }
         },
         {
-          "title": "산조의 격정",
-          "goal": "느린 시작에서 빠른 끝까지 이어지는 산조에서 농음과 퇴성의 격정을 듣는다.",
-          "style": "Solo Korean daegeum flute in traditional sanjo style, starting very slowly with deep wide vibrato, falling bends and buzzing high notes, gradually accelerating into fast, passionate phrases. Only one daegeum is playing. Warm, close-miked recording, no janggu drum. Instrumental, 60 BPM rising to 120 BPM.",
-          "ko": "곡은 전통 산조 양식이며, 장구 없이 대금 한 대만 연주한다. 연주는 깊고 넓은 비브라토(농음), 흘러내리는 음높이 굽힘(퇴성), 청이 울리는 고음으로 아주 느리게 시작해, 점점 빨라지며 빠르고 격정적인 악구로 나아간다. 녹음은 따뜻하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM에서 120 BPM으로 올라간다.",
-          "ref": { "title": "대금 산조 (이생강류)", "by": "이생강" }
-        },
-        {
+          "test": "register",
           "title": "저취의 숨결",
           "goal": "청 소리가 거의 없는 낮은 음역의 은은한 숨결을 가까이에서 듣는다.",
           "style": "Solo Korean daegeum flute in the low register, soft breathy notes with almost no membrane buzz, intimate and meditative, gentle bends at the ends of phrases. Only one daegeum is playing. Very close-miked, dry recording capturing the breath. Instrumental, 54 BPM.",
           "ko": "대금 한 대만 낮은 음역(저취)에서 연주한다. 연주는 청 버즈가 거의 없는 여리고 숨결 섞인 음과 악구 끝의 부드러운 음높이 굽힘을 쓰며 친밀하고 명상적이다. 녹음은 숨결까지 담도록 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 54 BPM이다."
         },
         {
+          "test": "articulation",
           "title": "시나위 즉흥",
           "goal": "흐느끼는 미끄러짐과 날카로운 꺾임으로 대금의 즉흥적 표현을 듣는다.",
           "style": "Solo Korean daegeum flute improvising a sorrowful shamanic sinawi melody, sobbing slides, sharp falling bends and sudden buzzing outbursts. Only one daegeum is playing. Natural room recording, no other traditional instruments. Instrumental, 72 BPM.",
           "ko": "곡은 슬픈 무속풍 시나위 즉흥 선율이며, 다른 전통 악기 없이 대금 한 대만 연주한다. 연주는 흐느끼는 미끄러짐, 날카롭게 꺾여 떨어지는 음높이 굽힘, 청이 갑자기 터지는 소리를 쓴다. 녹음은 자연스러운 방 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다."
         },
         {
+          "test": "role",
           "title": "사극 OST 선율",
           "goal": "현대 영상음악에서 대금이 그리움을 표현하는 방식을 듣는다.",
           "style": "Solo Korean daegeum flute playing a lyrical, nostalgic melody for a Korean historical drama, breathy tone, wide vibrato and bright buzzing climaxes. Only one daegeum is playing. Spacious, reverberant recording, no strings, no piano. Instrumental, 66 BPM.",
@@ -1533,10 +1570,7 @@
         "tip": "마림바는 나무 음판을 말렛으로 쳐서 어택이 둥글고 잔향이 짧다. 칼림바는 금속 건반이라 잔향이 더 길고 오르골처럼 맑다."
       }
     ],
-    "references": [
-      { "title": "The Soul of Mbira: Traditions of the Shona People of Rhodesia", "by": "Paul Berliner (field recordings)", "why": "짐바브웨 음비라의 맞물리는 순환 음형과 버즈 소리를 원형 그대로 들을 수 있다." },
-      { "title": "Kalimba Story", "by": "Earth, Wind & Fire", "why": "Maurice White가 칼림바를 팝·소울 무대로 가져온 대표곡이다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "kalimba",
       "descriptor": "soft, bell-like thumb piano tone with warm wooden resonance and gentle metallic tines",
@@ -1545,14 +1579,31 @@
       "loopKo": "두 엄지로 연주하는 반복 아르페지오 패턴",
       "excludeAdd": ["marimba", "music box", "glockenspiel", "acoustic guitar"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "자장가 오스티나토",
           "goal": "음이 겹쳐 울리며 만드는 칼림바의 포근한 잔향을 듣는다.",
           "style": "Solo kalimba gentle lullaby, repeating two-thumb arpeggio pattern, soft bell-like tones overlapping into a warm haze. Only one kalimba is playing. Intimate, close-miked recording, no guitar, no strings. Instrumental, 72 BPM.",
           "ko": "곡은 잔잔한 자장가이며, 기타와 현악기 없이 칼림바 한 대만 연주한다. 연주는 두 엄지로 반복하는 아르페지오 패턴을 쓰고, 여리고 종소리 같은 음들이 겹쳐 따뜻한 안개처럼 번진다. 녹음은 친밀하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다."
         },
         {
+          "test": "register",
+          "title": "낮은 베이스 건반과 높은 건반",
+          "goal": "왼손이 짚는 낮은 건반의 굵고 살짝 떨리는 베이스 반복과, 오른손이 짚는 높은 건반의 짧고 밝은 선율이 서로 다른 층으로 들리는 차이를 구별해 듣는다.",
+          "style": "Solo kalimba trance-like Southern African thumb-piano piece, a cyclic interlocking pattern. It starts on the longest center tines alone, a slow, deep bass ostinato that is round, warm and long-ringing with a soft buzz, then adds the shortest outer tines one by one, bright, glassy and short-lived, and finally sweeps up to linger at the very top before dropping back to the bass. Only one kalimba is playing. Intimate, close-miked recording, no rattle, no vocals. Instrumental, 112 BPM.",
+          "ko": "곡은 무아지경 같은 남부 아프리카 엄지 피아노 곡으로 순환하며 맞물리는 패턴이고, 셰이커와 노래 없이 칼림바 한 대만 연주한다. 연주는 가운데의 가장 긴 건반만으로 둥글고 따뜻하며 잔향이 길고 살짝 떨리는 느리고 깊은 베이스 반복으로 시작해, 가장 짧은 바깥 건반을 하나씩 더해 밝고 유리처럼 맑지만 금방 사라지는 소리를 얹고, 마지막에는 맨 꼭대기까지 쓸어 올라가 머물렀다가 다시 베이스로 떨어진다. 녹음은 친밀하게 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 112 BPM이다.",
+          "ref": { "title": "Nyamaropa — The Soul of Mbira (Nonesuch Explorer, 1973)", "by": "쇼나(Shona) 음비라 전통곡, Paul Berliner 현지 녹음" }
+        },
+        {
+          "test": "articulation",
+          "title": "와우 비브라토와 글리산도",
+          "goal": "구멍 비브라토, 훑는 글리산도, 끊은 음처럼 칼림바의 특수 주법을 모아서 듣는다.",
+          "style": "Solo kalimba study using wah-wah vibrato from the sound hole, sparkling thumb glissandos and short damped notes. Only one kalimba is playing. Dry, close-miked studio recording. Instrumental, 90 BPM.",
+          "ko": "곡은 연습곡이며, 칼림바 한 대만 연주한다. 연주는 울림 구멍으로 만드는 와우 비브라토, 엄지로 훑는 반짝이는 글리산도, 짧게 막은 음을 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 90 BPM이다."
+        },
+        {
+          "test": "role",
           "title": "음비라 순환 음형",
           "goal": "저음과 고음 선율이 맞물려 끝없이 도는 아프리카 엄지 피아노의 원래 음악을 듣는다.",
           "style": "Solo mbira-style thumb piano playing interlocking cyclic patterns in the Shona tradition, a steady bass line woven with a high melody, metal buzzers rattling on each note. Only one thumb piano is playing. Natural room recording, no shaker, no vocals. Instrumental, 120 BPM.",
@@ -1560,16 +1611,11 @@
           "ref": { "title": "Nhemamusasa", "by": "쇼나(Shona) 음비라 전통곡" }
         },
         {
+          "test": "role",
           "title": "로파이 선율",
           "goal": "현대 팝·로파이에서 칼림바가 쓰이는 달콤하고 몽환적인 방식을 듣는다.",
           "style": "Solo kalimba sweet lo-fi melody with occasional thirds, warm and slightly imperfect, relaxed and dreamy. Only one kalimba is playing. Lo-fi, close-miked recording with soft room tone, no beats. Instrumental, 80 BPM.",
           "ko": "곡은 이따금 3도 화음을 얹은 달콤한 로파이 선율이며, 비트 없이 칼림바 한 대만 연주한다. 연주는 따뜻하고 조금 불완전한 느낌으로 느긋하고 몽환적으로 흐른다. 녹음은 부드러운 방 소리가 섞인 로파이 질감의 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 80 BPM이다."
-        },
-        {
-          "title": "와우 비브라토와 글리산도",
-          "goal": "구멍 비브라토, 훑는 글리산도, 끊은 음처럼 칼림바의 특수 주법을 모아서 듣는다.",
-          "style": "Solo kalimba study using wah-wah vibrato from the sound hole, sparkling thumb glissandos and short damped notes. Only one kalimba is playing. Dry, close-miked studio recording. Instrumental, 90 BPM.",
-          "ko": "곡은 연습곡이며, 칼림바 한 대만 연주한다. 연주는 울림 구멍으로 만드는 와우 비브라토, 엄지로 훑는 반짝이는 글리산도, 짧게 막은 음을 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 90 BPM이다."
         }
       ]
     },
@@ -1733,11 +1779,7 @@
         "tip": "마림바는 나무 음판이라 어택이 둥글고 잔향이 짧다. '쨍' 하는 금속성 배음이 들리면 스틸 드럼이다."
       }
     ],
-    "references": [
-      { "title": "Under the Sea", "by": "Alan Menken (The Little Mermaid)", "why": "칼립소 편곡에서 스틸 드럼이 밝은 분위기를 이끄는 대표적인 예다." },
-      { "title": "Kokomo", "by": "The Beach Boys", "why": "팝 곡 안에서 스틸 드럼이 열대 분위기를 칠하는 방식을 들을 수 있다." },
-      { "title": "Pan in A Minor", "by": "Lord Kitchener", "why": "스틸팬을 주제로 한 칼립소로, 트리니다드 스틸밴드 문화의 소리를 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "steel drum",
       "descriptor": "bright, shimmering Caribbean steelpan tone with a warm metallic ring",
@@ -1746,8 +1788,9 @@
       "loopKo": "통통 튀는 반복 칼립소 선율 음형",
       "excludeAdd": ["steel band", "bass guitar", "drum kit", "congas"],
       "excludeRemove": ["drums", "percussion"],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "칼립소 리드",
           "goal": "통통 튀는 당김음과 화음으로 스틸 드럼의 밝은 성격을 듣는다.",
           "style": "Solo steel drum bright calypso melody, bouncy syncopated rhythm, cheerful double notes and quick runs, sunny Caribbean character. Only one steel drum is playing. Dry, close-miked studio recording, no steel band, no bass. Instrumental, 116 BPM.",
@@ -1755,18 +1798,37 @@
           "ref": { "title": "Pan in A Minor", "by": "Lord Kitchener" }
         },
         {
+          "test": "register",
+          "title": "베이스 팬에서 테너 팬까지",
+          "goal": "한 연주자가 테너 팬부터 베이스 팬까지 크기가 다른 팬 22대를 겹쳐 녹음한 이 곡에서, 큰 베이스 팬의 둥글고 길게 웅웅거리는 저음과 작은 테너 팬의 짧고 밝게 '팅' 하는 고음이 어떻게 다른지 듣는다.",
+          "style": "Solo steel drum Caribbean jazz piece, mellow and spacious. The melody begins on the lowest, largest outer notes of the pan, round, warm and long-ringing with a deep metallic bloom, lingers there, then climbs step by step across the range to the small inner notes at the top, where each stroke turns short, bright and pinging with a sharp 'ting' attack, and finally drops back down. Only one steel drum is playing. Dry, close-miked studio recording, no steel band, no bass. Instrumental, 96 BPM.",
+          "ko": "곡은 부드럽고 여유로운 카리브 재즈 곡이며, 스틸 밴드와 베이스 없이 스틸 드럼 한 대만 연주한다. 연주는 팬 바깥쪽의 가장 크고 낮은 음에서 깊은 금속성 울림이 피어나는 둥글고 따뜻하며 길게 울리는 선율로 시작해 그곳에 머물다가, 음역을 가로질러 한 걸음씩 올라가 꼭대기의 작은 안쪽 음에 이르면 한 번 칠 때마다 날카로운 '팅' 어택과 함께 짧고 밝게 울리고, 마지막에 다시 아래로 내려온다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 96 BPM이다.",
+          "ref": { "title": "Tatoom — Tatoom: Music for Steel Orchestra (Heads Up, 2007)", "by": "Andy Narell (테너부터 베이스 팬까지 혼자 겹쳐 녹음)" }
+        },
+        {
+          "test": "articulation",
           "title": "롤로 부르는 발라드",
           "goal": "빠른 롤로 만든 지속음이 선율을 노래하듯 잇는 방식을 듣는다.",
           "style": "Solo steel drum slow ballad, sustained rolled notes singing a tender melody, soft touch and warm metallic shimmer. Only one steel drum is playing. Warm room recording, no guitar. Instrumental, 68 BPM.",
           "ko": "곡은 느린 발라드이며, 기타 없이 스틸 드럼 한 대만 연주한다. 연주는 롤로 지속시킨 음으로 다정한 선율을 노래하고, 여린 터치와 따뜻한 금속성 반짝임을 낸다. 녹음은 따뜻한 방 녹음이고, 보컬 없는 연주곡의 템포는 68 BPM이다."
         },
         {
+          "test": "articulation",
           "title": "스틸팬 재즈 솔로",
           "goal": "빠른 음계와 반음 진행으로 스틸 드럼의 기교적 한계를 듣는다.",
           "style": "Solo steel drum jazz improvisation, fast runs, chromatic passing notes, syncopated phrases and double notes. Only one steel drum is playing. Dry studio recording, no drums, no bass. Instrumental, 132 BPM.",
           "ko": "곡은 재즈 즉흥이며, 드럼과 베이스 없이 스틸 드럼 한 대만 연주한다. 연주는 빠른 질주, 반음계 경과음, 당김음 악구, 겹음을 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 132 BPM이다."
         },
         {
+          "test": "dynamics",
+          "title": "협주곡 토카타의 셈여림",
+          "goal": "제2악장 Toccata에서 독주자가 빠른 음형을 유지한 채 숨죽인 종소리 같은 여린 터치와 금속성 배음이 '쨍' 하게 터지는 강타 사이를 오가는 셈여림 조절을 듣는다.",
+          "style": "Solo steel drum virtuosic concert toccata in a modern classical style, driving and precise. Rapid machine-like sixteenth-note figures move between hushed, round, bell-like pianissimo touches and hard fortissimo strokes whose bright metallic overtones flare; long roll crescendos swell from a whisper to a ringing roar, with sudden subito-piano drops. Only one steel drum is playing. Concert-hall recording, no orchestra, no steel band. Instrumental, 144 BPM.",
+          "ko": "곡은 현대 클래식 양식의 몰아치듯 정확한 기교적 연주회용 토카타이며, 오케스트라와 스틸 밴드 없이 스틸 드럼 한 대만 연주한다. 연주는 기계처럼 빠른 16분음표 음형을 이어 가며 숨죽인 둥근 종소리 같은 pianissimo 터치와 밝은 금속성 배음이 확 번지는 fortissimo 강타 사이를 오가고, 긴 롤 crescendo로 속삭임에서 쩡쩡 울리는 굉음까지 부풀렸다가 갑자기 여리게 떨어진다(subito piano). 녹음은 공연장 녹음이고, 보컬 없는 연주곡의 템포는 144 BPM이다.",
+          "ref": { "title": "Concerto for Steelpan and Orchestra — II. Toccata", "by": "Jan Bach 작곡 (1994), Liam Teague 스틸팬 (Albany TROY 521)" }
+        },
+        {
+          "test": "role",
           "title": "스틸밴드 반주 리듬",
           "goal": "선율이 아닌 반주 리듬을 맡을 때 스틸 드럼이 어떻게 들리는지 듣는다.",
           "style": "Solo steel drum rhythmic accompaniment pattern, off-beat chord strums repeated like a steel band strumming section, steady and danceable. Only one steel drum is playing. Close-miked studio recording. Instrumental, 120 BPM.",
@@ -1936,12 +1998,7 @@
         "tip": "글로켄슈필은 작은 강철 음판이라 매우 높고 날카롭게 '팅' 울린다. 가믈란의 청동 건반은 더 낮고 따뜻하며 공명관 울림이 길다."
       }
     ],
-    "references": [
-      { "title": "Music from the Morning of the World", "by": "Various (Nonesuch Explorer, Bali field recordings)", "why": "발리 가믈란의 kebyar와 kotekan을 처음 세계에 알린 고전 녹음이다." },
-      { "title": "Ketawang Puspawarna", "by": "Traditional (Javanese gamelan)", "why": "보이저 골든 레코드에 실린 자바 가믈란으로, 느리고 부드러운 자바 양식을 들을 수 있다." },
-      { "title": "Pagodes (Estampes)", "by": "Claude Debussy", "why": "드뷔시가 1889년 파리 만국박람회에서 들은 가믈란을 피아노로 옮긴 곡으로, 서양 음악이 가믈란의 소리를 어떻게 받아들였는지 보여 준다." },
-      { "title": "Akira (soundtrack)", "by": "Geinoh Yamashirogumi", "why": "가믈란을 영화음악의 중심 음색으로 쓴 대표적인 예다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "gamelan",
       "descriptor": "shimmering bronze metallophones and gongs with beating, slightly detuned pairs",
@@ -1950,8 +2007,31 @@
       "loopKo": "맞물려 되풀이되는 청동 건반 악기의 순환 음형",
       "excludeAdd": ["western orchestra", "bamboo flute", "strings", "drum kit"],
       "excludeRemove": ["ensemble", "layered instrumentation", "percussion"],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "징의 맥놀이",
+          "goal": "큰 징의 긴 울림 속에서 출렁이는 맥놀이를 집중해서 듣는다.",
+          "style": "Solo gamelan gong study, large bronze gongs struck softly and left to ring, their slow pulsing beats overlapping in a deep, shimmering drone. Only the gongs are playing, no other instruments. Spacious, reverberant recording. Instrumental, 50 BPM.",
+          "ko": "곡은 가믈란 징을 탐구하는 연습곡이며, 다른 악기 없이 징만 연주한다. 연주는 큰 청동 징을 여리게 치고 울리게 두어, 느리게 출렁이는 맥놀이가 겹치며 깊고 반짝이는 드론을 이루게 한다. 녹음은 공간감 있고 잔향이 풍부한 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다."
+        },
+        {
+          "test": "register",
+          "title": "두 옥타브로 겹치는 gender",
+          "goal": "큰 gender 한 쌍과 한 옥타브 위에서 같은 음형을 겹쳐 치는 작은 gender 한 쌍을 구별해, 같은 청동 음형이 낮은 쪽에서는 둥글고 묵직하게, 높은 쪽에서는 가늘고 반짝이게 울리는 차이를 듣는다.",
+          "style": "Solo Balinese gamelan, a shadow-play overture for a quartet of bronze metallophones in two sizes. The larger pair plays rapid interlocking figures in the low octave, warm, round and resonant; the smaller pair doubles them an octave higher, bright, thin and shimmering with fast beating between the paired tunings. The low pair, then the high pair, rings alone before both octaves lock together. Only one gamelan ensemble is playing, no other instruments. Natural open-air pavilion ambience, no vocals. Instrumental, 120 BPM.",
+          "ko": "곡은 크기가 다른 두 쌍의 청동 건반 악기 4대가 연주하는 발리 그림자극의 서곡이며, 다른 악기 없이 가믈란 합주단 하나만 연주한다. 연주는 큰 한 쌍이 낮은 옥타브에서 따뜻하고 둥글게 울리는 빠른 맞물림 음형을 치고, 작은 한 쌍이 같은 음형을 한 옥타브 위에서 겹쳐 쳐 짝지은 조율 사이의 빠른 떨림과 함께 밝고 가늘게 반짝인다. 낮은 쌍만, 이어서 높은 쌍만 따로 울린 뒤 두 옥타브가 하나로 맞물린다. 녹음은 야외 정자의 자연스러운 울림을 담고, 보컬 없는 연주곡의 템포는 120 BPM이다.",
+          "ref": { "title": "Pemungkah — Bali: Music for the Shadow Play (Nonesuch Explorer, 1970)", "by": "Teges Kanyinan(Pliatan)의 gender wayang 4중주, Robert E. Brown 녹음" }
+        },
+        {
+          "test": "articulation",
+          "title": "Kotekan 클로즈업",
+          "goal": "두 파트가 맞물려 하나의 빠른 선율이 되는 과정을 가까이에서 듣는다.",
+          "style": "Solo pair of Balinese bronze metallophones playing fast interlocking kotekan figuration, two parts weaving into one rapid line, each note damped by hand. Only these two metallophones are playing, nothing else. Close-miked, dry recording. Instrumental, 130 BPM.",
+          "ko": "곡은 발리 청동 건반 악기 한 쌍이 빠르게 맞물려 연주하는 kotekan 음형이며, 다른 소리 없이 이 두 건반 악기만 연주한다. 두 파트는 엮여 하나의 빠른 선율이 되고, 연주자는 음마다 손으로 울림을 막는다. 녹음은 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 130 BPM이다."
+        },
+        {
+          "test": "dynamics",
           "title": "발리 gong kebyar",
           "goal": "폭발적인 합주와 갑작스러운 정적, 빠른 kotekan이 만드는 발리 가믈란의 극적인 성격을 듣는다.",
           "style": "Solo Balinese gamelan gong kebyar performance, sudden explosive unison bursts, rapid interlocking kotekan on bronze metallophones, abrupt silences and shimmering detuned pairs. Only one gamelan ensemble is playing, no other instruments. Natural open-air pavilion ambience, no vocals. Instrumental, 140 BPM.",
@@ -1959,6 +2039,7 @@
           "ref": { "title": "Music from the Morning of the World", "by": "David Lewiston 현지 녹음 (Nonesuch Explorer)" }
         },
         {
+          "test": "role",
           "title": "자바 가믈란의 느린 순환",
           "goal": "부드럽고 느린 자바 양식에서 큰 징이 주기를 찍는 순환 구조를 듣는다.",
           "style": "Solo Javanese gamelan in a slow, meditative style, soft bronze metallophones playing a calm core melody, deep gongs marking each cycle, gentle and hypnotic. Only one gamelan ensemble is playing. Warm, reverberant pavilion recording, no singers. Instrumental, 60 BPM.",
@@ -1966,18 +2047,7 @@
           "ref": { "title": "Ketawang Puspawarna", "by": "자바 궁정 가믈란 전통" }
         },
         {
-          "title": "Kotekan 클로즈업",
-          "goal": "두 파트가 맞물려 하나의 빠른 선율이 되는 과정을 가까이에서 듣는다.",
-          "style": "Solo pair of Balinese bronze metallophones playing fast interlocking kotekan figuration, two parts weaving into one rapid line, each note damped by hand. Only these two metallophones are playing, nothing else. Close-miked, dry recording. Instrumental, 130 BPM.",
-          "ko": "곡은 발리 청동 건반 악기 한 쌍이 빠르게 맞물려 연주하는 kotekan 음형이며, 다른 소리 없이 이 두 건반 악기만 연주한다. 두 파트는 엮여 하나의 빠른 선율이 되고, 연주자는 음마다 손으로 울림을 막는다. 녹음은 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 130 BPM이다."
-        },
-        {
-          "title": "징의 맥놀이",
-          "goal": "큰 징의 긴 울림 속에서 출렁이는 맥놀이를 집중해서 듣는다.",
-          "style": "Solo gamelan gong study, large bronze gongs struck softly and left to ring, their slow pulsing beats overlapping in a deep, shimmering drone. Only the gongs are playing, no other instruments. Spacious, reverberant recording. Instrumental, 50 BPM.",
-          "ko": "곡은 가믈란 징을 탐구하는 연습곡이며, 다른 악기 없이 징만 연주한다. 연주는 큰 청동 징을 여리게 치고 울리게 두어, 느리게 출렁이는 맥놀이가 겹치며 깊고 반짝이는 드론을 이루게 한다. 녹음은 공간감 있고 잔향이 풍부한 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다."
-        },
-        {
+          "test": "role",
           "title": "앰비언트 청동 텍스처",
           "goal": "가믈란의 음색이 앰비언트·영상음악의 배경으로 쓰일 때 어떻게 들리는지 듣는다.",
           "style": "Solo gamelan ambient texture, soft bronze metallophones and small kettle gongs repeating slowly evolving patterns, shimmering and dreamlike. Only one gamelan ensemble is playing. Spacious, reverberant recording, no synths. Instrumental, 72 BPM.",
@@ -2127,9 +2197,7 @@
         "tip": "가믈란의 징도 맥놀이가 있지만 리듬 주기에 맞춰 반복되고 다른 금속 악기와 함께 울린다. 싱잉볼은 박자 없이 한 음이 오래 머문다."
       }
     ],
-    "references": [
-      { "title": "Tibetan Bells", "by": "Henry Wolff & Nancy Hennings", "why": "싱잉볼과 티베트 종의 긴 울림과 맥놀이를 음악으로 엮은, 이 분야의 고전 음반이다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "singing bowl",
       "descriptor": "warm, humming Tibetan singing bowl tone with long shimmering sustain and slow beating",
@@ -2138,31 +2206,43 @@
       "loopKo": "긴 감쇠가 서로 겹치는, 싱잉볼을 쳐서 내는 반복 패턴",
       "excludeAdd": ["ambient pad", "nature sounds", "wind chimes", "gong"],
       "excludeRemove": ["percussion"],
-      "explore": [
+      "examples": [
         {
-          "title": "문지르기 명상 드론",
-          "goal": "문지르기로 만든 지속음이 부풀고 줄어드는 과정과 그 안의 맥놀이를 듣는다.",
-          "style": "Solo singing bowl meditation, slow continuous rimming on one large bowl, a deep humming drone that swells and fades with slow pulsing beats. Only one singing bowl is playing. Close-miked, quiet room recording, no music, no nature sounds. Instrumental, 50 BPM.",
-          "ko": "곡은 싱잉볼 명상이며, 다른 음악과 자연 소리 없이 싱잉볼 하나만 연주한다. 연주는 큰 볼 하나의 테두리를 천천히 쉬지 않고 문질러, 느리게 출렁이는 맥놀이와 함께 부풀었다 잦아드는 깊고 웅웅거리는 드론을 만든다. 녹음은 가까이 마이킹한 조용한 방 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다."
-        },
-        {
-          "title": "사운드 배스",
-          "goal": "크기가 다른 볼들의 울림이 겹쳐 천천히 변하는 화음을 듣는다.",
-          "style": "Solo singing bowls sound bath, several bowls of different sizes struck one after another, long overlapping tones forming a slowly shifting shimmering cloud. Only singing bowls are playing, nothing else. Spacious, natural room recording, no pads. Instrumental, 54 BPM.",
-          "ko": "곡은 싱잉볼로 하는 사운드 배스(sound bath)이며, 패드를 비롯한 다른 소리 없이 싱잉볼만 연주한다. 연주는 크기가 다른 볼 여러 개를 차례로 쳐서, 길게 겹치는 소리가 천천히 변하는 반짝이는 소리 구름을 이루게 한다. 녹음은 공간감 있는 자연스러운 방 녹음이고, 보컬 없는 연주곡의 템포는 54 BPM이다.",
-          "ref": { "title": "Tibetan Bells", "by": "Henry Wolff & Nancy Hennings" }
-        },
-        {
+          "test": "timbre",
           "title": "타격과 감쇠 연구",
           "goal": "한 번의 타격이 완전히 사라질 때까지 윗배음과 기음이 어떻게 변하는지 따라간다.",
           "style": "Solo singing bowl study, single firm strikes left to ring into complete silence, followed by soft strikes, the bright overtones fading before the low hum. Only one singing bowl is playing. Very close-miked, dry recording. Instrumental, 40 BPM.",
           "ko": "곡은 싱잉볼 연습곡이며, 싱잉볼 하나만 연주한다. 연주는 단단한 한 번의 타격을 완전한 침묵이 될 때까지 울리게 둔 뒤 여린 타격을 이어 가고, 밝은 윗배음이 낮은 웅웅거림보다 먼저 사라지게 한다. 녹음은 아주 가까이 마이킹한 건조한 녹음이고, 보컬 없는 연주곡의 템포는 40 BPM이다."
         },
         {
+          "test": "register",
+          "title": "깊은 볼에서 작은 볼로, 다시 깊은 볼로",
+          "goal": "곡의 앞뒤 부분을 채우는 깊은 볼들의 낮은 웅웅거림과 가운데 부분에서 작고 높은 볼 39개가 내는 맑은 종소리를 비교해, 볼이 작아질수록 소리가 밝아지고 여운이 짧아지는 변화를 듣는다.",
+          "style": "Solo singing bowl meditation in three sections, deep then high then deep. The outer sections use the largest, deepest bowls: slow strikes and rimming that hum low and dark, with slow pulsing beats and very long decay. The central section moves to many small, high bowls: clear, glassy bell tones that sparkle, overlap and fade sooner, before the music returns to the deep bowls. Only one set of singing bowls is playing. Close-miked, quiet room recording, no hand bells, no music, no nature sounds. Instrumental, 50 BPM.",
+          "ko": "곡은 깊은 볼, 높은 볼, 다시 깊은 볼의 세 부분으로 짜인 싱잉볼 명상이며, 핸드벨과 다른 음악, 자연 소리 없이 싱잉볼 한 세트만 연주한다. 연주는 앞뒤 부분에서 가장 크고 깊은 볼들을 천천히 치고 문질러 느리게 출렁이는 맥놀이와 아주 긴 여운으로 낮고 어둡게 웅웅거리게 하고, 가운데 부분에서는 작고 높은 볼 여러 개로 옮겨 가 반짝이며 겹치다가 더 빨리 사라지는 맑고 유리 같은 종소리를 낸 뒤, 다시 깊은 볼로 돌아온다. 녹음은 가까이 마이킹한 조용한 방 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다.",
+          "ref": { "title": "Temple of Sound", "by": "Frank Perry" }
+        },
+        {
+          "test": "articulation",
           "title": "와우 효과",
           "goal": "볼을 움직여 음색이 열리고 닫히는 '와우' 효과를 듣는다.",
           "style": "Solo singing bowl ringing tones shaped with a slow wah-wah effect as the bowl is moved, combined with gentle rimming swells. Only one singing bowl is playing. Close-miked studio recording. Instrumental, 56 BPM.",
           "ko": "곡은 울리는 싱잉볼 소리로 이루어지며, 싱잉볼 하나만 연주한다. 연주는 볼을 움직여 만드는 느린 와우 효과로 그 소리의 모양을 바꾸고, 부드럽게 문질러 부풀리는 소리를 함께 쓴다. 녹음은 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 56 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "문지르기 명상 드론",
+          "goal": "문지르기로 만든 지속음이 부풀고 줄어드는 과정과 그 안의 맥놀이를 듣는다.",
+          "style": "Solo singing bowl meditation, slow continuous rimming on one large bowl, a deep humming drone that swells and fades with slow pulsing beats. Only one singing bowl is playing. Close-miked, quiet room recording, no music, no nature sounds. Instrumental, 50 BPM.",
+          "ko": "곡은 싱잉볼 명상이며, 다른 음악과 자연 소리 없이 싱잉볼 하나만 연주한다. 연주는 큰 볼 하나의 테두리를 천천히 쉬지 않고 문질러, 느리게 출렁이는 맥놀이와 함께 부풀었다 잦아드는 깊고 웅웅거리는 드론을 만든다. 녹음은 가까이 마이킹한 조용한 방 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다."
+        },
+        {
+          "test": "role",
+          "title": "사운드 배스",
+          "goal": "크기가 다른 볼들의 울림이 겹쳐 천천히 변하는 화음을 듣는다.",
+          "style": "Solo singing bowls sound bath, several bowls of different sizes struck one after another, long overlapping tones forming a slowly shifting shimmering cloud. Only singing bowls are playing, nothing else. Spacious, natural room recording, no pads. Instrumental, 54 BPM.",
+          "ko": "곡은 싱잉볼로 하는 사운드 배스(sound bath)이며, 패드를 비롯한 다른 소리 없이 싱잉볼만 연주한다. 연주는 크기가 다른 볼 여러 개를 차례로 쳐서, 길게 겹치는 소리가 천천히 변하는 반짝이는 소리 구름을 이루게 한다. 녹음은 공간감 있는 자연스러운 방 녹음이고, 보컬 없는 연주곡의 템포는 54 BPM이다.",
+          "ref": { "title": "Tibetan Bells", "by": "Henry Wolff & Nancy Hennings" }
         }
       ]
     },

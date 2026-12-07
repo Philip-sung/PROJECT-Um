@@ -29,6 +29,11 @@ export const CurriculumStageSchema = z.object({
 });
 export type CurriculumStage = z.infer<typeof CurriculumStageSchema>;
 
+/** 악기 한 대를 정복하는 다섯 단계. 악기 페이지와 ▶ 플레이어가 이 순서대로 간다 */
+export const TestIdSchema = z.enum(['timbre', 'register', 'articulation', 'dynamics', 'role']);
+export const TEST_IDS = TestIdSchema.options;
+export type TestId = z.infer<typeof TestIdSchema>;
+
 /** Suno 프롬프트에 끼워 넣을 영어 구절과 한국어 설명을 함께 가진 항목 */
 const PromptItemSchema = z.object({
   id: kebab,
@@ -85,8 +90,9 @@ export const InstrumentSchema = z.object({
   /** 귀로 확인할 포인트 (한국어 문장) */
   listenFor: z.array(z.string()).min(3),
   confusedWith: z.array(z.object({ id: kebab, tip: z.string() })).default([]),
+  /** 프롬프트 없이 듣기만 하는 기준 연주. test 단계 한 곳에만 나온다 */
   references: z
-    .array(z.object({ title: z.string(), by: z.string(), why: z.string() }))
+    .array(z.object({ title: z.string(), by: z.string(), why: z.string(), test: TestIdSchema }))
     .default([]),
   suno: z.object({
     /** 프롬프트 속 단수 명사 (예: "viola", "drum kit") */
@@ -103,12 +109,13 @@ export const InstrumentSchema = z.object({
     excludeAdd: z.array(z.string()).default([]),
     /** 기본 Exclude 목록에서 뺄 항목 (자기 자신이 포함된 경우, 예: piano 악기에서 "piano") */
     excludeRemove: z.array(z.string()).default([]),
-    /** 음높이가 없는 악기(drumkit/unpitched)용 T2 음역 테스트 지시문 — 기본 음역 문장을 대체한다 */
+    /** 음높이가 없는 악기(drumkit/unpitched)용 음역 단계 지시문 — 기본 음역 문장을 대체한다 */
     registerOverride: z.string().optional(),
-    /** 표현력 탐구용 심화 프롬프트 */
-    explore: z
+    /** 단계 예시 중 이 악기에만 있는 것: 들을 연주와 그것을 재현하는 프롬프트. test 단계 한 곳에만 나온다 */
+    examples: z
       .array(
         z.object({
+          test: TestIdSchema,
           title: z.string(),
           goal: z.string(),
           style: z.string().max(1000),
@@ -119,7 +126,7 @@ export const InstrumentSchema = z.object({
           ref: z.object({ title: z.string(), by: z.string() }).optional(),
         }),
       )
-      .min(3),
+      .default([]),
   }),
   logic: z.object({
     /** catalog/logic-patches.json 의 path 값 (예: "Studio Strings/Studio Violas") */
@@ -170,10 +177,6 @@ export type LogicSnapshot = z.infer<typeof LogicSnapshotSchema>;
 // User lab state (written under library/)
 // ─────────────────────────────────────────────────────────────
 
-export const TestIdSchema = z.enum(['timbre', 'register', 'articulation', 'dynamics', 'role']);
-export const TEST_IDS = TestIdSchema.options;
-export type TestId = z.infer<typeof TestIdSchema>;
-
 export const ScoresSchema = z.object({
   purity: z.number().int().min(0).max(5),
   timbre: z.number().int().min(0).max(5),
@@ -189,6 +192,7 @@ export type SunoRoute = z.infer<typeof SunoRouteSchema>;
 
 export const GenerationSchema = z.object({
   id: z.string(),
+  /** sounds · explore 는 단계가 다섯으로 합쳐지기 전의 기록이다. 새 기록에는 쓰지 않지만 옛 lab.json 을 읽으려고 남긴다 */
   test: z.union([TestIdSchema, z.literal('sounds'), z.literal('explore'), z.literal('chords')]),
   createdAt: z.string(),
   sunoUrl: z.string().default(''),
@@ -206,7 +210,7 @@ export const GenerationSchema = z.object({
   chart: z.string().default(''),
   /** 결과가 정한 코드 진행을 지켰는가 (0 = 평가 안 함). 25점 합계와 별도로 본다. */
   chordHold: z.number().int().min(0).max(5).default(0),
-  /** 양식 스터디 레슨에서 만들었거나, T1~T5 에서 그 레슨의 양식 틀을 씌웠을 때의 레슨 id */
+  /** 거장 양식 예시로 만든 결과의 레슨 id */
   lesson: z.string().default(''),
 });
 export type Generation = z.infer<typeof GenerationSchema>;
@@ -214,20 +218,19 @@ export const GenerationInputSchema = GenerationSchema.omit({ id: true, createdAt
 export type GenerationInput = z.infer<typeof GenerationInputSchema>;
 
 export const ChecklistIdSchema = z.enum([
-  'sounds', 'timbre', 'register', 'articulation', 'dynamics', 'role', 'chords', 'logic', 'mine', 'study', 'blind',
+  'timbre', 'register', 'articulation', 'dynamics', 'role', 'chords', 'logic', 'mine', 'study', 'blind',
 ]);
 export type ChecklistId = z.infer<typeof ChecklistIdSchema>;
 export const CHECKLIST: readonly { id: ChecklistId; label: string; short: string }[] = [
-  { id: 'sounds', label: 'Sounds One Shot으로 음역별 15초 독주 듣기', short: 'Sounds' },
-  { id: 'timbre', label: 'T1 기본 음색 정복', short: 'T1 음색' },
-  { id: 'register', label: 'T2 음역 정복', short: 'T2 음역' },
-  { id: 'articulation', label: 'T3 주법 정복', short: 'T3 주법' },
-  { id: 'dynamics', label: 'T4 강약·표현 정복', short: 'T4 강약' },
-  { id: 'role', label: 'T5 음악적 역할 정복', short: 'T5 역할' },
+  { id: 'timbre', label: '음색 정복', short: '음색' },
+  { id: 'register', label: '음역 정복', short: '음역' },
+  { id: 'articulation', label: '주법 정복', short: '주법' },
+  { id: 'dynamics', label: '강약·표현 정복', short: '강약' },
+  { id: 'role', label: '음악적 역할 정복', short: '역할' },
   { id: 'chords', label: '코드 랩: 정한 코드 진행으로 Suno 결과를 만들고 코드 유지 확인', short: '코드 랩' },
   { id: 'logic', label: 'Logic 패치 전부 듣고 느낌 메모, 단음 MIDI로 어택·잔향 듣기', short: 'Logic 패치' },
   { id: 'mine', label: 'MIDI controller로 같은 음형 직접 녹음', short: '내 연주' },
-  { id: 'study', label: '스터디 노트 정리', short: '스터디' },
+  { id: 'study', label: '노트 정리', short: '노트' },
   { id: 'blind', label: '블라인드 테스트로 소리만 듣고 구분', short: '블라인드' },
 ];
 
@@ -255,6 +258,30 @@ export const PatchNoteSchema = z.object({
 });
 export type PatchNote = z.infer<typeof PatchNoteSchema>;
 export const PatchNotesSchema = z.record(z.string(), PatchNoteSchema);
+
+/**
+ * 레퍼런스 연주를 앱 안에서 재생하는 YouTube 영상. 키는 "제목 — 연주자".
+ * catalog 는 카탈로그(catalog/videos.json)에 골라 둔 것, auto 는 서버가 YouTube Data API 로 찾은 것,
+ * manual 은 사용자가 직접 붙여 넣은 주소다. 사용자가 정한 것이 언제나 먼저다.
+ */
+export const VideoRefSchema = z.object({
+  id: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+  title: z.string(),
+  channel: z.string(),
+  source: z.enum(['catalog', 'auto', 'manual']),
+  at: z.string(),
+});
+
+/** 카탈로그에 골라 둔 영상. scripts/pick-videos.ts 가 쓰고 git 으로 함께 배포된다 */
+export const CatalogVideoSchema = z.object({ id: z.string().regex(/^[A-Za-z0-9_-]{11}$/), title: z.string(), channel: z.string() });
+export type CatalogVideo = z.infer<typeof CatalogVideoSchema>;
+export const CatalogVideosSchema = z.record(z.string(), CatalogVideoSchema);
+export type VideoRef = z.infer<typeof VideoRefSchema>;
+export const VideoMapSchema = z.record(z.string(), VideoRefSchema);
+
+export function videoKey(title: string, by: string): string {
+  return `${title.trim()} — ${by.trim()}`;
+}
 
 export const QuizResultSchema = z.object({
   at: z.string(),
@@ -288,7 +315,7 @@ export type Settings = z.infer<typeof SettingsSchema>;
 // Journey — 여러 학습 경로를 ▶ 버튼 하나로 순회하기 위한 상태와 기록
 // ─────────────────────────────────────────────────────────────
 
-export const DEFAULT_ACTIVE_PATHS = ['curriculum', 'style:west', 'logic'];
+export const DEFAULT_ACTIVE_PATHS = ['curriculum', 'logic'];
 
 export const JourneyActionSchema = z.enum(['done', 'skip', 'back', 'resume', 'jump', 'switch', 'reopen']);
 export type JourneyAction = z.infer<typeof JourneyActionSchema>;

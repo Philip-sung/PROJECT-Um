@@ -6,13 +6,14 @@ import {
   CurriculumStageSchema,
   FamilySchema,
   InstrumentFileSchema,
+  TEST_IDS,
   type CurriculumStage,
   type Family,
   type Instrument,
   type LogicSnapshot,
 } from '../shared/schema';
 import { noteToMidi } from '../shared/notes';
-import { StyleLessonFileSchema, StyleUnitFileSchema, type StyleLesson, type StyleUnit } from '../shared/styles';
+import { MAX_STAGE_EXAMPLES, StyleLessonFileSchema, StyleUnitFileSchema, stageExamples, type StyleLesson, type StyleUnit } from '../shared/styles';
 
 export interface Catalog {
   families: Family[];
@@ -46,7 +47,7 @@ export async function loadCatalog(dir: string): Promise<Catalog> {
     else errors.push(formatZodError(`instruments/${f}`, parsed.error));
   }
 
-  // 양식 스터디: styles/units.json 이 단원, 나머지 styles/*.json 은 레슨 묶음이다
+  // 거장 양식: styles/units.json 이 단원, 나머지 styles/*.json 은 레슨 묶음이다. 레슨은 showcase 로 악기 단계의 예시가 된다
   const stylesDir = join(dir, 'styles');
   let units: StyleUnit[] = [];
   const lessons: StyleLesson[] = [];
@@ -136,17 +137,16 @@ export function checkCatalog(cat: Catalog, logic: LogicSnapshot | null, docs?: M
         warn(w, `articulation "${a.id}" 의 logic="${a.logic}" 이 연결된 패치의 Articulation Set에 없음`);
       }
     }
-    for (const e of ins.suno.explore) {
-      if (e.style.length > 1000) err(w, `explore "${e.title}" style 1000자 초과`);
+    for (const e of ins.suno.examples) {
+      if (e.style.length > 1000) err(w, `examples "${e.title}" style 1000자 초과`);
     }
-    if (ins.references.length === 0) warn(w, 'references 비어 있음');
   }
 
   for (const s of cat.curriculum) {
     for (const id of s.instruments) if (!ids.has(id)) warn(`curriculum ${s.stage}`, `악기 "${id}" 아직 없음`);
   }
 
-  // ── 양식 스터디 ──
+  // ── 거장 양식 ──
   const unitIds = new Set<string>();
   for (const u of cat.units) {
     if (unitIds.has(u.id)) err(`unit ${u.id}`, '중복 단원 id');
@@ -161,7 +161,13 @@ export function checkCatalog(cat: Catalog, logic: LogicSnapshot | null, docs?: M
     const w = `lesson ${l.id}`;
     if (!unitIds.has(l.unit)) err(w, `알 수 없는 단원 "${l.unit}"`);
     for (const id of l.instruments) if (!ids.has(id)) err(w, `instruments 의 "${id}" 존재하지 않는 악기`);
-    for (const s of l.showcase) if (!ids.has(s.instrument)) err(w, `showcase 의 "${s.instrument}" 존재하지 않는 악기`);
+    const placed = new Set<string>();
+    for (const s of l.showcase) {
+      if (!ids.has(s.instrument)) err(w, `showcase 의 "${s.instrument}" 존재하지 않는 악기`);
+      if (placed.has(s.instrument)) err(w, `showcase 에서 "${s.instrument}" 가 두 단계 이상에 있음 (악기 하나에 한 단계만 둔다)`);
+      placed.add(s.instrument);
+      for (const i of s.listen) if (i >= l.listen.length) err(w, `showcase "${s.instrument}" 의 listen ${i} 이 범위 밖 (레퍼런스 ${l.listen.length}개)`);
+    }
     if (l.contact && !lessonIds.has(l.contact)) err(w, `contact "${l.contact}" 존재하지 않는 레슨`);
     const promptIds = new Set<string>();
     for (const p of l.prompts) {
@@ -178,5 +184,31 @@ export function checkCatalog(cat: Catalog, logic: LogicSnapshot | null, docs?: M
       }
     }
   }
+
+  // ── 단계 예시: 한 단계에 몇 개만, 한 악기 안에서 같은 연주는 한 번만 ──
+  for (const ins of cat.instruments) {
+    const heard = new Map<string, string>();
+    for (const test of TEST_IDS) {
+      const examples = stageExamples(ins, test, cat.lessons);
+      const w = `${ins.id} · ${test}`;
+      if (examples.length > MAX_STAGE_EXAMPLES) err(w, `예시 ${examples.length}개 (최대 ${MAX_STAGE_EXAMPLES})`);
+      if (examples.length === 0) warn(w, '예시 없음. 기준 프롬프트만 보인다');
+      for (const e of examples) {
+        for (const r of e.listen) {
+          const k = recordingKey(r.title, r.by);
+          const before = heard.get(k);
+          if (before) err(w, `연주 "${r.title}" 가 ${before} 에도 있음`);
+          else heard.set(k, `${test} 의 "${e.title}"`);
+        }
+      }
+    }
+  }
   return issues;
+}
+
+/** 악장·번호 표기가 달라도 같은 작곡가의 같은 작품이면 같은 키. 예: "Partita No. 2, BWV 1004" 와 "Partita No. 2 — Ciaccona" */
+function recordingKey(title: string, by: string): string {
+  const work = (title.split(/\s[—–-]\s|,|\(|:/)[0] ?? title).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const who = (by.split('(')[0] ?? by).trim().split(/\s+/).pop()?.toLowerCase() ?? '';
+  return `${work}|${who}`;
 }

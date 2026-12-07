@@ -46,11 +46,7 @@
       "en": "a medieval Gregorian chant: one unaccompanied melody in a church mode such as Dorian, moving mostly by step in free speech rhythm with no steady beat, phrases the length of a single breath, recitation on one tone, flowing melismas, cadences settling on the final, long stone-church reverberation, no harmony and no meter",
       "ko": "중세 그레고리오 성가. 반주 없는 선율 하나가 Dorian 같은 교회 선법 안에서 일정한 박 없는 자유로운 말의 리듬으로 주로 순차 진행한다. 프레이즈는 한 호흡 길이이고, 한 음 위의 낭송과 흐르는 melisma, 종지음에 내려앉는 종지를 갖추며, 석조 교회의 긴 잔향 속에서 화음도 박자도 없이 울린다."
     },
-    "showcase": [
-      { "instrument": "flute", "test": "articulation", "ko": "Dies irae 같은 Dorian 성가를 플루트로 옮기면 비브라토를 줄인 레가토와 한 호흡 단위의 프레이즈가 주법의 핵심이 된다. T3 에서 이 틀로 프레이즈 끝의 숨 자리와 레가토를 들어 본다." },
-      { "instrument": "flute", "test": "timbre", "ko": "Viderunt omnes 같은 성가의 곧은 목소리를 대신할 때 플루트는 비브라토를 줄이고 숨결을 섞은 소리가 알맞다. T1 에서 이 틀로 숨소리 섞인 플루트 음색이 석조 교회의 잔향 속에서 어떻게 번지는지 듣는다." },
-      { "instrument": "pipe-organ", "test": "role", "ko": "그레고리오 성가는 본래 반주 없이 불렸으므로, 오르간이 종지음을 길게 지속하는 것은 선법의 중심음을 귀에 붙잡기 위한 이 앱의 연습용 장치다. Dies irae 의 종지음 D 를 부드러운 플루트 음전으로 지속하며 선율의 각 음이 그 음과 이루는 음정을 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["flute", "pipe-organ"],
     "prompts": [
       {
@@ -118,11 +114,7 @@
       "en": "a twelfth-century cathedral organum: one very long low tenor note sustained like a drone, upper voices in the same middle range weaving lilting long-short triple-time patterns above it and trading short figures, open fifths, fourths and octaves on every strong beat with fleeting dissonances between, hypnotic repetition, cadences on bare fifths with no third, Gothic cathedral reverberation",
       "ko": "12세기 대성당의 organum. 아주 길게 지속되는 낮은 테너 음 하나가 드론처럼 깔리고, 그 위에서 같은 가운데 음역의 위 성부들이 긴 음과 짧은 음이 번갈아 나오는 흔들리는 3박 패턴으로 얽히며 짧은 음형을 주고받는다. 강박마다 빈 5도, 4도, 옥타브로 만나고 그 사이를 짧은 불협화가 스치며, 최면 같은 반복 끝에 3도 없는 빈 5도로 종지하고, 고딕 대성당의 잔향 속에서 울린다."
     },
-    "showcase": [
-      { "instrument": "pipe-organ", "test": "role", "ko": "Viderunt omnes 의 테너는 성가의 한 음을 아주 길게 붙잡아 소리의 바닥이 된다. 오르간의 발 건반이 그 늘어난 테너를 지속음으로 맡고 손 건반이 위 성부를 엮는 역할 분담을 듣는다." },
-      { "instrument": "pipe-organ", "test": "timbre", "ko": "오르간은 건반을 누르는 동안 소리가 줄지 않으므로 organum 의 늘어난 테너처럼 한 음을 같은 세기로 끝없이 붙잡는다. T1 에서 이 틀로 Sederunt principes 의 대성당 울림을 떠올리며 지속음과 완전협화음이 잔향 속에서 하나로 녹는지 듣는다." },
-      { "instrument": "pipe-organ", "test": "register", "ko": "페로탱의 4성부 organum 에서 위 세 성부는 거의 같은 음역에서 교차한다. T2 에서 이 틀로 손 건반의 같은 음역에 모인 세 선율이 하나의 일렁이는 덩어리가 되는지, 발 건반의 낮은 테너와 얼마나 떨어져 울리는지 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["pipe-organ"],
     "prompts": [
       {
@@ -200,13 +192,7 @@
       "en": "a medieval estampie: a modal dance tune built of short sections, each played twice with an open ending and then a closed ending, a lively lilting dance pulse, the melody circling a home note as if over a drone, small ornaments and variations added on each repeat, sharp medieval cadences, no chordal harmony, resonant stone hall",
       "ko": "중세의 estampie. 선법 춤곡 선율이 짧은 단락들로 이루어지고, 각 단락은 열린 끝맺음으로 한 번, 닫힌 끝맺음으로 한 번 연주된다. 경쾌하게 흔들리는 춤의 박 위에서 선율은 지속음 위에 있는 것처럼 중심음 둘레를 맴돌고, 되풀이할 때마다 작은 장식과 변형을 더하며, 중세의 날카로운 종지로 맺고, 화음 반주 없이 울림이 있는 돌 홀에서 연주한다."
     },
-    "showcase": [
-      { "instrument": "oud", "test": "articulation", "ko": "Cantigas de Santa Maria 의 이베리아풍 녹음에서 우드 계열 류트는 깃촉 plectrum 으로 뜯는 짧은 선율음과 프렛 없는 지판의 미끄러짐을 들려준다. T3 에서 이 틀로 중세 류트의 조상다운 우드의 주법을 듣는다." },
-      { "instrument": "oud", "test": "timbre", "ko": "Santa Maria, strela do dia 의 녹음에서 우드 계열 류트는 깊은 배 모양 몸통의 따뜻하고 둥근 저음으로 이베리아의 색을 만든다. T1 에서 이 틀로 그 둥근 음색이 덜시머나 피리와 섞일 때 어떻게 들리는지 확인한다." },
-      { "instrument": "hammered-dulcimer", "test": "timbre", "ko": "해머드 덜시머는 psaltery 계통의 줄을 채로 쳐서 반짝이는 여운을 길게 남긴다. La Quinte Estampie Real 같은 춤곡을 이 틀로 생성해 빠른 선율도 겹겹의 울림으로 남는지 듣는다." },
-      { "instrument": "hammered-dulcimer", "test": "role", "ko": "estampie 를 재구성할 때 덜시머에 선율을 맡기거나 지속음 위에서 화음 없이 선율을 꾸미게 하면 이 시대의 짜임새에 가까워진다. T5 에서 이 틀로 덜시머가 화음 반주가 아니라 선율 악기로 쓰이는지 듣는다." },
-      { "instrument": "flute", "test": "timbre", "ko": "estampie 의 recorder 나 중세 피리 선율을 플루트로 옮길 때는 숨소리를 섞고 비브라토를 줄여야 시대의 소리에 가깝다. La Quinte Estampie Real 을 recorder 가 이끄는 녹음과 비교하며 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["oud", "hammered-dulcimer", "flute"],
     "prompts": [
       {
@@ -295,12 +281,7 @@
       "en": "a Renaissance sacred motet in imitative counterpoint: smooth, mostly stepwise singing lines, a short motif stated and then taken up again at another pitch as if by a new voice, consonant triads, gentle suspensions prepared and resolving downward, a flowing pulse without strong accents, phrases breathing like voices, warm stone chapel acoustics",
       "ko": "모방 대위법으로 짠 르네상스 종교 모테트. 대부분 순차로 움직이며 노래하는 매끄러운 선율, 짧은 동기를 제시한 뒤 새 성부가 이어받듯 다른 음높이에서 다시 시작하는 모방, 협화 3화음, 준비된 뒤 아래로 해결하는 부드러운 계류음, 강한 강세 없이 흐르는 박, 목소리처럼 숨 쉬는 프레이즈, 따뜻한 석조 예배당의 울림을 갖춘다."
     },
-    "showcase": [
-      { "instrument": "string-ensemble", "test": "timbre", "ko": "In Nomine 를 연주하던 viol consort 처럼 비브라토를 줄이고 활의 발음을 부드럽게 한 현악 합주는 성부들이 서로를 가리지 않고 투명하게 겹친다. T1 에서 이 틀로 곧은 현의 섞임을 듣는다." },
-      { "instrument": "string-ensemble", "test": "dynamics", "ko": "Ave Maria ... virgo serena 의 첫머리처럼 모방 진입으로 성부가 하나씩 더해지면 셈여림 기호 없이 짜임새만으로 소리가 커진다. T4 에서 이 틀로 현악 합주가 성부 수로 만드는 crescendo 를 들어 본다." },
-      { "instrument": "pipe-organ", "test": "role", "ko": "팔레스트리나 시대의 교회에서는 오르간이 합창 성부를 함께 연주하는 colla parte 로 합창을 보강했다. 이 틀로 작은 positive 오르간의 플루트 계열 음전이 성부를 따라가며 합창 같은 울림을 받치는지 듣는다." },
-      { "instrument": "flute", "test": "role", "ko": "recorder consort 는 성악 다성음악의 성부를 악기 소리로 옮겼다. T5 에서 이 틀로 플루트가 consort 의 높은 성부를 맡아 숨소리 섞인 부드러운 음색으로 다른 성부와 섞이는지 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["string-ensemble", "pipe-organ", "flute"],
     "prompts": [
       {
@@ -379,11 +360,8 @@
       "ko": "베네치아 르네상스의 canzona. 긴 음 하나와 짧은 음 둘의 리듬으로 시작하는 밝은 의식풍 악구, 멀리 떨어져 선 두 무리 사이처럼 오가는 짧은 동기, 센 악구를 여린 메아리가 받는 대답, 느리게 바뀌는 협화 화성, 여린 대목과 센 대목의 갑작스러운 교대, 장엄한 바실리카의 잔향을 갖춘다."
     },
     "showcase": [
-      { "instrument": "trombone", "test": "dynamics", "ko": "Sonata pian' e forte 에서 sackbut 들은 두 합창의 바닥을 이루며, 한 합창만 연주하는 여린 대목과 두 합창이 함께 터지는 강한 대목을 오간다. T4 에서 이 틀로 트롬본에 여린 셈여림을 지정해 목소리와 섞이던 sackbut 의 성격이 살아나는지 듣는다." },
-      { "instrument": "trombone", "test": "timbre", "ko": "sackbut 은 관이 가늘고 나팔이 작아 현대 트롬본보다 부드럽고 사람 목소리와 잘 섞였다. Canzon septimi toni a 8 을 시대 악기 녹음과 1968년 현대 금관 녹음으로 번갈아 들으며 트롬본 음색의 차이를 비교한다." },
-      { "instrument": "trumpet", "test": "role", "ko": "Canzon septimi toni a 8 에서 cornett 이 맡던 소프라노 선율을 트럼펫이 대신한다. T5 에서 이 틀로 비브라토를 줄이고 발음을 가볍게 한 트럼펫이 목소리에 가까운 맨 위 성부 역할을 하는지 듣는다." },
-      { "instrument": "horn-section", "test": "role", "ko": "1968년 음반 The Antiphonal Music of Gabrieli 처럼 현대 금관 합주로 두 무리를 세우면 섹션 전체가 한 덩어리로 움직이며 두께를 더한다. 이 틀로 두 무리가 주고받는 짧은 동기의 어택이 정확히 맞는지 듣는다." },
-      { "instrument": "pipe-organ", "test": "role", "ko": "산마르코에는 서로 마주 보는 오르간 두 대가 있었고, 오르간은 합창들을 화음과 지속음으로 받치며 그 자체로 대화하는 두 무리가 되었다. In ecclesiis 에서 오르간이 독창과 합창, 악기군 아래를 받치는 소리를 듣는다." }
+      { "instrument": "trombone", "test": "dynamics", "ko": "Sonata pian' e forte 에서 sackbut 들은 두 합창의 바닥을 이루며, 한 합창만 연주하는 여린 대목과 두 합창이 함께 터지는 강한 대목을 오간다. 이 양식으로 트롬본에 여린 셈여림을 지정해 목소리와 섞이던 sackbut 의 성격이 살아나는지 듣는다.", "listen": [0] },
+      { "instrument": "pipe-organ", "test": "role", "ko": "산마르코에는 서로 마주 보는 오르간 두 대가 있었고, 오르간은 합창들을 화음과 지속음으로 받치며 그 자체로 대화하는 두 무리가 되었다. In ecclesiis 에서 오르간이 독창과 합창, 악기군 아래를 받치는 소리를 듣는다.", "listen": [2] }
     ],
     "instruments": ["trumpet", "trombone", "horn-section", "pipe-organ"],
     "prompts": [
@@ -457,11 +435,7 @@
       "ko": "엘리자베스 시대의 pavan. 느리고 위엄 있는 2박 계열 춤곡이 세 단락으로 이루어지고, 각 단락은 긴 음을 빠른 음형으로 쪼개는 화려한 divisions 를 더해 반복된다. 네 음이 한 음씩 내려가는 탄식 동기로 시작하는 우울한 선율, 쓰라리면서 달콤한 false relation, 빨리 사라지는 뜯는 음을 장식음과 분산화음으로 다시 살리는 소리, 작은 방의 친밀한 울림을 갖춘다."
     },
     "showcase": [
-      { "instrument": "classical-guitar", "test": "timbre", "ko": "다울랜드의 류트 pavan 을 기타로 옮길 때는 줄받침 가까이에서 뜯어 밝고 짧은 소리를 만들면 류트의 성격에 다가간다. T1 에서 이 틀로 나일론 현이 거트 현 류트의 빠른 감쇠를 얼마나 닮는지 듣는다." },
-      { "instrument": "classical-guitar", "test": "articulation", "ko": "다울랜드의 류트 pavan 은 반복할 때 긴 음을 빠른 음표로 쪼갠 divisions 를 악보에 적어 둔 경우가 많다. T3 에서 이 틀로 기타의 빠른 경과구와 장식음이 꾸민 반복을 또렷하게 들려주는지 듣는다." },
-      { "instrument": "harpsichord", "test": "dynamics", "ko": "버드의 The Bells 는 손가락 힘으로 음량을 바꿀 수 없는 건반에서 변주마다 음형을 촘촘하게 쌓아 소리가 커지는 인상을 만든다. T4 에서 이 틀로 음형의 밀도가 만드는 강약을 듣는다." },
-      { "instrument": "harpsichord", "test": "timbre", "ko": "My Ladye Nevells Booke 의 virginal 음악을 하프시코드로 재현할 때는 8피트 레지스터 한 벌만 써야 virginal 의 단순하고 맑은 소리에 가깝다. T1 에서 이 틀로 깃촉이 줄을 뜯는 밝은 어택을 듣는다." },
-      { "instrument": "oud", "test": "timbre", "ko": "Flow my teares 의 선율을 류트풍 기타와 우드로 번갈아 생성하면, 프렛 없는 지판과 plectrum 주법의 우드가 르네상스 류트와 다른 어둡고 둥근 소리를 낸다. T1 에서 이 틀로 두 계통의 음색 차이를 비교한다." }
+      { "instrument": "harpsichord", "test": "dynamics", "ko": "버드의 The Bells 는 손가락 힘으로 음량을 바꿀 수 없는 건반에서 변주마다 음형을 촘촘하게 쌓아 소리가 커지는 인상을 만든다. 이 양식으로 음형의 밀도가 만드는 강약을 듣는다.", "listen": [2] }
     ],
     "instruments": ["classical-guitar", "harpsichord", "oud"],
     "prompts": [
@@ -537,11 +511,9 @@
       "ko": "ground bass 위의 초기 바로크 lament. 단조로 한 음씩 내려가는 네 음의 저음이 직접 연주되거나 암시되며 끝없이 되풀이되고, 그 위에서 말하듯 표현적인 선율이 자유롭게 숨 쉬며 저음 패턴과 어긋나게 프레이즈를 맺는다. 반음계의 탄식과 빠르게 되풀이되는 음의 갑작스럽고 격한 분출이 끼어들고, 장식은 절제하며, 친밀한 궁정 홀의 울림을 갖춘다."
     },
     "showcase": [
-      { "instrument": "violin", "test": "articulation", "ko": "Il combattimento di Tancredi e Clorinda 에서 몬테베르디는 한 음을 16분음표로 빠르게 되풀이하는 tremolo 와 활을 내려놓는 pizzicato 를 악보에 적었다. T3 에서 이 틀로 바이올린의 반복음 떨림과 pizzicato 의 마른 타격을 들어 본다." },
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "Il combattimento 의 현악 합주가 stile concitato 의 tremolo 를 함께 두드리면 칼이 부딪치는 긴장이 짜임새 전체로 번진다. T3 에서 이 틀로 합주의 반복음과 pizzicato 가 바뀌는 순간을 듣는다." },
-      { "instrument": "string-ensemble", "test": "role", "ko": "Dido and Aeneas 의 'When I am laid in earth' 가 끝나면 현악 합주가 반음씩 미끄러져 내려가는 후주로 노래가 비운 자리를 이어받는다. 이 틀로 현악 합주가 lament 의 짜임새 전체를 맡는 방식을 듣는다." },
-      { "instrument": "harpsichord", "test": "role", "ko": "basso continuo 에서 하프시코드는 화음을 뜯어 리듬의 윤곽을 그리는 화음 악기다. T5 에서 이 틀로 Lamento della ninfa 같은 노래 아래의 화음이 너무 크지 않게 받치는지 듣는다." },
-      { "instrument": "cello", "test": "role", "ko": "continuo 의 첼로는 저음 선율을 활로 이어 그려 화음 악기의 빠른 감쇠를 메운다. Dido and Aeneas 의 반음계 하행 ground bass 를 들은 뒤, T5 에서 이 틀로 첼로가 lament 의 바닥을 지키는지 확인한다." }
+      { "instrument": "violin", "test": "articulation", "ko": "Il combattimento di Tancredi e Clorinda 에서 몬테베르디는 한 음을 16분음표로 빠르게 되풀이하는 tremolo 와 활을 내려놓는 pizzicato 를 악보에 적었다. 이 양식으로 바이올린의 반복음 떨림과 pizzicato 의 마른 타격을 들어 본다.", "listen": [0] },
+      { "instrument": "harpsichord", "test": "role", "ko": "basso continuo 에서 하프시코드는 화음을 뜯어 리듬의 윤곽을 그리는 화음 악기다. 이 양식으로 Lamento della ninfa 같은 노래 아래의 화음이 너무 크지 않게 받치는지 듣는다.", "listen": [1] },
+      { "instrument": "cello", "test": "role", "ko": "continuo 의 첼로는 저음 선율을 활로 이어 그려 화음 악기의 빠른 감쇠를 메운다. Dido and Aeneas 의 반음계 하행 ground bass 를 들은 뒤, 이 양식으로 첼로가 lament 의 바닥을 지키는지 확인한다.", "listen": [2] }
     ],
     "instruments": ["violin", "string-ensemble", "harpsichord", "cello"],
     "prompts": [
@@ -626,12 +598,10 @@
       "ko": "이탈리아 바로크 협주곡의 한 악장. 힘찬 ritornello 주제가 새로운 조성에서 거듭 돌아오고, 그 사이의 화려한 독주 단락은 쉬지 않는 motor rhythm, sequence, 분산화음으로 짜인다. 센 소리와 여린 소리의 날카로운 대비, 새 같은 트릴과 빠른 반복음 같은 생생한 묘사 효과를 갖추고, 마지막에 으뜸조로 돌아온다."
     },
     "showcase": [
-      { "instrument": "violin", "test": "role", "ko": "The Four Seasons 에서 독주 바이올린은 합주의 리토르넬로와 맞서는 주인공이자 새소리를 그리는 화가다. T5 에서 이 틀로 봄 1악장처럼 합주가 물러날 때 독주의 트릴과 반복음이 맨살처럼 드러나는지 듣는다." },
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "The Four Seasons 의 여름 3악장 폭풍은 현악 합주의 빠른 tremolo 와 급하게 오르내리는 음계로, 겨울 2악장의 빗방울은 pizzicato 로 그린다. T3 에서 이 틀로 합주의 tremolo 와 pizzicato 를 비교한다." },
-      { "instrument": "harpsichord", "test": "role", "ko": "Op. 3 No. 6 같은 비발디의 협주곡에서 하프시코드는 continuo 로 합주 아래의 화음과 리듬을 받친다. T5 에서 이 틀로 하프시코드의 화음이 박을 어떻게 받치는지 듣는다." },
-      { "instrument": "bassoon", "test": "register", "ko": "Bassoon Concerto in E minor, RV 484 의 독주 바순은 낮은 음역과 높은 음역 사이를 큰 도약으로 오간다. T2 에서 이 틀로 굵고 건조한 저음과 가늘고 팽팽한 고음의 색 차이를 듣는다." },
-      { "instrument": "piccolo", "test": "register", "ko": "flautino 협주곡 RV 443 은 오늘날 주로 피콜로로 연주되며, 빠른 악장 내내 높은 음역의 음계와 트릴이 이어진다. T2 에서 이 틀로 쉬지 않고 반짝이는 고음 패시지를 듣는다." },
-      { "instrument": "oboe", "test": "role", "ko": "비발디는 오보에 협주곡에서 오보에에게 노래하는 독주를 맡겼고, 합주 안에서는 오보에가 색을 더했다. T5 에서 이 틀로 오보에의 또렷한 겹리드 소리가 현악 리토르넬로와 맞서는 독주로 들리는지 확인한다." }
+      { "instrument": "violin", "test": "role", "ko": "The Four Seasons 에서 독주 바이올린은 합주의 리토르넬로와 맞서는 주인공이자 새소리를 그리는 화가다. 이 양식으로 봄 1악장처럼 합주가 물러날 때 독주의 트릴과 반복음이 맨살처럼 드러나는지 듣는다.", "listen": [1] },
+      { "instrument": "string-ensemble", "test": "articulation", "ko": "The Four Seasons 의 여름 3악장 폭풍은 현악 합주의 빠른 tremolo 와 급하게 오르내리는 음계로, 겨울 2악장의 빗방울은 pizzicato 로 그린다. 이 양식으로 합주의 tremolo 와 pizzicato 를 비교한다.", "listen": [1] },
+      { "instrument": "harpsichord", "test": "role", "ko": "Op. 3 No. 6 같은 비발디의 협주곡에서 하프시코드는 continuo 로 합주 아래의 화음과 리듬을 받친다. 이 양식으로 하프시코드의 화음이 박을 어떻게 받치는지 듣는다.", "listen": [0] },
+      { "instrument": "bassoon", "test": "register", "ko": "Bassoon Concerto in E minor, RV 484 의 독주 바순은 낮은 음역과 높은 음역 사이를 큰 도약으로 오간다. 이 양식으로 굵고 건조한 저음과 가늘고 팽팽한 고음의 색 차이를 듣는다.", "listen": [3] }
     ],
     "instruments": ["violin", "string-ensemble", "harpsichord", "bassoon", "piccolo", "oboe"],
     "prompts": [
@@ -719,12 +689,8 @@
       "ko": "세 독립 성부의 바로크 푸가. 짧고 또렷한 주제가 혼자 제시되고, 첫 성부가 대선율을 이어 가는 동안 5도 위에서 응답이 들어오며, 성부들이 차례로 등장한다. 등장 사이에는 sequence 로 이어지는 episode 가 있고, 끝 무렵에는 등장이 겹치는 stretto 가, 마지막 등장 아래에는 pedal point 가 놓이며, 모든 선이 또렷하게 들리도록 아티큘레이션을 분명히 한다."
     },
     "showcase": [
-      { "instrument": "harpsichord", "test": "articulation", "ko": "평균율 곡집의 C단조 푸가(BWV 847)에서 하프시코드 연주자는 주제가 들어오는 성부를 조금 길게, 다른 성부를 조금 짧게 끊어 성부를 구별한다. T3 에서 이 틀로 아티큘레이션만으로 성부가 갈라지는지 듣는다." },
-      { "instrument": "pipe-organ", "test": "register", "ko": "Passacaglia and Fugue in C minor(BWV 582)는 페달이 혼자 여덟 마디 주제를 연주하며 시작한다. T2 에서 이 틀로 16피트 페달이 한 옥타브 아래에서 음악 전체의 바닥을 까는 깊이를 듣는다." },
-      { "instrument": "pipe-organ", "test": "role", "ko": "Fugue in G minor(BWV 578)의 주제는 위 성부에서 아래 성부로 내려오다 마지막에 페달에서 등장한다. T5 에서 이 틀로 발로 연주하는 페달이 독립된 한 성부가 되는 역할을 듣는다." },
-      { "instrument": "pipe-organ", "test": "timbre", "ko": "Toccata and Fugue in D minor(BWV 565)는 오르간의 전 음역과 큰 울림을 한꺼번에 들려준다. T1 에서 이 틀로 큰 화음이 성당의 잔향 속에 남는 시간을 듣는다." },
-      { "instrument": "piano", "test": "articulation", "ko": "글렌 굴드(Glenn Gould)의 Goldberg Variations 녹음은 페달을 거의 쓰지 않고 음을 또렷하게 끊어 피아노에서 대위법의 선들을 투명하게 드러낸다. T3 에서 이 틀로 끊어 치는 피아노의 성부 구별을 듣는다." },
-      { "instrument": "piano", "test": "dynamics", "ko": "피아노는 성부마다 음량을 달리할 수 있어 푸가의 주제를 셈여림으로도 드러낸다. 평균율 곡집의 푸가를 하프시코드 녹음과 피아노 녹음으로 비교한 뒤, T4 에서 이 틀로 주제가 든 성부만 한 단계 크게 들리는지 듣는다." }
+      { "instrument": "pipe-organ", "test": "register", "ko": "Passacaglia and Fugue in C minor(BWV 582)는 페달이 혼자 여덟 마디 주제를 연주하며 시작한다. 이 양식으로 16피트 페달이 한 옥타브 아래에서 음악 전체의 바닥을 까는 깊이를 듣는다.", "listen": [2] },
+      { "instrument": "piano", "test": "articulation", "ko": "글렌 굴드(Glenn Gould)의 Goldberg Variations 녹음은 페달을 거의 쓰지 않고 음을 또렷하게 끊어 피아노에서 대위법의 선들을 투명하게 드러낸다. 이 양식으로 끊어 치는 피아노의 성부 구별을 듣는다.", "listen": [4] }
     ],
     "instruments": ["harpsichord", "pipe-organ", "piano"],
     "prompts": [
@@ -800,12 +766,8 @@
       "ko": "바로크 무반주 모음곡의 춤곡 악장. 한 줄의 선율이 분산화음, 낮은 암시 저음과 위 선율 사이의 도약, 현이나 음역을 넘나드는 움직임으로 온전한 화성을 암시하고, 꾸준한 춤곡 리듬과 종지에서만 쓰는 절제된 장식음을 갖추며, 반주는 없다."
     },
     "showcase": [
-      { "instrument": "cello", "test": "timbre", "ko": "첼로 모음곡 1번 전주곡은 개방현의 울림과 따뜻한 중저음이 곡 전체의 색을 정한다. 이 틀로 만들면 첼로 본래의 음색이 분산화음 속에서 들린다." },
-      { "instrument": "cello", "test": "role", "ko": "모음곡의 한 줄은 베이스와 선율 두 역할을 번갈아 맡는다. 첼로가 반주 없이 화성의 뿌리까지 책임지는 방식을 듣는다." },
-      { "instrument": "violin", "test": "articulation", "ko": "샤콘(BWV 1004)은 더블스톱·세 음 화음·바리올라주로 바이올린 한 대가 여러 성부를 낸다. T3 의 Double stops 를 이 틀로 들어 본다." },
-      { "instrument": "flute", "test": "register", "ko": "무반주 플루트 파르티타(BWV 1013)는 낮은 음역과 높은 음역을 번갈아 짚어 두 성부를 암시한다. 음역의 색 차이가 성부의 차이처럼 들리는지 확인한다." },
-      { "instrument": "viola", "test": "timbre", "ko": "첼로 모음곡은 비올라로 옮겨 자주 연주된다. 같은 양식에서 비올라의 어둡고 코에 걸린 알토 음색이 첼로와 어떻게 다른지 듣는다." },
-      { "instrument": "classical-guitar", "test": "role", "ko": "류트 모음곡(BWV 996)의 부레는 기타 한 대가 베이스와 선율을 동시에 맡는 바로크 류트 양식을 보여 준다." }
+      { "instrument": "cello", "test": "timbre", "ko": "첼로 모음곡 1번 전주곡은 개방현의 울림과 따뜻한 중저음이 곡 전체의 색을 정한다. 이 양식으로 만들면 첼로 본래의 음색이 분산화음 속에서 들린다.", "listen": [0] },
+      { "instrument": "flute", "test": "register", "ko": "무반주 플루트 파르티타(BWV 1013)는 낮은 음역과 높은 음역을 번갈아 짚어 두 성부를 암시한다. 음역의 색 차이가 성부의 차이처럼 들리는지 확인한다.", "listen": [3] }
     ],
     "instruments": ["cello", "violin", "viola", "flute", "classical-guitar"],
     "prompts": [
@@ -893,12 +855,8 @@
       "ko": "D장조의 바로크 축전 의식 음악. 자연 배음렬의 음으로 짠 밝은 팡파르 음형, 순차 음계로 노래하는 찬란한 높은 선율, 으뜸음과 딸림음을 짚는 또렷한 리듬, 장중한 행진이나 경쾌한 춤의 박, 센 소리와 여린 메아리가 계단처럼 바뀌는 셈여림, 밝은 대성당의 울림을 갖춘다."
     },
     "showcase": [
-      { "instrument": "trumpet", "test": "register", "ko": "Brandenburg Concerto No. 2 에서 바흐는 자연 트럼펫을 배음이 촘촘한 아주 높은 clarino 음역에 두어 리코더, 오보에, 바이올린과 대등하게 빠른 선율을 주고받게 했다. T2 에서 이 틀로 높은 음역의 찬란함과 아슬아슬함을 듣는다." },
-      { "instrument": "trumpet", "test": "role", "ko": "Prince of Denmark's March 에서 트럼펫은 오르간의 화음 위에서 rondeau 주제를 당당하게 되풀이하는 주인공이다. T5 에서 이 틀로 트럼펫이 의식 음악의 주선율을 맡는 방식을 듣는다." },
-      { "instrument": "french-horn", "test": "timbre", "ko": "Water Music 의 F장조 모음곡에서 호른은 사냥 신호풍 음형으로 나서며, 밸브 없는 자연 호른의 거칠고 야외적인 소리를 들려준다. T1 에서 이 틀로 그 소리를 현대 호른의 둥근 음색과 비교한다." },
-      { "instrument": "french-horn", "test": "role", "ko": "Brandenburg Concerto No. 1 의 두 corni da caccia 는 사냥 신호풍 음형으로 현악과 오보에의 짜임을 뚫고 나와 실내 음악에 야외 사냥터의 소리를 끌어들인다. T5 에서 이 틀로 호른이 합주를 뚫고 나오는 역할을 듣는다." },
-      { "instrument": "timpani", "test": "role", "ko": "Weihnachtsoratorium 의 첫 합창은 팀파니 독주로 시작하고, 팀파니는 으뜸음과 딸림음을 오가며 트럼펫의 화음 신호를 아래에서 받친다. T5 에서 이 틀로 단단한 채의 또렷한 발음이 축전의 리듬을 세우는지 듣는다." },
-      { "instrument": "pipe-organ", "test": "timbre", "ko": "18세기 영국의 trumpet voluntary 는 원래 오르간의 트럼펫 음전을 독주로 쓰는 오르간곡이었으므로, 오르간 자체도 트럼펫의 색을 낼 수 있다. T1 에서 이 틀로 오르간의 reed 음전이 트럼펫의 밝은 신호를 얼마나 닮는지 듣는다." }
+      { "instrument": "trumpet", "test": "register", "ko": "Brandenburg Concerto No. 2 에서 바흐는 자연 트럼펫을 배음이 촘촘한 아주 높은 clarino 음역에 두어 리코더, 오보에, 바이올린과 대등하게 빠른 선율을 주고받게 했다. 이 양식으로 높은 음역의 찬란함과 아슬아슬함을 듣는다.", "listen": [0] },
+      { "instrument": "french-horn", "test": "timbre", "ko": "Water Music 의 F장조 모음곡에서 호른은 사냥 신호풍 음형으로 나서며, 밸브 없는 자연 호른의 거칠고 야외적인 소리를 들려준다. 이 양식으로 그 소리를 현대 호른의 둥근 음색과 비교한다.", "listen": [2] }
     ],
     "instruments": ["trumpet", "french-horn", "timpani", "pipe-organ"],
     "prompts": [
@@ -975,10 +933,7 @@
       "ko": "프랑스 바로크 하프시코드 소품 또는 스페인풍 건반 소나타. 촘촘한 트릴과 모르덴트, 길고 짧게 부드럽게 흔들리는 짧은 음표 쌍, 성부를 엇갈려 풀어 서로 겹쳐 울리는 분산화음을 갖추고, 표현은 음량이 아니라 시간, 아티큘레이션, 음의 수로 만들며, 기타를 긁는 듯한 또렷한 불협화 화음과 빠른 반복음을 쓴다."
     },
     "showcase": [
-      { "instrument": "harpsichord", "test": "articulation", "ko": "Sonata in D minor, K. 141 은 같은 음을 아주 빠르게 되풀이하고 불협화 장식음을 섞어 기타를 긁는 듯한 스페인풍 소리를 낸다. T3 에서 이 틀로 기계처럼 튀는 반복음을 들어 본다." },
-      { "instrument": "harpsichord", "test": "timbre", "ko": "Les Barricades Mystérieuses 는 음들을 조금씩 겹쳐 붙잡는 style brisé 로, 한 음이 사라지기 전에 다음 음이 겹쳐 생기는 화음의 물결을 만든다. T1 에서 이 틀로 줄들이 겹겹이 울리는 공명을 듣는다." },
-      { "instrument": "harpsichord", "test": "dynamics", "ko": "하프시코드는 세게 눌러도 소리 크기가 거의 같으므로, 쿠프랭은 L'art de toucher le clavecin(1716)에서 장식음과 음의 미세한 지연으로 강세를 만드는 법을 가르쳤다. T4 에서 이 틀로 음량 대신 시간과 장식으로 만든 강약을 듣는다." },
-      { "instrument": "harpsichord", "test": "register", "ko": "스카를라티의 많은 소나타는 한 손이 다른 손을 넘어가 먼 음역을 오가는 손 교차를 요구하며, 이 넓은 도약이 소리의 공간을 크게 연다. T2 에서 이 틀로 건반의 낮은 음역과 높은 음역이 번갈아 울리는 색 차이를 듣는다." }
+      { "instrument": "harpsichord", "test": "timbre", "ko": "Les Barricades Mystérieuses 는 음들을 조금씩 겹쳐 붙잡는 style brisé 로, 한 음이 사라지기 전에 다음 음이 겹쳐 생기는 화음의 물결을 만든다. 이 양식으로 줄들이 겹겹이 울리는 공명을 듣는다.", "listen": [0] }
     ],
     "instruments": ["harpsichord"],
     "prompts": [

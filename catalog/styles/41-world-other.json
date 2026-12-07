@@ -48,12 +48,8 @@
       "ko": "아랍 고전 taqsim이나 페르시아 dastgah 즉흥의 양식. 박 없는 한 줄의 선율이 하나의 선법을 탐색하며, 낮은 음역의 중심음에서 시작해 악구를 미끄러짐, 꾸밈음, tremolo로 장식하고, 더 높은 음 묶음으로 올라갔다가 중심음의 분명한 종지로 돌아온다. 일부 음정은 서양 평균율의 반음 단위 사이에 놓이고, 악구 사이에 긴 쉼을 두며, 화성도 반주도 없다."
     },
     "showcase": [
-      { "instrument": "oud", "test": "articulation", "ko": "프렛 없는 우드는 손가락을 미끄러뜨려 중립 음정으로 들어간다. T3 에서 이 틀로 Fretless slide와 Microtonal intonation을 들어 본다." },
-      { "instrument": "oud", "test": "role", "ko": "taqsim은 우드가 반주 없이 maqam 하나를 탐색하는 독주로, 우드 연주의 정수가 담긴 역할이다. T5 에서 이 틀로 Taqsim 역할을 들어 본다." },
-      { "instrument": "oud", "test": "register", "ko": "taqsim은 낮은 음역에서 중심음을 확인하고 높은 음역의 정점으로 올라갔다가 돌아오므로, 우드의 깊고 둥근 저음과 가볍고 날카로운 고음이 한 즉흥 안에서 맞선다." },
-      { "instrument": "santoor", "test": "timbre", "ko": "산투르는 가벼운 채(mezrab)로 댐퍼 없는 금속 줄을 두드려, 빠른 연타 뒤에 잔향이 겹겹이 쌓이는 반짝이는 소리를 낸다." },
-      { "instrument": "santoor", "test": "articulation", "ko": "산투르의 긴 tremolo(riz)는 채를 빠르게 번갈아 쳐서 한 음을 끊김 없이 이어, 박 없는 대목의 긴 음을 노래하게 한다. T3 에서 이 틀로 Riz (long tremolo)를 들어 본다." },
-      { "instrument": "hammered-dulcimer", "test": "timbre", "ko": "해머드 덜시머는 이란 santur와 같은 계통의 악기다. 이 틀로 만들어 댐퍼 없는 금속 줄이 겹쳐 울리는 소리를, 더 가벼운 채로 섬세한 잔향을 쌓는 산투르와 견주어 듣는다." }
+      { "instrument": "oud", "test": "register", "ko": "taqsim은 낮은 음역에서 중심음을 확인하고 높은 음역의 정점으로 올라갔다가 돌아오므로, 우드의 깊고 둥근 저음과 가볍고 날카로운 고음이 한 즉흥 안에서 맞선다.", "listen": [0] },
+      { "instrument": "santoor", "test": "articulation", "ko": "산투르의 긴 tremolo(riz)는 채를 빠르게 번갈아 쳐서 한 음을 끊김 없이 이어, 박 없는 대목의 긴 음을 노래하게 한다. 이 양식으로 Riz (long tremolo)를 들어 본다.", "listen": [3] }
     ],
     "instruments": ["oud", "santoor", "hammered-dulcimer"],
     "contact": "estampie-cantigas",
@@ -137,11 +133,9 @@
       "ko": "그리스나 발칸의 민속 춤곡을 비대칭 aksak 박자로 연주하는 양식. 2+2+3이나 9박의 zeibekiko처럼 2와 3이 섞인 묶음 위에서 선법적인 선율을 빠른 꾸밈음과 미끄러짐으로 장식하고, 악기가 허락하면 긴 음을 tremolo로 잇는다. 강세를 긴 박에 실어 박이 절뚝이며 앞으로 나아가게 하고, 반주 없이 혼자 연주한다."
     },
     "showcase": [
-      { "instrument": "bouzouki", "test": "articulation", "ko": "부주키의 tremolo는 pick을 빠르게 왕복해 금속 복현의 긴 음을 잇는다. T3 에서 이 틀로 Tremolo picking을 들어 본다." },
-      { "instrument": "bouzouki", "test": "role", "ko": "레베티코에서 부주키는 노래 앞의 박 없는 taximi로 선법을 열고, 노래 사이를 채우는 주선율을 맡는다. T5 에서 이 틀로 Taximi와 Rebetiko / laïko lead를 들어 본다." },
-      { "instrument": "clarinet", "test": "articulation", "ko": "불가리아 결혼식 클라리넷은 빠른 장식음과 미분음적인 굴곡으로 aksak 리듬 위를 질주한다. 같은 클라리넷이 클래식 연주와 얼마나 다른 말투를 갖는지 T3 에서 들어 본다." },
-      { "instrument": "accordion", "test": "role", "ko": "불가리아 결혼식 악단에서 아코디언은 클라리넷과 함께 aksak 박 위의 빠른 선율과 화음을 맡는다. 왼손의 베이스와 화음 버튼이 2와 3의 묶음을 짚는지 T5 에서 들어 본다." },
-      { "instrument": "balalaika", "test": "articulation", "ko": "발랄라이카 연주자는 손가락으로 줄을 빠르게 긁는 tremolo와 strum으로 춤곡의 활기와 로망스의 애수를 함께 낸다. T3 에서 이 틀로 Tremolo와 Index-finger strum을 들어 본다." }
+      { "instrument": "bouzouki", "test": "role", "ko": "레베티코에서 부주키는 노래 앞의 박 없는 taximi로 선법을 열고, 노래 사이를 채우는 주선율을 맡는다. 이 양식으로 Taximi와 Rebetiko / laïko lead를 들어 본다.", "listen": [0] },
+      { "instrument": "clarinet", "test": "articulation", "ko": "불가리아 결혼식 클라리넷은 빠른 장식음과 미분음적인 굴곡으로 aksak 리듬 위를 질주한다. 같은 클라리넷이 클래식 연주와 얼마나 다른 말투를 갖는지 들어 본다.", "listen": [2] },
+      { "instrument": "accordion", "test": "role", "ko": "불가리아 결혼식 악단에서 아코디언은 클라리넷과 함께 aksak 박 위의 빠른 선율과 화음을 맡는다. 왼손의 베이스와 화음 버튼이 2와 3의 묶음을 짚는지 들어 본다.", "listen": [2] }
     ],
     "instruments": ["bouzouki", "clarinet", "accordion", "balalaika"],
     "contact": "bartok-folk-night",
@@ -226,10 +220,7 @@
       "ko": "자바나 발리 가믈란의 양식. 서양 평균율이 아닌 slendro나 pelog로 조율한 청동 건반 악기와 솥 모양 공의 열이 골격 선율 balungan을 점점 촘촘해지는 층으로 꾸미고, 깊이 매단 큰 공이 colotomy 주기를 닫는다. 짝지은 두 파트가 빠른 kotekan으로 맞물리고, ombak의 맥놀이가 반짝이며, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "gamelan", "test": "timbre", "ko": "청동 건반과 공의 비조화 스펙트럼, 짝지은 악기의 ombak이 만드는 '웅웅' 하는 떨림이 가믈란 음색의 핵심이다. T1 에서 이 틀로 서양 평균율 실로폰과 다른 울림을 확인한다." },
-      { "instrument": "gamelan", "test": "articulation", "ko": "연주자가 다음 건반을 치면서 앞 건반을 손으로 쥐어 끊는 막음이 빠른 kotekan을 또렷하게 만든다. T3 에서 이 틀로 Gangsa damped와 Kotekan (interlocking)을 들어 본다." },
-      { "instrument": "gamelan", "test": "dynamics", "ko": "gong kebyar는 합주 전체가 한꺼번에 터지는 강타와 갑작스러운 정지로 셈여림을 폭발시킨다. T4 에서 이 틀로 Sudden contrast (kebyar)를 들어 본다." },
-      { "instrument": "gamelan", "test": "role", "ko": "gong ageng가 주기의 끝을 닫고 kenong, kempul, kethuk이 그 사이를 나누는 colotomy에서는 리듬의 마침표가 곧 음색의 사건이 된다. T5 에서 이 틀로 Gong cycle (colotomic structure)를 들어 본다." }
+      { "instrument": "gamelan", "test": "timbre", "ko": "청동 건반과 공의 비조화 스펙트럼, 짝지은 악기의 ombak이 만드는 '웅웅' 하는 떨림이 가믈란 음색의 핵심이다. 이 양식으로 서양 평균율 실로폰과 다른 울림을 확인한다.", "listen": [3] }
     ],
     "instruments": ["gamelan"],
     "contact": "debussy-color",
@@ -317,13 +308,7 @@
       "en": "a Southern or West African interlocking cycle: the two hands play separate simple patterns that lock into each other's gaps, a short repeating cycle of twelve fast pulses felt at once as four beats and as three, small variations on each repetition, a resultant melody that neither hand plays alone, played solo with no Western chord pads and no drum kit",
       "ko": "남부나 서부 아프리카의 맞물림 순환 양식. 두 손이 각자 단순한 패턴을 치되 서로의 빈자리에 맞물리고, 빠른 맥박 12개로 된 짧은 주기를 4박으로도 3박으로도 동시에 느끼게 하며, 되풀이할 때마다 조금씩 변주한다. 어느 한 손도 혼자 치지 않은 결과 선율이 맞물림에서 떠오르고, 서양식 화음 패드나 드럼 세트 없이 혼자 연주한다."
     },
-    "showcase": [
-      { "instrument": "kalimba", "test": "articulation", "ko": "mbira의 버즈는 울림통과 판에 단 병뚜껑이 만드는 '찰찰' 소리이고, 쇼나 음악에서 이 버즈는 소리의 중요한 일부다. T3 에서 이 틀로 Buzzing (mbira-style rattle)를 들어 본다." },
-      { "instrument": "kalimba", "test": "role", "ko": "kushaura와 kutsinhira는 두 파트가 맞물려 어느 한 사람도 치지 않은 선율을 만든다. T5 에서 이 틀로 Interlocking cycle (mbira style)를 들어 본다." },
-      { "instrument": "harp", "test": "role", "ko": "kora는 반복 반주 kumbengo와 빠른 즉흥 장식 birimintingo를 한 악기에서 동시에 낸다. 하프 한 대가 반주와 장식 두 역할을 겸하는 방식을 T5 에서 이 틀로 들어 본다." },
-      { "instrument": "congas-bongos", "test": "timbre", "ko": "에웨 합주가 북의 음높이와 음색 차이로 여러 박 감각을 갈라 들려주듯, 콩가의 open tone, slap, bass도 서로 다른 높이로 맞물린다. T1 에서 이 틀로 4박과 3박의 감각이 함께 들리는지 확인한다." },
-      { "instrument": "marimba", "test": "role", "ko": "마림바는 balafon처럼 나무 건반으로 빠른 맞물림 음형을 치기 좋다. 다만 balafon은 호리병박 공명통 구멍에 붙인 얇은 막이 '부르르' 하는 버즈를 더하므로, 이 틀로 만든 마림바와 그 차이를 함께 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["kalimba", "harp", "congas-bongos", "marimba"],
     "contact": "minimalism",
     "prompts": [
@@ -410,11 +395,9 @@
       "ko": "아프로쿠바 son과 브라질 보사노바 전통의 양식. 클라베에 맞춘 두 마디 리듬 주기 위에서 다음 화음을 앞당겨 들어오는 싱코페이션 음형을 쓰고, 일정한 저음의 맥박을 엇박 강세와 맞세운다. 서두르지 않는 내밀한 프레이징으로, 드럼 세트나 패드 없이 혼자 연주한다."
     },
     "showcase": [
-      { "instrument": "classical-guitar", "test": "role", "ko": "batida는 엄지로 일정한 저음을 짚고 나머지 손가락으로 엇박 화음을 뜯어, 기타 한 대가 삼바의 타악 합주를 대신한다. T5 에서 이 틀로 기타의 리듬 반주 역할을 들어 본다." },
-      { "instrument": "congas-bongos", "test": "articulation", "ko": "conga는 열린 음, 막은 음, 손바닥 소리를 섞어 tumbao 패턴을 치고, bongó는 martillo 패턴으로 박을 새긴다. T3 에서 이 틀로 open tone과 slap의 차이를 들어 본다." },
-      { "instrument": "piano", "test": "role", "ko": "son의 피아노 montuno는 화음을 싱코페이션된 분산 음형으로 되풀이해, 화성 악기를 리듬 섹션의 일부로 바꾼다. T5 에서 이 틀로 그 역할을 들어 본다." },
-      { "instrument": "upright-bass", "test": "role", "ko": "son의 베이스는 첫 박을 비우고 둘째 박의 뒷박과 넷째 박에 음을 놓아 다음 화음을 앞당겨 오는 tumbao를 친다. 재즈의 워킹 베이스와 박을 대하는 방식이 어떻게 다른지 T5 에서 들어 본다." },
-      { "instrument": "tenor-sax", "test": "timbre", "ko": "Getz/Gilberto에서 테너 색소폰은 vibrato를 아끼고 숨결을 살린 매끈한 소리로 보사노바의 속삭이는 노래에 맞춘다. T1 에서 이 틀로 서늘하고 매끈한 테너 음색을 들어 본다." }
+      { "instrument": "classical-guitar", "test": "role", "ko": "batida는 엄지로 일정한 저음을 짚고 나머지 손가락으로 엇박 화음을 뜯어, 기타 한 대가 삼바의 타악 합주를 대신한다. 이 양식으로 기타의 리듬 반주 역할을 들어 본다.", "listen": [2] },
+      { "instrument": "congas-bongos", "test": "articulation", "ko": "conga는 열린 음, 막은 음, 손바닥 소리를 섞어 tumbao 패턴을 치고, bongó는 martillo 패턴으로 박을 새긴다. 이 양식으로 open tone과 slap의 차이를 들어 본다.", "listen": [1] },
+      { "instrument": "upright-bass", "test": "role", "ko": "son의 베이스는 첫 박을 비우고 둘째 박의 뒷박과 넷째 박에 음을 놓아 다음 화음을 앞당겨 오는 tumbao를 친다. 재즈의 워킹 베이스와 박을 대하는 방식이 어떻게 다른지 들어 본다.", "listen": [0] }
     ],
     "instruments": ["classical-guitar", "congas-bongos", "piano", "upright-bass", "flute", "tenor-sax"],
     "contact": "bebop",
@@ -503,11 +486,7 @@
       "ko": "nuevo tango 방식의 아르헨티나 탱고 양식. 8분음표 여덟 개를 3+3+2로 묶어 몰아붙이는 리듬과 무겁게 박을 찍는 marcato가 번갈아 나오고, 싱코페이션 강세와 박 직전에 끌어당기듯 밀고 들어가는 arrastre를 쓴다. 셈여림이 갑자기 부풀어 오르는 어두운 단조 선율과 악기 자체에서 끌어낸 타악적 효과를 갖추고, 짧은 두 화음의 chan-chan으로 갑자기 끝난다."
     },
     "showcase": [
-      { "instrument": "accordion", "test": "timbre", "ko": "탱고의 악기는 아코디언이 아니라 반도네온이다. 이 틀로 아코디언을 만들어, 주름상자를 강하게 열고 닫는 반도네온의 거칠고 숨 쉬는 리드 소리와 아코디언의 매끄러운 소리를 견주어 듣는다." },
-      { "instrument": "accordion", "test": "dynamics", "ko": "반도네온 연주자는 무릎 위에서 주름상자를 열고 닫아 강한 attack과 숨 쉬듯 부풀었다 가라앉는 셈여림을 만든다. T4 에서 이 틀로 주름상자의 셈여림을 들어 본다." },
-      { "instrument": "violin", "test": "articulation", "ko": "탱고 바이올린은 브리지 아래 줄걸이 쪽을 긁는 chicharra와 채찍 같은 글리산도 látigo로 선율 악기를 타악기로 바꾼다. T3 에서 이 틀로 두 효과음을 들어 본다." },
-      { "instrument": "double-bass", "test": "articulation", "ko": "탱고의 더블베이스는 줄을 지판에 때리는 slap과 몸통 두드리기로 리듬의 바닥을 친다. T3 에서 이 틀로 그 타악적 소리를 들어 본다." },
-      { "instrument": "piano", "test": "role", "ko": "marcato에서 피아노는 반도네온과 함께 짧고 무거운 화음으로 박을 찍어 춤의 걸음을 만든다. T5 에서 이 틀로 피아노가 리듬 악기가 되는 역할을 들어 본다." }
+      { "instrument": "double-bass", "test": "articulation", "ko": "탱고의 더블베이스는 줄을 지판에 때리는 slap과 몸통 두드리기로 리듬의 바닥을 친다. 이 양식으로 그 타악적 소리를 들어 본다.", "listen": [4] }
     ],
     "instruments": ["accordion", "violin", "double-bass", "piano"],
     "prompts": [
@@ -589,10 +568,7 @@
       "ko": "안데스 huayno의 양식. 단조 느낌의 5음 음계 선율이 짧은 음 뒤에 긴 음이 오는 2/4 리듬을 타고, 악기에 따라 숨 섞인 거친 attack이나 밝고 빠른 스트럼으로 연주한다. 마을 축제의 춤처럼 악구를 되풀이하다 끝에서 더 빠른 fuga로 넘어가고, 패드도 드럼 세트도 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "panpipes", "test": "articulation", "ko": "siku의 거친 숨소리와 '푸' 하는 공기 attack은 T3 의 Hard attack에서 들린다. 이 틀로 만들어 매끄러운 nai풍 소리와 견주어 듣는다." },
-      { "instrument": "panpipes", "test": "role", "ko": "ira와 arka의 hocket은 두 사람이 한 음씩 나누어 하나의 선율을 만든다. T5 에서 이 틀로 Sikuri hocket 역할을 들어 본다." },
-      { "instrument": "panpipes", "test": "timbre", "ko": "안데스 팬파이프의 정체성은 거친 숨소리에 있고, 루마니아 nai의 정체성은 관을 기울여 음을 굽히는 미끄러짐과 긴 숨의 비브라토에 있다. 같은 팬파이프가 두 전통에서 얼마나 다르게 들리는지 T1 에서 비교한다." },
-      { "instrument": "acoustic-guitar", "test": "role", "ko": "charango는 다섯 코스 열 줄의 작은 류트로, 빠른 스트럼이 밝고 반짝이는 리듬을 만든다. 앱에는 charango가 없으므로 어쿠스틱 기타에 이 틀을 씌워 그 리듬 역할을 견주어 듣는다." }
+      { "instrument": "panpipes", "test": "articulation", "ko": "siku의 거친 숨소리와 '푸' 하는 공기 attack은 주법 항목 Hard attack에서 들린다. 이 양식으로 만들어 매끄러운 nai풍 소리와 견주어 듣는다.", "listen": [2] }
     ],
     "instruments": ["panpipes", "acoustic-guitar"],
     "prompts": [
@@ -659,10 +635,7 @@
       "ko": "트리니다드 스틸밴드 전통의 양식. 고무 끝 채로 쳐서 맑고 따뜻한 종소리가 나는 스틸팬으로 칼립소 선율을 연주하고, 긴 음은 빠른 roll로 지속하며, 화음과 대선율을 팬의 음역 전체에 펼친다. 경쾌한 2박 계열의 칼립소 리듬을 타고, 신스 패드를 쓰지 않으며, 열대 리조트풍 루프로 흐르지 않는다."
     },
     "showcase": [
-      { "instrument": "steel-drums", "test": "timbre", "ko": "조율사가 각 음 영역의 기본음과 옥타브 같은 배음까지 맞추므로, 고무 끝 채로 친 소리는 맑고 따뜻한 종소리가 된다. T1 에서 이 틀로 그 배음의 울림을 들어 본다." },
-      { "instrument": "steel-drums", "test": "articulation", "ko": "팬의 음은 빨리 사라지므로 긴 음은 같은 음을 빠르게 연타하는 roll로 잇는다. T3 에서 이 틀로 Roll을 들어 본다." },
-      { "instrument": "steel-drums", "test": "role", "ko": "스틸밴드에서는 tenor 팬이 선율을, double second가 화음과 대선율을, cello 팬이 리듬 화음을, bass 팬이 저음을 맡는다. T5 에서 이 틀로 선율 역할과 화음 역할을 견주어 듣는다." },
-      { "instrument": "steel-drums", "test": "dynamics", "ko": "roll은 연타의 세기를 바꿔 긴 음을 부풀리거나 가라앉힐 수 있다. T4 에서 이 틀로 Roll crescendo를 들어 본다." }
+      { "instrument": "steel-drums", "test": "role", "ko": "스틸밴드에서는 tenor 팬이 선율을, double second가 화음과 대선율을, cello 팬이 리듬 화음을, bass 팬이 저음을 맡는다. 이 양식으로 선율 역할과 화음 역할을 견주어 듣는다.", "listen": [1] }
     ],
     "instruments": ["steel-drums"],
     "prompts": [
@@ -742,12 +715,8 @@
       "ko": "12박 compás의 플라멩코 양식. 3·6·8·10·12박에 강세를 두고, 셋째 음을 올린 E 프리지안 선법을 쓰며, 악구가 안달루시아 종지를 따라 내려와 E 화음에서 쉰다. 짧고 건조한 attack, 폭발하듯 터지는 소리와 갑작스러운 침묵을 쓰고, 캐스터네츠, 드럼 세트, 패드 없이 혼자 연주한다."
     },
     "showcase": [
-      { "instrument": "classical-guitar", "test": "articulation", "ko": "플라멩코 기타는 rasgueado, picado, alzapúa, golpe로 기타 한 대를 선율 악기이자 타악기로 쓴다. T3 에서 이 틀로 기타의 타악적 attack을 들어 본다." },
-      { "instrument": "classical-guitar", "test": "dynamics", "ko": "로드리고는 음량이 작은 기타가 들리도록 기타가 연주할 때 관현악을 얇게 비웠다. Aranjuez의 Adagio에서 기타가 잉글리시 호른의 선율을 이어받을 때의 친밀한 음량을 T4 의 기준으로 삼는다." },
-      { "instrument": "acoustic-guitar", "test": "timbre", "ko": "플라멩코 기타의 attack이 짧고 건조한 것은 줄 높이가 낮고 몸통이 가볍기 때문이다. 이 틀로 스틸 현 어쿠스틱 기타를 만들어, 더 밝고 오래 울리는 소리가 나일론 플라멩코 기타의 건조한 attack과 어떻게 다른지 비교한다." },
-      { "instrument": "cajon", "test": "role", "ko": "cajón은 앞판 가운데의 낮은 소리와 모서리의 높은 소리로 compás의 강세를 짚는다. 1981년 이후 플라멩코의 표준 타악기가 된 이 역할을 T5 에서 이 틀로 들어 본다." },
-      { "instrument": "cajon", "test": "timbre", "ko": "플라멩코용 카혼은 앞판 안쪽에 줄이나 철사를 대어 높은 소리에 떨림을 더한다. T1 에서 이 틀로 그 떨림을 들어 본다." },
-      { "instrument": "english-horn", "test": "timbre", "ko": "Concierto de Aranjuez의 Adagio에서 잉글리시 호른은 어둡고 베일에 싸인 소리로 긴 선율을 부르고, 기타가 꾸밈 많은 선율로 응답한다. T1 에서 이 틀로 그 어두운 알토 겹리드 음색을 들어 본다." }
+      { "instrument": "classical-guitar", "test": "dynamics", "ko": "로드리고는 음량이 작은 기타가 들리도록 기타가 연주할 때 관현악을 얇게 비웠다. Aranjuez의 Adagio에서 기타가 잉글리시 호른의 선율을 이어받을 때의 친밀한 음량을 강약의 기준으로 삼는다.", "listen": [4] },
+      { "instrument": "english-horn", "test": "timbre", "ko": "Concierto de Aranjuez의 Adagio에서 잉글리시 호른은 어둡고 베일에 싸인 소리로 긴 선율을 부르고, 기타가 꾸밈 많은 선율로 응답한다. 이 양식으로 그 어두운 알토 겹리드 음색을 들어 본다.", "listen": [4] }
     ],
     "instruments": ["classical-guitar", "acoustic-guitar", "cajon", "english-horn"],
     "contact": "ravel-bolero",
@@ -835,11 +804,7 @@
       "ko": "아일랜드 전통 춤곡의 양식. 8마디 A와 B 부분을 각각 두 번씩 반복하는 AABB 형식의 reel이나 jig를 D 장조, G 장조, Dorian, Mixolydian으로 연주하고, cut, tap, roll이나 활로 굴리는 triplet 같은 빠른 꾸밈음으로 선율을 장식하며, 또렷하고 흔들리는 춤곡의 박을 탄다. session에서처럼 혼자 연주하고, 패드도 드럼 세트도 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "tin-whistle", "test": "articulation", "ko": "틴 휘슬의 정체성은 혀 대신 손가락으로 음을 나누는 cut, tap, roll에 있다. T3 에서 이 틀로 세 꾸밈음을 들어 본다." },
-      { "instrument": "tin-whistle", "test": "role", "ko": "session에서 틴 휘슬은 피들과 함께 같은 선율을 이끌고, 둘은 각자 다른 꾸밈으로 헤테로포니를 만든다. T5 에서 이 틀로 Dance tune (reel / jig)를 들어 본다." },
-      { "instrument": "violin", "test": "articulation", "ko": "피들은 바이올린과 같은 악기지만, 활을 짧게 끊어 리듬을 만들고 활로 굴리는 triplet과 옆줄 드론으로 장식한다. 같은 악기가 활 쓰기만으로 얼마나 다른 말투를 갖는지 T3 에서 들어 본다." },
-      { "instrument": "bouzouki", "test": "role", "ko": "아이리시 부주키는 평평한 등판으로 개량한 악기로, 개방현 드론이 섞인 화음 반주로 선율 악기를 받친다. T5 에서 이 틀로 Irish chordal accompaniment를 들어 본다." },
-      { "instrument": "harp", "test": "role", "ko": "오캐롤런의 하프 곡은 춤곡과 다른 흐름의 선율을 노래하고, 왼손의 저음이 그 아래를 받친다. 하프 한 대가 선율과 저음을 함께 맡는 방식을 T5 에서 이 틀로 들어 본다." }
+      { "instrument": "tin-whistle", "test": "role", "ko": "session에서 틴 휘슬은 피들과 함께 같은 선율을 이끌고, 둘은 각자 다른 꾸밈으로 헤테로포니를 만든다. 이 양식으로 Dance tune (reel / jig)를 들어 본다.", "listen": [2] }
     ],
     "instruments": ["tin-whistle", "violin", "harp", "bouzouki"],
     "contact": "vivaldi-concerto",
@@ -924,12 +889,7 @@
       "en": "modern meditative metal-bowl music, presented plainly rather than as Tibetan ritual: one bowl sounding at a time, a clean mallet strike or a slow rim rub, long decays with slow beating between close partials, wide silences between sounds, no synth pads, no wind or nature sounds, no chanting",
       "ko": "티베트 의례가 아니라 꾸밈없이 들려주는 현대 명상용 금속 그릇 음악의 양식. 한 번에 그릇 하나만 울리고, 채로 깨끗하게 치거나 가장자리를 천천히 문지르며, 가까운 부분음 사이의 느린 맥놀이가 들리는 긴 감쇠와 소리 사이의 넓은 침묵을 둔다. 신스 패드, 바람이나 자연 소리, 낭송은 넣지 않는다."
     },
-    "showcase": [
-      { "instrument": "singing-bowls", "test": "timbre", "ko": "싱잉볼의 정체성은 채로 쳐서 내는 긴 잔향과, 그릇의 미세한 비대칭이 만드는 느린 맥놀이에 있다. T1 에서 이 틀로 여러 높이의 부분음이 겹쳐 울리는 소리를 듣는다." },
-      { "instrument": "singing-bowls", "test": "articulation", "ko": "가장자리를 문지르면 마찰이 그릇 벽을 계속 떨게 해 지속음이 점점 커진다. T3 에서 이 틀로 Strike와 Rimming을 견주어 듣는다." },
-      { "instrument": "singing-bowls", "test": "dynamics", "ko": "친 소리는 처음이 가장 크고 길게 잦아들고, 문지르는 소리는 마찰이 쌓일수록 커진다. T4 에서 이 틀로 Strike decay와 Rimming crescendo의 엔벨로프 차이를 듣는다." },
-      { "instrument": "singing-bowls", "test": "role", "ko": "싱잉볼은 티베트 의례 악기가 아니라 현대 명상 음악의 재료다. T5 에서 Meditation drone 역할을 들을 때 이 구분을 잊지 않는다." }
-    ],
+    "showcase": [],
     "instruments": ["singing-bowls"],
     "contact": "spectral",
     "prompts": [

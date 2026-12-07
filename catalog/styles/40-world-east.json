@@ -52,10 +52,9 @@
       "ko": "정악 양식의 한국 궁중 음악. 아주 느리고 엄숙하며 절제된 선율이 메트로놈이 아니라 숨의 길이로 박을 늘이고, 길게 끌거나 울리게 둔 음마다 느리고 다스린 떨림, 부드럽게 밀어 올리는 음, 조용히 흘러내리는 끝을 넣으며, 악구는 고요한 쉼으로 닫고, 감정은 드러내기보다 다스리며, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "daegeum", "test": "timbre", "ko": "정악대금은 역취 음역에서 청이 '지잉' 하고 떨며 버즈를 낸다. 청성곡과 수제천에서 높은 음을 길게 끌 때 청의 버즈와 농음이 함께 부푸는 소리가 대금 음색의 기준이다." },
-      { "instrument": "daegeum", "test": "dynamics", "ko": "정악의 긴 음은 숨의 길이만큼 부풀었다 사라진다. T4 의 Swell within one note 를 이 틀로 들어 본다." },
-      { "instrument": "haegeum", "test": "role", "ko": "수제천에서 해금은 관악 합주 안에서 같은 선율을 활로 길게 이어 가고, 피리가 쉬는 연음 대목에서 대금과 함께 가락을 잇는다. T5 의 Court wind-ensemble sustained line 을 이 틀로 들어 본다." },
-      { "instrument": "gayageum", "test": "role", "ko": "정악가야금(풍류가야금)은 줄풍류에서 큰 농현 없이 부드럽게 뜯어 작은 방에 어울리는 절제된 소리를 낸다. T5 의 Jeongak 역할을 이 틀로 들어 보고, 산조의 깊은 농현과 비교한다." }
+      { "instrument": "daegeum", "test": "dynamics", "ko": "정악의 긴 음은 숨의 길이만큼 부풀었다 사라진다. 강약 항목 Swell within one note 를 이 양식으로 들어 본다.", "listen": [0] },
+      { "instrument": "haegeum", "test": "role", "ko": "수제천에서 해금은 관악 합주 안에서 같은 선율을 활로 길게 이어 가고, 피리가 쉬는 연음 대목에서 대금과 함께 가락을 잇는다. 역할 항목 Court wind-ensemble sustained line 을 이 양식으로 들어 본다.", "listen": [0] },
+      { "instrument": "gayageum", "test": "role", "ko": "정악가야금(풍류가야금)은 줄풍류에서 큰 농현 없이 부드럽게 뜯어 작은 방에 어울리는 절제된 소리를 낸다. 역할 항목 Jeongak 역할을 이 양식으로 들어 보고, 산조의 깊은 농현과 비교한다.", "listen": [1] }
     ],
     "instruments": ["daegeum", "haegeum", "gayageum"],
     "prompts": [
@@ -133,11 +132,7 @@
       "ko": "산조 양식의 한국 민속 기악 독주. 한 줄의 선율이 길게 끄는 음마다 깊은 떨림과 눌러 올리고 끌어내리는 음높이 변화를 넣고, 느린 장단 위에서 자유롭게 숨 쉬다 점점 빨라지며, 밝은 조와 슬픈 조를 오가고, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "gayageum", "test": "articulation", "ko": "가야금 산조의 농현·추성·퇴성은 왼손으로 줄을 눌러 만든다. T3 에서 이 틀로 농현 주법을 들어 본다." },
-      { "instrument": "gayageum", "test": "timbre", "ko": "명주실을 손가락으로 뜯는 부드러운 어택과 줄 소음, 오동나무 울림통의 짧은 울림이 산조의 느린 대목에서 가장 잘 들린다." },
-      { "instrument": "daegeum", "test": "timbre", "ko": "대금 산조는 청의 떨림이 만드는 거친 울림과 숨소리를 음색의 핵심으로 쓴다." },
-      { "instrument": "daegeum", "test": "register", "ko": "대금 산조는 저취(낮은 음역)의 부드러운 숨소리와 역취(높은 음역)의 날카롭게 찢어지는 소리를 맞세운다." },
-      { "instrument": "haegeum", "test": "articulation", "ko": "해금은 지판 없이 줄을 감아쥐는 손의 힘으로 음높이를 정해, 산조에서 음과 음 사이를 미끄러지며 흐느끼는 소리를 낸다." }
+      { "instrument": "daegeum", "test": "register", "ko": "대금 산조는 저취(낮은 음역)의 부드러운 숨소리와 역취(높은 음역)의 날카롭게 찢어지는 소리를 맞세운다.", "listen": [1] }
     ],
     "instruments": ["gayageum", "daegeum", "haegeum"],
     "prompts": [
@@ -225,10 +220,8 @@
       "ko": "시나위의 즉흥 정신을 담은 한국 민속악. 흐느끼는 자유로운 선율이 남도 계면조 안에서 한 음은 굵게 떨고, 다른 음은 곧게 내고, 아래로 날카롭게 꺾어 내리며, 악구는 한 박을 셋으로 나누는 12/8 장단의 흔들림을 타고 점점 조이고 빨라지다가 풀리고, 슬픔과 흥을 직접 드러내며, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "haegeum", "test": "articulation", "ko": "시나위의 해금은 줄을 당기는 힘으로 꺾는 음과 퇴성을 내며 다른 악기의 가락 사이에서 흐느끼듯 엉킨다. T3 의 Kkeokneun-eum 과 Toeseong 을 이 틀로 들어 본다." },
-      { "instrument": "haegeum", "test": "dynamics", "ko": "민속악의 장단은 조이며 쌓은 긴장을 장단 끝에서 푼다. T4 의 Tension and release 를 이 틀로 들어 본다." },
-      { "instrument": "daegeum", "test": "role", "ko": "시나위에서 대금은 피리·해금과 같은 남도 계면조를 쓰면서 자기 가락을 즉흥으로 엮는 한 성부가 된다. T5 의 Improvised folk melody (Sinawi) 를 이 틀로 들어 본다." },
-      { "instrument": "gayageum", "test": "articulation", "ko": "남도 계면조는 한 음을 굵게 떨고, 한 음을 곧게 내고, 한 음을 꺾어 내린다. 가야금의 Kkeokneun-eum 과 요성(yoseong)을 이 틀로 들어 본다." }
+      { "instrument": "haegeum", "test": "dynamics", "ko": "민속악의 장단은 조이며 쌓은 긴장을 장단 끝에서 푼다. 강약 항목 Tension and release 를 이 양식으로 들어 본다.", "listen": [2] },
+      { "instrument": "daegeum", "test": "role", "ko": "시나위에서 대금은 피리·해금과 같은 남도 계면조를 쓰면서 자기 가락을 즉흥으로 엮는 한 성부가 된다. 역할 항목 Improvised folk melody (Sinawi) 를 이 양식으로 들어 본다.", "listen": [2] }
     ],
     "instruments": ["haegeum", "daegeum", "gayageum"],
     "prompts": [
@@ -316,10 +309,8 @@
       "ko": "동서를 잇는 한국 현대 창작곡. 긴 침묵으로 나뉜 성긴 악구 속에서 음 하나하나를 살아 있는 붓놀림처럼 다뤄, 앞꾸밈음으로 시작해 부풀거나 울리고, 깊은 떨림과 미끄러지는 음높이로 흔들리다가, 마지막 꾸밈음과 함께 사라지게 하며, 사색적이고 절제되어 있고, 화음 진행과 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "gayageum", "test": "timbre", "ko": "황병기의 곡은 뜯은 음 하나가 농현으로 흔들리며 사라지는 과정과 그 뒤의 침묵을 끝까지 들려준다. T1 에서 명주실 줄의 둥근 attack 과 짧은 감쇠를 이 틀로 들어 본다." },
-      { "instrument": "cello", "test": "articulation", "ko": "Glissées(1970)에서 첼로는 해금이나 아쟁처럼 음 사이를 미끄러지고 흔들린다. T3 의 Glissando / Portamento 를 이 틀로 들어 본다." },
-      { "instrument": "cello", "test": "dynamics", "ko": "윤이상의 주요음은 한 음 안에서 비브라토와 셈여림을 바꿔 모양을 만든다. T4 의 Vibrato 강도 변화와 Crescendo / Diminuendo 를 이 틀로 들어 본다." },
-      { "instrument": "string-ensemble", "test": "role", "ko": "Réak(1966)의 관현악에서 현악기들은 화음을 까는 바닥이 아니라, 같은 주요음 주위를 서로 다른 꾸밈으로 둘러싸는 음 띠가 된다. 영화음악의 Harmonic pad 와 정반대인 역할을 이 틀로 들어 본다." }
+      { "instrument": "gayageum", "test": "timbre", "ko": "황병기의 곡은 뜯은 음 하나가 농현으로 흔들리며 사라지는 과정과 그 뒤의 침묵을 끝까지 들려준다. 명주실 줄의 둥근 attack 과 짧은 감쇠를 이 양식으로 들어 본다.", "listen": [0, 1] },
+      { "instrument": "cello", "test": "articulation", "ko": "Glissées(1970)에서 첼로는 해금이나 아쟁처럼 음 사이를 미끄러지고 흔들린다. 주법 항목 Glissando / Portamento 를 이 양식으로 들어 본다.", "listen": [4] }
     ],
     "instruments": ["gayageum", "cello", "string-ensemble"],
     "contact": "sound-mass",
@@ -406,9 +397,8 @@
       "ko": "가가쿠(도가쿠 간겐) 양식의 일본 궁중 음악. 극도로 느리고 엄숙한 의례의 박이 점점 빨라지는 jo-ha-kyū 흐름 속에서, 악기는 선율을 맡지 않고 시간의 뼈대를 표시하며, 긴 리듬 주기의 첫머리마다 정해진 위엄 있는 음형과 드문 타격을 놓고 그 사이에 긴 ma 를 두며, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "koto", "test": "role", "ko": "가가쿠에서 고토의 조상인 gakusō 는 정해진 음형을 되풀이해 박의 틀을 만들고 선율은 맡지 않는다. 고토가 리듬의 뼈대를 맡는 가장 오래된 역할을 이 틀로 들어 본다." },
-      { "instrument": "taiko", "test": "role", "ko": "가가쿠의 taiko 는 크게 매단 북으로 큰 박의 구획만 드물게 표시한다. kumi-daiko 의 연타와 정반대인 북의 역할을 이 틀로 들어 본다." },
-      { "instrument": "taiko", "test": "dynamics", "ko": "가가쿠의 taiko 한 타는 긴 ma 로 둘러싸여, 타격과 침묵의 대비가 강약 표현의 중심이 된다. T4 의 Impact and silence (ma) 를 이 틀로 들어 본다." }
+      { "instrument": "koto", "test": "role", "ko": "가가쿠에서 고토의 조상인 gakusō 는 정해진 음형을 되풀이해 박의 틀을 만들고 선율은 맡지 않는다. 고토가 리듬의 뼈대를 맡는 가장 오래된 역할을 이 양식으로 들어 본다.", "listen": [0] },
+      { "instrument": "taiko", "test": "role", "ko": "가가쿠의 taiko 는 크게 매단 북으로 큰 박의 구획만 드물게 표시한다. kumi-daiko 의 연타와 정반대인 북의 역할을 이 양식으로 들어 본다.", "listen": [1] }
     ],
     "instruments": ["koto", "taiko"],
     "contact": "messiaen-birds",
@@ -483,11 +473,8 @@
       "ko": "danmono 형식의 일본 고전 소쿄쿠 실내악. 반음 두 개를 품은 in 음계(平調子 계열 조율)의 선율이, 같은 길이의 단(段)을 이어 가며 느리게 시작해 단마다 빨라지다가 마지막에 느려지며 맺고, 소리가 난 뒤 음을 누르거나 휘며, 음이 사라지도록 또렷한 침묵(ma)을 두고, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "koto", "test": "articulation", "ko": "danmono 의 고토는 oshide 로 조율에 없는 음을 만들고, 뜯은 뒤 atooshi 와 hikiiro 로 음높이를 움직인다. T3 의 Oshide 와 Atooshi 를 이 틀로 들어 본다." },
-      { "instrument": "koto", "test": "timbre", "ko": "손톱 pick 의 단단한 attack 과 짧게 사라지는 울림이 느린 첫 단에서 가장 잘 들린다. T1 에서 이 틀로 고토 본래의 음색을 들어 본다." },
-      { "instrument": "koto", "test": "role", "ko": "六段の調는 고토 한 대가 같은 길이의 단을 이어 가는 danmono 독주의 기준곡이다. T5 의 Danmono variations 를 이 틀로 들어 본다." },
-      { "instrument": "koto", "test": "dynamics", "ko": "음과 음 사이의 간(間)은 뜯은 음의 짧은 잔향이 사라지는 과정을 드러낸다. T4 의 Ma (silence between notes) 를 이 틀로 들어 본다." },
-      { "instrument": "shakuhachi", "test": "role", "ko": "三曲 합주에서 샤쿠하치는 고토·샤미센과 같은 선율을 각자 꾸며 헤테로포니를 이룬다. T5 의 Chamber music line (Sankyoku) 을 이 틀로 들어 본다." }
+      { "instrument": "koto", "test": "timbre", "ko": "손톱 pick 의 단단한 attack 과 짧게 사라지는 울림이 느린 첫 단에서 가장 잘 들린다. 이 양식으로 고토 본래의 음색을 들어 본다.", "listen": [0] },
+      { "instrument": "shakuhachi", "test": "role", "ko": "三曲 합주에서 샤쿠하치는 고토·샤미센과 같은 선율을 각자 꾸며 헤테로포니를 이룬다. 역할 항목 Chamber music line (Sankyoku) 을 이 양식으로 들어 본다.", "listen": [3] }
     ],
     "instruments": ["koto", "shakuhachi"],
     "prompts": [
@@ -566,11 +553,7 @@
       "ko": "선(禪) 수행에서 나온 혼쿄쿠 양식의 숨 명상. 박 없이 숨 한 번이 한 구절이 되고, 바람 소리가 터지며 음으로 피어나는 attack, 아래로 가라앉았다 다시 올라오는 음높이와 음색, 몇몇 음에 얹는 거칠게 구르는 떨림, 구절 끝의 느린 떨림, 숨과 숨 사이의 긴 침묵을 두며, 박과 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "shakuhachi", "test": "articulation", "ko": "혼쿄쿠는 muraiki, meri 와 kari, tamane, koro-koro, yuri 를 모두 쓰는 샤쿠하치 주법의 원천이다. T3 의 Muraiki 와 Meri / Kari 를 이 틀로 들어 본다." },
-      { "instrument": "shakuhachi", "test": "timbre", "ko": "취구 가장자리에 부딪친 입김의 바람 소리가 음에 섞이는 샤쿠하치 본래의 음색은, 잔향 없이 가까이 녹음한 혼쿄쿠에서 가장 분명히 들린다." },
-      { "instrument": "shakuhachi", "test": "dynamics", "ko": "혼쿄쿠의 구절은 한 숨 안에서 음을 피워 올리고 부풀리고 바람 소리로 사라지게 한다. T4 의 Breath swell 과 Muraiki vs pure tone 을 이 틀로 들어 본다." },
-      { "instrument": "daegeum", "test": "timbre", "ko": "대금의 청이 내는 버즈와 샤쿠하치의 바람 소리는 모두 잡음을 표현으로 삼는다. 같은 숨 명상 틀로 대금을 불게 해 청의 '지잉' 하는 울림을 샤쿠하치의 바람 소리와 비교한다." },
-      { "instrument": "bansuri", "test": "timbre", "ko": "반수리는 반쯤 막은 지공으로 meend 를 만드는 인도의 대나무 피리다. 같은 숨 명상 틀로 불게 해, 바람 소리를 일부러 터뜨리는 샤쿠하치와 숨소리를 어떻게 다르게 다루는지 비교한다." }
+      { "instrument": "shakuhachi", "test": "articulation", "ko": "혼쿄쿠는 muraiki, meri 와 kari, tamane, koro-koro, yuri 를 모두 쓰는 샤쿠하치 주법의 원천이다. 주법 항목 Muraiki 와 Meri / Kari 를 이 양식으로 들어 본다.", "listen": [0, 2] }
     ],
     "instruments": ["shakuhachi", "daegeum", "bansuri"],
     "prompts": [
@@ -647,9 +630,7 @@
       "ko": "古琴의 정신을 담은 중국 문인 음악. 산과 흐르는 물을 그리는 조용하고 내성적인 五声 조식의 선율이, 맑고 순수한 음과 누르고 휘고 미끄러지는 음을 번갈아 쓰고, 음이 사라지는 동안에도 미끄러짐이 이어지며, 긴 여운과 의도된 침묵을 두고, 기교보다 내밀함을 앞세우며, 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "guzheng", "test": "articulation", "ko": "흐르는 물을 그리는 쟁 곡은 摇指 tremolo, 刮奏 글리산도, 기러기발 왼쪽 줄을 누르는 왼손 표현을 모두 쓴다. T3 의 Yaozhi tremolo 와 Glissando (guazou) 를 이 틀로 들어 본다." },
-      { "instrument": "guzheng", "test": "timbre", "ko": "손톱 pick 의 밝은 attack 과 강철심 줄의 긴 울림을 古琴의 작고 건조한 소리와 맞대어 들으면 쟁 본래의 음색이 분명해진다." },
-      { "instrument": "guzheng", "test": "role", "ko": "古琴의 정신을 담은 틀에서 쟁은 화려한 기교보다 五声 조식의 서정 선율을 노래한다. T5 의 Lyrical pentatonic melody 를 이 틀로 들어 본다." }
+      { "instrument": "guzheng", "test": "timbre", "ko": "손톱 pick 의 밝은 attack 과 강철심 줄의 긴 울림을 古琴의 작고 건조한 소리와 맞대어 들으면 쟁 본래의 음색이 분명해진다.", "listen": [3] }
     ],
     "instruments": ["guzheng", "dizi"],
     "contact": "mahler-space",
@@ -727,13 +708,8 @@
       "ko": "장면을 그리거나 이야기를 들려주는 중국 전통 표제 독주. 5음을 뼈대로 한 선율이 중요한 음마다 미끄러짐과 꾸밈을 붙이고, 나머지 음은 지나가는 음으로만 쓰며, 여백과 깊은 떨림의 서정적인 文曲 양식과 몰아치는 타악적 음형의 武曲 양식을 대비시키고, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "pipa", "test": "articulation", "ko": "十面埋伏은 轮指, 扫拂, 绞弦, 推拉를 모두 쓰는 비파 주법의 교본이다. T3 의 Lunzhi tremolo 와 Jiaoxian (crossed strings) 을 이 틀로 들어 본다." },
-      { "instrument": "pipa", "test": "role", "ko": "같은 비파가 十面埋伏의 武曲과 夕阳箫鼓의 文曲에서 전혀 다른 얼굴을 보인다. T5 의 Martial (wu) solo 와 Lyrical (wen) solo 를 이 틀로 비교한다." },
-      { "instrument": "erhu", "test": "articulation", "ko": "二泉映月과 江河水에서는 거의 모든 중요한 음에 滑音이 붙는다. T3 의 Upward slide 와 Downward slide 를 이 틀로 들어 본다." },
-      { "instrument": "erhu", "test": "dynamics", "ko": "揉弦은 줄을 누르는 압력을 주기적으로 바꿔 거는 깊고 느린 비브라토다. T4 의 Rouxian vibrato 를 이 틀로 들어 본다." },
-      { "instrument": "erhu", "test": "timbre", "ko": "뱀가죽 울림통이 만드는 비음 섞인 소리와 가벼운 '징' 하는 질감, 아빙의 1950년 녹음에 담긴 거친 활 소리가 二胡 음색의 기준이다." },
-      { "instrument": "dizi", "test": "timbre", "ko": "笛膜이 관 속 공기와 함께 떨며 얹는 '지잉' 하는 버즈가 笛子 음색의 정체다. 세게 불수록 버즈가 커지는지 이 틀로 들어 본다." },
-      { "instrument": "dizi", "test": "articulation", "ko": "남방 曲笛의 부드러운 滑音과 북방 梆笛의 빠른 吐音·花舌는 같은 악기의 다른 얼굴이다. T3 의 Huayin (slides) 과 Tuyin, Huashe 를 이 틀로 비교한다." }
+      { "instrument": "erhu", "test": "articulation", "ko": "二泉映月과 江河水에서는 거의 모든 중요한 음에 滑音이 붙는다. 주법 항목 Upward slide 와 Downward slide 를 이 양식으로 들어 본다.", "listen": [1] },
+      { "instrument": "dizi", "test": "timbre", "ko": "笛膜이 관 속 공기와 함께 떨며 얹는 '지잉' 하는 버즈가 笛子 음색의 정체다. 세게 불수록 버즈가 커지는지 이 양식으로 들어 본다.", "listen": [4] }
     ],
     "instruments": ["pipa", "erhu", "dizi"],
     "prompts": [
@@ -821,14 +797,8 @@
       "ko": "힌두스타니 고전 raga 연주. 박 없는 alap 이 낮은 음역에서 위로 raga 의 음을 하나씩 펼치고, 모든 악구는 으뜸음 Sa 를 기준으로 재며 Sa 로 돌아오고, 음마다 그 raga 고유의 꾸밈(meend 의 미끄러짐, 느린 흔들림, 꾸밈음, 울리는 tremolo)으로 모양을 잡은 뒤, 일정한 맥박이 생겨 점점 빨라지며, 서양식 화성은 쓰지 않는다."
     },
     "showcase": [
-      { "instrument": "sitar", "test": "articulation", "ko": "시타르의 meend 는 프렛 위에서 줄을 옆으로 당겨 여러 음을 잇고, alap 에서 가장 길고 분명하게 들린다. T3 의 Meend 를 이 틀로 들어 본다." },
-      { "instrument": "sitar", "test": "timbre", "ko": "jawari 브리지의 버즈와 직접 치지 않는 공명현(taraf)의 잔향이 alap 의 긴 음 뒤에서 가장 잘 들린다." },
-      { "instrument": "sitar", "test": "dynamics", "ko": "alap 에서 jhala 까지 소리의 밀도와 속도가 자라는 흐름이 시타르 강약의 큰 곡선이다. T4 의 Alap-to-jhala build 를 이 틀로 들어 본다." },
-      { "instrument": "bansuri", "test": "articulation", "ko": "반수리는 반쯤 막은 지공으로 meend 를 만든다. 새벽 raga 의 alap 에서 T3 의 Meend (glide) 와 Andolan / Gamak (oscillation) 을 이 틀로 들어 본다." },
-      { "instrument": "santoor", "test": "timbre", "ko": "산투르는 가벼운 채로 금속 줄을 두드려 잔향을 쌓는다. 댐퍼 없는 줄의 울림이 겹쳐 가는 소리를 이 틀로 들어 본다." },
-      { "instrument": "santoor", "test": "role", "ko": "카슈미르의 산투르는 힌두스타니 고전 음악의 독주 악기가 되어 raga 의 alap 과 tabla 와 함께하는 gat 를 연주한다. T5 의 Indian raga 를 이 틀로 들어 본다." },
-      { "instrument": "shehnai", "test": "articulation", "ko": "셰나이는 겹서와 입술로 목소리처럼 미끄러지는 meend 를 낸다. T3 의 Meend (glide) 를 이 틀로 들어 본다." },
-      { "instrument": "shehnai", "test": "role", "ko": "결혼식과 사원의 악기였던 셰나이는 고전 음악의 독주 악기로 올라섰다. T5 의 Raga alap 을 이 틀로 들어 본다." }
+      { "instrument": "sitar", "test": "dynamics", "ko": "alap 에서 jhala 까지 소리의 밀도와 속도가 자라는 흐름이 시타르 강약의 큰 곡선이다. 강약 항목 Alap-to-jhala build 를 이 양식으로 들어 본다.", "listen": [3] },
+      { "instrument": "bansuri", "test": "articulation", "ko": "반수리는 반쯤 막은 지공으로 meend 를 만든다. 새벽 raga 의 alap 에서 주법 항목 Meend (glide) 와 Andolan / Gamak (oscillation) 을 이 양식으로 들어 본다.", "listen": [2] }
     ],
     "instruments": ["sitar", "bansuri", "santoor", "shehnai"],
     "contact": "minimalism",

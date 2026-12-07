@@ -60,8 +60,6 @@ export function Home() {
 
       <JourneyCard />
 
-      <StylesCard />
-
       <div className="family-grid">
         {catalog.families.map((f) => {
           const members = all.filter((i) => i.family === f.id);
@@ -93,43 +91,6 @@ export function Home() {
         })}
       </div>
     </div>
-  );
-}
-
-/** 양식 스터디 진행. 단원마다 완료한 레슨 수 */
-function StylesCard() {
-  const { catalog } = useStore();
-  const j = useJourney();
-  if (catalog.lessons.length === 0) return null;
-  const done = (id: string) => j.ctx.marks.get(`st:${id}`) === 'done';
-  const finished = catalog.lessons.filter((l) => done(l.id)).length;
-  const styleOn = j.state.active.some((id) => id.startsWith('style:'));
-  return (
-    <Section
-      title="양식 스터디"
-      sub="소리와 악기의 속성을 깊이 쓴 거장·전통의 양식을 재현하며 배운다. 서양음악사가 골조이고 세계와 동양의 소리가 함께 있다."
-      actions={
-        <a className="btn small" href={href('styles')}>
-          레슨 목록
-        </a>
-      }
-    >
-      <ProgressBar done={finished} total={catalog.lessons.length} label={`${finished}/${catalog.lessons.length} 레슨`} />
-      <div className="ins-chips">
-        {catalog.units.map((u) => {
-          const lessons = catalog.lessons.filter((l) => l.unit === u.id);
-          if (lessons.length === 0) return null;
-          const first = lessons.find((l) => !done(l.id)) ?? lessons[0];
-          return (
-            <a key={u.id} className="ins-chip" href={first ? href('style', first.id) : href('styles')}>
-              <ProgressRing done={lessons.filter((l) => done(l.id)).length} total={lessons.length} size={18} />
-              {u.title}
-            </a>
-          );
-        })}
-      </div>
-      {!styleOn && <p className="muted small">▶ 플레이어의 ☰ 에서 "양식 스터디" 경로를 켜면 ▶ 하나로 레슨을 차례로 돈다.</p>}
-    </Section>
   );
 }
 

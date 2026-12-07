@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ACTION_LABEL, routeMatches, useJourney, type JourneyApi } from '../lib/journey';
 import { navigate, registerOverlay } from '../lib/router';
+import { pageIndex, stagePages, STAGE_TABS } from '../lib/stages';
 import { useStore } from '../lib/store';
 import { useWorkEnv } from '../lib/env';
 import { cx } from '../lib/util';
@@ -24,7 +25,7 @@ function Icon({ name }: { name: 'play' | 'prev' | 'next' | 'list' | 'check' }) {
 /** 화면 아래 가운데에 늘 떠 있는 학습 플레이어. ▶ 하나로 여러 학습 경로를 순회한다. */
 export function Player({ parts }: { parts: string[] }) {
   const j = useJourney();
-  const { loadLogic, instrument } = useStore();
+  const { loadLogic, instrument, catalog } = useStore();
   const [panel, setPanel] = useState<null | 'paths' | 'history'>(null);
   const [env] = useWorkEnv();
   // 패널이 열려 있는 동안 휴대폰 뒤로가기는 화면을 떠나지 않고 패널만 닫는다
@@ -40,6 +41,14 @@ export function Player({ parts }: { parts: string[] }) {
   const offTrack = viewing && pos && !pos.step.key.startsWith(`i:${viewing.id}:`);
   const pg = pos ? j.progress(pos.path) : null;
   const rotating = j.preview && pos && j.preview.path.id !== pos.path.id;
+  // 다섯 단계는 여러 페이지로 나뉘어 있어서, 마지막 페이지 전까지 ▶ 는 완료 대신 다음 페이지로 넘긴다
+  const stageTest = here && parts[0] === 'i' ? STAGE_TABS[parts[2] ?? 't1'] : undefined;
+  const stageIns = stageTest ? instrument(parts[1] ?? '') : undefined;
+  const pages = stageIns && stageTest ? stagePages(stageIns, stageTest, catalog.lessons) : null;
+  const pageAt = pages ? pageIndex(parts[3], pages.length) : 0;
+  const nextPage = pages && pageAt < pages.length - 1 ? pages[pageAt + 1] : undefined;
+  const stageNo = stageTest ? Object.values(STAGE_TABS).indexOf(stageTest) + 1 : 0;
+  const turnPage = () => navigate(['i', parts[1] ?? '', parts[2] ?? 't1', String(pageAt + 2)]);
 
   return (
     <>
@@ -88,14 +97,14 @@ export function Player({ parts }: { parts: string[] }) {
 
           <div className="player-center">
             <button
-              className={cx('player-play', here && 'done-mode')}
-              onClick={here ? j.complete : j.resume}
+              className={cx('player-play', here && !nextPage && 'done-mode')}
+              onClick={nextPage ? turnPage : here ? j.complete : j.resume}
               disabled={!pos || j.busy}
-              title={here ? '이 영역을 완료로 기록하고 다음 영역으로' : '이어서 하기'}
+              title={nextPage ? `이 단계의 다음 페이지: ${stageNo}.${pageAt + 2} ${nextPage.title}` : here ? '이 영역을 완료로 기록하고 다음 영역으로' : '이어서 하기'}
             >
-              <Icon name={here ? 'check' : 'play'} />
+              <Icon name={nextPage ? 'play' : here ? 'check' : 'play'} />
             </button>
-            <span className="player-caption">{here ? '완료 · 다음' : '이어서'}</span>
+            <span className="player-caption">{nextPage ? `다음 페이지 ${stageNo}.${pageAt + 2}` : here ? '완료 · 다음' : '이어서'}</span>
           </div>
 
           <div className="player-side right">

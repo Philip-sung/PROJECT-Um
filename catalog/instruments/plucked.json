@@ -146,10 +146,7 @@
       }
     ],
     "references": [
-      { "title": "Landslide", "by": "Fleetwood Mac", "why": "린지 버킹엄의 핑거피킹 아르페지오가 노래 밑을 섬세하게 채우는 방식을 들을 수 있다." },
-      { "title": "The Boxer", "by": "Simon & Garfunkel", "why": "엄지의 교대 저음 위에 선율을 얹는 트래비스 피킹의 대표 사례." },
-      { "title": "Wonderwall", "by": "Oasis", "why": "카포를 끼운 개방 코드 스트로크로 곡 전체의 리듬과 화성을 만드는 방식을 들을 수 있다." },
-      { "title": "Aerial Boundaries", "by": "Michael Hedges", "why": "태핑·하모닉스·변칙 조율로 어쿠스틱 기타 한 대의 표현 범위를 넓힌 현대 핑거스타일 독주곡." }
+      { "title": "Landslide", "by": "Fleetwood Mac", "why": "린지 버킹엄의 핑거피킹 아르페지오가 노래 밑을 섬세하게 채우는 방식을 들을 수 있다.", "test": "role" }
     ],
     "suno": {
       "noun": "acoustic guitar",
@@ -159,22 +156,9 @@
       "loopKo": "핑거피킹으로 되풀이하는 아르페지오 패턴",
       "excludeAdd": ["electric guitar", "bass guitar", "nylon-string guitar"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "트래비스 피킹 포크",
-          "goal": "엄지의 교대 저음과 손가락 선율이 동시에 움직이는 핑거피킹을 듣는다.",
-          "style": "Solo steel-string acoustic guitar folk piece in a classic palm-muted thumbpicking style, steady alternating thumb bass, syncopated melody on the treble strings, warm and intimate, occasional hammer-ons. Only one acoustic guitar is playing. Dry, close-miked studio recording, no vocals, no other instruments. Instrumental, 96 BPM.",
-          "ko": "손바닥으로 저음을 뮤트하며 엄지로 치는 고전적인 thumbpicking 스타일의 포크곡을 스틸 현 어쿠스틱 기타 한 대만 연주한다. 엄지가 교대 저음을 꾸준히 이어 가는 위에서 고음 현의 당김음 선율이 움직이고, 따뜻하고 친밀한 느낌 속에 이따금 hammer-on을 섞는다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 보컬과 다른 악기는 넣지 않은 연주곡이며, 템포는 96 BPM이다.",
-          "ref": { "title": "Cannon Ball Rag", "by": "Merle Travis" }
-        },
-        {
-          "title": "카포를 끼운 스트로크 반주",
-          "goal": "개방 코드 스트로크의 리듬과 다운·업 스트로크의 음색 차이를 듣는다.",
-          "style": "Solo steel-string acoustic guitar strumming open chords with a capo, driving down and up strokes with accents on the backbeat, bright and ringing, building from soft to full. Only one acoustic guitar is playing. Dry, close-miked studio recording, no drums, no bass. Instrumental, 88 BPM.",
-          "ko": "카포를 끼운 스틸 현 어쿠스틱 기타 한 대만 개방 코드를 스트로크로 연주한다. 다운 스트로크와 업 스트로크로 힘차게 밀고 나가며 backbeat에 강세를 주고, 밝게 울리는 소리가 여리게 시작해 꽉 찬 소리로 커진다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 88 BPM이다.",
-          "ref": { "title": "Wonderwall (1995)", "by": "Oasis" }
-        },
-        {
+          "test": "timbre",
           "title": "블루그래스 플랫피킹",
           "goal": "피크 하나로 연주하는 빠르고 밝은 단선율 솔로를 듣는다.",
           "style": "Solo steel-string acoustic guitar bluegrass flatpicking, fast crisp single-note runs, crosspicking, bluesy slides and open-string licks, bright dreadnought tone. Only one acoustic guitar is playing. Dry, close-miked studio recording, no banjo, no fiddle, no bass. Instrumental, 140 BPM.",
@@ -182,6 +166,31 @@
           "ref": { "title": "Black Mountain Rag", "by": "Doc Watson" }
         },
         {
+          "test": "register",
+          "title": "6번 줄을 C까지 내린 저음과 고음 현",
+          "goal": "6번 줄을 표준 최저음 E보다 낮은 C까지 내린 오픈 C6 튜닝에서, 개방현 저음이 굵고 길게 울리는 아래로 고음 현의 선율이 맑고 반짝이게 떠다니는 음역 대비를 듣는다.",
+          "style": "Solo steel-string acoustic guitar instrumental in a 1970s British folk-rock style, open C6 tuning with the lowest string dropped to a deep C. Slow fingerpicked bass notes on the low open strings ring long and boom from the body, while a wistful melody climbs onto the high strings and up the neck into a bright, chiming upper register, then sinks back to the low drone so the contrast is clear. Only one acoustic guitar is playing. Close-miked studio recording with natural room tone. Instrumental, 76 BPM.",
+          "ko": "곡은 1970년대 영국 포크 록 스타일의 스틸 현 어쿠스틱 기타 연주곡이고, 어쿠스틱 기타 한 대만 연주한다. 연주는 가장 낮은 줄을 깊은 C까지 내린 오픈 C6 튜닝으로, 낮은 개방현에서 손가락으로 뜯는 느린 저음이 길게 울리며 몸통에서 웅장하게 퍼지고, 쓸쓸한 선율은 고음 현으로 올라가 지판 위쪽의 밝게 울리는 고음역에 이르렀다가 다시 낮은 지속음으로 내려와 대비가 분명하게 들리게 한다. 녹음은 마이크를 가까이 댄 스튜디오 녹음으로 자연스러운 방 울림을 담는다. 곡은 보컬 없는 연주곡으로 템포는 76 BPM 이다.",
+          "ref": { "title": "Bron-Yr-Aur (Physical Graffiti, 1975)", "by": "Led Zeppelin (guitar: Jimmy Page)" }
+        },
+        {
+          "test": "articulation",
+          "title": "트래비스 피킹 포크",
+          "goal": "엄지의 교대 저음과 손가락 선율이 동시에 움직이는 핑거피킹을 듣는다.",
+          "style": "Solo steel-string acoustic guitar folk piece in a classic palm-muted thumbpicking style, steady alternating thumb bass, syncopated melody on the treble strings, warm and intimate, occasional hammer-ons. Only one acoustic guitar is playing. Dry, close-miked studio recording, no vocals, no other instruments. Instrumental, 96 BPM.",
+          "ko": "손바닥으로 저음을 뮤트하며 엄지로 치는 고전적인 thumbpicking 스타일의 포크곡을 스틸 현 어쿠스틱 기타 한 대만 연주한다. 엄지가 교대 저음을 꾸준히 이어 가는 위에서 고음 현의 당김음 선율이 움직이고, 따뜻하고 친밀한 느낌 속에 이따금 hammer-on을 섞는다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 보컬과 다른 악기는 넣지 않은 연주곡이며, 템포는 96 BPM이다.",
+          "ref": { "title": "Cannon Ball Rag", "by": "Merle Travis" }
+        },
+        {
+          "test": "articulation",
+          "title": "보틀넥 슬라이드 블루스",
+          "goal": "유리·금속 슬라이드로 미끄러지는 개방 조율 블루스의 소리를 듣는다.",
+          "style": "Solo steel-string acoustic guitar Delta blues in open tuning, bottleneck slide gliding and wailing between notes, the thumb keeping a steady bass, raw and gritty. Only one acoustic guitar is playing. Dry, close-miked vintage-style recording, no vocals, no harmonica. Instrumental, 76 BPM.",
+          "ko": "개방 조율(open tuning)의 델타 블루스를 스틸 현 어쿠스틱 기타 한 대만 연주한다. 보틀넥 슬라이드가 음 사이를 미끄러지며 울부짖듯 노래하고 엄지는 꾸준한 저음을 지켜, 거칠고 투박한 느낌을 낸다. 마이크를 가까이 댄 건조한 빈티지풍 녹음으로 보컬과 하모니카는 넣지 않은 연주곡이며, 템포는 76 BPM이다.",
+          "ref": { "title": "Cross Road Blues (1936)", "by": "Robert Johnson" }
+        },
+        {
+          "test": "articulation",
           "title": "퍼커시브 핑거스타일",
           "goal": "몸통을 두드리는 타격음과 하모닉스가 섞인 현대 핑거스타일을 듣는다.",
           "style": "Solo steel-string acoustic guitar modern percussive fingerstyle, body taps and string slaps like a drum kit, two-hand tapping, chiming harmonics and an open tuning, rhythmic and hypnotic. Only one acoustic guitar is playing. Dry, close-miked studio recording, no percussion instruments. Instrumental, 104 BPM.",
@@ -189,11 +198,20 @@
           "ref": { "title": "Aerial Boundaries (1984)", "by": "Michael Hedges" }
         },
         {
-          "title": "보틀넥 슬라이드 블루스",
-          "goal": "유리·금속 슬라이드로 미끄러지는 개방 조율 블루스의 소리를 듣는다.",
-          "style": "Solo steel-string acoustic guitar Delta blues in open tuning, bottleneck slide gliding and wailing between notes, the thumb keeping a steady bass, raw and gritty. Only one acoustic guitar is playing. Dry, close-miked vintage-style recording, no vocals, no harmonica. Instrumental, 76 BPM.",
-          "ko": "개방 조율(open tuning)의 델타 블루스를 스틸 현 어쿠스틱 기타 한 대만 연주한다. 보틀넥 슬라이드가 음 사이를 미끄러지며 울부짖듯 노래하고 엄지는 꾸준한 저음을 지켜, 거칠고 투박한 느낌을 낸다. 마이크를 가까이 댄 건조한 빈티지풍 녹음으로 보컬과 하모니카는 넣지 않은 연주곡이며, 템포는 76 BPM이다.",
-          "ref": { "title": "Cross Road Blues (1936)", "by": "Robert Johnson" }
+          "test": "dynamics",
+          "title": "물결처럼 커졌다 잦아드는 12현 스트로크",
+          "goal": "12현 어쿠스틱 기타 한 대가 십여 분 동안 여러 번의 거짓 절정을 쌓으며 커졌다 잦아드는 동안, 여리게 뜯을 때의 둥근 울림과 세게 긁을 때 강철 현의 금속성 배음이 터져 나오는 색의 차이를 듣는다.",
+          "style": "Solo twelve-string steel-string acoustic guitar instrumental, modern percussive fingerstyle in a long wave-like form. It opens with soft, sparse fingerpicked notes and gentle round tones near the soundhole, builds through rapid picking into hard, driving strumming near the bridge where the metallic overtones explode, falls back to a near whisper, and swells again through several false climaxes. Only one acoustic guitar is playing. Close-miked studio recording with a wide dynamic range. Instrumental, 120 BPM.",
+          "ko": "곡은 길고 물결 같은 형식의 현대적인 퍼커시브 핑거스타일 연주곡이고, 12현 스틸 현 어쿠스틱 기타 한 대만 연주한다. 연주는 사운드홀 근처에서 손가락으로 드문드문 뜯는 여리고 둥근 음으로 시작해, 빠른 피킹을 거쳐 브리지 쪽에서 세고 힘차게 긁는 스트로크로 커지며 금속성 배음이 터져 나오고, 다시 속삭임에 가깝게 잦아들었다가 여러 번의 거짓 절정을 거치며 또 부풀어 오른다. 녹음은 마이크를 가까이 댄 스튜디오 녹음으로 셈여림의 폭을 넓게 담는다. 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Ocean (2012 re-recording)", "by": "John Butler" }
+        },
+        {
+          "test": "role",
+          "title": "카포를 끼운 스트로크 반주",
+          "goal": "개방 코드 스트로크의 리듬과 다운·업 스트로크의 음색 차이를 듣는다.",
+          "style": "Solo steel-string acoustic guitar strumming open chords with a capo, driving down and up strokes with accents on the backbeat, bright and ringing, building from soft to full. Only one acoustic guitar is playing. Dry, close-miked studio recording, no drums, no bass. Instrumental, 88 BPM.",
+          "ko": "카포를 끼운 스틸 현 어쿠스틱 기타 한 대만 개방 코드를 스트로크로 연주한다. 다운 스트로크와 업 스트로크로 힘차게 밀고 나가며 backbeat에 강세를 주고, 밝게 울리는 소리가 여리게 시작해 꽉 찬 소리로 커진다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 88 BPM이다.",
+          "ref": { "title": "Wonderwall (1995)", "by": "Oasis" }
         }
       ]
     },
@@ -369,12 +387,7 @@
         "tip": "빠른 아르페지오에서 둘이 비슷하게 들린다. 하프는 개방현만 뜯기 때문에 여운이 훨씬 길게 겹쳐 울리고 음역이 훨씬 넓다. 클래식 기타는 음이 빨리 사라지고, 왼손이 현을 짚고 옮길 때의 미끄러지는 잡음이 들린다."
       }
     ],
-    "references": [
-      { "title": "Recuerdos de la Alhambra", "by": "Francisco Tárrega", "why": "p-a-m-i 트레몰로 주법의 대표곡. 한 음이 길게 이어지는 듯한 착각을 직접 들어 본다." },
-      { "title": "Concierto de Aranjuez", "by": "Joaquín Rodrigo", "why": "오케스트라 속에서 클래식 기타의 작은 음량과 따뜻한 음색이 어떻게 들리는지 보여 주는 협주곡. 2악장의 서정적인 선율이 유명하다." },
-      { "title": "Asturias (Leyenda)", "by": "Isaac Albéniz", "why": "원래 피아노곡이지만 기타 편곡으로 더 유명하다. 플라멩코풍 반복음과 서정적인 중간부의 대비를 들을 수 있다." },
-      { "title": "Entre dos aguas", "by": "Paco de Lucía", "why": "플라멩코 기타의 빠른 음계(picado)와 라스게아도가 어떻게 리듬을 만드는지 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "classical guitar",
       "descriptor": "warm, round, intimate nylon-string guitar tone with soft fingertip attacks",
@@ -383,8 +396,25 @@
       "loopKo": "나일론 현에서 핑거피킹으로 되풀이하는 아르페지오 패턴",
       "excludeAdd": ["steel-string guitar", "electric guitar", "bass guitar"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "나일론 현의 둥근 울림",
+          "goal": "느린 선율의 한 음 한 음에서 나일론 현의 둥글고 부드러운 어택과 천천히 사라지는 여운을 듣는다.",
+          "style": "Solo classical guitar romantic prelude, a slow singing melody in the warm middle register over soft thumb bass notes, relaxed free strokes so that every note's round, soft attack and gentle decay can be heard, moving from a major key to its parallel minor and back. Only one classical guitar is playing. Close-miked recording in a warm wooden room, no accompaniment. Instrumental, 60 BPM.",
+          "ko": "곡은 낭만주의풍의 짧은 전주곡이고, 클래식 기타 한 대만 연주한다. 연주는 따뜻한 가운데 음역에서 느리게 노래하는 선율을 부드러운 엄지 저음 위에 얹고, 힘을 뺀 free stroke로 쳐서 음마다 둥글고 부드러운 어택과 잔잔한 감쇠가 들리게 하며, 장조에서 같은 으뜸음의 단조로 갔다가 다시 장조로 돌아온다. 녹음은 따뜻한 나무 방에서 마이크를 가까이 대고 하며 반주는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
+          "ref": { "title": "Lágrima", "by": "Francisco Tárrega" }
+        },
+        {
+          "test": "register",
+          "title": "저음 현의 첼로 선율과 높은 화음",
+          "goal": "A부의 첼로 같은 선율이 5번 줄을 중심으로 한 낮은 음역에서 굵고 어둡게 노래하다가, E장조로 밝아지는 B부에서 지판 위쪽의 높은 화음으로 올라가 음색이 가볍고 밝아지는 변화를 듣는다.",
+          "style": "Solo classical guitar Brazilian modernist prelude in E minor, slow and yearning. A cello-like melody sings on the low bass strings with warm, dark, woody weight while open treble strings ring softly above; then a livelier middle section in E major moves the chords high up the fingerboard into a bright, glassy upper register, before the melody returns to the low strings. Only one classical guitar is playing. Close-miked recording in a warm wooden room. Instrumental, 66 BPM.",
+          "ko": "곡은 느리고 그리움이 짙은 E단조의 브라질 모더니즘 전주곡이고, 클래식 기타 한 대만 연주한다. 연주는 첼로 같은 선율이 낮은 저음 현에서 따뜻하고 어두운 나무 울림의 무게로 노래하는 동안 개방된 고음 현이 위에서 여리게 울리고, 이어 E장조의 더 활기찬 중간부가 화음을 지판 높이 올려 밝고 유리 같은 고음역으로 옮겨 간 뒤, 선율이 다시 저음 현으로 돌아온다. 녹음은 따뜻한 나무 방에서 마이크를 가까이 대고 한다. 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다.",
+          "ref": { "title": "Prelude No. 1 in E minor, \"Melodia lírica\" (Five Preludes, 1940)", "by": "Heitor Villa-Lobos" }
+        },
+        {
+          "test": "articulation",
           "title": "트레몰로 세레나데",
           "goal": "p-a-m-i 트레몰로가 만드는 지속음의 착각을 집중해서 듣는다.",
           "style": "Solo classical guitar romantic tremolo piece, a long-breathed melody sustained by rapid p-a-m-i tremolo over a slow thumb arpeggio in a minor key, delicate and nostalgic. Only one classical guitar is playing. Close-miked recording in a warm wooden room. Instrumental, 72 BPM.",
@@ -392,6 +422,14 @@
           "ref": { "title": "Recuerdos de la Alhambra (1896)", "by": "Francisco Tárrega" }
         },
         {
+          "test": "articulation",
+          "title": "하모닉스와 음색 대비",
+          "goal": "하모닉스와 ponticello·tasto 음색 대비로 클래식 기타의 색채 표현을 듣는다.",
+          "style": "Solo classical guitar impressionistic study, phrases alternating between bright metallic ponticello and soft dolce tasto tone, bell-like harmonics, gentle tambora chords and guitar pizzicato. Only one classical guitar is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, slow free tempo around 60 BPM.",
+          "ko": "인상주의풍 연습곡을 클래식 기타 한 대만 연주한다. 악구마다 브리지 가까이에서 쳐 밝고 금속성인 ponticello 음색과 지판 위에서 쳐 부드럽고 달콤한(dolce) tasto 음색을 번갈아 쓰고, 종소리 같은 하모닉스, 줄을 손으로 두드려 내는 부드러운 tambora 화음, 기타 피치카토를 섞는다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 반주는 넣지 않으며, 보컬 없는 연주곡이고 템포는 60 BPM 안팎으로 느리고 자유롭다."
+        },
+        {
+          "test": "articulation",
           "title": "플라멩코 불레리아",
           "goal": "라스게아도·골페·빠른 음계로 같은 나일론 기타가 얼마나 공격적으로 변하는지 듣는다.",
           "style": "Solo flamenco guitar in a fiery bulería style, explosive rasgueado bursts, sharp golpe taps on the top, blazing picado scale runs in the Phrygian mode, intense rhythmic accents. Only one classical guitar is playing. Dry, close-miked studio recording, no handclaps, no cajon, no singer. Instrumental, 180 BPM.",
@@ -399,24 +437,12 @@
           "ref": { "title": "Almoraima (1976)", "by": "Paco de Lucía" }
         },
         {
-          "title": "보사노바 반주",
-          "goal": "엄지 저음과 당김음 화음이 만드는 보사노바 리듬을 듣는다.",
-          "style": "Solo nylon-string classical guitar playing bossa nova comping, the thumb steady on the bass, syncopated jazz chords plucked by the fingers, soft and relaxed, Rio de Janeiro mood. Only one classical guitar is playing. Dry, close-miked studio recording, no percussion, no vocals. Instrumental, 132 BPM.",
-          "ko": "보사노바 반주(comping)를 나일론 현 클래식 기타 한 대만 연주한다. 엄지는 저음을 꾸준히 지키고 다른 손가락은 당김음 재즈 코드를 뜯으며, 부드럽고 느긋한 리우데자네이루의 분위기를 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 타악기와 보컬은 넣지 않은 연주곡이며, 템포는 132 BPM이다.",
-          "ref": { "title": "Chega de Saudade", "by": "João Gilberto" }
-        },
-        {
+          "test": "role",
           "title": "바로크풍 대위법",
           "goal": "두 성부가 독립적으로 움직이는 대위법 연주로 기타의 다성 표현을 듣는다.",
           "style": "Solo classical guitar baroque-style piece, two independent contrapuntal voices, crisp free strokes, ornaments with left-hand slurs, clear and transparent. Only one classical guitar is playing. Close-miked, intimate small hall recording, no harpsichord. Instrumental, 84 BPM.",
           "ko": "바로크풍 곡을 클래식 기타 한 대만 연주한다. 독립적으로 움직이는 두 대위 성부를 또렷한 free stroke(알 아이레)로 치고 왼손 슬러로 꾸밈음을 넣어, 맑고 투명하게 들리게 한다. 마이크를 가까이 댄 아늑한 작은 홀 녹음으로 하프시코드는 넣지 않으며, 보컬 없는 연주곡이고 템포는 84 BPM이다.",
           "ref": { "title": "Lute Suite in E minor, BWV 996: Bourrée", "by": "Johann Sebastian Bach" }
-        },
-        {
-          "title": "하모닉스와 음색 대비",
-          "goal": "하모닉스와 ponticello·tasto 음색 대비로 클래식 기타의 색채 표현을 듣는다.",
-          "style": "Solo classical guitar impressionistic study, phrases alternating between bright metallic ponticello and soft dolce tasto tone, bell-like harmonics, gentle tambora chords and guitar pizzicato. Only one classical guitar is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, slow free tempo around 60 BPM.",
-          "ko": "인상주의풍 연습곡을 클래식 기타 한 대만 연주한다. 악구마다 브리지 가까이에서 쳐 밝고 금속성인 ponticello 음색과 지판 위에서 쳐 부드럽고 달콤한(dolce) tasto 음색을 번갈아 쓰고, 종소리 같은 하모닉스, 줄을 손으로 두드려 내는 부드러운 tambora 화음, 기타 피치카토를 섞는다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 반주는 넣지 않으며, 보컬 없는 연주곡이고 템포는 60 BPM 안팎으로 느리고 자유롭다."
         }
       ]
     },
@@ -600,10 +626,7 @@
       }
     ],
     "references": [
-      { "title": "Comfortably Numb", "by": "Pink Floyd (guitar: David Gilmour)", "why": "넓은 벤딩과 느린 비브라토, 긴 지속음으로 노래하는 리드 솔로의 교과서." },
-      { "title": "Eruption", "by": "Van Halen", "why": "두 손 태핑과 트레몰로 암 효과를 대중화한 기타 독주곡." },
-      { "title": "Le Freak", "by": "Chic (guitar: Nile Rodgers)", "why": "16분음표 뮤트 스트로크와 짧은 코드로 리듬을 쪼개는 펑크(funk)·디스코 리듬 기타의 대표 사례." },
-      { "title": "The Thrill Is Gone", "by": "B.B. King", "why": "적은 음과 표현력 강한 비브라토·벤딩만으로 블루스 기타가 노래하는 방식을 들을 수 있다." }
+      { "title": "Comfortably Numb", "by": "Pink Floyd (guitar: David Gilmour)", "why": "넓은 벤딩과 느린 비브라토, 긴 지속음으로 노래하는 리드 솔로의 교과서.", "test": "role" }
     ],
     "suno": {
       "noun": "electric guitar",
@@ -613,28 +636,24 @@
       "loopKo": "한 마디 길이로 되풀이하는 기타 리프",
       "excludeAdd": ["bass guitar", "acoustic guitar", "second guitar"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "블루스 벤딩과 비브라토",
-          "goal": "적은 음으로 벤딩과 비브라토가 만드는 울부짖는 표현을 집중해서 듣는다.",
-          "style": "Solo electric guitar slow blues, expressive string bends, wide singing vibrato, call-and-response phrases with long pauses, warm overdriven tube amp tone. Only one electric guitar is playing. Dry, close-miked amp recording, no drums, no bass, no organ. Instrumental, 64 BPM.",
-          "ko": "느린 블루스를 일렉트릭 기타 한 대만 연주한다. 표현력 있는 벤딩, 노래하듯 넓은 비브라토, 긴 쉼을 둔 call-and-response 악구를 오버드라이브 걸린 따뜻한 진공관 앰프 음색으로 들려준다. 앰프에 마이크를 가까이 댄 건조한 녹음으로 드럼·베이스·오르간은 넣지 않으며, 보컬 없는 연주곡이고 템포는 64 BPM이다.",
-          "ref": { "title": "The Thrill Is Gone (1969)", "by": "B.B. King" }
+          "test": "register",
+          "title": "6번 줄 위의 트레몰로 서프 선율",
+          "goal": "선율 전체가 가장 굵은 6번 줄 위에서 16분음표 트레몰로 피킹으로 오르내리며 내는 단단하고 어두운 저음역의 색과, 구간 사이에 6번 줄 높은 프렛에서 개방현 쪽으로 미끄러져 내려오는 글리산도를 듣는다.",
+          "style": "Solo electric guitar early 1960s surf rock in an exotic double-harmonic scale, fierce and driving. The whole melody is played on the lowest string with rapid, relentless tremolo picking, sliding and hammering up and down that single thick string so the low register sounds heavy, dark and percussive; between sections a tremolo-picked slide plunges from high on the low string down to the open note. Only one electric guitar is playing. Bridge single-coil pickup through a loud clean tube amp with spring reverb, close-miked. Instrumental, 168 BPM.",
+          "ko": "곡은 이국적인 더블 하모닉 음계로 된 사납고 몰아치는 1960년대 초 서프 록이고, 일렉트릭 기타 한 대만 연주한다. 연주는 선율 전체를 가장 낮은 줄에서 빠르고 끈질긴 트레몰로 피킹으로 치며, 그 굵은 줄 하나 위에서 슬라이드와 해머링으로 오르내려 저음역이 무겁고 어둡고 타격감 있게 들리게 하고, 구간 사이에는 트레몰로 피킹으로 그 낮은 줄의 높은 자리에서 개방현까지 곤두박질치듯 미끄러져 내려온다. 녹음은 브리지 싱글코일 픽업을 스프링 리버브가 걸린 크고 깨끗한 진공관 앰프에 연결해 마이크를 가까이 대고 한다. 곡은 보컬 없는 연주곡으로 템포는 168 BPM 이다.",
+          "ref": { "title": "Misirlou (1962)", "by": "Dick Dale and His Del-Tones" }
         },
         {
+          "test": "articulation",
           "title": "하드 록 리프",
           "goal": "파워 코드·팜 뮤트·핀치 하모닉스가 만드는 디스토션 리프의 무게를 듣는다.",
           "style": "Solo electric guitar hard rock riff, heavy distorted power chords, tight palm-muted chugs, squealing pinch harmonics and a short whammy bar dive, aggressive and loud. Only one electric guitar is playing. Dry, close-miked amp recording, no drums, no bass. Instrumental, 120 BPM.",
           "ko": "하드 록 리프를 일렉트릭 기타 한 대만 연주한다. 디스토션을 건 묵직한 파워 코드, palm mute로 짧게 끊어 치는 단단한 chug, 끽 하고 우는 핀치 하모닉스, 짧은 트레몰로 암(whammy bar) 다이브로 공격적이고 크게 연주한다. 앰프에 마이크를 가까이 댄 건조한 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 120 BPM이다."
         },
         {
-          "title": "펑크 리듬 기타",
-          "goal": "뮤트 스트로크와 짧은 코드로 리듬을 쪼개는 펑크(funk) 기타를 듣는다.",
-          "style": "Solo electric guitar funk rhythm part, clean single-coil tone, tight sixteenth-note chicken-scratch strumming, short ninth-chord stabs and muted ghost strums, crisp and groovy. Only one electric guitar is playing. Dry, direct studio recording, no drums, no bass. Instrumental, 108 BPM.",
-          "ko": "펑크(funk) 리듬 기타 파트를 일렉트릭 기타 한 대만 연주한다. 깨끗한 싱글코일 음색으로 16분음표 chicken-scratch 스트로크를 촘촘하게 긁고, 짧게 찌르는 9화음(ninth chord)과 뮤트한 ghost strum을 섞어 또렷하고 groove 있게 연주한다. 라인으로 바로 받은(direct) 건조한 스튜디오 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 108 BPM이다.",
-          "ref": { "title": "Le Freak (1978)", "by": "Chic (guitar: Nile Rodgers)" }
-        },
-        {
+          "test": "articulation",
           "title": "태핑 슈레드 솔로",
           "goal": "태핑과 레가토로 만드는 빠른 기교 솔로의 소리를 듣는다.",
           "style": "Solo electric guitar virtuoso shred solo, blazing two-hand tapping arpeggios, fast legato runs, tremolo picking and screaming high bends, high-gain singing lead tone with long sustain. Only one electric guitar is playing. Dry, close-miked amp recording, no backing track. Instrumental, 140 BPM.",
@@ -642,10 +661,27 @@
           "ref": { "title": "Eruption (1978)", "by": "Van Halen (guitar: Eddie Van Halen)" }
         },
         {
+          "test": "dynamics",
+          "title": "블루스 벤딩과 비브라토",
+          "goal": "적은 음으로 벤딩과 비브라토가 만드는 울부짖는 표현을 집중해서 듣는다.",
+          "style": "Solo electric guitar slow blues, expressive string bends, wide singing vibrato, call-and-response phrases with long pauses, warm overdriven tube amp tone. Only one electric guitar is playing. Dry, close-miked amp recording, no drums, no bass, no organ. Instrumental, 64 BPM.",
+          "ko": "느린 블루스를 일렉트릭 기타 한 대만 연주한다. 표현력 있는 벤딩, 노래하듯 넓은 비브라토, 긴 쉼을 둔 call-and-response 악구를 오버드라이브 걸린 따뜻한 진공관 앰프 음색으로 들려준다. 앰프에 마이크를 가까이 댄 건조한 녹음으로 드럼·베이스·오르간은 넣지 않으며, 보컬 없는 연주곡이고 템포는 64 BPM이다.",
+          "ref": { "title": "The Thrill Is Gone (1969)", "by": "B.B. King" }
+        },
+        {
+          "test": "dynamics",
           "title": "앰비언트 볼륨 스웰",
           "goal": "어택을 지운 볼륨 스웰과 딜레이가 기타를 패드처럼 바꾸는 소리를 듣는다.",
           "style": "Solo electric guitar ambient post-rock piece, clean shimmering arpeggios and slow volume swells with long delay and reverb, notes blooming without attack, spacious and dreamy. Only one electric guitar is playing. Wide ambient recording, no drums, no synthesizers. Instrumental, 70 BPM.",
           "ko": "앰비언트 포스트록 곡을 일렉트릭 기타 한 대만 연주한다. 깨끗하게 반짝이는 아르페지오와 느린 볼륨 스웰에 긴 딜레이와 리버브를 걸어, 음이 어택 없이 피어나는 넓고 몽환적인 소리를 만든다. 넓게 퍼지는 앰비언트 녹음으로 드럼과 신시사이저는 넣지 않으며, 보컬 없는 연주곡이고 템포는 70 BPM이다."
+        },
+        {
+          "test": "role",
+          "title": "펑크 리듬 기타",
+          "goal": "뮤트 스트로크와 짧은 코드로 리듬을 쪼개는 펑크(funk) 기타를 듣는다.",
+          "style": "Solo electric guitar funk rhythm part, clean single-coil tone, tight sixteenth-note chicken-scratch strumming, short ninth-chord stabs and muted ghost strums, crisp and groovy. Only one electric guitar is playing. Dry, direct studio recording, no drums, no bass. Instrumental, 108 BPM.",
+          "ko": "펑크(funk) 리듬 기타 파트를 일렉트릭 기타 한 대만 연주한다. 깨끗한 싱글코일 음색으로 16분음표 chicken-scratch 스트로크를 촘촘하게 긁고, 짧게 찌르는 9화음(ninth chord)과 뮤트한 ghost strum을 섞어 또렷하고 groove 있게 연주한다. 라인으로 바로 받은(direct) 건조한 스튜디오 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 108 BPM이다.",
+          "ref": { "title": "Le Freak (1978)", "by": "Chic (guitar: Nile Rodgers)" }
         }
       ]
     },
@@ -826,12 +862,7 @@
         "tip": "피아노는 해머가 현을 때리는 단단한 어택이 있어 음이 시작될 때 '통' 하는 타격감이 들린다. 하프는 손가락 살로 뜯어 어택이 둥글고 부드럽다."
       }
     ],
-    "references": [
-      { "title": "Waltz of the Flowers, from The Nutcracker", "by": "Pyotr Ilyich Tchaikovsky", "why": "도입부의 하프 카덴차에서 아르페지오와 글리산도로 오케스트라 하프의 화려함을 혼자 보여 준다." },
-      { "title": "Introduction and Allegro", "by": "Maurice Ravel", "why": "하프가 플루트·클라리넷·현악 4중주와 함께 주인공을 맡아, 하모닉스와 글리산도 등 다양한 주법을 들을 수 있다." },
-      { "title": "Danses sacrée et profane", "by": "Claude Debussy", "why": "하프와 현악 합주를 위한 곡으로, 느린 성스러운 춤과 빠른 세속적인 춤에서 하프 음색의 대비를 들을 수 있다." },
-      { "title": "Harp Concerto in B-flat major, Op. 4 No. 6", "by": "George Frideric Handel", "why": "바로크 시대의 하프 협주곡으로, 맑고 단정한 아르페지오와 음계를 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "harp",
       "descriptor": "clear, shimmering concert harp tone with long, ringing, overlapping resonance",
@@ -840,29 +871,9 @@
       "loopKo": "굴러가듯 되풀이하는 아르페지오 음형",
       "excludeAdd": ["string section", "flute", "celesta"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "글리산도의 물결",
-          "goal": "페달 설정에 따라 글리산도가 어떤 음계로 쏟아지는지 듣는다.",
-          "style": "Solo concert harp showcase of glissandi, sweeping waves up and down all the strings in major, pentatonic and diminished-seventh colors, then rippling arpeggios, magical and luminous. Only one harp is playing. Natural concert hall ambience, no orchestra. Instrumental, 72 BPM.",
-          "ko": "글리산도를 보여 주는 쇼케이스 곡을 콘서트 하프 한 대만 연주한다. 장음계, 5음 음계, 감7화음의 색채로 모든 줄을 위아래로 훑는 물결 같은 글리산도에 이어 잔물결 같은 아르페지오가 흐르며, 마법 같고 빛나는 느낌을 낸다. 콘서트홀의 자연스러운 울림을 담고 오케스트라는 넣지 않으며, 보컬 없는 연주곡이고 템포는 72 BPM이다.",
-          "ref": { "title": "Waltz of the Flowers (The Nutcracker, 1892)", "by": "Pyotr Ilyich Tchaikovsky" }
-        },
-        {
-          "title": "인상주의 하모닉스",
-          "goal": "하모닉스·près de la table·bisbigliando로 하프의 섬세한 색채를 듣는다.",
-          "style": "Solo harp impressionist piece, soft bell-like harmonics, dry près de la table passages, whispering bisbigliando chords and gentle whole-tone arpeggios, dreamy and delicate. Only one harp is playing. Close-miked, intimate recording, no other instruments. Instrumental, slow free tempo around 56 BPM.",
-          "ko": "인상주의 곡을 하프 한 대만 연주한다. 부드러운 종소리 같은 하모닉스, 공명판 가까이를 뜯어 건조하게 울리는 près de la table 악구, 속삭이듯 떨리는 bisbigliando 화음, 잔잔한 온음음계 아르페지오로 몽환적이고 섬세한 느낌을 낸다. 마이크를 가까이 댄 아늑한 녹음으로 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 56 BPM 안팎으로 느리고 자유롭다.",
-          "ref": { "title": "Introduction et allegro (1905)", "by": "Maurice Ravel" }
-        },
-        {
-          "title": "켈틱 하프 민요",
-          "goal": "작은 레버 하프의 소박하고 밝은 소리를 오케스트라 하프와 비교한다.",
-          "style": "Solo Celtic lever harp playing a gentle Irish folk air followed by a lilting jig, simple modal melody over open-fifth drones, light ornaments, bright and intimate. Only one harp is playing. Dry, close-miked studio recording, no fiddle, no flute. Instrumental, 100 BPM.",
-          "ko": "잔잔한 아일랜드 민요 에어(air)에 이어 경쾌하게 출렁이는 지그(jig)를 켈틱 레버 하프 한 대만 연주한다. 열린 5도 지속음(drone) 위에 단순한 선법 선율을 얹고 가벼운 꾸밈음을 더해 밝고 친밀한 느낌을 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 피들과 플루트는 넣지 않으며, 보컬 없는 연주곡이고 템포는 100 BPM이다.",
-          "ref": { "title": "Sí Bheag, Sí Mhór", "by": "Turlough O'Carolan" }
-        },
-        {
+          "test": "timbre",
           "title": "바로크 하프 협주곡",
           "goal": "단정한 아르페지오와 음계로 바로크 하프의 맑은 소리를 듣는다.",
           "style": "Solo harp baroque concerto movement, crisp running scales, clear broken-chord arpeggios and simple two-part counterpoint, bright and elegant. Only one harp is playing. Natural chamber hall ambience, no orchestra, no harpsichord. Instrumental, 108 BPM.",
@@ -870,10 +881,51 @@
           "ref": { "title": "Harp Concerto in B-flat major, Op. 4 No. 6, HWV 294", "by": "George Frideric Handel" }
         },
         {
+          "test": "timbre",
+          "title": "켈틱 하프 민요",
+          "goal": "작은 레버 하프의 소박하고 밝은 소리를 오케스트라 하프와 비교한다.",
+          "style": "Solo Celtic lever harp playing a gentle Irish folk air followed by a lilting jig, simple modal melody over open-fifth drones, light ornaments, bright and intimate. Only one harp is playing. Dry, close-miked studio recording, no fiddle, no flute. Instrumental, 100 BPM.",
+          "ko": "잔잔한 아일랜드 민요 에어(air)에 이어 경쾌하게 출렁이는 지그(jig)를 켈틱 레버 하프 한 대만 연주한다. 열린 5도 지속음(drone) 위에 단순한 선법 선율을 얹고 가벼운 꾸밈음을 더해 밝고 친밀한 느낌을 낸다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 피들과 플루트는 넣지 않으며, 보컬 없는 연주곡이고 템포는 100 BPM이다.",
+          "ref": { "title": "Sí Bheag, Sí Mhór", "by": "Turlough O'Carolan" }
+        },
+        {
+          "test": "register",
+          "title": "가장 낮은 줄부터 꼭대기까지 훑는 도입부",
+          "goal": "자유로운 도입부에서 펼친화음이 가장 낮은 줄부터 높은 줄까지 하프의 전 음역을 차례로 훑으며, 길고 깊게 울리던 저음이 위로 갈수록 짧고 반짝이는 종소리 같은 고음으로 바뀐 뒤 트릴로 흩어지는 과정을 듣는다.",
+          "style": "Solo concert harp late French Romantic showpiece. A free, rubato introduction of rising broken chords starts on the very lowest strings, where each note booms deep and rings for a long time, and climbs step by step through the warm middle to the top strings, where the tone turns short, bright and bell-like, then dissolves into shimmering trills before a graceful, capricious theme. Only one harp is playing. Natural concert hall ambience, no orchestra. Instrumental, 84 BPM.",
+          "ko": "곡은 프랑스 후기 낭만주의의 화려한 독주곡이고, 콘서트 하프 한 대만 연주한다. 연주는 자유로운 템포의 도입부에서 위로 오르는 펼친화음이 가장 낮은 줄에서 시작해 음마다 깊게 울리며 오래 남고, 따뜻한 중음역을 지나 한 단계씩 맨 위 줄까지 올라가면서 소리가 짧고 밝은 종소리처럼 바뀌며, 반짝이는 트릴로 흩어진 뒤 우아하고 변덕스러운 주제가 나온다. 녹음은 콘서트홀의 자연스러운 울림을 담고 오케스트라는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 84 BPM 이다.",
+          "ref": { "title": "Impromptu-caprice, Op. 9 (c. 1900)", "by": "Gabriel Pierné" }
+        },
+        {
+          "test": "articulation",
+          "title": "글리산도의 물결",
+          "goal": "페달 설정에 따라 글리산도가 어떤 음계로 쏟아지는지 듣는다.",
+          "style": "Solo concert harp showcase of glissandi, sweeping waves up and down all the strings in major, pentatonic and diminished-seventh colors, then rippling arpeggios, magical and luminous. Only one harp is playing. Natural concert hall ambience, no orchestra. Instrumental, 72 BPM.",
+          "ko": "글리산도를 보여 주는 쇼케이스 곡을 콘서트 하프 한 대만 연주한다. 장음계, 5음 음계, 감7화음의 색채로 모든 줄을 위아래로 훑는 물결 같은 글리산도에 이어 잔물결 같은 아르페지오가 흐르며, 마법 같고 빛나는 느낌을 낸다. 콘서트홀의 자연스러운 울림을 담고 오케스트라는 넣지 않으며, 보컬 없는 연주곡이고 템포는 72 BPM이다.",
+          "ref": { "title": "Waltz of the Flowers (The Nutcracker, 1892)", "by": "Pyotr Ilyich Tchaikovsky" }
+        },
+        {
+          "test": "articulation",
+          "title": "인상주의 하모닉스",
+          "goal": "하모닉스·près de la table·bisbigliando로 하프의 섬세한 색채를 듣는다.",
+          "style": "Solo harp impressionist piece, soft bell-like harmonics, dry près de la table passages, whispering bisbigliando chords and gentle whole-tone arpeggios, dreamy and delicate. Only one harp is playing. Close-miked, intimate recording, no other instruments. Instrumental, slow free tempo around 56 BPM.",
+          "ko": "인상주의 곡을 하프 한 대만 연주한다. 부드러운 종소리 같은 하모닉스, 공명판 가까이를 뜯어 건조하게 울리는 près de la table 악구, 속삭이듯 떨리는 bisbigliando 화음, 잔잔한 온음음계 아르페지오로 몽환적이고 섬세한 느낌을 낸다. 마이크를 가까이 댄 아늑한 녹음으로 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 56 BPM 안팎으로 느리고 자유롭다.",
+          "ref": { "title": "Introduction et allegro (1905)", "by": "Maurice Ravel" }
+        },
+        {
+          "test": "articulation",
           "title": "에투페와 저음 리듬",
           "goal": "여운을 끊는 étouffé와 저음역 리듬으로 하프의 의외의 타악기적 면을 듣는다.",
           "style": "Solo harp rhythmic modern piece, deep resonant bass-string ostinato, sharp étouffé muted notes, percussive près de la table chords, contrasting with ringing open chords. Only one harp is playing. Dry, close-miked studio recording, no percussion. Instrumental, 96 BPM.",
           "ko": "리듬이 두드러지는 현대곡을 하프 한 대만 연주한다. 깊게 울리는 저음 현 오스티나토, 날카롭게 소리를 막는 étouffé 음, 타악기처럼 치는 près de la table 화음을 울림이 열린 화음과 대비시킨다. 마이크를 가까이 댄 건조한 스튜디오 녹음으로 타악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 96 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "하프의 거칠고 강한 얼굴",
+          "goal": "포르티시모로 내리치는 화음이 메조포르테 화음, 여리게 흩어지는 선율 조각과 쉴 새 없이 엇갈리며, 세게 뜯은 줄의 단단하고 금속성인 울림과 여린 음의 가볍고 맑은 울림이 대비되는 것을 듣는다.",
+          "style": "Solo concert harp avant-garde modernist piece showing the instrument's hard, aggressive side. Fortissimo chords struck with force, buzzing and metallic, alternate abruptly with mezzo-forte chords and fragile pianissimo melodic fragments and soft harmonics, with sudden dynamic changes, sharp silences and knocks on the wooden body. Only one harp is playing. Close, dry concert hall recording, no orchestra. Instrumental, 80 BPM.",
+          "ko": "곡은 하프의 단단하고 공격적인 면을 드러내는 아방가르드 모더니즘 곡이고, 콘서트 하프 한 대만 연주한다. 연주는 힘껏 내리쳐 지잉 울리는 금속성의 포르티시모 화음이 메조포르테 화음, 깨질 듯 여린 피아니시모 선율 조각과 부드러운 하모닉스와 갑작스럽게 엇갈리며, 급격한 셈여림 변화와 날카로운 침묵, 나무 몸통을 두드리는 소리가 섞인다. 녹음은 가깝고 건조한 콘서트홀 녹음으로 오케스트라는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 80 BPM 이다.",
+          "ref": { "title": "Sequenza II (1963)", "by": "Luciano Berio" }
         }
       ]
     },

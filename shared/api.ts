@@ -10,6 +10,7 @@ import {
   PatchNotesSchema,
   QuizLogSchema,
   SettingsSchema,
+  VideoRefSchema,
 } from './schema';
 import { ProjectSchema } from './course';
 import { StyleLessonSchema, StyleUnitSchema } from './styles';
@@ -45,6 +46,14 @@ export const OverviewResponseSchema = z.object({
   capabilities: z.object({ finder: z.boolean(), logicScan: z.boolean(), auth: z.boolean() }),
 });
 export type OverviewResponse = z.infer<typeof OverviewResponseSchema>;
+
+/** canSearch: 서버에 YouTube API 키가 있어 영상을 자동으로 찾을 수 있는가 */
+export const VideoLookupResponseSchema = z.object({
+  video: VideoRefSchema.nullable(),
+  canSearch: z.boolean(),
+  error: z.string().default(''),
+});
+export type VideoLookupResponse = z.infer<typeof VideoLookupResponseSchema>;
 
 export const InstrumentLabResponseSchema = z.object({
   lab: LabStateSchema,

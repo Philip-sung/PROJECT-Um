@@ -53,14 +53,7 @@
       "ko": "1920년대 말과 1930년대 스윙 시대의 재즈다. 8분음표는 박보다 살짝 뒤에 놓이며 길고 짧게 흔들리고, 짧은 블루스 riff가 섹션끼리 부르고 대답하듯 되풀이되며 응답을 받는다. 악기가 허락하는 곳마다 음을 굽히고 으르렁거리거나 약음기를 끼워 말하는 듯한 소리를 내고, 악구는 12-bar blues를 따르며, 가볍고 고른 네 박의 박동과 따뜻하고 좁은 옛 모노 녹음을 갖춘다."
     },
     "showcase": [
-      { "instrument": "horn-section", "test": "timbre", "ko": "엘링턴의 「Mood Indigo」(1930)는 약음 트럼펫, 약음 트롬본, 낮은 클라리넷을 겹친 뒤집힌 배치로, 세 악기가 섞여 정체를 알 수 없는 새 음색을 만든다. 이 틀로 만들면 섹션의 음색이 악기 하나하나가 아니라 섞인 덩어리로 들리는지 확인할 수 있다." },
-      { "instrument": "horn-section", "test": "dynamics", "ko": "베이시 악단의 「April in Paris」(1955년 녹음)는 여린 합주에서 금관 전체가 한꺼번에 터지는 shout chorus로 셈여림을 크게 넘나든다. 섹션 전체가 forte로 터지는 마지막 코러스가 이 틀의 기준이다." },
-      { "instrument": "trumpet", "test": "articulation", "ko": "암스트롱의 「West End Blues」(1928)는 반주 없는 카덴차의 빠른 아르페지오, 높은 음, 자유로운 리듬으로 재즈 독주자의 시대를 열었다. 주법 테스트에서 이 틀로 첫머리 카덴차 같은 대담한 독주를 들어 본다." },
-      { "instrument": "trombone", "test": "articulation", "ko": "낸턴은 엘링턴의 「Ko-Ko」(1940)에서 plunger와 약음기를 함께 쓰고 입 모양을 바꿔, 트롬본이 'ya-ya' 하고 말하는 듯한 모음 소리를 냈다. 같은 음이 모음만 바뀌며 우는 듯 들리는지 이 틀로 확인한다." },
-      { "instrument": "trombone", "test": "role", "ko": "키드 오리는 암스트롱의 「Muskrat Ramble」(1926)에서 베이스 음들을 미끄러져 잇는 tailgate 주법으로, 뉴올리언스 합주에서 트롬본이 아래쪽 대선율을 맡는 방식을 대표했다." },
-      { "instrument": "clarinet", "test": "role", "ko": "굿맨은 「Sing, Sing, Sing」(1937)에서 크루파의 탐탐 리듬 위로 클라리넷을 높은 음역까지 몰아붙여, 클라리넷을 스윙 빅밴드의 독주 악기로 세웠다." },
-      { "instrument": "drum-kit", "test": "role", "ko": "크루파는 「Sing, Sing, Sing」(1937)에서 탐탐의 원시적인 리듬을 곡의 주인공으로 앞세워, 드러머를 반주자에서 스타 독주자로 끌어올렸다. 관악이 쉬는 동안 탐탐만으로 이어지는 리듬을 이 틀로 들어 본다." },
-      { "instrument": "alto-sax", "test": "dynamics", "ko": "호지스는 엘링턴의 「Come Sunday」(1943)에서 음 사이를 미끄러지는 portamento와 부드럽게 부풀었다 가라앉는 셈여림으로 알토를 노래하는 목소리처럼 썼다." }
+      { "instrument": "horn-section", "test": "timbre", "ko": "엘링턴의 「Mood Indigo」(1930)는 약음 트럼펫, 약음 트롬본, 낮은 클라리넷을 겹친 뒤집힌 배치로, 세 악기가 섞여 정체를 알 수 없는 새 음색을 만든다. 이 양식으로 만들면 섹션의 음색이 악기 하나하나가 아니라 섞인 덩어리로 들리는지 확인할 수 있다.", "listen": [2] }
     ],
     "instruments": ["trumpet", "trombone", "clarinet", "alto-sax", "horn-section", "drum-kit"],
     "prompts": [
@@ -149,12 +142,8 @@
       "ko": "1940년대의 빠른 비밥이다. 쉬지 않는 swing 8분음표 선율이 예상 밖의 자리에서 시작하고 끊기는 각진 악구를 그리고, 갑작스러운 엇박 강세가 bombs처럼 떨어진다. 선율은 반음계 경과음과 반음 내린 5도로 빠르게 바뀌는 재즈 화성을 암시하고, 처음과 끝에 주제(head)를 두고 그 사이에 즉흥 코러스를 두며, 작은 클럽의 건조하고 가까운 소리를 갖춘다."
     },
     "showcase": [
-      { "instrument": "alto-sax", "test": "articulation", "ko": "파커는 「Ornithology」(1946)에서 빠른 8분음표 선율에 반음계 경과음과 화음 바깥의 긴장음을 촘촘히 넣고, 음들을 이어 불다가 특정 음만 세게 찍었다. 주법 테스트에서 이 틀로 비밥 알토의 프레이징을 들어 본다." },
-      { "instrument": "trumpet", "test": "register", "ko": "길레스피의 트럼펫은 높은 음역의 빠른 질주와 날카로운 어택으로 비밥 트럼펫의 기준이 되었다. 「Salt Peanuts」(1945)처럼 고음역에서 빠르게 달리는 소리가 이 틀로 살아나는지 확인한다." },
-      { "instrument": "drum-kit", "test": "role", "ko": "클라크는 박을 큰북에서 라이드 심벌로 옮기고 큰북을 불규칙한 bombs로 써서, 드럼을 시간을 지키는 장치에서 독주자와 대화하는 악기로 바꾸었다." },
-      { "instrument": "drum-kit", "test": "timbre", "ko": "로치는 빠른 템포에서도 심벌과 북의 음색을 정교하게 나누어 드럼 독주를 선율처럼 짰다. 이 틀로 만든 드럼 독주에서 심벌과 북의 색이 또렷이 갈리는지 듣는다." },
-      { "instrument": "piano", "test": "role", "ko": "파웰은 오른손으로 관악기 선율 같은 빠른 단선율을 치고 왼손으로 근음과 7도 같은 몇 음만 짧게 짚어 비밥 피아노의 기본을 만들었다." },
-      { "instrument": "upright-bass", "test": "role", "ko": "비밥의 베이스는 한 박에 한 음씩 걷는 선으로 빠르게 바뀌는 화음을 그린다. 이 틀로 만든 베이스 독주가 박을 지키면서 화음의 흐름을 들려주는지 확인한다." }
+      { "instrument": "alto-sax", "test": "articulation", "ko": "파커는 「Ornithology」(1946)에서 빠른 8분음표 선율에 반음계 경과음과 화음 바깥의 긴장음을 촘촘히 넣고, 음들을 이어 불다가 특정 음만 세게 찍었다. 주법 테스트에서 이 양식으로 비밥 알토의 프레이징을 들어 본다.", "listen": [2] },
+      { "instrument": "trumpet", "test": "register", "ko": "길레스피의 트럼펫은 높은 음역의 빠른 질주와 날카로운 어택으로 비밥 트럼펫의 기준이 되었다. 「Salt Peanuts」(1945)처럼 고음역에서 빠르게 달리는 소리가 이 양식으로 살아나는지 확인한다.", "listen": [3] }
     ],
     "instruments": ["alto-sax", "trumpet", "upright-bass", "drum-kit", "piano"],
     "prompts": [
@@ -241,10 +230,8 @@
       "ko": "1950년대 말의 서늘한 모달 재즈다. 서두르지 않는 넉넉한 곡이 한 Dorian 선법 위에 여러 마디 머물다 반음 위로 옮겨 가고, 음은 적고 침묵은 길다. 4도로 쌓거나 근음을 뺀 열린 화음의 색을 다 짚지 않고 암시하며, 부드럽게 떠 있는 swing, 친밀하고 쓸쓸한 깊은 밤의 분위기, 가까이 잡은 따뜻한 1950년대 말 스튜디오 음향을 갖춘다."
     },
     "showcase": [
-      { "instrument": "trumpet", "test": "timbre", "ko": "데이비스는 「'Round About Midnight」(1957)에서 Harmon mute의 stem을 빼고 마이크 가까이 불어, 속삭이듯 작고 금속성으로 웅웅거리는 소리를 자기 목소리로 삼았다. 음색 테스트에서 이 틀로 stemless Harmon mute의 색을 들어 본다." },
-      { "instrument": "upright-bass", "test": "role", "ko": "체임버스는 「So What」(1959)에서 베이스로 주제를 내놓고 피아노와 관악이 대답하게 했고, 라파로는 빌 에반스 트리오에서 박을 걷는 대신 피아노와 대등하게 선율로 대화했다. 이 틀로 베이스가 반주를 넘어 주제와 대화를 맡는지 확인한다." },
-      { "instrument": "piano", "test": "timbre", "ko": "빌 에반스의 rootless voicing은 근음을 베이스에게 맡기고 3도, 7도, 확장음만 짚어 맑고 겹겹이 빛나는 화음을 만든다. 이 틀로 만든 피아노에서 화음이 가볍고 투명하게 들리는지 듣는다." },
-      { "instrument": "drum-kit", "test": "role", "ko": "모션은 빌 에반스 트리오에서 브러시와 심벌로 시간을 흐리게 칠해, 드럼이 박을 세는 대신 공간의 색을 맡게 했다." }
+      { "instrument": "upright-bass", "test": "role", "ko": "체임버스는 「So What」(1959)에서 베이스로 주제를 내놓고 피아노와 관악이 대답하게 했고, 라파로는 빌 에반스 트리오에서 박을 걷는 대신 피아노와 대등하게 선율로 대화했다. 이 양식으로 베이스가 반주를 넘어 주제와 대화를 맡는지 확인한다.", "listen": [0, 2] },
+      { "instrument": "drum-kit", "test": "role", "ko": "모션은 빌 에반스 트리오에서 브러시와 심벌로 시간을 흐리게 칠해, 드럼이 박을 세는 대신 공간의 색을 맡게 했다.", "listen": [2] }
     ],
     "instruments": ["trumpet", "tenor-sax", "piano", "upright-bass", "drum-kit"],
     "prompts": [
@@ -338,14 +325,8 @@
       "ko": "1960년대 말과 1970년대의 펑크다. 화음 하나나 둘로 된 빈틈없는 그루브가 마디의 첫 박(the One)에 모든 무게를 싣고, 16분음표 격자 위의 짧은 엇박 음형이 이어진다. 또렷한 어택과 음 사이의 의도된 침묵, 강한 강세 사이의 여린 ghost note를 쓰고, 화음을 내는 악기라면 밝은 9화음의 색을 더하며, 건조하고 가까운 1970년대 스튜디오 음향을 갖춘다."
     },
     "showcase": [
-      { "instrument": "drum-kit", "test": "role", "ko": "스터블필드는 「Funky Drummer」(1970)에서 스네어의 아주 여린 ghost note와 엇박 킥을 섞은 16분음표 그루브를 연주했고, 이 break는 힙합에서 가장 많이 샘플링된 드럼 패턴의 하나가 되었다. 이 틀로 만든 드럼에서 강한 백비트 사이의 ghost note가 들리는지 확인한다." },
-      { "instrument": "electric-bass", "test": "articulation", "ko": "그레이엄은 「Thank You (Falettinme Be Mice Elf Agin)」(1969)에서 엄지로 현을 쳐 킥 드럼을, 손가락으로 현을 잡아채 스네어를 대신했고, 이것이 slap 주법이 되었다. 주법 테스트에서 이 틀로 '퉁'과 '딱'이 드럼처럼 리듬을 짜는 소리를 들어 본다." },
-      { "instrument": "electric-bass", "test": "role", "ko": "콜린스는 「Get Up (I Feel Like Being a) Sex Machine」(1970)에서 마디의 첫 박을 세게 찍고 나머지를 짧은 음과 쉼으로 비워, 펑크의 그루브가 the One을 중심으로 돌게 했다." },
-      { "instrument": "clavinet", "test": "articulation", "ko": "원더는 「Superstition」(1972)에서 여러 클라비넷 파트를 겹쳐 녹음하고, 16분음표로 짧게 끊어 맞물리는 리프로 펑크 리듬 기타 같은 그루브를 건반에서 만들었다." },
-      { "instrument": "horn-section", "test": "role", "ko": "브라운의 밴드는 「Cold Sweat」(1967)에서 혼 섹션을 선율보다 타악기처럼 써서, 짧게 끊은 화음을 리듬의 빈 곳에 정확히 꽂았다. 이 틀로 만든 혼 섹션이 긴 선율 대신 짧은 타격을 맡는지 확인한다." },
-      { "instrument": "horn-section", "test": "articulation", "ko": "타워 오브 파워의 혼 섹션은 「What Is Hip?」(1973)에서 빠른 16분음표 리프를 짧게 끊어 정확히 맞추는 연주로 펑크 혼의 기준을 세웠다. 리프의 마지막 음이 모든 악기에서 같은 순간에 끊기는지 듣는다." },
-      { "instrument": "electric-guitar", "test": "role", "ko": "로저스는 「Le Freak」(1978)에서 깨끗한 톤의 16분음표 커팅으로 기타를 화음보다 리듬을 새기는 타악기로 썼다. 왼손으로 현을 살짝 막아 나는 '칙칙' 소리와 화음이 번갈아 나는 리듬을 이 틀로 들어 본다." },
-      { "instrument": "rhodes", "test": "timbre", "ko": "원더는 「You Are the Sunshine of My Life」(1972)를 로즈 화음으로 열어, 어쿠스틱 피아노보다 둥글고 종소리 같은 음색을 소울 팝의 중심에 놓았다. 세게 치면 bark라는 거친 소리가 난다는 점도 이 틀로 함께 들어 본다." }
+      { "instrument": "electric-bass", "test": "role", "ko": "콜린스는 「Get Up (I Feel Like Being a) Sex Machine」(1970)에서 마디의 첫 박을 세게 찍고 나머지를 짧은 음과 쉼으로 비워, 펑크의 그루브가 the One을 중심으로 돌게 했다.", "listen": [0, 4] },
+      { "instrument": "horn-section", "test": "role", "ko": "브라운의 밴드는 「Cold Sweat」(1967)에서 혼 섹션을 선율보다 타악기처럼 써서, 짧게 끊은 화음을 리듬의 빈 곳에 정확히 꽂았다. 이 양식으로 만든 혼 섹션이 긴 선율 대신 짧은 타격을 맡는지 확인한다.", "listen": [0] }
     ],
     "instruments": ["drum-kit", "electric-bass", "clavinet", "rhodes", "electric-guitar", "horn-section"],
     "prompts": [
@@ -433,10 +414,7 @@
       "ko": "1950년대와 1960년대 초기 테이프 스튜디오의 전자음악이다. 소리는 자기 테이프 위에서 손으로 빚어지고, 짧은 음형이 고리로 반복되고, 새 순서로 잘라 붙여지고, 느려지고 빨라지며 음높이와 길이가 함께 바뀐다. 단순한 사인파 같은 발진기 음, 일렁이는 테이프 떨림, 쉬익 하는 잡음과 들리는 이음매, 섬뜩하고 이 세상 것이 아닌 분위기, 옛 모노 방송 음향을 갖춘다."
     },
     "showcase": [
-      { "instrument": "mellotron", "test": "timbre", "ko": "비틀스의 「Strawberry Fields Forever」(1967) 인트로에서 폴 매카트니가 연주한 멜로트론 플루트는 실제 플루트보다 흐릿하고 흔들리는 소리로 곡의 몽환적인 색을 정했다. 이 틀로 테이프 재생 음색의 흐릿한 어택과 출렁임을 들어 본다." },
-      { "instrument": "mellotron", "test": "role", "ko": "무디 블루스의 「Nights in White Satin」(1967)에서 핀더는 멜로트론 현으로 노래 아래를 두텁게 채워, 관현악 없이도 장대한 교향악적 록의 배경을 만들었다." },
-      { "instrument": "mellotron", "test": "dynamics", "ko": "킹 크림슨의 「Epitaph」(1969)는 멜로트론 현을 절정마다 크게 쌓아, 테이프 악기의 출렁이는 음정이 오히려 비장한 무게를 더하게 했다." },
-      { "instrument": "synth-lead", "test": "timbre", "ko": "더비셔가 테이프로 구현한 「Doctor Who」 주제곡(1963)의 미끄러지는 선율은 시험용 발진기의 단순한 음을 오리고 속도를 바꾸어 만든 소리다. 이 틀로 만든 신스 리드에서 사인파에 가까운 맑고 섬뜩한 음색이 들리는지 확인한다." }
+      { "instrument": "synth-lead", "test": "timbre", "ko": "더비셔가 테이프로 구현한 「Doctor Who」 주제곡(1963)의 미끄러지는 선율은 시험용 발진기의 단순한 음을 오리고 속도를 바꾸어 만든 소리다. 이 양식으로 만든 신스 리드에서 사인파에 가까운 맑고 섬뜩한 음색이 들리는지 확인한다.", "listen": [3] }
     ],
     "instruments": ["mellotron", "synth-lead", "synth-pad"],
     "prompts": [
@@ -523,12 +501,7 @@
       "ko": "1970년대 아날로그 신시사이저 음악이다. 하나의 voltage control 패치를 subtractive synthesis로 짜, 톱니파나 사각파를 공명이 있는 저역 통과 필터로 깎고 그 cutoff를 천천히 열고 닫는다. 또렷한 엔벨로프가 음마다 모양을 잡고 LFO가 부드럽게 흔들며, 아날로그 특유의 미세한 음높이 흔들림, 깔끔한 선율이나 되풀이되는 시퀀서 음형, 따뜻한 1970년대 테이프 스튜디오 음향을 갖춘다."
     },
     "showcase": [
-      { "instrument": "synth-lead", "test": "articulation", "ko": "카를로스는 「Switched-On Bach」(1968)에서 한 번에 한 음만 내는 모그 모듈러 신시사이저로 바흐의 성부를 한 줄씩 녹음해 겹치고, 성부마다 다른 음색을 설계해 대위법을 색으로 구별했다. 주법 테스트에서 이 틀로 음마다 또렷이 빚은 성부 하나를 들어 본다." },
-      { "instrument": "synth-lead", "test": "timbre", "ko": "에머슨은 「Lucky Man」(1970)의 끝에 모그 신시사이저로 portamento가 걸린 독주를 즉흥으로 넣어, 굵고 미끄러지는 신스 리드를 록에 널리 알렸다." },
-      { "instrument": "synth-bass", "test": "role", "ko": "모로더는 「I Feel Love」(1977)에서 모그 모듈러의 시퀀서로 16분음표 베이스를 기계처럼 반복시켜, 생연주 베이스 없이 전자음만으로 댄스곡의 바닥을 깔았다." },
-      { "instrument": "synth-pluck", "test": "role", "ko": "탠저린 드림은 「Phaedra」(1974)에서 시퀀서가 쉬지 않고 반복하는 음형 위에 패드와 효과음을 겹쳐, 시퀀서 아르페지오가 곡의 맥박이 되는 베를린 학파의 소리를 만들었다. 이 틀로 긴 시퀀서 음형이 필터 변화로 천천히 색을 바꾸는지 듣는다." },
-      { "instrument": "synth-pad", "test": "timbre", "ko": "반젤리스는 「Blade Runner」(1982)에서 야마하 CS-80의 polyphonic aftertouch와 리본 컨트롤러로 누르는 힘에 따라 음색과 음높이를 흔들어, 금관 같기도 하고 현 같기도 한 거대한 패드를 만들었다." },
-      { "instrument": "synth-pad", "test": "role", "ko": "반젤리스는 「Chariots of Fire」(1981)에서 피아노가 같은 음형을 되풀이하는 위로 신시사이저의 넓고 밝은 화음이 선율을 부르며 부풀게 해, 전자음만으로 영화의 서사를 끌고 갔다." }
+      { "instrument": "synth-bass", "test": "role", "ko": "모로더는 「I Feel Love」(1977)에서 모그 모듈러의 시퀀서로 16분음표 베이스를 기계처럼 반복시켜, 생연주 베이스 없이 전자음만으로 댄스곡의 바닥을 깔았다.", "listen": [3] }
     ],
     "instruments": ["synth-lead", "synth-bass", "synth-pad", "synth-pluck"],
     "prompts": [
@@ -615,10 +588,7 @@
       "ko": "1980년대 시카고 하우스와 디트로이트 테크노다. 16칸 격자에 프로그래밍한 기계처럼 정확한 패턴이 최면처럼 되풀이되고, accent, slide, 필터 cutoff의 작은 변화가 같은 루프를 천천히 바꾼다. 곡 내내 four-on-the-floor의 박동이 느껴지고, 거친 아날로그 기계 음색과 잔향이 조금 있는 건조한 창고 클럽의 믹스를 갖춘다."
     },
     "showcase": [
-      { "instrument": "drum-machine", "test": "role", "ko": "밤바타와 소울소닉 포스의 「Planet Rock」(1982)은 TR-808의 리듬 위에 크라프트베르크의 선율을 빌려, 힙합과 일렉트로의 출발점이 된 기계 그루브를 만들었다. 이 틀로 808의 킥과 손뼉과 카우벨이 맞물리는 리듬을 들어 본다." },
-      { "instrument": "drum-machine", "test": "timbre", "ko": "마빈 게이는 「Sexual Healing」(1982)에서 TR-808의 부드러운 킥과 손뼉을 소울 발라드의 박으로 써서, 드럼 머신도 관능적이고 따뜻한 그루브를 낼 수 있음을 보였다." },
-      { "instrument": "drum-machine", "test": "dynamics", "ko": "필 콜린스는 「In the Air Tonight」(1981)에서 Roland CR-78의 여린 리듬 패턴으로 긴장을 오래 쌓은 뒤, 게이트 리버브를 건 실제 드럼 필을 크게 터뜨려 대비를 만들었다." },
-      { "instrument": "synth-bass", "test": "timbre", "ko": "퓨처는 「Acid Tracks」(1987)에서 TB-303의 필터 cutoff와 resonance를 연주 중에 손으로 돌려, 같은 음형이 꿈틀거리며 꽥꽥거리는 acid house의 소리를 만들었다. 음색 테스트에서 이 틀로 필터 조작에 따라 날카로워지는 반복 음형을 들어 본다." }
+      { "instrument": "drum-machine", "test": "timbre", "ko": "마빈 게이는 「Sexual Healing」(1982)에서 TR-808의 부드러운 킥과 손뼉을 소울 발라드의 박으로 써서, 드럼 머신도 관능적이고 따뜻한 그루브를 낼 수 있음을 보였다.", "listen": [1] }
     ],
     "instruments": ["drum-machine", "synth-bass", "synth-lead"],
     "prompts": [
@@ -705,11 +675,7 @@
       "ko": "1970년대 말과 1980년대 초의 앰비언트다. 몇 개의 부드러운 음이 길이가 서로 다른 고리 속에서 되풀이되며 위상이 어긋났다 맞았다 해, 어떤 순간도 똑같이 되풀이되지 않는다. 느린 attack이나 살며시 쳐서 울리게 둔 음, 아주 긴 release와 잔향 꼬리, 테이프 지연의 메아리, 넓은 침묵, 느리게 움직이는 5음음계나 온음계의 협화음을 갖추고, 박도 긴장도 절정도 없다."
     },
     "showcase": [
-      { "instrument": "synth-pad", "test": "role", "ko": "이노는 「An Ending (Ascent)」(1983)에서 박이 없는 느린 화음 패드만으로 곡을 지어, 패드를 배경이 아니라 음악의 주인공으로 세웠다. 이 틀로 화음이 바뀌는 순간이 거의 느껴지지 않게 겹쳐 넘어가는지 듣는다." },
-      { "instrument": "piano", "test": "timbre", "ko": "버드는 이노와 함께 만든 「Ambient 2: The Plateaux of Mirror」(1980)에서 아주 부드럽게 친 피아노 음을 잔향과 지연으로 길게 번지게 해, 음과 음 사이를 울림으로 채웠다." },
-      { "instrument": "piano", "test": "role", "ko": "「Music for Airports」의 「1/1」(1978)에서 피아노는 선율을 이끄는 대신, 길이가 다른 테이프 고리에 담긴 몇 개의 느린 음으로 공간의 일부가 된다." },
-      { "instrument": "singing-bowls", "test": "timbre", "ko": "싱잉볼은 서로 가까운 높이의 배음들이 천천히 맥놀이하며 오래 지속되어, 화음이 바뀌지 않아도 소리 안에서 무언가가 계속 움직이게 한다. 앰비언트와 명상 음악에서 쓰는 이 용법은 티베트 불교 의례의 전통이 아니라 1970년대 이후의 현대적 장르다." },
-      { "instrument": "singing-bowls", "test": "articulation", "ko": "싱잉볼은 채로 쳐서 긴 잔향과 느린 맥놀이를 내거나, 가장자리를 문질러 지속음을 점점 키운다. 주법 테스트에서 이 틀로 두 주법이 만드는 어택과 지속의 차이를 비교한다." }
+      { "instrument": "synth-pad", "test": "role", "ko": "이노는 「An Ending (Ascent)」(1983)에서 박이 없는 느린 화음 패드만으로 곡을 지어, 패드를 배경이 아니라 음악의 주인공으로 세웠다. 이 양식으로 화음이 바뀌는 순간이 거의 느껴지지 않게 겹쳐 넘어가는지 듣는다.", "listen": [2] }
     ],
     "instruments": ["synth-pad", "piano", "singing-bowls"],
     "prompts": [
@@ -791,11 +757,9 @@
       "ko": "고전 영화음악의 한 장면 음악이다. 짧고 기억하기 쉬운 leitmotif가 제시되고, 극이 펼쳐짐에 따라 변주되고 변형되며, 끈질긴 ostinato가 점점 빨라지고 커지며 긴장을 쌓는다. 갑작스러운 강세와 극적인 셈여림의 부풂, 현대적 불협화음으로 날을 세운 후기 낭만주의 화성, 이야기를 그리는 생생한 몸짓, 영화음악 녹음 스튜디오의 풍성한 울림을 갖춘다."
     },
     "showcase": [
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "허먼은 「Psycho」(1960)를 현악기만으로 썼고, 샤워 장면에서 바이올린이 높은 불협화음을 세게 되풀이해 찌르는 소리를 냈다. 주법 테스트에서 이 틀로 짧고 날카로운 활의 공격을 들어 본다." },
-      { "instrument": "double-bass", "test": "role", "ko": "「Jaws」(1975)에서 낮은 현악기는 반음 떨어진 두 음을 번갈아 반복하는 ostinato로 보이지 않는 위협을 맡는다. 이 틀로 만든 더블베이스가 선율 없이 두 음의 반복만으로 장면을 끌고 가는지 확인한다." },
-      { "instrument": "cello", "test": "dynamics", "ko": "「Jaws」의 두 음 ostinato는 점점 빨라지고 커지며 긴장을 쌓는다. 셈여림 테스트에서 이 틀로 첼로의 여린 반복이 거센 박동으로 커지는 곡선을 들어 본다." },
-      { "instrument": "trumpet", "test": "role", "ko": "윌리엄스의 「Star Wars」(1977)는 금관이 터뜨리는 주제와 인물마다의 leitmotif로 후기 낭만주의 관현악을 되살렸다. 이 틀로 트럼펫이 영웅의 동기를 외치는 역할을 맡는지 확인한다." },
-      { "instrument": "electric-guitar", "test": "timbre", "ko": "모리코네는 「The Good, the Bad and the Ugly」(1966)에서 울리는 전기 기타를 휘파람, 채찍 소리와 함께 관현악에 섞어 서부 영화의 소리를 새로 썼다. 이 틀로 만든 전기 기타의 울림이 넓은 사막의 공간을 그리는지 듣는다." }
+      { "instrument": "double-bass", "test": "role", "ko": "「Jaws」(1975)에서 낮은 현악기는 반음 떨어진 두 음을 번갈아 반복하는 ostinato로 보이지 않는 위협을 맡는다. 이 양식으로 만든 더블베이스가 선율 없이 두 음의 반복만으로 장면을 끌고 가는지 확인한다.", "listen": [2] },
+      { "instrument": "cello", "test": "dynamics", "ko": "「Jaws」의 두 음 ostinato는 점점 빨라지고 커지며 긴장을 쌓는다. 셈여림 테스트에서 이 양식으로 첼로의 여린 반복이 거센 박동으로 커지는 곡선을 들어 본다.", "listen": [2] },
+      { "instrument": "electric-guitar", "test": "timbre", "ko": "모리코네는 「The Good, the Bad and the Ugly」(1966)에서 울리는 전기 기타를 휘파람, 채찍 소리와 함께 관현악에 섞어 서부 영화의 소리를 새로 썼다. 이 양식으로 만든 전기 기타의 울림이 넓은 사막의 공간을 그리는지 듣는다.", "listen": [1] }
     ],
     "instruments": ["string-ensemble", "cello", "double-bass", "french-horn", "trumpet", "electric-guitar"],
     "prompts": [

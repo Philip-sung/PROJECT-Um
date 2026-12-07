@@ -45,18 +45,17 @@ interface InstrumentStepDef {
   where?: 'pc' | 'mac';
 }
 
+/** 악기 페이지의 탭과 같은 순서. 한 영역의 내용은 다른 영역에 다시 나오지 않는다 */
 const INSTRUMENT_STEPS: readonly InstrumentStepDef[] = [
-  { id: 'overview', label: '개요', tab: 'overview', hint: '발음 원리·음역·음색·헷갈리는 악기 구분법을 읽고, 참고 감상을 한 곡 듣는다.' },
-  { id: 'sounds', label: 'Sounds', tab: 'sounds', item: 'sounds', hint: 'One Shot으로 낮은·가운데·높은 음역의 15초 독주를 만들어 음역마다 달라지는 음색을 듣는다.' },
-  { id: 't1', label: 'T1 음색', tab: 't1', item: 'timbre', hint: 'Style과 Exclude를 복사해 Suno에서 생성하고, 결과를 듣고 25점 평가를 남긴다.' },
-  { id: 't2', label: 'T2 음역', tab: 't2', item: 'register', hint: '저·중·고 음역 프롬프트로 생성해 음역마다 음색이 어떻게 바뀌는지 듣는다.' },
-  { id: 't3', label: 'T3 주법', tab: 't3', item: 'articulation', hint: '주법을 하나씩 골라 생성하고, 같은 주법을 Logic Articulation Set으로도 들어 본다.' },
-  { id: 't4', label: 'T4 강약', tab: 't4', item: 'dynamics', hint: '셈여림 프롬프트와 강약 램프 MIDI로 세기에 따른 음색 변화를 듣는다.' },
-  { id: 't5', label: 'T5 역할', tab: 't5', item: 'role', hint: '역할을 하나씩 골라 생성하고, 편곡 안에서 이 악기가 무엇을 맡는지 익힌다.' },
+  { id: 't1', label: '음색', tab: 't1', item: 'timbre', hint: '발음 원리를 읽고, 음색을 가장 잘 보여 주는 예시를 들은 뒤 같은 양식으로 만들어 비교한다.' },
+  { id: 't2', label: '음역', tab: 't2', item: 'register', hint: '음역을 잘 살린 예시를 듣고, 낮은 음역에서 높은 음역으로 음색이 어떻게 바뀌는지 만들어 비교한다.' },
+  { id: 't3', label: '주법', tab: 't3', item: 'articulation', hint: '주법을 드러내는 예시를 듣고, 주법을 하나씩 골라 만들어 Logic Articulation Set으로도 들어 본다.' },
+  { id: 't4', label: '강약', tab: 't4', item: 'dynamics', hint: '셈여림이 음색을 바꾸는 예시를 듣고, 강약 프롬프트와 강약 램프 MIDI로 비교한다.' },
+  { id: 't5', label: '역할', tab: 't5', item: 'role', hint: '편곡 속 역할을 보여 주는 예시를 듣고, 역할을 하나씩 골라 만들어 이 악기가 무엇을 맡는지 익힌다.' },
   { id: 'chords', label: '코드 랩', tab: 'chords', item: 'chords', hint: '코드 진행과 BPM을 정해 미리 듣고, MIDI·가이드 WAV로 Suno에 보내 코드가 지켜지는지 평가한다.' },
   { id: 'logic', label: 'Logic 패치', tab: 'logic', item: 'logic', hint: '단음 MIDI로 음 하나의 어택과 잔향을 듣고, 같은 MIDI로 패치를 바꿔 가며 패치마다 느낌을 한 줄씩 적는다.', where: 'mac' },
   { id: 'mine', label: '내 연주', tab: 'mine', item: 'mine', hint: 'MIDI controller로 같은 음형을 직접 쳐서 녹음하고 올린다.', where: 'mac' },
-  { id: 'study', label: '스터디', tab: 'study', item: 'study', hint: '노트 템플릿을 자기 말로 채운다.' },
+  { id: 'study', label: '노트', tab: 'study', item: 'study', hint: '노트 템플릿을 자기 말로 채운다.' },
   { id: 'blind', label: '블라인드', tab: 'blind', item: 'blind', hint: '이 군의 오디오로 블라인드 테스트를 풀어 소리만으로 구분해 본다.' },
 ];
 
@@ -175,36 +174,7 @@ export function buildPaths(catalog: CatalogResponse, logic: LogicResponse | null
     steps: soloOrder.flatMap((ins) => courseSteps(soloProjectId(ins.id), `${ins.nameKo} 솔로`)),
   });
 
-  // 4) 양식 스터디 — 서양음악사 골조와 세계·동양의 소리. 단원 하나가 묶음 하나다
-  const unitById = new Map(catalog.units.map((u) => [u.id, u]));
-  const styleSteps = (region: 'west' | 'world'): Step[] =>
-    catalog.lessons
-      .filter((l) => unitById.get(l.unit)?.region === region)
-      .map((l) => {
-        const unit = unitById.get(l.unit);
-        return {
-          key: `st:${l.id}`,
-          segment: `st:${l.unit}`,
-          segmentLabel: unit?.title ?? l.unit,
-          label: `${unit?.title ?? l.unit} · ${l.title}`,
-          hint: '레퍼런스를 먼저 듣고 근거 문서를 읽은 뒤, 프롬프트로 생성해 같은 귀로 비교한다.',
-          route: ['style', l.id],
-        };
-      });
-  paths.push({
-    id: 'style:west',
-    label: '양식 스터디 · 서양음악사',
-    desc: '중세 성가에서 영화음악까지, 소리와 악기의 속성을 깊이 쓴 거장의 양식을 시대순으로 재현하며 배운다.',
-    steps: styleSteps('west'),
-  });
-  paths.push({
-    id: 'style:world',
-    label: '양식 스터디 · 세계와 동양의 소리',
-    desc: '한국·일본·중국·인도에서 아프리카·라틴까지, 각 전통의 소리를 그 전통의 말로 배운다.',
-    steps: styleSteps('world'),
-  });
-
-  // 5) 군별 정복 — 군 개요(음역 스펙트럼) 후 군 안의 악기를 차례로
+  // 4) 군별 정복 — 군 개요(음역 스펙트럼) 후 군 안의 악기를 차례로
   for (const fam of catalog.families) {
     const members = catalog.instruments.filter((i) => i.family === fam.id);
     const first = members[0];
@@ -234,7 +204,7 @@ export function buildPaths(catalog: CatalogResponse, logic: LogicResponse | null
 interface DoneContext {
   summary: (id: string) => InstrumentSummary | undefined;
   notes: Record<string, PatchNote>;
-  /** 체크 항목이 없는 영역(개요·비교 실험실 등)의 마지막 완료 / 완료 취소 기록 */
+  /** 체크 항목이 없는 영역(비교 실험실·군 개요)의 마지막 완료 / 완료 취소 기록 */
   marks: Map<string, 'done' | 'reopen'>;
   /** 서버 반영 전에 다음 영역을 계산할 때 방금 끝낸 영역을 완료로 친다 */
   assume: Set<string>;
@@ -253,10 +223,6 @@ export function isDone(step: Step, ctx: DoneContext): boolean {
   if (step.project) return ctx.projects[step.project.id]?.[step.project.stage] === true;
   const mark = ctx.marks.get(step.key);
   if (mark) return mark === 'done';
-  if (step.key.startsWith('i:') && step.key.endsWith(':overview')) {
-    const id = step.key.split(':')[1] ?? '';
-    return (ctx.summary(id)?.done ?? 0) > 0;
-  }
   return false;
 }
 
@@ -321,7 +287,7 @@ export function routeMatches(step: Step, parts: string[]): boolean {
   const [a = '', b = '', c = ''] = parts;
   const [ra = '', rb = '', rc = ''] = step.route;
   if (ra === 'quiz') return a === 'quiz';
-  if (ra === 'i') return a === 'i' && b === rb && (c || 'overview') === rc;
+  if (ra === 'i') return a === 'i' && b === rb && (c || 't1') === rc;
   if (ra === 'atlas') return a === 'atlas' && b === 'focus' && c === rc;
   if (ra === 'project') return a === 'project' && b === rb && (c || 'intent') === rc;
   return a === ra && b === rb;
@@ -527,13 +493,6 @@ export function useJourney() {
         },
         null,
       );
-    },
-    /** 화면을 옮기지 않고 영역 하나를 완료로 기록한다 (양식 레슨 화면의 완료 버튼) */
-    markDone: (key: string) => {
-      const step = byKey.get(key);
-      if (!step) return;
-      const pathId = paths.find((p) => p.steps.some((s) => s.key === key) && state.active.includes(p.id))?.id ?? paths.find((p) => p.steps.some((s) => s.key === key))?.id ?? 'curriculum';
-      void commit({ state: base(), event: { action: 'done', path: pathId, key }, label: `완료 · ${step.label}` }, null);
     },
     isDone: (step: Step) => isDone(step, ctx),
     progress: (p: PathDef) => ({ done: p.steps.filter((s) => isDone(s, ctx)).length, total: p.steps.length }),

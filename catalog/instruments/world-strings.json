@@ -151,26 +151,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Three Ragas",
-        "by": "Ravi Shankar",
-        "why": "alap부터 빠른 마무리까지 라가 연주의 전체 구조와 정통 시타르 음색을 들을 수 있는 고전 음반이다."
-      },
-      {
-        "title": "Norwegian Wood (This Bird Has Flown)",
-        "by": "The Beatles",
-        "why": "George Harrison이 연주한 시타르가 서양 록 음반에 쓰인 대표적인 초기 사례다. 짧은 riff 속에서도 버즈 섞인 음색이 또렷하다."
-      },
-      {
-        "title": "Paint It Black",
-        "by": "The Rolling Stones",
-        "why": "Brian Jones가 연주한 시타르 riff가 곡 전체를 이끈다. 록 편곡 속에서 시타르가 어느 대역을 차지하는지 들을 수 있다."
-      },
-      {
-        "title": "Within You Without You",
-        "by": "The Beatles",
-        "why": "인도 악기 연주자들과 함께 녹음한 곡으로, meend와 drone 중심의 인도 음악 어법이 그대로 담겨 있다."
-      }
+      { "title": "Norwegian Wood (This Bird Has Flown)", "by": "The Beatles", "why": "George Harrison이 연주한 시타르가 서양 록 음반에 쓰인 대표적인 초기 사례다. 짧은 riff 속에서도 버즈 섞인 음색이 또렷하다.", "test": "role" }
     ],
     "suno": {
       "noun": "sitar",
@@ -184,44 +165,51 @@
         "string section"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "Alap: 박자 없는 라가의 시작",
           "goal": "타블라 없이 meend와 공명현 잔향만으로 라가를 펼치는 시타르 본연의 소리를 듣는다.",
           "style": "Solo sitar alap in a slow evening raga, unmetered and meditative, long expressive meend slides, gamak ornaments and pauses that let the sympathetic strings ring. No tabla, no tanpura. Only one sitar is playing. Dry, close-miked studio recording. Instrumental, free tempo around 50 BPM.",
           "ko": "곡은 느린 저녁 라가의 alap이며, 타블라와 탄푸라 없이 시타르 한 대만 연주한다. 연주는 길고 표현적인 meend slide, gamak 장식, 공명현이 울리도록 두는 쉼을 쓰며 박자 없이 명상적으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM 안팎에서 자유롭다.",
-          "ref": {
-            "title": "Three Ragas",
-            "by": "Ravi Shankar"
-          }
+          "ref": { "title": "Three Ragas", "by": "Ravi Shankar" }
         },
         {
-          "title": "Jhala의 정점",
-          "goal": "치카리 현과 주선율 현을 번갈아 치는 고속 리듬이 시타르를 타악기처럼 만드는 순간을 듣는다.",
-          "style": "Solo sitar jhala, the fast climactic section of a raga performance, rapid strokes alternating between the melody string and the bright chikari drone strings, intense and driving, building to a thrilling peak. Only one sitar is playing. No tabla. Dry studio recording. Instrumental, 160 BPM.",
-          "ko": "곡은 라가 연주의 빠른 절정부인 jhala이며, 타블라 없이 시타르 한 대만 연주한다. 연주는 주선율 현과 밝은 chikari drone 현을 번갈아 치는 빠른 stroke로 이루어지고, 강렬하게 몰아치며 짜릿한 정점까지 쌓아 올린다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 160 BPM이다."
+          "test": "timbre",
+          "title": "공명현의 잔향",
+          "goal": "연주자가 치지 않은 공명현이 따라 울리는 잔향만 분리해서 들어 본다.",
+          "style": "Solo sitar playing very slow, isolated single notes and short phrases, each left to decay completely so the shimmering halo of the sympathetic strings is clearly audible after the attack. Only one sitar is playing. Quiet, close-miked studio recording with natural room ambience. Instrumental, 50 BPM.",
+          "ko": "곡은 아주 느리게 하나씩 떨어진 단음과 짧은 악구로 이루어지며, 시타르 한 대만 연주한다. 연주는 음마다 decay가 완전히 끝날 때까지 울리게 두어, attack 뒤에 공명현이 반짝이며 감싸는 울림이 또렷이 들리게 한다. 녹음은 자연스러운 방 울림이 있는 조용하고 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다."
         },
         {
+          "test": "register",
+          "title": "낮은 옥타브에 가라앉는 라가",
+          "goal": "알랍에서 시타르가 mandra saptak(낮은 옥타브)에 오래 머물며 komal Ga와 komal Dha를 느리게 흔드는(andolan) 굵고 무거운 소리와, 알랍이 끝으로 갈수록 가운데를 지나 높은 옥타브로 올라가 가늘고 날카로워진 소리를 비교한다.",
+          "style": "Solo sitar alap in a grave, majestic late-night raga that dwells in the lower octave, slow wide oscillations on the flat third and flat sixth sinking toward the deep bass strings, long meend slides, then a gradual climb through the middle octave to the thin, piercing top of the neck, lingering there before returning low. No tabla, no tanpura. Only one sitar is playing. Dry, close-miked studio recording. Instrumental, free tempo around 45 BPM.",
+          "ko": "곡은 낮은 옥타브에 오래 머무는 장중하고 위엄 있는 심야 라가의 alap이며, 타블라와 탄푸라 없이 시타르 한 대만 연주한다. 연주는 낮춘 3음과 낮춘 6음을 느리고 넓게 흔들며 깊은 저음 현 쪽으로 가라앉고, 긴 meend slide를 쓴 뒤, 가운데 옥타브를 거쳐 넥 꼭대기의 가늘고 날카로운 음까지 천천히 올라가 그곳에 머물렀다가 다시 낮은 음으로 돌아온다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 45 BPM 안팎에서 자유롭다.",
+          "ref": { "title": "Raga Darbari Kanada — 앨범 India's Master of the Sitar (Capitol, 1969)", "by": "Ustad Vilayat Khan (빌라야트 칸)" }
+        },
+        {
+          "test": "articulation",
           "title": "Meend 집중 연구",
           "goal": "한 번의 stroke로 여러 음을 넘나드는 meend의 폭과 속도를 집중해서 듣는다.",
           "style": "Solo sitar study focused on meend: single plectrum strokes followed by very slow, wide sideways string pulls that glide up through three or four notes and back down, like a singer's voice. Sparse phrasing with silence between gestures. Only one sitar is playing. Close-miked, dry studio recording. Instrumental, 60 BPM.",
           "ko": "곡은 meend에 집중한 연습곡이며, 시타르 한 대만 연주한다. 연주는 pick으로 한 번 친 뒤 줄을 옆으로 아주 느리고 넓게 당겨 가수의 목소리처럼 서너 음 위까지 미끄러져 올라갔다 내려오게 하고, 동작 사이에 침묵을 두는 드문드문한 악구로 이어진다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
         },
         {
+          "test": "articulation",
+          "title": "Jhala의 정점",
+          "goal": "치카리 현과 주선율 현을 번갈아 치는 고속 리듬이 시타르를 타악기처럼 만드는 순간을 듣는다.",
+          "style": "Solo sitar jhala, the fast climactic section of a raga performance, rapid strokes alternating between the melody string and the bright chikari drone strings, intense and driving, building to a thrilling peak. Only one sitar is playing. No tabla. Dry studio recording. Instrumental, 160 BPM.",
+          "ko": "곡은 라가 연주의 빠른 절정부인 jhala이며, 타블라 없이 시타르 한 대만 연주한다. 연주는 주선율 현과 밝은 chikari drone 현을 번갈아 치는 빠른 stroke로 이루어지고, 강렬하게 몰아치며 짜릿한 정점까지 쌓아 올린다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 160 BPM이다."
+        },
+        {
+          "test": "role",
           "title": "1960년대 사이키델릭 riff",
           "goal": "록 음악이 짧은 반복 riff와 drone으로 시타르의 이국적인 색채를 쓴 방식을 듣는다.",
           "style": "Solo sitar playing a hypnotic 1960s psychedelic rock riff, short repeating melodic hook with drone strings ringing, buzzing bright tone, slightly raw. Only one sitar is playing. No guitar, no drums, no bass. Vintage dry studio recording. Instrumental, 110 BPM.",
           "ko": "곡은 최면적인 1960년대 사이키델릭 록 riff이며, 기타, 드럼, 베이스 없이 시타르 한 대만 연주한다. 연주는 drone 현이 울리는 가운데 짧은 선율 hook을 되풀이하고, 버즈 섞인 밝은 음색에 약간 거친 맛을 남긴다. 녹음은 빈티지한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 110 BPM이다.",
-          "ref": {
-            "title": "Paint It Black",
-            "by": "The Rolling Stones"
-          }
-        },
-        {
-          "title": "공명현의 잔향",
-          "goal": "연주자가 치지 않은 공명현이 따라 울리는 잔향만 분리해서 들어 본다.",
-          "style": "Solo sitar playing very slow, isolated single notes and short phrases, each left to decay completely so the shimmering halo of the sympathetic strings is clearly audible after the attack. Only one sitar is playing. Quiet, close-miked studio recording with natural room ambience. Instrumental, 50 BPM.",
-          "ko": "곡은 아주 느리게 하나씩 떨어진 단음과 짧은 악구로 이루어지며, 시타르 한 대만 연주한다. 연주는 음마다 decay가 완전히 끝날 때까지 울리게 두어, attack 뒤에 공명현이 반짝이며 감싸는 울림이 또렷이 들리게 한다. 녹음은 자연스러운 방 울림이 있는 조용하고 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 50 BPM이다."
+          "ref": { "title": "Paint It Black", "by": "The Rolling Stones" }
         }
       ]
     },
@@ -406,26 +394,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Erquan Yingyue (二泉映月, The Moon Reflected on the Second Spring)",
-        "by": "Hua Yanjun (Abing, 阿炳)",
-        "why": "얼후 레퍼토리에서 가장 유명한 곡이다. 느린 선율 속의 깊은 vibrato와 slide, 안쪽 줄의 어두운 음색을 모두 들을 수 있다."
-      },
-      {
-        "title": "Sai Ma (赛马, Horse Racing)",
-        "by": "Huang Haihuai (黄海怀)",
-        "why": "빠른 활, Pizzicato, 말 울음 흉내 같은 기교적 주법이 모여 있는 대표적인 독주곡이다."
-      },
-      {
-        "title": "Liang Xiao (良宵, A Beautiful Night)",
-        "by": "Liu Tianhua (刘天华)",
-        "why": "근대 얼후 독주곡의 기틀을 세운 작곡가의 짧고 서정적인 작품으로, 중음역의 노래하는 음색을 듣기 좋다."
-      },
-      {
-        "title": "Guangming Xing (光明行, Marching Towards Brightness)",
-        "by": "Liu Tianhua (刘天华)",
-        "why": "행진곡풍의 밝고 힘찬 리듬으로, 얼후가 슬픈 음색만 내는 악기가 아니라는 것을 보여 준다."
-      }
+      { "title": "Liang Xiao (良宵, A Beautiful Night)", "by": "Liu Tianhua (刘天华)", "why": "근대 얼후 독주곡의 기틀을 세운 작곡가의 짧고 서정적인 작품으로, 중음역의 노래하는 음색을 듣기 좋다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "erhu",
@@ -440,48 +409,44 @@
         "string section"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "Erquan Yingyue 풍의 밤 노래",
           "goal": "안쪽 줄의 어두운 음색, 깊은 압력 vibrato, 느린 slide가 만드는 얼후 고유의 슬픔을 듣는다.",
           "style": "Solo erhu lament in the style of a traditional Chinese night song, slow and sorrowful, dark tone on the inner string, deep pressure vibrato, slow expressive slides into and out of every important note. Only one erhu is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 58 BPM.",
           "ko": "곡은 중국 전통 밤 노래 양식의 애가이며, 반주 없이 얼후 한 대만 연주한다. 연주는 안쪽 줄의 어두운 음색, 누르는 압력으로 거는 깊은 vibrato, 중요한 음마다 느리고 표현적으로 미끄러져 들어가고 빠져나오는 slide를 쓰며 느리고 슬프게 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 58 BPM이다.",
-          "ref": {
-            "title": "二泉映月 (Erquan Yingyue, 1950 recording)",
-            "by": "아빙(阿炳, Abing)"
-          }
+          "ref": { "title": "二泉映月 (Erquan Yingyue, 1950 recording)", "by": "아빙(阿炳, Abing)" }
         },
         {
-          "title": "말 달리기 기교곡",
-          "goal": "빠른 활, Pizzicato, 말 울음 효과로 얼후의 기교적 한계를 듣는다.",
-          "style": "Solo erhu virtuoso showpiece depicting galloping horses on the grassland, fast spirited bowing, a pizzicato section, high trills and neighing slide effects. Only one erhu is playing. No percussion, no accompaniment. Dry studio recording. Instrumental, 150 BPM.",
-          "ko": "곡은 초원을 질주하는 말들을 묘사하는 기교 과시곡이며, 타악기와 반주 없이 얼후 한 대만 연주한다. 연주는 빠르고 힘찬 활, Pizzicato 구간, 높은 trill, 말 울음 같은 slide 효과를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 150 BPM이다.",
-          "ref": {
-            "title": "赛马 (Sai Ma)",
-            "by": "황하이화이(黄海怀, Huang Haihuai)"
-          }
-        },
-        {
+          "test": "register",
           "title": "고음역의 가는 소리",
           "goal": "손이 브리지 쪽으로 내려간 A5 이상에서 얼후가 어떻게 가늘고 휘파람처럼 변하는지 듣는다.",
           "style": "Solo erhu melody played entirely in the very high register, thin, piercing, whistling tone, delicate trills and harmonics, floating and ethereal. Only one erhu is playing. Close-miked, dry studio recording. Instrumental, 72 BPM.",
           "ko": "곡은 처음부터 끝까지 아주 높은 음역에서만 연주하는 선율이며, 얼후 한 대만 연주한다. 연주는 가늘고 날카로운 휘파람 같은 음색에 섬세한 trill과 Harmonics를 쓰며, 떠다니듯 아련한 성격을 띤다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다."
         },
         {
+          "test": "articulation",
+          "title": "말 달리기 기교곡",
+          "goal": "빠른 활, Pizzicato, 말 울음 효과로 얼후의 기교적 한계를 듣는다.",
+          "style": "Solo erhu virtuoso showpiece depicting galloping horses on the grassland, fast spirited bowing, a pizzicato section, high trills and neighing slide effects. Only one erhu is playing. No percussion, no accompaniment. Dry studio recording. Instrumental, 150 BPM.",
+          "ko": "곡은 초원을 질주하는 말들을 묘사하는 기교 과시곡이며, 타악기와 반주 없이 얼후 한 대만 연주한다. 연주는 빠르고 힘찬 활, Pizzicato 구간, 높은 trill, 말 울음 같은 slide 효과를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 150 BPM이다.",
+          "ref": { "title": "赛马 (Sai Ma)", "by": "황하이화이(黄海怀, Huang Haihuai)" }
+        },
+        {
+          "test": "dynamics",
           "title": "vibrato 없음에서 깊은 vibrato까지",
           "goal": "vibrato의 유무와 깊이만으로 얼후의 표정이 얼마나 바뀌는지 비교한다.",
           "style": "Solo erhu study of vibrato: each long note starts completely straight and slowly develops into a deep, wide, singing vibrato, then returns to a straight tone. Simple pentatonic melody. Only one erhu is playing. Dry, close-miked studio recording. Instrumental, 60 BPM.",
           "ko": "곡은 단순한 5음 음계 선율로 vibrato를 탐구하는 연습곡이며, 얼후 한 대만 연주한다. 연주는 긴 음마다 vibrato 없이 곧게 시작해 천천히 깊고 넓게 노래하는 vibrato로 키운 뒤 다시 곧은 음으로 돌아온다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
         },
         {
+          "test": "role",
           "title": "강남사죽 민요 선율",
           "goal": "꾸밈음과 짧은 slide가 촘촘한 밝은 민요 선율로 얼후의 경쾌한 면을 듣는다.",
           "style": "Solo erhu playing a cheerful Jiangnan folk melody, bright and lilting, dense grace notes, short slides and light detached bowing. Only one erhu is playing. No dizi, no pipa, no other instruments. Natural, intimate room recording. Instrumental, 96 BPM.",
           "ko": "곡은 명랑한 강남(江南) 민요 선율이며, 디즈와 비파를 비롯한 다른 악기 없이 얼후 한 대만 연주한다. 연주는 촘촘한 꾸밈음, 짧은 slide, 가볍게 끊는 활을 쓰며 밝고 경쾌하게 출렁인다. 녹음은 자연스럽고 친밀한 방 녹음이고, 보컬 없는 연주곡의 템포는 96 BPM이다.",
-          "ref": {
-            "title": "欢乐歌 (Huanle Ge)",
-            "by": "강남사죽(江南丝竹) 전통곡"
-          }
+          "ref": { "title": "欢乐歌 (Huanle Ge)", "by": "강남사죽(江南丝竹) 전통곡" }
         }
       ]
     },
@@ -670,28 +635,7 @@
         "tip": "가야금은 손톱 pick 없이 손가락 살로 뜯어 attack이 둥글고 부드러우며, 거의 모든 긴 음에 깊은 농현이 걸린다. 고토는 attack이 단단하고 또렷하며, 왼손의 음높이 변화가 짧고 절제되어 있다."
       }
     ],
-    "references": [
-      {
-        "title": "Haru no Umi (春の海, The Sea in Spring)",
-        "by": "Michio Miyagi (宮城道雄)",
-        "why": "고토와 샤쿠하치를 위한 근대 일본 음악의 대표곡이다. 파도를 그리는 arpeggio와 Glissando로 고토의 화려한 면을 들을 수 있다."
-      },
-      {
-        "title": "Rokudan no Shirabe (六段の調)",
-        "by": "Yatsuhashi Kengyō (八橋検校, 전승)",
-        "why": "여섯 단으로 이루어진 고전 독주곡(danmono)으로, 平調子 음계와 oshide, 점점 빨라지는 구조를 모두 담고 있다."
-      },
-      {
-        "title": "Midare (乱)",
-        "by": "Yatsuhashi Kengyō (八橋検校, 전승)",
-        "why": "Rokudan과 같은 전통의 독주곡이지만 단의 길이가 고르지 않아 더 자유롭고 극적인 표현을 들을 수 있다."
-      },
-      {
-        "title": "Sakura Sakura (さくらさくら)",
-        "by": "일본 전통 민요",
-        "why": "고토 입문곡으로 가장 많이 연주되는 짧은 선율로, 반음이 섞인 5음음계의 정서를 가장 쉽게 느낄 수 있다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "koto",
       "descriptor": "crisp, clear plucked zither tone with a firm finger-pick attack, quick decay and subtle left-hand pitch bends",
@@ -704,44 +648,44 @@
         "guzheng"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "Rokudan 풍 danmono",
-          "goal": "느리게 시작해 점점 빨라지는 단 구조 속에서 平調子 음계와 oshide를 듣는다.",
-          "style": "Solo koto playing a traditional Japanese danmono piece in hirajoshi tuning, stately and slow at first, gradually becoming faster and more ornamented, with pressed-string pitch bends and octave double plucks. Only one koto is playing. No shakuhachi. Dry, close-miked studio recording. Instrumental, 70 BPM rising to 110 BPM.",
-          "ko": "곡은 hirajoshi(平調子) 조율로 연주하는 일본 전통 danmono(段物, 여러 단을 이어 가는 기악곡)이며, 샤쿠하치 없이 고토 한 대만 연주한다. 연주는 처음에는 위엄 있게 느리다가 점점 빨라지고 장식이 많아지며, 줄을 눌러 만드는 음높이 bend와 옥타브 두 줄 동시 뜯기(awasezume)를 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM에서 110 BPM으로 올라간다.",
-          "ref": {
-            "title": "六段の調 (Rokudan no Shirabe)",
-            "by": "八橋検校 (Yatsuhashi Kengyō)"
-          }
+          "test": "timbre",
+          "title": "間: 침묵이 있는 명상",
+          "goal": "음과 음 사이의 침묵이 고토 소리의 짧은 decay를 어떻게 드러내는지 듣는다.",
+          "style": "Solo koto meditation in the hirajoshi scale, very sparse single notes and occasional octave double plucks, each note left to decay fully into long silences. Only one koto is playing. Quiet natural room ambience. Instrumental, 48 BPM.",
+          "ko": "곡은 hirajoshi 음계로 된 명상곡이며, 고토 한 대만 연주한다. 연주는 아주 드문드문한 단음과 이따금의 옥타브 두 줄 동시 뜯기로 이루어지고, 음마다 decay가 끝까지 이어져 긴 침묵으로 잦아들게 한다. 녹음은 조용하고 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 48 BPM이다."
         },
         {
-          "title": "봄 바다의 arpeggio",
-          "goal": "Glissando와 파도 같은 arpeggio로 고토의 화려한 근대 어법을 듣는다.",
-          "style": "Solo koto evoking the spring sea, flowing wave-like arpeggios, sweeping glissandos across the strings and bright tremolo on long notes, gentle and luminous. Only one koto is playing. No shakuhachi, no flute. Natural room ambience, intimate recording. Instrumental, 84 BPM.",
-          "ko": "곡은 봄 바다를 떠올리게 하며, 샤쿠하치와 플루트 없이 고토 한 대만 연주한다. 연주는 파도처럼 흐르는 arpeggio, 줄을 쓸어 넘기는 Glissando, 긴 음 위의 밝은 Tremolo를 쓰며 부드럽고 환하게 빛난다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 84 BPM이다.",
-          "ref": {
-            "title": "春の海 (Haru no Umi)",
-            "by": "宮城道雄 (Miyagi Michio)"
-          }
+          "test": "register",
+          "title": "완전5도 떨어진 두 고토",
+          "goal": "본테(本手) 고토는 두 번째 고토보다 완전5도 낮게 조율되어 있으므로, 두 고토가 다듬이(kinuta) 리듬을 주고받는 대목에서 낮은 쪽의 둥글고 길게 남는 소리와 높은 쪽의 밝고 빨리 사라지는 소리를 비교한다.",
+          "style": "Solo koto playing a melancholy autumnal traditional Japanese instrumental piece built on the angular rhythm of a fulling block, alternating phrases on the lowest strings, round and long-ringing, with answering phrases high on the shortest strings, bright, hard and quick to fade, lingering in each register, with pressed-string pitch bends and pauses between phrases. Only one koto is playing. No shamisen, no shakuhachi. Dry, close-miked studio recording. Instrumental, 84 BPM.",
+          "ko": "곡은 다듬이(kinuta) 두드리는 소리에서 온 모난 리듬 위에 세운 쓸쓸한 가을 분위기의 일본 전통 기악곡이며, 샤미센과 샤쿠하치 없이 고토 한 대만 연주한다. 연주는 가장 낮은 줄에서 둥글고 길게 울리는 악구와, 가장 짧은 높은 줄에서 밝고 단단하며 빨리 사라지는 대답 악구를 번갈아 쓰면서 각 음역에 머물고, 줄을 눌러 만드는 음높이 bend와 악구 사이의 쉼을 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 84 BPM이다.",
+          "ref": { "title": "五段砧 (Godan Ginuta)", "by": "光崎検校 (Mitsuzaki Kengyō), 19세기 고토 이중주" }
         },
         {
+          "test": "articulation",
           "title": "왼손의 음높이 변화",
           "goal": "oshide·atooshi·hikiiro·yuriiro처럼 뜯은 뒤 음높이를 바꾸는 왼손 주법만 집중해서 듣는다.",
           "style": "Solo koto study of left-hand techniques: slow single plucked notes that bend upward after the attack, dip slightly downward, or waver with gentle vibrato, with silence between gestures. Only one koto is playing. Close-miked, dry studio recording. Instrumental, 56 BPM.",
           "ko": "곡은 왼손 주법을 탐구하는 연습곡이며, 고토 한 대만 연주한다. 연주는 느리게 하나씩 뜯은 음을 attack 뒤에 위로 휘게 하거나, 살짝 아래로 내리거나, 부드러운 vibrato로 흔들고, 동작 사이에 침묵을 둔다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 56 BPM이다."
         },
         {
-          "title": "현대 고토의 특수 주법",
-          "goal": "Tremolo, Harmonics, 손톱 pick을 문지르는 마찰음 같은 현대적인 소리를 듣는다.",
-          "style": "Solo contemporary koto piece exploring extended techniques: shimmering tremolo, bell-like harmonics, scraping the finger picks along the strings, sudden glissandos and sharp accents. Only one koto is playing. Dry, close-miked studio recording. Instrumental, 90 BPM.",
-          "ko": "곡은 확장 주법을 탐구하는 현대 고토 작품이며, 고토 한 대만 연주한다. 연주는 반짝이는 Tremolo, 종소리 같은 Harmonics, 손톱 pick으로 줄을 따라 긁는 소리, 갑작스러운 Glissando, 날카로운 accent를 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 90 BPM이다."
+          "test": "articulation",
+          "title": "봄 바다의 arpeggio",
+          "goal": "Glissando와 파도 같은 arpeggio로 고토의 화려한 근대 어법을 듣는다.",
+          "style": "Solo koto evoking the spring sea, flowing wave-like arpeggios, sweeping glissandos across the strings and bright tremolo on long notes, gentle and luminous. Only one koto is playing. No shakuhachi, no flute. Natural room ambience, intimate recording. Instrumental, 84 BPM.",
+          "ko": "곡은 봄 바다를 떠올리게 하며, 샤쿠하치와 플루트 없이 고토 한 대만 연주한다. 연주는 파도처럼 흐르는 arpeggio, 줄을 쓸어 넘기는 Glissando, 긴 음 위의 밝은 Tremolo를 쓰며 부드럽고 환하게 빛난다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 84 BPM이다.",
+          "ref": { "title": "春の海 (Haru no Umi)", "by": "宮城道雄 (Miyagi Michio)" }
         },
         {
-          "title": "間: 침묵이 있는 명상",
-          "goal": "음과 음 사이의 침묵이 고토 소리의 짧은 decay를 어떻게 드러내는지 듣는다.",
-          "style": "Solo koto meditation in the hirajoshi scale, very sparse single notes and occasional octave double plucks, each note left to decay fully into long silences. Only one koto is playing. Quiet natural room ambience. Instrumental, 48 BPM.",
-          "ko": "곡은 hirajoshi 음계로 된 명상곡이며, 고토 한 대만 연주한다. 연주는 아주 드문드문한 단음과 이따금의 옥타브 두 줄 동시 뜯기로 이루어지고, 음마다 decay가 끝까지 이어져 긴 침묵으로 잦아들게 한다. 녹음은 조용하고 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 48 BPM이다."
+          "test": "dynamics",
+          "title": "거칠게 몰아치다 갑자기 고요하게",
+          "goal": "두 줄을 한꺼번에 세게 뜯는 거친 손톱 attack이 몰아치다가 곡 중간에 갑자기 가라앉아 여린 소리와 음 사이의 여백(間, ma)만 남는 대목, 그리고 마지막 빠른 단에서 음이 쉬지 않고 쏟아지며 다시 세지는 흐름을 듣는다.",
+          "style": "Solo koto playing a free, unorthodox traditional Japanese sectional piece, forceful passages with rough nail strokes plucking two strings at once so the attack cracks and buzzes, then a sudden hush midway where soft, light plucks ring out between long silences, before a fast, dense final section of incessant notes that grows strong again. Only one koto is playing. No shakuhachi. Dry, close-miked studio recording. Instrumental, around 80 BPM, slowing midway, ending near 120 BPM.",
+          "ko": "곡은 자유롭고 파격적인 일본 전통 단물(段物) 기악곡이며, 샤쿠하치 없이 고토 한 대만 연주한다. 연주는 거친 손톱으로 두 줄을 한꺼번에 뜯어 attack이 갈라지고 떨리는 힘찬 대목으로 시작해, 중간에 갑자기 고요해져 여리고 가벼운 뜯기가 긴 침묵 사이로 울리고, 끝에는 쉬지 않고 쏟아지는 음들로 빽빽한 빠른 단에서 다시 세진다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 80 BPM 안팎에서 중간에 느려졌다가 끝에서 120 BPM 가까이 올라간다.",
+          "ref": { "title": "乱 (Midare, 乱輪舌 Midare Rinzetsu)", "by": "八橋検校 (Yatsuhashi Kengyō) 전승" }
         }
       ]
     },
@@ -933,23 +877,7 @@
         "tip": "하프도 Glissando를 많이 쓰지만 왼손 bend가 없어 음높이가 휘지 않는다. 뜯긴 음이 위아래로 미끄러지면 구정이다."
       }
     ],
-    "references": [
-      {
-        "title": "Yuzhou Changwan (渔舟唱晚, Fishing Boat Song at Dusk)",
-        "by": "중국 전통 구정곡 (1930년대 Lou Shuhua 娄树华 편곡으로 알려짐)",
-        "why": "가장 널리 알려진 구정 독주곡이다. 서정적인 5음음계 선율과 왼손 bend, 마지막 부분의 빨라지는 Glissando를 모두 들을 수 있다."
-      },
-      {
-        "title": "Gaoshan Liushui (高山流水, High Mountains and Flowing Water)",
-        "by": "중국 전통 (여러 유파의 구정 판본)",
-        "why": "같은 제목의 고금(古琴) 곡과는 다른 구정 전통곡으로, 물 흐르는 듯한 Glissando와 Tremolo가 특징이다."
-      },
-      {
-        "title": "Zhan Taifeng (战台风, Fighting the Typhoon)",
-        "by": "Wang Changyuan (王昌元)",
-        "why": "강한 Glissando, 빠른 Tremolo, 양손 교차 주법으로 태풍과 맞서는 장면을 묘사한 현대 구정의 대표적인 기교곡이다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "guzheng",
       "descriptor": "bright, shimmering plucked zither tone with long ringing sustain, cascading glissandos and singing left-hand bends",
@@ -962,40 +890,47 @@
         "dizi"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "저녁 어부의 노래",
-          "goal": "왼손 bend, vibrato, 부드러운 Glissando로 구정의 서정적인 면을 듣는다.",
-          "style": "Solo guzheng playing a gentle, lyrical traditional Chinese melody evoking fishing boats at dusk, pentatonic, with sliding bends, soft vibrato and graceful glissandos. Only one guzheng is playing. No erhu, no flute. Natural, intimate room recording. Instrumental, 68 BPM.",
-          "ko": "곡은 해 질 녘 고깃배를 떠올리게 하는 부드럽고 서정적인 중국 전통 5음 음계 선율이며, 얼후와 플루트 없이 구정 한 대만 연주한다. 연주는 미끄러지는 bend, 부드러운 vibrato, 우아한 Glissando를 쓴다. 녹음은 자연스럽고 친밀한 방 녹음이고, 보컬 없는 연주곡의 템포는 68 BPM이다.",
-          "ref": {
-            "title": "渔舟唱晚 (Yuzhou Changwan)",
-            "by": "러우수화(娄树华, Lou Shuhua) 또는 진줘난(金灼南, Jin Zhuonan) 작으로 전하는 구정 독주곡"
-          }
+          "test": "register",
+          "title": "눈보라를 가르는 음역 이동",
+          "goal": "느린 도입부에서 오른손 摇指(Tremolo)가 가운데 음역과 높은 음역을 오가며 탄식하듯 노래하다가, 폭풍설(暴风雪) 단락에서 양손 Glissando가 줄 위를 크게 쓸고 지나가며 낮은 줄의 깊은 울림과 높은 줄의 반짝임이 한꺼번에 드러나는 음역 변화를 듣는다.",
+          "style": "Solo guzheng playing a dramatic, heroic Chinese programmatic piece about a lone warrior fleeing on a snowy night, a slow opening where singing right-hand tremolo moves between the middle and the bright upper strings, then a blizzard section of sweeping two-handed glissandos from the deep bass strings to the glittering top, strummed chords and driving tremolo, ending in a fast, resolute dash. Only one guzheng is playing. No percussion, no orchestra. Natural, intimate room recording. Instrumental, 60 BPM rising to 140 BPM.",
+          "ko": "곡은 눈 내리는 밤 홀로 달아나는 무사를 그린 극적이고 영웅적인 중국 표제 음악이며, 타악기와 오케스트라 없이 구정 한 대만 연주한다. 연주는 노래하듯 이어지는 오른손 Tremolo가 가운데 줄과 밝은 높은 줄 사이를 오가는 느린 도입부로 시작해, 깊은 저음 줄에서 반짝이는 꼭대기까지 쓸어 올리는 양손 Glissando와 쓸어 치는 화음, 몰아치는 Tremolo로 된 눈보라 단락을 지나, 빠르고 결연한 질주로 끝난다. 녹음은 자연스럽고 친밀한 방 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM에서 140 BPM으로 올라간다.",
+          "ref": { "title": "林冲夜奔 (Lin Chong Ye Ben)", "by": "왕쉰즈(王巽之)·루슈탕(陆修棠) 작곡, 1962" }
         },
         {
-          "title": "태풍과 맞서는 기교곡",
-          "goal": "강한 Glissando와 빠른 Tremolo가 만드는 구정의 극적인 한계를 듣는다.",
-          "style": "Solo guzheng virtuoso showpiece depicting a raging typhoon, powerful sweeping glissandos, rapid tremolo, driving rhythmic patterns with both hands, dramatic accents. Only one guzheng is playing. No percussion, no orchestra. Dry, close-miked studio recording. Instrumental, 140 BPM.",
-          "ko": "곡은 몰아치는 태풍을 묘사하는 기교 과시곡이며, 타악기와 오케스트라 없이 구정 한 대만 연주한다. 연주는 힘차게 쓸어 넘기는 Glissando, 빠른 Tremolo, 두 손으로 몰아치는 리듬 패턴, 극적인 accent를 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 140 BPM이다.",
-          "ref": {
-            "title": "战台风 (Zhan Taifeng)",
-            "by": "왕창위안(王昌元, Wang Changyuan)"
-          }
-        },
-        {
+          "test": "articulation",
           "title": "Tremolo로 노래하기",
           "goal": "한 줄을 빠르게 반복해 뜯는 Tremolo가 긴 선율을 어떻게 지속시키는지 듣는다.",
           "style": "Solo guzheng playing a slow, singing melody where every long note is sustained by rapid finger-pick tremolo, swelling and fading smoothly. Only one guzheng is playing. Close-miked, dry studio recording. Instrumental, 64 BPM.",
           "ko": "곡은 느리고 노래하는 선율이며, 구정 한 대만 연주한다. 연주는 긴 음마다 손톱 pick의 빠른 Tremolo로 소리를 이어 가고, 그 소리가 매끄럽게 부풀었다 잦아들게 한다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 64 BPM이다."
         },
         {
+          "test": "articulation",
           "title": "bend와 slide 연구",
           "goal": "왼손으로 음을 밀어 올리고 흘러내리게 하는 구정의 노래하는 표정만 집중해서 듣는다.",
           "style": "Solo guzheng study of left-hand bends: slow plucked notes that rise smoothly by pressing the string, notes that fall back down as the pressure is released, and gentle vibrato in the ringing tails. Sparse phrasing. Only one guzheng is playing. Dry, close-miked studio recording. Instrumental, 60 BPM.",
           "ko": "곡은 왼손 bend를 탐구하는 연습곡이며, 구정 한 대만 연주한다. 연주는 줄을 눌러 매끄럽게 올라가는 느린 음, 누르던 힘을 풀면서 다시 내려오는 음, 울리는 끝자락에 거는 부드러운 vibrato를 드문드문한 악구로 들려준다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
         },
         {
+          "test": "dynamics",
+          "title": "태풍과 맞서는 기교곡",
+          "goal": "강한 Glissando와 빠른 Tremolo가 만드는 구정의 극적인 한계를 듣는다.",
+          "style": "Solo guzheng virtuoso showpiece depicting a raging typhoon, powerful sweeping glissandos, rapid tremolo, driving rhythmic patterns with both hands, dramatic accents. Only one guzheng is playing. No percussion, no orchestra. Dry, close-miked studio recording. Instrumental, 140 BPM.",
+          "ko": "곡은 몰아치는 태풍을 묘사하는 기교 과시곡이며, 타악기와 오케스트라 없이 구정 한 대만 연주한다. 연주는 힘차게 쓸어 넘기는 Glissando, 빠른 Tremolo, 두 손으로 몰아치는 리듬 패턴, 극적인 accent를 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 140 BPM이다.",
+          "ref": { "title": "战台风 (Zhan Taifeng)", "by": "왕창위안(王昌元, Wang Changyuan)" }
+        },
+        {
+          "test": "role",
+          "title": "저녁 어부의 노래",
+          "goal": "왼손 bend, vibrato, 부드러운 Glissando로 구정의 서정적인 면을 듣는다.",
+          "style": "Solo guzheng playing a gentle, lyrical traditional Chinese melody evoking fishing boats at dusk, pentatonic, with sliding bends, soft vibrato and graceful glissandos. Only one guzheng is playing. No erhu, no flute. Natural, intimate room recording. Instrumental, 68 BPM.",
+          "ko": "곡은 해 질 녘 고깃배를 떠올리게 하는 부드럽고 서정적인 중국 전통 5음 음계 선율이며, 얼후와 플루트 없이 구정 한 대만 연주한다. 연주는 미끄러지는 bend, 부드러운 vibrato, 우아한 Glissando를 쓴다. 녹음은 자연스럽고 친밀한 방 녹음이고, 보컬 없는 연주곡의 템포는 68 BPM이다.",
+          "ref": { "title": "渔舟唱晚 (Yuzhou Changwan)", "by": "러우수화(娄树华, Lou Shuhua) 또는 진줘난(金灼南, Jin Zhuonan) 작으로 전하는 구정 독주곡" }
+        },
+        {
+          "test": "role",
           "title": "현대 고풍 팝",
           "goal": "전통 음색이 현대 팝 화성 위에서 어떻게 쓰이는지 듣는다.",
           "style": "Solo guzheng playing a romantic modern Chinese gufeng pop melody, catchy and emotional, tremolo on sustained notes, sparkling glissando fills and arpeggios. Only one guzheng is playing. No drums, no synths, no vocals. Clean studio recording. Instrumental, 84 BPM.",
@@ -1166,26 +1101,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Shimian Maifu (十面埋伏, Ambush from Ten Sides)",
-        "by": "중국 전통 비파곡",
-        "why": "기원전 202년 해하(垓下) 전투를 묘사한 대표적인 무곡이다. 쓸어 치기, 줄 꼬아 치기, 빠른 Tremolo 같은 비파의 강렬한 주법이 모두 나온다."
-      },
-      {
-        "title": "Bawang Xie Jia (霸王卸甲, The Conqueror Unarmoured)",
-        "by": "중국 전통 비파곡",
-        "why": "같은 전투를 패배한 항우의 시점에서 그린 곡으로, 무곡이면서도 비극적이고 서정적인 표현을 함께 들을 수 있다."
-      },
-      {
-        "title": "Xiyang Xiaogu (夕阳箫鼓, Flute and Drum at Sunset)",
-        "by": "중국 전통 비파곡",
-        "why": "저녁 강변 풍경을 그린 대표적인 문곡으로, 륜지 Tremolo와 Harmonics의 섬세한 소리를 듣기 좋다. 이 곡을 합주로 편곡한 것이 'Chunjiang Huayue Ye(春江花月夜)'다."
-      },
-      {
-        "title": "Yizu Wuqu (彝族舞曲, Dance of the Yi People)",
-        "by": "Wang Huiran (王惠然)",
-        "why": "20세기에 작곡된 비파 독주곡으로, 서정적인 선율과 춤곡 리듬을 오가며 현대 비파의 표현력을 보여 준다."
-      }
+      { "title": "Bawang Xie Jia (霸王卸甲, The Conqueror Unarmoured)", "by": "중국 전통 비파곡", "why": "같은 전투를 패배한 항우의 시점에서 그린 곡으로, 무곡이면서도 비극적이고 서정적인 표현을 함께 들을 수 있다.", "test": "role" }
     ],
     "suno": {
       "noun": "pipa",
@@ -1199,42 +1115,45 @@
         "dizi"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "이족 춤곡",
+          "goal": "또렷한 뜯기와 춤곡 리듬으로 비파의 경쾌한 면을 듣는다.",
+          "style": "Solo pipa playing a bright folk-dance piece in the style of southwestern China, crisp alternating plucks, lively rhythms, short tremolo phrases and expressive bends. Only one pipa is playing. No percussion. Dry studio recording. Instrumental, 112 BPM.",
+          "ko": "곡은 중국 서남부 양식의 밝은 민속 춤곡이며, 타악기 없이 비파 한 대만 연주한다. 연주는 또렷하게 번갈아 뜯기, 활기찬 리듬, 짧은 Tremolo 악구, 표현적인 bend를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 112 BPM이다.",
+          "ref": { "title": "彝族舞曲 (Yizu Wuqu)", "by": "왕후이란(王惠然, Wang Huiran)" }
+        },
+        {
+          "test": "register",
+          "title": "가운데 음역에서 泛音의 꼭대기로",
+          "goal": "8소절 머리 악구(合頭)가 돌아올 때마다 빠르고 힘찬 가운데 음역 선율이 이어지다가, 길게 끄는 음 위에 泛音(Harmonics)을 얹는 대목에서 비파가 가장 높고 투명한 음역으로 올라가는 색의 변화를 듣는다.",
+          "style": "Solo pipa playing a bright, lively traditional Chinese suite celebrating the return of spring, starting on the thick low strings with weighty, lingering plucks, then a recurring vigorous refrain in the middle register with crisp alternating plucks and rolling tremolo, then leaping to the highest frets where glassy harmonics ring over sustained long notes, thin and crystalline. Only one pipa is playing. No orchestra, no percussion. Dry, close-miked studio recording. Instrumental, 120 BPM.",
+          "ko": "곡은 봄이 돌아옴을 기리는 밝고 활기찬 중국 전통 모음곡이며, 오케스트라와 타악기 없이 비파 한 대만 연주한다. 연주는 굵은 저음 줄에서 묵직하게 머무는 뜯기로 시작해, 또렷한 Tan-tiao와 굴러가는 Tremolo로 가운데 음역에서 힘차게 되풀이되는 머리 악구를 거쳐, 가장 높은 프렛으로 뛰어올라 길게 끄는 음 위로 유리처럼 가늘고 투명한 Harmonics를 울린다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 120 BPM이다.",
+          "ref": { "title": "阳春白雪 (Yangchun Baixue) — 汪昱庭 7단 판본(小阳春)", "by": "중국 전통 비파곡" }
+        },
+        {
+          "test": "articulation",
           "title": "십면매복: 전투 묘사",
           "goal": "쓸어 치기, 줄 꼬아 치기, 빠른 Tremolo로 비파가 전쟁 장면을 그리는 방식을 듣는다.",
           "style": "Solo pipa martial piece depicting an ancient battle, fierce percussive strums, rapid rolling tremolo, clashing string noise effects, sudden accents and galloping rhythms. Only one pipa is playing. No drums, no orchestra. Dry, close-miked studio recording. Instrumental, 150 BPM.",
           "ko": "곡은 옛 전투를 묘사하는 무곡(武曲)이며, 드럼과 오케스트라 없이 비파 한 대만 연주한다. 연주는 격렬하게 타악기처럼 쓸어 치는 strum, 빠르게 굴러가는 Tremolo, 줄끼리 부딪히는 소음 효과, 갑작스러운 accent, 말이 달리는 듯한 리듬을 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 150 BPM이다.",
-          "ref": {
-            "title": "十面埋伏 (Shimian Maifu)",
-            "by": "중국 전통 비파곡"
-          }
+          "ref": { "title": "十面埋伏 (Shimian Maifu)", "by": "중국 전통 비파곡" }
         },
         {
-          "title": "저녁 강의 문곡",
-          "goal": "륜지 Tremolo와 Harmonics로 그리는 비파의 서정적이고 섬세한 면을 듣는다.",
-          "style": "Solo pipa lyrical piece depicting a calm river at sunset, long melodies sustained by smooth rolling tremolo, gentle vibrato, delicate harmonics and soft single plucks. Only one pipa is playing. No flute, no other instruments. Natural room ambience, intimate recording. Instrumental, 66 BPM.",
-          "ko": "곡은 해 질 녘의 고요한 강을 묘사하는 서정적인 문곡(文曲)이며, 플루트를 비롯한 다른 악기 없이 비파 한 대만 연주한다. 연주는 매끄럽게 굴러가는 Tremolo로 이어 가는 긴 선율, 부드러운 vibrato, 섬세한 Harmonics, 여린 단음 뜯기를 쓴다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다.",
-          "ref": {
-            "title": "夕阳箫鼓 (Xiyang Xiaogu)",
-            "by": "중국 전통 비파곡"
-          }
-        },
-        {
+          "test": "dynamics",
           "title": "륜지 Tremolo 연구",
           "goal": "다섯 손가락이 만드는 륜지 Tremolo의 밀도와 셈여림 변화만 집중해서 듣는다.",
           "style": "Solo pipa study of five-finger rolling tremolo: long sustained notes on each string, swelling from very soft to loud and back, slow melodic movement so the texture of the tremolo is clearly audible. Only one pipa is playing. Close-miked, dry studio recording. Instrumental, 60 BPM.",
           "ko": "곡은 다섯 손가락으로 굴리는 Tremolo(륜지)를 탐구하는 연습곡이며, 비파 한 대만 연주한다. 연주는 줄마다 긴 지속음을 아주 여리게 시작해 크게 키웠다가 되돌리고, 선율을 느리게 움직여 Tremolo의 결이 또렷이 들리게 한다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
         },
         {
-          "title": "이족 춤곡",
-          "goal": "또렷한 뜯기와 춤곡 리듬으로 비파의 경쾌한 면을 듣는다.",
-          "style": "Solo pipa playing a bright folk-dance piece in the style of southwestern China, crisp alternating plucks, lively rhythms, short tremolo phrases and expressive bends. Only one pipa is playing. No percussion. Dry studio recording. Instrumental, 112 BPM.",
-          "ko": "곡은 중국 서남부 양식의 밝은 민속 춤곡이며, 타악기 없이 비파 한 대만 연주한다. 연주는 또렷하게 번갈아 뜯기, 활기찬 리듬, 짧은 Tremolo 악구, 표현적인 bend를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 112 BPM이다.",
-          "ref": {
-            "title": "彝族舞曲 (Yizu Wuqu)",
-            "by": "왕후이란(王惠然, Wang Huiran)"
-          }
+          "test": "role",
+          "title": "저녁 강의 문곡",
+          "goal": "륜지 Tremolo와 Harmonics로 그리는 비파의 서정적이고 섬세한 면을 듣는다.",
+          "style": "Solo pipa lyrical piece depicting a calm river at sunset, long melodies sustained by smooth rolling tremolo, gentle vibrato, delicate harmonics and soft single plucks. Only one pipa is playing. No flute, no other instruments. Natural room ambience, intimate recording. Instrumental, 66 BPM.",
+          "ko": "곡은 해 질 녘의 고요한 강을 묘사하는 서정적인 문곡(文曲)이며, 플루트를 비롯한 다른 악기 없이 비파 한 대만 연주한다. 연주는 매끄럽게 굴러가는 Tremolo로 이어 가는 긴 선율, 부드러운 vibrato, 섬세한 Harmonics, 여린 단음 뜯기를 쓴다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다.",
+          "ref": { "title": "夕阳箫鼓 (Xiyang Xiaogu)", "by": "중국 전통 비파곡" }
         }
       ]
     },
@@ -1414,26 +1333,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Barzakh",
-        "by": "Anouar Brahem",
-        "why": "튀니지 우드 연주자의 1991년 ECM 음반으로, 마캄에 바탕을 둔 독주와 소편성 연주에서 우드의 섬세한 음색을 들을 수 있다."
-      },
-      {
-        "title": "Thimar",
-        "by": "Anouar Brahem, John Surman, Dave Holland",
-        "why": "우드·색소폰(베이스 클라리넷)·더블베이스의 1998년 트리오 음반으로, 우드가 재즈와 만날 때 어떤 역할을 하는지 보여 준다."
-      },
-      {
-        "title": "Le Pas du Chat Noir",
-        "by": "Anouar Brahem",
-        "why": "우드·피아노·아코디언 트리오의 2002년 음반으로, 조용하고 사색적인 우드 선율의 대표적인 예다."
-      },
-      {
-        "title": "Blue Camel",
-        "by": "Rabih Abou-Khalil",
-        "why": "레바논 출신 우드 연주자가 재즈 연주자들과 함께한 1992년 음반으로, 아랍 리듬과 재즈 즉흥이 섞인 활기찬 우드 연주를 들을 수 있다."
-      }
+      { "title": "Thimar", "by": "Anouar Brahem, John Surman, Dave Holland", "why": "우드·색소폰(베이스 클라리넷)·더블베이스의 1998년 트리오 음반으로, 우드가 재즈와 만날 때 어떤 역할을 하는지 보여 준다.", "test": "role" }
     ],
     "suno": {
       "noun": "oud",
@@ -1449,40 +1349,42 @@
         "violin"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "Taqsim: 마캄 Hijaz의 즉흥",
           "goal": "박자 없는 즉흥 속에서 미끄러짐, 꾸밈음, 여백이 만드는 우드의 정수를 듣는다.",
           "style": "Solo oud taqsim, a free unmetered improvisation in maqam Hijaz, slow and searching, fretless slides, grace notes, dramatic pauses, gradually rising to an impassioned peak before resolving. Only one oud is playing. No percussion, no qanun. Dry, close-miked studio recording. Instrumental, free tempo around 60 BPM.",
           "ko": "곡은 maqam Hijaz로 박자 없이 자유롭게 즉흥하는 taqsim이며, 타악기와 카눈(qanun) 없이 우드 한 대만 연주한다. 연주는 프렛 없는 slide, 꾸밈음, 극적인 쉼을 쓰며 느리게 더듬어 찾듯 시작해 점점 격정적인 정점에 오른 뒤 해결된다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 자유롭다."
         },
         {
+          "test": "articulation",
           "title": "마캄 Rast의 미분음",
           "goal": "평균율에 없는 중립 3도와 7도가 선율 속에서 어떻게 들리는지 집중해서 듣는다.",
           "style": "Solo oud melody in maqam Rast, clearly featuring its neutral third and neutral seventh, notes deliberately placed between the piano keys, calm and singing, with occasional open-string drones. Only one oud is playing. Close-miked, dry studio recording. Instrumental, 72 BPM.",
           "ko": "곡은 maqam Rast로 된 선율이며, 우드 한 대만 연주한다. 연주는 이 maqam의 중립 3도와 중립 7도, 곧 피아노 건반 사이에 일부러 놓은 음을 또렷이 드러내고, 이따금 개방현 drone을 곁들여 차분하게 노래한다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다."
         },
         {
-          "title": "춤곡 리듬",
-          "goal": "강한 stroke로 리듬을 함께 연주하는 우드의 활기찬 면을 듣는다.",
-          "style": "Solo oud playing a lively Middle Eastern dance tune in a maqsum rhythm, strong rhythmic plectrum strokes, quick ornaments and bass-string accents carrying the groove by itself. Only one oud is playing. No darbuka, no percussion. Dry studio recording. Instrumental, 108 BPM.",
-          "ko": "곡은 maqsum 리듬의 활기찬 중동 춤곡이며, 다르부카를 비롯한 타악기 없이 우드 한 대만 연주한다. 연주는 리듬이 강한 pick stroke, 빠른 꾸밈음, 저음 현 accent로 그루브를 혼자 끌고 간다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 108 BPM이다."
-        },
-        {
-          "title": "재즈 실내악 우드",
-          "goal": "ECM 스타일의 조용하고 사색적인 공간 속에서 우드의 따뜻한 음색을 듣는다.",
-          "style": "Solo oud in a quiet, contemplative jazz chamber style, spacious modal melody blending maqam phrasing with modern harmony, warm intimate tone, long pauses. Only one oud is playing. No piano, no bass. Natural room ambience, pristine recording. Instrumental, 66 BPM.",
-          "ko": "곡은 조용하고 사색적인 재즈 실내악 양식이며, 피아노와 베이스 없이 우드 한 대만 연주한다. 연주는 maqam 악구와 현대 화성을 섞은 여백 많은 선법 선율을 따뜻하고 친밀한 음색으로 풀어 가고, 긴 쉼을 둔다. 녹음은 자연스러운 방 울림이 있는 깨끗한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다.",
-          "ref": {
-            "title": "Barzakh",
-            "by": "Anouar Brahem"
-          }
-        },
-        {
+          "test": "articulation",
           "title": "Tremolo와 slide",
           "goal": "Tremolo로 지속하는 음 위에서 프렛 없이 음높이를 미끄러뜨리는 우드만의 표현을 듣는다.",
           "style": "Solo oud study of fast plectrum tremolo on long notes, with the pitch sliding smoothly between notes while the tremolo continues, swelling and fading. Only one oud is playing. Dry, close-miked studio recording. Instrumental, 64 BPM.",
           "ko": "곡은 긴 음 위의 빠른 pick Tremolo를 탐구하는 연습곡이며, 우드 한 대만 연주한다. 연주는 Tremolo를 이어 가는 동안 음높이를 음과 음 사이로 매끄럽게 미끄러뜨리고, 소리를 부풀렸다 잦아들게 한다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 64 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "속삭임에서 공습으로",
+          "goal": "곡이 흔들리는 듯 감상적인 여린 선율로 시작했다가, 미친 듯이 빠른 risha 피킹으로 만든 공습 사이렌 소리에 끊기며 소리가 거칠고 커지고, 공포와 폭발 장면을 지나 다시 느리고 어둡게 가라앉는 셈여림의 폭과 색 변화를 듣는다.",
+          "style": "Solo oud programmatic piece depicting a night air raid on a shelter, opening with a gentle, lilting, sentimental melody played softly with warm round strokes, suddenly torn apart by frantic, rapid risha tremolo imitating screaming sirens, harsh loud strokes with clashing courses, panic and explosions, then slowing into a dark, quiet, reflective lament that ends on a hopeful note. Only one oud is playing. No percussion, no qanun. Live concert recording in a resonant hall. Instrumental, free tempo around 70 BPM.",
+          "ko": "곡은 대피소에 떨어진 야간 공습을 그린 표제 음악이며, 타악기와 카눈(qanun) 없이 우드 한 대만 연주한다. 연주는 따뜻하고 둥근 stroke로 여리게 켜는, 흔들리는 듯 감상적인 선율로 시작해, 비명 같은 사이렌을 흉내 내는 미친 듯이 빠른 risha Tremolo에 갑자기 찢기고, 복현이 부딪히는 거칠고 큰 stroke로 공포와 폭발을 그린 뒤, 느려지며 어둡고 조용한 회상의 애가로 가라앉아 희망적인 음으로 끝난다. 녹음은 울림이 있는 홀의 실황 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM 안팎에서 자유롭다.",
+          "ref": { "title": "حدث في العامرية (Hadatha fi al-'Amiriyya, 아미리야에서 일어난 일)", "by": "Naseer Shamma (나시르 샴마)" }
+        },
+        {
+          "test": "role",
+          "title": "춤곡 리듬",
+          "goal": "강한 stroke로 리듬을 함께 연주하는 우드의 활기찬 면을 듣는다.",
+          "style": "Solo oud playing a lively Middle Eastern dance tune in a maqsum rhythm, strong rhythmic plectrum strokes, quick ornaments and bass-string accents carrying the groove by itself. Only one oud is playing. No darbuka, no percussion. Dry studio recording. Instrumental, 108 BPM.",
+          "ko": "곡은 maqsum 리듬의 활기찬 중동 춤곡이며, 다르부카를 비롯한 타악기 없이 우드 한 대만 연주한다. 연주는 리듬이 강한 pick stroke, 빠른 꾸밈음, 저음 현 accent로 그루브를 혼자 끌고 간다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 108 BPM이다."
         }
       ]
     },
@@ -1643,28 +1545,7 @@
         "tip": "발랄라이카는 손가락으로 쳐서 소리가 가볍고 부드러우며 음역이 높고 좁다. 부주키는 pick으로 쳐서 attack이 더 날카롭고 금속성이 강하며 저음까지 넓게 쓴다."
       }
     ],
-    "references": [
-      {
-        "title": "Zorba's Dance (Sirtaki)",
-        "by": "Mikis Theodorakis",
-        "why": "영화 'Zorba the Greek'(1964)의 테마로, 느리게 시작해 점점 빨라지는 부주키 선율이 그리스 음악의 상징이 되었다."
-      },
-      {
-        "title": "Ta Paidia tou Peiraia (Never on Sunday)",
-        "by": "Manos Hadjidakis",
-        "why": "영화 'Never on Sunday'(1960)의 주제곡으로, 경쾌한 부주키 선율이 그리스 대중음악의 색채를 보여 준다."
-      },
-      {
-        "title": "Synnefiasmeni Kyriaki (Cloudy Sunday)",
-        "by": "Vassilis Tsitsanis",
-        "why": "레베티코의 대표곡으로, 부주키의 애수 어린 선율과 꾸밈음을 들을 수 있다."
-      },
-      {
-        "title": "Planxty",
-        "by": "Planxty",
-        "why": "Andy Irvine와 Dónal Lunny가 속한 밴드의 1973년 데뷔 음반으로, 아이리시 부주키의 개방현 drone과 화음 반주를 들을 수 있다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "bouzouki",
       "descriptor": "bright, metallic, jangling plucked tone from paired steel strings, with a crisp pick attack and shimmering tremolo",
@@ -1677,48 +1558,37 @@
         "baglama"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "레베티코의 애수",
-          "goal": "Tremolo, slide, 꾸밈음이 어우러지는 그리스 부주키 본연의 선율을 듣는다.",
-          "style": "Solo Greek bouzouki playing a melancholic rebetiko melody, slow and soulful, tremolo on long notes, finger slides and Eastern-sounding ornaments, bright metallic tone. Only one bouzouki is playing. No guitar, no baglamas. Dry, close-miked studio recording. Instrumental, 72 BPM.",
-          "ko": "곡은 애수 어린 그리스 rebetiko 선율이며, 기타와 baglamas(작은 부주키 계열 악기) 없이 그리스 부주키 한 대만 연주한다. 연주는 긴 음의 Tremolo, 손가락 slide, 동방풍 꾸밈음, 밝은 금속성 음색을 쓰며 느리고 깊은 감정으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다.",
-          "ref": {
-            "title": "Synnefiasmeni Kyriaki (Cloudy Sunday)",
-            "by": "Vassilis Tsitsanis"
-          }
-        },
-        {
-          "title": "점점 빨라지는 시르타키",
-          "goal": "느리게 시작해 질주하는 그리스 춤곡의 고조를 부주키 하나로 듣는다.",
-          "style": "Solo Greek bouzouki sirtaki dance that begins slow and stately and steadily accelerates into a wild, exhilarating finale, crisp picking and festive double stops. Only one bouzouki is playing. No other instruments. Dry studio recording. Instrumental, starting at 80 BPM and accelerating to 160 BPM.",
-          "ko": "곡은 그리스 sirtaki 춤곡이며, 다른 악기 없이 그리스 부주키 한 대만 연주한다. 연주는 또렷한 pick 연주와 흥겨운 double stop을 쓰며, 느리고 위엄 있게 시작해 꾸준히 빨라져 열광적인 피날레로 치닫는다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 80 BPM에서 시작해 160 BPM까지 빨라진다.",
-          "ref": {
-            "title": "Zorba's Dance (Sirtaki)",
-            "by": "Mikis Theodorakis"
-          }
-        },
-        {
-          "title": "Taximi 즉흥",
-          "goal": "박자 없는 즉흥에서 부주키의 동양적인 선법과 꾸밈음을 듣는다.",
-          "style": "Solo bouzouki taximi, a free unmetered improvised prelude in an Eastern-sounding Greek mode, searching phrases, slides, ornaments and tremolo, dramatic pauses. Only one bouzouki is playing. Close-miked, dry studio recording. Instrumental, free tempo around 60 BPM.",
-          "ko": "곡은 동방풍 그리스 선법으로 박자 없이 자유롭게 즉흥하는 전주인 taximi이며, 부주키 한 대만 연주한다. 연주는 더듬어 찾는 듯한 악구, slide, 꾸밈음, Tremolo, 극적인 쉼을 쓴다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 자유롭다."
-        },
-        {
-          "title": "아이리시 drone 반주",
-          "goal": "개방현 drone과 화음으로 리듬을 끌고 가는 아이리시 부주키의 역할을 듣는다.",
-          "style": "Solo Irish bouzouki playing driving chordal accompaniment for a reel, ringing open drone strings, rhythmic strumming with a lilting pulse, warm and jangly. Only one bouzouki is playing. No fiddle, no guitar, no bodhran. Natural room ambience. Instrumental, 112 BPM.",
-          "ko": "곡은 reel(아일랜드 춤곡)을 받치는 힘찬 화음 반주이며, 피들, 기타, 보드란 없이 아이리시 부주키 한 대만 연주한다. 연주는 울리는 개방현 drone과 출렁이는 박동의 리듬 strum을 쓰며 따뜻하고 찰랑인다. 녹음은 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 112 BPM이다.",
-          "ref": {
-            "title": "Planxty (1973)",
-            "by": "Planxty"
-          }
-        },
-        {
+          "test": "timbre",
           "title": "옥타브 복현의 반짝임",
           "goal": "복현과 옥타브 줄이 만드는 합창 같은 반짝임만 따로 들어 본다.",
           "style": "Solo bouzouki playing slow arpeggios and single notes on the low octave-paired courses, each note left to ring so the shimmering chorus of the paired steel strings is clearly audible. Only one bouzouki is playing. Dry, close-miked studio recording. Instrumental, 60 BPM.",
           "ko": "곡은 옥타브로 짝지은 낮은 복현에서 연주하는 느린 arpeggio와 단음이며, 부주키 한 대만 연주한다. 연주는 음마다 울리게 두어 쌍으로 맨 강철 줄의 반짝이는 합창 같은 울림이 또렷이 들리게 한다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
+        },
+        {
+          "test": "articulation",
+          "title": "레베티코의 애수",
+          "goal": "Tremolo, slide, 꾸밈음이 어우러지는 그리스 부주키 본연의 선율을 듣는다.",
+          "style": "Solo Greek bouzouki playing a melancholic rebetiko melody, slow and soulful, tremolo on long notes, finger slides and Eastern-sounding ornaments, bright metallic tone. Only one bouzouki is playing. No guitar, no baglamas. Dry, close-miked studio recording. Instrumental, 72 BPM.",
+          "ko": "곡은 애수 어린 그리스 rebetiko 선율이며, 기타와 baglamas(작은 부주키 계열 악기) 없이 그리스 부주키 한 대만 연주한다. 연주는 긴 음의 Tremolo, 손가락 slide, 동방풍 꾸밈음, 밝은 금속성 음색을 쓰며 느리고 깊은 감정으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 72 BPM이다.",
+          "ref": { "title": "Synnefiasmeni Kyriaki (Cloudy Sunday)", "by": "Vassilis Tsitsanis" }
+        },
+        {
+          "test": "dynamics",
+          "title": "점점 빨라지는 시르타키",
+          "goal": "느리게 시작해 질주하는 그리스 춤곡의 고조를 부주키 하나로 듣는다.",
+          "style": "Solo Greek bouzouki sirtaki dance that begins slow and stately and steadily accelerates into a wild, exhilarating finale, crisp picking and festive double stops. Only one bouzouki is playing. No other instruments. Dry studio recording. Instrumental, starting at 80 BPM and accelerating to 160 BPM.",
+          "ko": "곡은 그리스 sirtaki 춤곡이며, 다른 악기 없이 그리스 부주키 한 대만 연주한다. 연주는 또렷한 pick 연주와 흥겨운 double stop을 쓰며, 느리고 위엄 있게 시작해 꾸준히 빨라져 열광적인 피날레로 치닫는다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 80 BPM에서 시작해 160 BPM까지 빨라진다.",
+          "ref": { "title": "Zorba's Dance (Sirtaki)", "by": "Mikis Theodorakis" }
+        },
+        {
+          "test": "role",
+          "title": "아이리시 drone 반주",
+          "goal": "개방현 drone과 화음으로 리듬을 끌고 가는 아이리시 부주키의 역할을 듣는다.",
+          "style": "Solo Irish bouzouki playing driving chordal accompaniment for a reel, ringing open drone strings, rhythmic strumming with a lilting pulse, warm and jangly. Only one bouzouki is playing. No fiddle, no guitar, no bodhran. Natural room ambience. Instrumental, 112 BPM.",
+          "ko": "곡은 reel(아일랜드 춤곡)을 받치는 힘찬 화음 반주이며, 피들, 기타, 보드란 없이 아이리시 부주키 한 대만 연주한다. 연주는 울리는 개방현 drone과 출렁이는 박동의 리듬 strum을 쓰며 따뜻하고 찰랑인다. 녹음은 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 112 BPM이다.",
+          "ref": { "title": "Planxty (1973)", "by": "Planxty" }
         }
       ]
     },
@@ -1880,26 +1750,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Lara's Theme (Somewhere My Love)",
-        "by": "Maurice Jarre",
-        "why": "영화 'Doctor Zhivago'(1965)의 테마로, 발랄라이카 Tremolo가 러시아적 향수를 상징하는 대표적인 예다."
-      },
-      {
-        "title": "Kalinka",
-        "by": "Ivan Larionov",
-        "why": "1860년에 작곡된 민요풍 노래로, 느리게 시작해 점점 빨라지는 발랄라이카 춤곡 연주의 단골 레퍼토리다."
-      },
-      {
-        "title": "Ochi Chyornye (Dark Eyes)",
-        "by": "러시아 로망스 (Yevhen Hrebinka 작시)",
-        "why": "발랄라이카 Tremolo로 자주 연주되는 대표적인 로망스로, 애절한 선율과 점점 빨라지는 춤곡 부분을 함께 들을 수 있다."
-      },
-      {
-        "title": "Korobeiniki",
-        "by": "러시아 민요 (Nikolay Nekrasov 작시)",
-        "why": "경쾌한 단조 춤곡으로, 발랄라이카의 strum과 빠른 선율 연주를 듣기 좋다."
-      }
+      { "title": "Korobeiniki", "by": "러시아 민요 (Nikolay Nekrasov 작시)", "why": "경쾌한 단조 춤곡으로, 발랄라이카의 strum과 빠른 선율 연주를 듣기 좋다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "balalaika",
@@ -1913,42 +1764,45 @@
         "mandolin"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "register",
+          "title": "변주가 오르는 높은 프렛",
+          "goal": "러시아 민요 주제를 가운데 음역의 Tremolo로 노래한 뒤, 변주가 거듭될수록 높은 프렛의 빠른 staccato 음형으로 올라가 소리가 가늘고 날카로워지면서, 개방현 strum이 만드는 두툼한 바탕과 대비되는 변화를 듣는다.",
+          "style": "Solo balalaika playing a lively set of virtuoso variations on a cheerful Russian folk song, the theme first sung in the middle register with trembling tremolo over full open-string strums, then each variation climbing higher up the neck into rapid, bright staccato runs and ringing harmonics at the very top, where the tone turns thin and glassy, lingering there before a final strummed flourish. Only one balalaika is playing. No accordion, no piano. Dry, close-miked studio recording. Instrumental, 112 BPM.",
+          "ko": "곡은 경쾌한 러시아 민요를 주제로 한 활기찬 기교적 변주곡이며, 아코디언과 피아노 없이 발랄라이카 한 대만 연주한다. 연주는 먼저 꽉 찬 개방현 strum 위에서 떨리는 Tremolo로 주제를 가운데 음역에서 노래하고, 변주마다 넥 위쪽으로 올라가 빠르고 밝은 staccato 음형과 맨 꼭대기에서 울리는 Harmonics로 소리가 가늘고 유리처럼 변하며, 그곳에 머물렀다가 마지막 strum의 화려한 마무리로 끝난다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 112 BPM이다.",
+          "ref": { "title": "Светит месяц (Svetit mesyats, 달이 빛나네) — 변주곡", "by": "Vasily Andreyev (바실리 안드레예프)" }
+        },
+        {
+          "test": "articulation",
           "title": "로망스 Tremolo",
           "goal": "검지 Tremolo로 지속하는 애절한 러시아 로망스 선율을 듣는다.",
           "style": "Solo balalaika playing a slow, wistful Russian romance in a minor key, every long note sustained by trembling finger tremolo, expressive rubato. Only one balalaika is playing. No accordion, no guitar. Dry, close-miked studio recording. Instrumental, 66 BPM.",
           "ko": "곡은 단조의 느리고 애틋한 러시아 로망스이며, 아코디언과 기타 없이 발랄라이카 한 대만 연주한다. 연주는 긴 음마다 떨리는 손가락 Tremolo로 소리를 이어 가고, 표현적인 rubato를 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다.",
-          "ref": {
-            "title": "Ochi Chyornye (Dark Eyes)",
-            "by": "러시아 로망스"
-          }
+          "ref": { "title": "Ochi Chyornye (Dark Eyes)", "by": "러시아 로망스" }
         },
         {
-          "title": "점점 빨라지는 춤곡",
-          "goal": "느리게 시작해 질주하는 러시아 민속 춤곡의 고조를 듣는다.",
-          "style": "Solo balalaika Russian folk dance that starts slow and stately and accelerates into a wild, stomping finale, bright strums, rolled strum accents and fast melodic runs. Only one balalaika is playing. No other instruments. Dry studio recording. Instrumental, starting at 70 BPM and accelerating to 170 BPM.",
-          "ko": "곡은 러시아 민속 춤곡이며, 다른 악기 없이 발랄라이카 한 대만 연주한다. 연주는 밝은 strum, 굴려 치는 strum accent, 빠른 선율 run을 쓰며, 느리고 위엄 있게 시작해 발을 구르는 열광적인 피날레로 빨라진다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM에서 시작해 170 BPM까지 빨라진다.",
-          "ref": {
-            "title": "Kalinka",
-            "by": "Ivan Larionov"
-          }
-        },
-        {
+          "test": "articulation",
           "title": "Harmonics와 Pizzicato",
           "goal": "Tremolo와 strum 밖의 섬세한 소리, 즉 배음과 손가락 뜯기를 듣는다.",
           "style": "Solo balalaika delicate concert piece featuring bell-like natural harmonics and light, playful thumb-plucked pizzicato passages, gentle and transparent. Only one balalaika is playing. Close-miked, dry studio recording. Instrumental, 88 BPM.",
           "ko": "곡은 섬세한 연주회용 소품이며, 발랄라이카 한 대만 연주한다. 연주는 종소리 같은 자연 Harmonics와 엄지로 가볍고 장난스럽게 뜯는 Pizzicato 악구를 앞세워 부드럽고 투명하게 울린다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 88 BPM이다."
         },
         {
+          "test": "dynamics",
+          "title": "점점 빨라지는 춤곡",
+          "goal": "느리게 시작해 질주하는 러시아 민속 춤곡의 고조를 듣는다.",
+          "style": "Solo balalaika Russian folk dance that starts slow and stately and accelerates into a wild, stomping finale, bright strums, rolled strum accents and fast melodic runs. Only one balalaika is playing. No other instruments. Dry studio recording. Instrumental, starting at 70 BPM and accelerating to 170 BPM.",
+          "ko": "곡은 러시아 민속 춤곡이며, 다른 악기 없이 발랄라이카 한 대만 연주한다. 연주는 밝은 strum, 굴려 치는 strum accent, 빠른 선율 run을 쓰며, 느리고 위엄 있게 시작해 발을 구르는 열광적인 피날레로 빨라진다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM에서 시작해 170 BPM까지 빨라진다.",
+          "ref": { "title": "Kalinka", "by": "Ivan Larionov" }
+        },
+        {
+          "test": "role",
           "title": "설원의 왈츠",
           "goal": "영화음악처럼 향수 어린 왈츠 선율에서 발랄라이카의 색채를 듣는다.",
           "style": "Solo balalaika playing a nostalgic, sweeping waltz evoking snowy Russian landscapes, tremolo on long notes, gentle strummed chords on the downbeats. Only one balalaika is playing. No orchestra, no strings. Natural room ambience. Instrumental, 96 BPM.",
           "ko": "곡은 눈 덮인 러시아 풍경을 떠올리게 하는 향수 어린 장대한 왈츠이며, 오케스트라와 현악 합주 없이 발랄라이카 한 대만 연주한다. 연주는 긴 음에 Tremolo를 걸고, 강박마다 부드러운 strum 화음을 친다. 녹음은 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 96 BPM이다.",
-          "ref": {
-            "title": "Lara's Theme (Doctor Zhivago, 1965)",
-            "by": "Maurice Jarre"
-          }
+          "ref": { "title": "Lara's Theme (Doctor Zhivago, 1965)", "by": "Maurice Jarre" }
         }
       ]
     },
@@ -2108,23 +1962,7 @@
         "tip": "구정은 손톱 pick으로 뜯는 소리라 attack에 튕기는 질감이 있고 왼손 bend로 음이 휜다. 산투르는 두드리는 소리라 음높이가 휘지 않고, 친 음들이 겹쳐 울린다."
       }
     ],
-    "references": [
-      {
-        "title": "Call of the Valley",
-        "by": "Shivkumar Sharma, Hariprasad Chaurasia, Brij Bhushan Kabra",
-        "why": "1967년 음반으로, 인도 산투르를 고전음악 악기로 널리 알린 Shivkumar Sharma의 연주를 반수리·기타와 함께 들을 수 있다."
-      },
-      {
-        "title": "Bidad",
-        "by": "Mohammad-Reza Shajarian, Parviz Meshkatian",
-        "why": "산투르 연주자이자 작곡가인 Parviz Meshkatian이 참여한 페르시아 고전음악 음반으로, 다스트가 Homayoun의 정서와 산투르가 노래와 어울리는 방식을 들을 수 있다."
-      },
-      {
-        "title": "Silsila (영화 음악)",
-        "by": "Shiv–Hari (Shivkumar Sharma, Hariprasad Chaurasia)",
-        "why": "산투르 거장과 반수리 거장이 함께 작곡한 1981년 인도 영화 음악으로, 대중음악 편곡 속 산투르의 색채를 들을 수 있다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "santoor",
       "descriptor": "crystalline, shimmering hammered metal-string tone struck with feather-light mallets, with long ringing sustain and rapid tremolo rolls",
@@ -2137,34 +1975,43 @@
         "harp"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "잔향이 쌓이는 소리 구름",
+          "goal": "댐퍼 없는 금속 줄의 울림이 겹쳐 쌓이는 산투르 특유의 잔향을 집중해서 듣는다.",
+          "style": "Solo santoor playing slow, gentle repeating arpeggios with no damping, each note left to ring so the overlapping metallic resonance builds into a shimmering cloud. Only one santoor is playing. Quiet natural room ambience. Instrumental, 56 BPM.",
+          "ko": "곡은 느리고 부드럽게 반복하는 arpeggio이며, 산투르 한 대만 연주한다. 연주는 울림을 막지 않고 음마다 울리게 두어, 겹치는 금속성 공명이 반짝이는 소리 구름으로 쌓이게 한다. 녹음은 조용하고 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 56 BPM이다."
+        },
+        {
+          "test": "register",
+          "title": "세 옥타브를 오르는 알랍",
+          "goal": "알랍에서 낮은 옥타브 음을 채로 잘게 이어 쳐 길게 끄는 따뜻하고 둥근 울림과, 연주가 가운데를 지나 높은 옥타브로 올라갈수록 짧고 투명하게 반짝이는 소리로 바뀌는 변화를 비교한다.",
+          "style": "Solo Indian santoor alap in a late-evening raga, unmetered and meditative, starting in the deep lower octave with long notes sustained by soft continuous hammer rolls, warm and blooming, then slowly ascending through the middle octave to the top bridges, where strokes become short, glassy and sparkling, lingering in each octave, ending in a fast pulsing jhala. No tabla. Only one santoor is playing. Dry, close-miked studio recording. Instrumental, free tempo around 55 BPM rising to 160 BPM.",
+          "ko": "곡은 늦은 저녁 라가의 alap이며, 타블라 없이 인도 산투르 한 대만 연주한다. 연주는 박자 없이 명상적으로 흐르며, 깊은 낮은 옥타브에서 부드럽게 이어 치는 채 Tremolo로 긴 음을 지속해 따뜻하게 피어나는 소리로 시작하고, 가운데 옥타브를 지나 맨 위 브리지까지 천천히 올라가 짧고 유리처럼 투명하게 반짝이는 타격으로 바뀌며, 옥타브마다 머문 뒤 빠르게 맥동하는 jhala로 끝난다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 55 BPM 안팎에서 자유롭게 시작해 160 BPM까지 올라간다.",
+          "ref": { "title": "Raag Jog — Darbar Festival 실황 (런던 Kings Place, 2010)", "by": "Shivkumar Sharma (시브쿠마르 샤르마), 타블라 Anindo Chatterjee" }
+        },
+        {
+          "test": "dynamics",
+          "title": "인도 라가 산투르",
+          "goal": "인도 산투르가 라가를 느린 도입에서 빠른 정점으로 이끄는 방식을 듣는다.",
+          "style": "Solo Indian santoor playing a raga, beginning with a slow, spacious unmetered opening of single strokes and tremolo, then building to a fast, rhythmic climax of rapid hammered patterns. Only one santoor is playing. No tabla, no tanpura. Close-miked studio recording. Instrumental, 70 BPM rising to 160 BPM.",
+          "ko": "곡은 라가 연주이며, 타블라와 탄푸라 없이 인도 산투르 한 대만 연주한다. 연주는 단음 타격과 Tremolo로 된 느리고 여유로운 박자 없는 도입으로 시작해, 빠르게 두드리는 패턴의 리듬 클라이맥스로 쌓아 올린다. 녹음은 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM에서 160 BPM으로 올라간다.",
+          "ref": { "title": "Call of the Valley", "by": "Shivkumar Sharma, Hariprasad Chaurasia, Brij Bhushan Kabra" }
+        },
+        {
+          "test": "role",
           "title": "다스트가 Shur의 즉흥",
           "goal": "박자 없이 riz와 꾸밈음으로 노래하는 페르시아 산투르의 서정을 듣는다.",
           "style": "Solo Persian santoor improvising in dastgah Shur, free rhythm, slow and contemplative, long notes sustained by smooth hammer tremolo, delicate ornaments and microtonal inflections, ringing overlapping resonance. Only one santoor is playing. No tombak, no vocals. Dry, close-miked studio recording. Instrumental, free tempo around 60 BPM.",
           "ko": "곡은 dastgah Shur(페르시아 고전음악의 선법 체계 가운데 하나)에서 하는 즉흥이며, 톰박과 보컬 없이 페르시아 산투르 한 대만 연주한다. 연주는 매끄러운 채 Tremolo로 이어 가는 긴 음, 섬세한 꾸밈음과 미분음 굴곡, 겹쳐 울리는 공명을 쓰며 자유 리듬으로 느리고 사색적으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM 안팎에서 자유롭다."
         },
         {
+          "test": "role",
           "title": "Chahar mezrab 기교곡",
           "goal": "반복 페달음 위의 빠른 리듬 음형으로 산투르의 기교적인 면을 듣는다.",
           "style": "Solo Persian santoor chahar mezrab, a fast virtuosic rhythmic showpiece, repeated pedal notes under driving melodic figures, crisp light hammer strokes, brilliant and energetic. Only one santoor is playing. No percussion. Dry studio recording. Instrumental, 150 BPM.",
           "ko": "곡은 빠르고 기교적인 리듬 과시곡인 chahar mezrab이며, 타악기 없이 페르시아 산투르 한 대만 연주한다. 연주는 몰아치는 선율 음형 아래에 반복 페달음을 깔고, 또렷하고 가벼운 채 타격으로 화려하고 힘차게 나아간다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 150 BPM이다."
-        },
-        {
-          "title": "인도 라가 산투르",
-          "goal": "인도 산투르가 라가를 느린 도입에서 빠른 정점으로 이끄는 방식을 듣는다.",
-          "style": "Solo Indian santoor playing a raga, beginning with a slow, spacious unmetered opening of single strokes and tremolo, then building to a fast, rhythmic climax of rapid hammered patterns. Only one santoor is playing. No tabla, no tanpura. Close-miked studio recording. Instrumental, 70 BPM rising to 160 BPM.",
-          "ko": "곡은 라가 연주이며, 타블라와 탄푸라 없이 인도 산투르 한 대만 연주한다. 연주는 단음 타격과 Tremolo로 된 느리고 여유로운 박자 없는 도입으로 시작해, 빠르게 두드리는 패턴의 리듬 클라이맥스로 쌓아 올린다. 녹음은 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM에서 160 BPM으로 올라간다.",
-          "ref": {
-            "title": "Call of the Valley",
-            "by": "Shivkumar Sharma, Hariprasad Chaurasia, Brij Bhushan Kabra"
-          }
-        },
-        {
-          "title": "잔향이 쌓이는 소리 구름",
-          "goal": "댐퍼 없는 금속 줄의 울림이 겹쳐 쌓이는 산투르 특유의 잔향을 집중해서 듣는다.",
-          "style": "Solo santoor playing slow, gentle repeating arpeggios with no damping, each note left to ring so the overlapping metallic resonance builds into a shimmering cloud. Only one santoor is playing. Quiet natural room ambience. Instrumental, 56 BPM.",
-          "ko": "곡은 느리고 부드럽게 반복하는 arpeggio이며, 산투르 한 대만 연주한다. 연주는 울림을 막지 않고 음마다 울리게 두어, 겹치는 금속성 공명이 반짝이는 소리 구름으로 쌓이게 한다. 녹음은 조용하고 자연스러운 방 울림을 담고, 보컬 없는 연주곡의 템포는 56 BPM이다."
         }
       ]
     },
@@ -2331,23 +2178,7 @@
         "tip": "피아노는 펠트 해머로 쳐서 attack이 둥글고 댐퍼가 음을 멈춰 음 사이가 깨끗하다. 해머드 덜시머는 attack이 금속성이고 음들이 계속 겹쳐 울리며, 같은 음 여러 줄의 미세한 어긋남이 들린다."
       }
     ],
-    "references": [
-      {
-        "title": "Háry János Suite",
-        "by": "Zoltán Kodály",
-        "why": "헝가리 침발롬이 오케스트라 속에서 독주처럼 등장하는 대표적인 작품이다. 같은 계열 악기가 연주회용으로 커졌을 때의 소리를 들을 수 있다."
-      },
-      {
-        "title": "Renard",
-        "by": "Igor Stravinsky",
-        "why": "침발롬을 소편성 앙상블의 핵심 음색으로 쓴 작품으로, 두드리는 금속 줄의 타악적인 면을 들을 수 있다."
-      },
-      {
-        "title": "The Ipcress File (영화 음악)",
-        "by": "John Barry",
-        "why": "1965년 첩보 영화의 테마에서 침발롬이 긴장감 있는 주선율을 맡는다. 영화음악에서 이 계열 악기가 만드는 서스펜스 색채의 대표적인 예다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "hammered dulcimer",
       "descriptor": "bright, bell-like hammered metal-string tone with shimmering, overlapping sustain",
@@ -2361,40 +2192,50 @@
         "bodhran"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "아이리시 reel",
-          "goal": "빠른 춤곡 선율과 꾸밈음 속에서 해머드 덜시머의 경쾌한 attack을 듣는다.",
-          "style": "Solo hammered dulcimer playing a fast, lively Irish reel, bright bell-like hammer strokes, quick trills and Celtic ornaments, ringing overlapping sustain. Only one hammered dulcimer is playing. No fiddle, no guitar, no bodhran. Dry, close-miked studio recording. Instrumental, 116 BPM.",
-          "ko": "곡은 빠르고 활기찬 아이리시 reel이며, 피들, 기타, 보드란 없이 해머드 덜시머 한 대만 연주한다. 연주는 밝고 종소리 같은 채 타격, 빠른 trill과 켈트 꾸밈음, 겹쳐 울리는 sustain을 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 116 BPM이다."
-        },
-        {
-          "title": "부드러운 망치의 자장가",
-          "goal": "펠트를 붙인 망치 면이 만드는 하프 같은 은은한 소리를 듣는다.",
-          "style": "Solo hammered dulcimer lullaby played with soft padded hammers, gentle broken-chord arpeggios and a simple melody, mellow and warm, notes ringing softly into each other. Only one hammered dulcimer is playing. Natural room ambience, intimate recording. Instrumental, 66 BPM.",
-          "ko": "곡은 자장가이며, 해머드 덜시머 한 대만 연주한다. 연주는 부드럽게 감싼 채로 잔잔한 분산화음 arpeggio와 단순한 선율을 치고, 음들이 서로에게 부드럽게 번지며 은은하고 따뜻하게 울린다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다."
-        },
-        {
+          "test": "timbre",
           "title": "잔향이 겹치는 arpeggio",
           "goal": "댐퍼 없는 금속 줄의 울림이 겹쳐 반짝이는 소리 구름을 집중해서 듣는다.",
           "style": "Solo hammered dulcimer playing slow, flowing arpeggios with no damping, every note left to ring so the overlapping resonance builds into a shimmering wash. Only one hammered dulcimer is playing. Quiet, close-miked recording with natural room ambience. Instrumental, 60 BPM.",
           "ko": "곡은 느리게 흐르는 arpeggio이며, 해머드 덜시머 한 대만 연주한다. 연주는 울림을 막지 않고 모든 음을 울리게 두어, 겹치는 공명이 반짝이는 소리의 물결로 쌓이게 한다. 녹음은 자연스러운 방 울림이 있는 조용하고 가까이 마이킹한 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다."
         },
         {
-          "title": "침발롬풍 첩보 서스펜스",
-          "goal": "떨리는 망치 굴림과 반복 음형으로 동유럽 영화음악의 긴장감을 만드는 소리를 듣는다.",
-          "style": "Solo hammered dulcimer in the style of a cimbalom spy-film theme, mysterious minor-key melody, trembling hammer rolls, tense repeating figures and sudden accents. Only one hammered dulcimer is playing. No orchestra, no strings. Dry studio recording. Instrumental, 92 BPM.",
-          "ko": "곡은 침발롬을 쓴 첩보 영화 테마 양식이며, 오케스트라와 현악 합주 없이 해머드 덜시머 한 대만 연주한다. 연주는 신비로운 단조 선율, 떨리는 채 굴림, 긴장감 있는 반복 음형, 갑작스러운 accent를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 92 BPM이다.",
-          "ref": {
-            "title": "The Ipcress File (1965 영화 음악)",
-            "by": "John Barry"
-          }
+          "test": "timbre",
+          "title": "아이리시 reel",
+          "goal": "빠른 춤곡 선율과 꾸밈음 속에서 해머드 덜시머의 경쾌한 attack을 듣는다.",
+          "style": "Solo hammered dulcimer playing a fast, lively Irish reel, bright bell-like hammer strokes, quick trills and Celtic ornaments, ringing overlapping sustain. Only one hammered dulcimer is playing. No fiddle, no guitar, no bodhran. Dry, close-miked studio recording. Instrumental, 116 BPM.",
+          "ko": "곡은 빠르고 활기찬 아이리시 reel이며, 피들, 기타, 보드란 없이 해머드 덜시머 한 대만 연주한다. 연주는 밝고 종소리 같은 채 타격, 빠른 trill과 켈트 꾸밈음, 겹쳐 울리는 sustain을 쓴다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 116 BPM이다."
         },
         {
+          "test": "register",
+          "title": "위아래로 쓸어 가는 침발롬",
+          "goal": "비올라가 민요 선율을 먼저 부른 뒤 처음 등장하는 침발롬이 두 음 사이를 오가는 Tremolo로 떨다가 위아래로 크게 쓸어 가는 음형으로 낮은 줄의 둥근 울림과 높은 줄의 종소리 같은 반짝임을 오가는 대목을 듣는다.",
+          "style": "Solo hammered dulcimer playing a tender, nostalgic Hungarian folk-song melody, two-note tremolo rolls and broad upward and downward sweeps that travel from the warm, long-ringing bass strings to the bright, bell-like top and back, lingering at each end so the low and high colors are clearly heard. Only one hammered dulcimer is playing. No orchestra, no violin. Dry, close-miked studio recording. Instrumental, 60 BPM.",
+          "ko": "곡은 다정하고 향수 어린 헝가리 민요 선율이며, 오케스트라와 바이올린 없이 해머드 덜시머 한 대만 연주한다. 연주는 두 음 사이를 오가는 Tremolo roll과, 따뜻하고 길게 울리는 저음 줄에서 밝고 종소리 같은 꼭대기까지 갔다가 돌아오는 넓은 위아래 쓸기를 쓰며, 양 끝에 머물러 낮은 색과 높은 색이 또렷이 들리게 한다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다.",
+          "ref": { "title": "Háry János 모음곡 — III. Dal (Song)", "by": "Kodály Zoltán (코다이 졸탄)" }
+        },
+        {
+          "test": "articulation",
+          "title": "부드러운 망치의 자장가",
+          "goal": "펠트를 붙인 망치 면이 만드는 하프 같은 은은한 소리를 듣는다.",
+          "style": "Solo hammered dulcimer lullaby played with soft padded hammers, gentle broken-chord arpeggios and a simple melody, mellow and warm, notes ringing softly into each other. Only one hammered dulcimer is playing. Natural room ambience, intimate recording. Instrumental, 66 BPM.",
+          "ko": "곡은 자장가이며, 해머드 덜시머 한 대만 연주한다. 연주는 부드럽게 감싼 채로 잔잔한 분산화음 arpeggio와 단순한 선율을 치고, 음들이 서로에게 부드럽게 번지며 은은하고 따뜻하게 울린다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 66 BPM이다."
+        },
+        {
+          "test": "role",
           "title": "애팔래치아 old-time",
           "goal": "소박하고 흥겨운 미국 포크 선율에서 해머드 덜시머의 역할을 듣는다.",
           "style": "Solo hammered dulcimer playing a cheerful American old-time tune, bouncy rhythm, bright strokes and simple double stops, rustic and warm. Only one hammered dulcimer is playing. No banjo, no fiddle. Natural room recording. Instrumental, 104 BPM.",
           "ko": "곡은 명랑한 미국 old-time(전통 현악 민속음악) 곡이며, 밴조와 피들 없이 해머드 덜시머 한 대만 연주한다. 연주는 통통 튀는 리듬, 밝은 타격, 단순한 double stop을 쓰며 소박하고 따뜻하다. 녹음은 자연스러운 방 녹음이고, 보컬 없는 연주곡의 템포는 104 BPM이다."
+        },
+        {
+          "test": "role",
+          "title": "침발롬풍 첩보 서스펜스",
+          "goal": "떨리는 망치 굴림과 반복 음형으로 동유럽 영화음악의 긴장감을 만드는 소리를 듣는다.",
+          "style": "Solo hammered dulcimer in the style of a cimbalom spy-film theme, mysterious minor-key melody, trembling hammer rolls, tense repeating figures and sudden accents. Only one hammered dulcimer is playing. No orchestra, no strings. Dry studio recording. Instrumental, 92 BPM.",
+          "ko": "곡은 침발롬을 쓴 첩보 영화 테마 양식이며, 오케스트라와 현악 합주 없이 해머드 덜시머 한 대만 연주한다. 연주는 신비로운 단조 선율, 떨리는 채 굴림, 긴장감 있는 반복 음형, 갑작스러운 accent를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 92 BPM이다.",
+          "ref": { "title": "The Ipcress File (1965 영화 음악)", "by": "John Barry" }
         }
       ]
     },
@@ -2563,28 +2404,7 @@
         "tip": "구정은 강철심 줄과 손톱 pick 때문에 소리가 밝고 크며 울림이 길고, 긴 음을 Tremolo로 지속하며 큰 Glissando를 자주 쓴다. 가야금은 소리가 작고 따뜻하며, 긴 음을 Tremolo가 아니라 농현으로 살린다."
       }
     ],
-    "references": [
-      {
-        "title": "가야금산조 (김죽파류)",
-        "by": "김죽파 (Kim Juk-pa)",
-        "why": "널리 연주되는 대표적인 가야금산조 유파다. 느린 진양조부터 빠른 장단까지 이어지는 긴 구성 속에서 농현·추성·퇴성과 장단의 고조를 모두 들을 수 있다."
-      },
-      {
-        "title": "가야금산조 (성금연류)",
-        "by": "성금연 (Seong Geum-yeon)",
-        "why": "김죽파류와 다른 선율과 시김새를 비교할 수 있는 대표적인 산조 유파다."
-      },
-      {
-        "title": "침향무 (沈香舞)",
-        "by": "황병기 (Hwang Byung-ki)",
-        "why": "1974년에 발표된 가야금 창작곡의 고전이다. 전통 농현에 새로운 음계와 주법을 더해 가야금의 현대적인 표현을 보여 준다."
-      },
-      {
-        "title": "숲",
-        "by": "황병기 (Hwang Byung-ki)",
-        "why": "황병기의 첫 가야금 창작곡으로 알려진 작품으로, 전통 어법으로 자연의 풍경을 그리는 서정적인 가야금 독주를 들을 수 있다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "gayageum",
       "descriptor": "warm, soft Korean silk-string zither tone plucked with bare fingers, with deep, wavering left-hand vibrato and falling pitch bends",
@@ -2597,48 +2417,41 @@
         "guzheng"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "register",
+          "title": "높은 줄로 올라가는 서정",
+          "goal": "고요하고 느린 제1악장과 견주어, 제3악장에서 선율이 가장 높은 줄 쪽으로 올라가 단순한 리듬 위에서 맑고 가볍게 노래하다 조용히 끝나는 대목을 듣고, 줄이 짧아질수록 소리가 어떻게 밝고 가벼워지는지 듣는다.",
+          "style": "Solo gayageum, Korean twelve-string silk zither, modern lyrical concert piece in a pentatonic mode. It opens slowly on the low, thick strings with round, heavy plucks and deep vibrato, then climbs step by step and settles on the highest, shortest strings for a simple lyrical melody that rings clear, light and bright, ending quietly up high. Only one gayageum is playing. No janggu drum. Close-miked, quiet studio recording. Instrumental, 60 BPM.",
+          "ko": "곡은 5음 선법으로 된 서정적인 현대 연주곡이며, 장구 없이 한국의 열두 줄 명주실 치터인 가야금 한 대만 연주한다. 연주는 굵은 낮은 줄에서 깊은 vibrato(농현)를 건 둥글고 무거운 뜯음으로 느리게 시작해, 한 걸음씩 올라가 가장 짧은 높은 줄에 자리 잡고 맑고 가볍고 밝게 울리는 단순하고 서정적인 선율을 노래하며, 높은 곳에서 조용히 끝난다. 녹음은 가까이 마이킹한 조용한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 60 BPM이다.",
+          "ref": { "title": "석류집 (石榴集, Seongnyujip) — 제3악장", "by": "황병기" }
+        },
+        {
+          "test": "articulation",
           "title": "진양조 산조",
           "goal": "가장 느린 장단에서 음 하나하나에 실리는 농현·추성·퇴성을 듣는다.",
           "style": "Solo gayageum, Korean twelve-string silk zither, playing the slow opening of a sanjo, very slow free rhythm, bare-finger plucks with deep wavering vibrato, notes pushed upward and falling away at phrase ends. Only one gayageum is playing. No janggu drum. Dry, close-miked studio recording. Instrumental, 40 BPM.",
           "ko": "곡은 산조의 느린 첫 부분(진양조)이며, 장구 없이 한국의 열두 줄 명주실 치터인 가야금 한 대만 연주한다. 연주는 맨손가락으로 뜯고 깊게 흔드는 vibrato(농현)를 걸며, 악구 끝에서 음을 밀어 올렸다가(추성) 흘려 떨어뜨리고(퇴성) 아주 느린 자유 리듬으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 40 BPM이다.",
-          "ref": {
-            "title": "가야금 산조 (김죽파류)",
-            "by": "김죽파"
-          }
+          "ref": { "title": "가야금 산조 (김죽파류)", "by": "김죽파" }
         },
         {
+          "test": "articulation",
           "title": "자진모리의 질주",
           "goal": "빠른 장단에서 가야금이 리듬 악기처럼 뜯는 소리와 짧은 장식을 듣는다.",
           "style": "Solo gayageum, Korean silk-string zither, playing the fast final section of a sanjo, rapid rhythmic finger plucks in a lively compound meter, quick glissando flourishes and short bends, exhilarating and virtuosic. Only one gayageum is playing. No drums. Dry studio recording. Instrumental, 140 BPM.",
           "ko": "곡은 산조의 빠른 끝부분이며, 북 없이 한국의 명주실 치터인 가야금 한 대만 연주한다. 연주는 활기찬 겹박자(자진모리처럼 한 박을 셋으로 나누는 박자) 위에서 손가락으로 빠르고 리듬감 있게 뜯고, 재빠른 Glissando 장식과 짧은 bend를 넣어 신명 나고 기교적으로 몰아친다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 140 BPM이다.",
-          "ref": {
-            "title": "가야금 산조 (성금연류)",
-            "by": "성금연"
-          }
+          "ref": { "title": "가야금 산조 (성금연류)", "by": "성금연" }
         },
         {
-          "title": "정악의 절제",
-          "goal": "큰 농현 없이 담담하게 흐르는 정악 가야금의 품위 있는 소리를 듣는다.",
-          "style": "Solo gayageum playing slow, dignified Korean court music, sparse plucks with restrained, subtle vibrato, long resonant pauses, calm and noble. Only one gayageum is playing. No other instruments. Natural room ambience, intimate recording. Instrumental, 42 BPM.",
-          "ko": "곡은 느리고 품위 있는 한국 궁중음악(정악)이며, 다른 악기 없이 가야금 한 대만 연주한다. 연주는 절제된 미묘한 vibrato를 건 드문드문한 뜯기와 길게 울리는 쉼으로 이루어지고, 차분하고 고상하게 흐른다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 42 BPM이다.",
-          "ref": {
-            "title": "영산회상 (靈山會相)",
-            "by": "정악 전통 (작자 미상)"
-          }
+          "test": "dynamics",
+          "title": "고요에서 절정으로, 다시 고요로",
+          "goal": "제4악장에서 뜯는 힘과 밀도가 커지고 선율 밖의 거친 음향까지 더해지며 셈여림이 절정에 이르렀다가, 제1악장의 고요한 선율이 여리게 되돌아올 때 소리의 크기와 결이 어떻게 바뀌는지 듣는다.",
+          "style": "Solo gayageum, Korean twelve-string silk zither, modern concert piece with an archaic, exotic modal color. It begins with soft, sparse plucks and gentle vibrato, then grows steadily louder and denser: harder finger attacks, snapped strings, rapid repeated notes and rough percussive noises build to a fierce fortissimo climax, then it falls back suddenly to the still opening melody, played pianissimo. Only one gayageum is playing. No janggu drum. Close-miked studio recording with a wide dynamic range. Instrumental, 84 BPM.",
+          "ko": "곡은 고풍스럽고 이국적인 선법 색채를 띤 현대 연주곡이며, 장구 없이 한국의 열두 줄 명주실 치터인 가야금 한 대만 연주한다. 연주는 여리고 드문드문한 뜯음과 부드러운 vibrato(농현)로 시작해 점점 크고 촘촘해지며, 더 센 손가락 어택, 줄을 튕겨 때리는 소리, 빠른 연타, 거친 타악적 잡음이 쌓여 격렬한 fortissimo 절정에 이른 뒤, 고요한 첫 선율로 갑자기 돌아가 pianissimo로 연주한다. 녹음은 셈여림 폭을 넓게 담은 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 84 BPM이다.",
+          "ref": { "title": "비단길 (絲綢之路, The Silk Road) — 제4악장과 제1악장 선율의 재현", "by": "황병기, 1977" }
         },
         {
-          "title": "아리랑 민요",
-          "goal": "익숙한 민요 선율에서 농현과 시김새가 어떻게 들어가는지 듣는다.",
-          "style": "Solo gayageum playing a Korean folk song in the style of Arirang, lilting triple meter, warm bare-finger plucks, wavering vibrato on long notes and gentle falling bends. Only one gayageum is playing. No vocals, no drums. Close-miked, dry studio recording. Instrumental, 84 BPM.",
-          "ko": "곡은 아리랑 풍의 한국 민요이며, 보컬과 북 없이 가야금 한 대만 연주한다. 연주는 출렁이는 세박자 위에서 맨손가락으로 따뜻하게 뜯고, 긴 음에 흔들리는 vibrato(농현)를 걸며 부드럽게 흘러내리는 bend를 넣는다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 84 BPM이다.",
-          "ref": {
-            "title": "아리랑",
-            "by": "한국 민요"
-          }
-        },
-        {
+          "test": "role",
           "title": "25현 현대 퓨전",
           "goal": "개량 가야금이 화음과 arpeggio로 현대 음악을 연주하는 방식을 듣는다.",
           "style": "Solo modern 25-string gayageum playing a contemporary fusion piece, flowing arpeggios and broken chords with a lyrical melody on top, occasional vibrato and glissandos, warm and intimate. Only one gayageum is playing. No piano, no strings. Clean studio recording. Instrumental, 76 BPM.",
@@ -2820,23 +2633,7 @@
         "tip": "바이올린은 몸통이 크고 지판이 있어 음정이 안정적이고 소리가 둥글고 풍부하며 깊은 저음까지 내려간다. 해금은 비음이 강하고 음정이 유동적이며, 바이올린 같은 깊은 저음이 없다."
       }
     ],
-    "references": [
-      {
-        "title": "해금산조 (지영희류)",
-        "by": "지영희 (Ji Yeong-hui)",
-        "why": "대표적인 해금산조 유파다. 느린 진양조부터 빠른 장단까지 농현·추성·퇴성이 모두 들어 있어 해금 표현의 교과서 역할을 한다."
-      },
-      {
-        "title": "해금산조 (한범수류)",
-        "by": "한범수 (Han Beom-su)",
-        "why": "지영희류와 다른 선율 구성과 시김새(음을 꾸미고 굴리는 국악의 장식 전반)를 비교하며, 같은 악기에서도 유파마다 표정이 달라지는 것을 들을 수 있다."
-      },
-      {
-        "title": "수제천 (壽齊天)",
-        "by": "궁중음악 (작자 미상)",
-        "why": "피리·대금·해금 등이 함께하는 정악 관악 합주로, 해금이 관악기처럼 긴 음을 지속하며 선율을 받쳐 주는 역할을 들을 수 있다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "haegeum",
       "descriptor": "raw, nasal Korean two-string fiddle tone with deep, wavering vibrato and expressive falling pitch bends",
@@ -2850,48 +2647,29 @@
         "daegeum"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "진양조 산조의 느린 시작",
-          "goal": "가장 느린 장단에서 농현·추성·퇴성이 한 음 한 음에 어떻게 실리는지 듣는다.",
-          "style": "Solo haegeum, Korean traditional two-string fiddle, playing the slow opening of a sanjo in a very slow, free rhythm. Deep, wide, wavering vibrato, notes pushed upward then falling away at phrase ends, raw nasal tone. Only one haegeum is playing. No janggu drum. Dry, close-miked studio recording. Instrumental, 40 BPM.",
-          "ko": "곡은 산조의 느린 첫 부분(진양조)이며, 장구 없이 한국 전통 두 줄 찰현악기인 해금 한 대만 연주한다. 연주는 깊고 넓게 흔드는 vibrato(농현), 악구 끝에서 밀어 올렸다가(추성) 흘려 떨어뜨리는(퇴성) 음, 거친 비음 섞인 음색을 쓰며 아주 느린 자유 리듬으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 40 BPM이다.",
-          "ref": {
-            "title": "해금 산조 (지영희류)",
-            "by": "지영희"
-          }
-        },
-        {
-          "title": "빠른 장단의 활",
-          "goal": "빠른 장단에서 해금이 리듬 악기처럼 활을 쓰는 방식을 듣는다.",
-          "style": "Solo haegeum, Korean traditional fiddle, playing a fast, energetic folk-style passage in a lively compound rhythm, crisp detached bowing, short slides and accents. Only one haegeum is playing. No drums, no other instruments. Dry studio recording. Instrumental, 130 BPM.",
-          "ko": "곡은 활기찬 겹박자 리듬의 빠르고 힘찬 민속풍 악절이며, 북을 비롯한 다른 악기 없이 한국 전통 찰현악기인 해금 한 대만 연주한다. 연주는 또렷하게 끊는 활, 짧은 slide, accent를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 130 BPM이다.",
-          "ref": {
-            "title": "해금 산조 (한범수류)",
-            "by": "한범수"
-          }
-        },
-        {
-          "title": "궁중 관악 합주 속 지속음",
-          "goal": "정악에서 해금이 관악기처럼 긴 음을 끌며 숨 쉬듯 흔드는 소리를 듣는다.",
-          "style": "Solo haegeum playing a stately Korean court music melody, extremely slow, long sustained notes with subtle, slow vibrato and gentle bends, solemn and meditative. Only one haegeum is playing. No winds, no percussion. Natural room ambience, intimate recording. Instrumental, 36 BPM.",
-          "ko": "곡은 장중한 한국 궁중음악 선율이며, 관악기와 타악기 없이 해금 한 대만 연주한다. 연주는 미묘하고 느린 vibrato와 부드러운 bend를 건 긴 지속음으로 이루어지고, 아주 느리게 엄숙하고 명상적으로 흐른다. 녹음은 자연스러운 방 울림이 있는 친밀한 녹음이고, 보컬 없는 연주곡의 템포는 36 BPM이다.",
-          "ref": {
-            "title": "수제천 (壽齊天)",
-            "by": "궁중음악 (작자 미상)"
-          }
-        },
-        {
+          "test": "timbre",
           "title": "현대 드라마 OST",
           "goal": "해금의 거친 비음이 현대적인 서정 선율에서 어떻게 들리는지 듣는다.",
           "style": "Solo haegeum playing a slow, heart-wrenching modern Korean drama theme, emotional lyrical melody, raw nasal tone, deep vibrato and falling bends at phrase endings. Only one haegeum is playing. No piano, no strings. Close-miked, dry studio recording. Instrumental, 70 BPM.",
           "ko": "곡은 가슴을 저미는 느린 현대 한국 드라마 테마이며, 피아노와 현악기 없이 해금 한 대만 연주한다. 연주는 감정적이고 서정적인 선율을 거친 비음 섞인 음색으로 노래하고, 깊은 vibrato와 악구 끝의 흘러내리는 bend를 쓴다. 녹음은 가까이 마이킹한 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 70 BPM이다."
         },
         {
-          "title": "꺾는 음과 퇴성 연구",
-          "goal": "계면조의 꺾는 음과 퇴성만 따로 떼어 집중해서 듣는다.",
-          "style": "Solo haegeum study of Korean ornaments: sorrowful melody in a Korean minor-like mode, notes pushed slightly up then abruptly breaking downward, long falling bends at every phrase end. Sparse, with silence between phrases. Only one haegeum is playing. Dry, close-miked studio recording. Instrumental, 54 BPM.",
-          "ko": "곡은 한국식 꾸밈음(시김새)을 탐구하는 연습곡이며, 해금 한 대만 연주한다. 연주는 한국의 단조 같은 선법(계면조)으로 슬픈 선율을 켜면서 음을 살짝 밀어 올렸다가 갑자기 아래로 꺾고, 악구 끝마다 길게 흘러내리는 bend(퇴성)를 넣으며, 악구 사이에 침묵을 두어 드문드문 이어 간다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 54 BPM이다."
+          "test": "articulation",
+          "title": "진양조 산조의 느린 시작",
+          "goal": "가장 느린 장단에서 농현·추성·퇴성이 한 음 한 음에 어떻게 실리는지 듣는다.",
+          "style": "Solo haegeum, Korean traditional two-string fiddle, playing the slow opening of a sanjo in a very slow, free rhythm. Deep, wide, wavering vibrato, notes pushed upward then falling away at phrase ends, raw nasal tone. Only one haegeum is playing. No janggu drum. Dry, close-miked studio recording. Instrumental, 40 BPM.",
+          "ko": "곡은 산조의 느린 첫 부분(진양조)이며, 장구 없이 한국 전통 두 줄 찰현악기인 해금 한 대만 연주한다. 연주는 깊고 넓게 흔드는 vibrato(농현), 악구 끝에서 밀어 올렸다가(추성) 흘려 떨어뜨리는(퇴성) 음, 거친 비음 섞인 음색을 쓰며 아주 느린 자유 리듬으로 흐른다. 녹음은 건조하게 가까이 마이킹한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 40 BPM이다.",
+          "ref": { "title": "해금 산조 (지영희류)", "by": "지영희" }
+        },
+        {
+          "test": "articulation",
+          "title": "빠른 장단의 활",
+          "goal": "빠른 장단에서 해금이 리듬 악기처럼 활을 쓰는 방식을 듣는다.",
+          "style": "Solo haegeum, Korean traditional fiddle, playing a fast, energetic folk-style passage in a lively compound rhythm, crisp detached bowing, short slides and accents. Only one haegeum is playing. No drums, no other instruments. Dry studio recording. Instrumental, 130 BPM.",
+          "ko": "곡은 활기찬 겹박자 리듬의 빠르고 힘찬 민속풍 악절이며, 북을 비롯한 다른 악기 없이 한국 전통 찰현악기인 해금 한 대만 연주한다. 연주는 또렷하게 끊는 활, 짧은 slide, accent를 쓴다. 녹음은 건조한 스튜디오 녹음이고, 보컬 없는 연주곡의 템포는 130 BPM이다.",
+          "ref": { "title": "해금 산조 (한범수류)", "by": "한범수" }
         }
       ]
     },

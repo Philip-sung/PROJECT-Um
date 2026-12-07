@@ -11,6 +11,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "scan:logic": "tsx scripts/scan-logic.ts",
     "validate": "tsx scripts/validate-catalog.ts",
+    "videos:pick": "tsx scripts/pick-videos.ts",
     "smoke": "tsx scripts/smoke.ts",
     "kube:secrets": "kubectl create secret generic um-env --from-env-file=.env.production --dry-run=client -o yaml | kubectl apply -f -",
     "kube:deploy:all": "pnpm run kube:secrets && kubectl apply -f k8s/ && kubectl rollout restart deployment um-deployment",

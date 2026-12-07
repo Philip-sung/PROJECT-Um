@@ -148,26 +148,7 @@
       }
     ],
     "references": [
-      {
-        "title": "The Stars and Stripes Forever",
-        "by": "John Philip Sousa",
-        "why": "마지막 트리오에서 피콜로가 밴드 전체 위로 화려한 obbligato를 연주한다. 피콜로가 합주를 뚫고 나오는 투사력의 교과서다."
-      },
-      {
-        "title": "Concerto in C major, RV 443",
-        "by": "Antonio Vivaldi",
-        "why": "원래 flautino(소프라니노 리코더로 추정되는 작은 피리)를 위한 협주곡이지만 오늘날 피콜로 협주곡으로 가장 많이 연주된다. 빠른 음계와 Trill로 피콜로의 민첩함을 들을 수 있다."
-      },
-      {
-        "title": "Symphony No. 5 in C minor, Op. 67 — IV. Allegro",
-        "by": "Ludwig van Beethoven",
-        "why": "교향곡에 피콜로를 본격적으로 들여온 초기 사례로, 피날레의 총주 위에서 피콜로가 반짝이며 정점을 만든다."
-      },
-      {
-        "title": "Boléro",
-        "by": "Maurice Ravel",
-        "why": "중간 변주에서 호른과 첼레스타가 연주하는 선율 위에 두 대의 피콜로가 서로 다른 조로 평행하게 겹친다. 피콜로가 배음처럼 녹아들어 새로운 음색을 만드는 효과를 들을 수 있다."
-      }
+      { "title": "Symphony No. 5 in C minor, Op. 67 — IV. Allegro", "by": "Ludwig van Beethoven", "why": "교향곡에 피콜로를 본격적으로 들여온 초기 사례로, 피날레의 총주 위에서 피콜로가 반짝이며 정점을 만든다.", "test": "role" }
     ],
     "suno": {
       "noun": "piccolo",
@@ -181,27 +162,9 @@
         "flute section"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "Sousa 행진곡 obbligato",
-          "goal": "행진곡에서 피콜로가 빠른 음형과 Trill로 선율을 장식하는 화려한 방식을 듣는다.",
-          "style": "Solo piccolo playing a brilliant march obbligato in the turn-of-the-century American patriotic style, fast runs, sparkling trills, crisp double tonguing and grace notes in the high register. Only one piccolo is playing. Dry, close-miked studio recording, no band, no drums. Instrumental, 120 BPM.",
-          "ko": "곡은 1900년 무렵 미국 애국풍 양식의 화려한 행진곡 obbligato(주선율을 꾸미며 따로 움직이는 성부)이고, 피콜로 한 대만 연주한다. 연주는 고음역에서 빠른 악구, 반짝이는 trill, 또렷한 double tonguing, 꾸밈음을 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 밴드와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
-          "ref": { "title": "The Stars and Stripes Forever (1896) — Trio, piccolo obbligato", "by": "John Philip Sousa" }
-        },
-        {
-          "title": "새소리 묘사",
-          "goal": "Trill·꾸밈음·Flutter-tongue으로 새소리를 그리는 피콜로의 묘사력을 듣는다.",
-          "style": "Solo piccolo imitating birdsong in a forest, quick chirps, fast trills, flutter-tongued calls and short playful leaps in the very high register. Only one piccolo is playing. Natural outdoor-like ambience, no other instruments. Instrumental, free tempo around 90 BPM.",
-          "ko": "곡은 숲속의 새소리를 흉내 내는 피콜로 독주이고, 피콜로 한 대만 연주한다. 연주는 아주 높은 음역에서 짧은 지저귐, 빠른 trill, flutter-tongue(혀를 굴려 소리를 떠는 주법)으로 내는 울음, 짧고 장난스러운 도약을 들려준다. 녹음은 야외 같은 자연스러운 울림을 살리고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 90 BPM 안팎에서 자유롭게 움직인다."
-        },
-        {
-          "title": "저음역의 여린 피리",
-          "goal": "잘 쓰이지 않는 저음역(D5–D6)의 숨소리 섞인 부드러운 음색을 집중적으로 듣는다.",
-          "style": "Solo piccolo playing a quiet, simple folk melody only in its lowest register, soft and breathy, hollow and gentle like a wooden pipe, no high notes. Only one piccolo is playing. Intimate, close-miked dry recording. Instrumental, 70 BPM.",
-          "ko": "곡은 조용하고 단순한 민요풍 피콜로 독주이고, 피콜로 한 대만 연주한다. 연주는 가장 낮은 음역에만 머물며 나무 피리처럼 여리고 숨결 섞인, 속이 빈 듯 부드러운 소리를 내고 고음은 쓰지 않는다. 녹음은 마이크를 가까이 댄 내밀하고 건조한 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 70 BPM 이다."
-        },
-        {
+          "test": "timbre",
           "title": "바로크 협주곡 passage",
           "goal": "Vivaldi 스타일의 빠른 음계와 arpeggio로 피콜로의 민첩함을 듣는다.",
           "style": "Solo piccolo baroque concerto passage in the early 18th-century Venetian style, rapid scales, sequences and arpeggios with bright articulation and trills at cadences, unaccompanied. Only one piccolo is playing. Clean chamber recording, no strings, no harpsichord. Instrumental, 112 BPM.",
@@ -209,10 +172,41 @@
           "ref": { "title": "Concerto in C major for flautino, RV 443", "by": "Antonio Vivaldi" }
         },
         {
+          "test": "register",
+          "title": "저음역의 여린 피리",
+          "goal": "잘 쓰이지 않는 저음역(D5–D6)의 숨소리 섞인 부드러운 음색을 집중적으로 듣는다.",
+          "style": "Solo piccolo playing a quiet, simple folk melody only in its lowest register, soft and breathy, hollow and gentle like a wooden pipe, no high notes. Only one piccolo is playing. Intimate, close-miked dry recording. Instrumental, 70 BPM.",
+          "ko": "곡은 조용하고 단순한 민요풍 피콜로 독주이고, 피콜로 한 대만 연주한다. 연주는 가장 낮은 음역에만 머물며 나무 피리처럼 여리고 숨결 섞인, 속이 빈 듯 부드러운 소리를 내고 고음은 쓰지 않는다. 녹음은 마이크를 가까이 댄 내밀하고 건조한 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 70 BPM 이다."
+        },
+        {
+          "test": "articulation",
+          "title": "새소리 묘사",
+          "goal": "Trill·꾸밈음·Flutter-tongue으로 새소리를 그리는 피콜로의 묘사력을 듣는다.",
+          "style": "Solo piccolo imitating birdsong in a forest, quick chirps, fast trills, flutter-tongued calls and short playful leaps in the very high register. Only one piccolo is playing. Natural outdoor-like ambience, no other instruments. Instrumental, free tempo around 90 BPM.",
+          "ko": "곡은 숲속의 새소리를 흉내 내는 피콜로 독주이고, 피콜로 한 대만 연주한다. 연주는 아주 높은 음역에서 짧은 지저귐, 빠른 trill, flutter-tongue(혀를 굴려 소리를 떠는 주법)으로 내는 울음, 짧고 장난스러운 도약을 들려준다. 녹음은 야외 같은 자연스러운 울림을 살리고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 90 BPM 안팎에서 자유롭게 움직인다."
+        },
+        {
+          "test": "articulation",
           "title": "Flutter-tongue과 최고음 비명",
           "goal": "현대음악과 영화음악에서 쓰는 Flutter-tongue과 최고음의 날카로운 효과를 듣는다.",
           "style": "Solo piccolo tense film cue, shrill flutter-tongued high notes, sudden piercing accents, fast chromatic flurries and sharp staccato bursts, nervous and agitated. Only one piccolo is playing. Dry, close-miked recording, no orchestra. Instrumental, 100 BPM.",
           "ko": "곡은 긴장감 있는 영화음악풍 피콜로 독주 큐(cue)이고, 피콜로 한 대만 연주한다. 연주는 flutter-tongue으로 떠는 날카로운 고음, 갑자기 찌르는 악센트, 빠른 반음계 소용돌이, 날카롭게 터지는 staccato를 들려주며 신경질적이고 불안하다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "행진 선율 위의 긴 crescendo",
+          "goal": "4악장 중반 터키풍 행진곡(Alla marcia)에서 피콜로가 되풀이되는 행진 선율을 길게 crescendo하며, 가볍고 반짝이던 여린 소리가 합주 위로 날카롭게 뚫고 나오는 소리로 바뀌는 과정을 들어 본다.",
+          "style": "Solo piccolo playing a long, repetitive military march tune in the early-19th-century Turkish-band style, beginning pianissimo in the middle register, light, airy and slightly breathy, then a single long crescendo as the tune climbs, the tone growing brighter and harder until it becomes piercing and shrill at fortissimo in the high register, with crisp accents on the downbeats. Only one piccolo is playing. Dry, close-miked studio recording, no band, no drums. Instrumental, 84 BPM.",
+          "ko": "곡은 19세기 초 터키 군악대 양식의 길고 되풀이되는 군대 행진 선율이고, 피콜로 한 대만 연주한다. 연주는 중음역에서 가볍고 공기가 섞인 듯 살짝 숨소리가 나는 pianissimo로 시작해, 선율이 올라갈수록 하나의 긴 crescendo로 키우며 음색이 점점 밝고 단단해지다가 고음역의 fortissimo에서 귀를 찌르는 날카로운 소리가 되고, 강박마다 또렷한 악센트를 넣는다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 밴드와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 84 BPM 이다.",
+          "ref": { "title": "Symphony No. 9 in D minor, Op. 125 — IV. Allegro assai vivace (alla marcia)", "by": "Ludwig van Beethoven" }
+        },
+        {
+          "test": "role",
+          "title": "Sousa 행진곡 obbligato",
+          "goal": "행진곡에서 피콜로가 빠른 음형과 Trill로 선율을 장식하는 화려한 방식을 듣는다.",
+          "style": "Solo piccolo playing a brilliant march obbligato in the turn-of-the-century American patriotic style, fast runs, sparkling trills, crisp double tonguing and grace notes in the high register. Only one piccolo is playing. Dry, close-miked studio recording, no band, no drums. Instrumental, 120 BPM.",
+          "ko": "곡은 1900년 무렵 미국 애국풍 양식의 화려한 행진곡 obbligato(주선율을 꾸미며 따로 움직이는 성부)이고, 피콜로 한 대만 연주한다. 연주는 고음역에서 빠른 악구, 반짝이는 trill, 또렷한 double tonguing, 꾸밈음을 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 밴드와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "The Stars and Stripes Forever (1896) — Trio, piccolo obbligato", "by": "John Philip Sousa" }
         }
       ]
     },
@@ -395,26 +389,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Prélude à l'après-midi d'un faune",
-        "by": "Claude Debussy",
-        "why": "첫머리의 플루트 독주가 C#5에서 반음계로 내려갔다 올라오며 중저음역의 관능적이고 몽롱한 음색을 보여 준다."
-      },
-      {
-        "title": "Syrinx",
-        "by": "Claude Debussy",
-        "why": "무반주 플루트 독주곡이다. 저음역의 어두운 숨결부터 고음의 밝은 소리까지 플루트 한 대의 음색 변화를 온전히 들을 수 있다."
-      },
-      {
-        "title": "Partita in A minor for solo flute, BWV 1013",
-        "by": "Johann Sebastian Bach",
-        "why": "쉼 없이 이어지는 무반주 선율 속에서 플루트 혼자 큰 도약으로 화성을 암시하는 방식을 들을 수 있다."
-      },
-      {
-        "title": "Bourée (album Stand Up, 1969)",
-        "by": "Jethro Tull",
-        "why": "Bach의 류트 모음곡 선율을 재즈와 록으로 편곡한 곡이다. Ian Anderson의 숨소리 섞인 어택과 자유로운 즉흥이 클래식과 전혀 다른 플루트 음색을 들려준다."
-      }
+      { "title": "Prélude à l'après-midi d'un faune", "by": "Claude Debussy", "why": "첫머리의 플루트 독주가 C#5에서 반음계로 내려갔다 올라오며 중저음역의 관능적이고 몽롱한 음색을 보여 준다.", "test": "register" }
     ],
     "suno": {
       "noun": "flute",
@@ -428,21 +403,9 @@
         "orchestra"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "저음역의 숨결",
-          "goal": "C4–G4 저음역의 어둡고 숨결 섞인 음색을 집중적으로 듣는다.",
-          "style": "Solo flute nocturne played almost entirely in the lowest register, dark, breathy and sensual, slow chromatic lines in the early 20th-century French Impressionist style, soft dynamics. Only one flute is playing. Intimate, close-miked dry recording, no harp, no strings. Instrumental, 58 BPM.",
-          "ko": "곡은 거의 가장 낮은 음역에서만 연주하는 플루트 독주 야상곡(nocturne)이고, 플루트 한 대만 연주한다. 연주는 어둡고 숨결 섞인 관능적인 음색으로 20세기 초 프랑스 인상주의 양식의 느린 반음계 선율을 여린 셈여림으로 그린다. 녹음은 마이크를 가까이 댄 내밀하고 건조한 녹음이고 하프와 현악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 58 BPM 이다.",
-          "ref": { "title": "Syrinx (La flûte de Pan), L. 129", "by": "Claude Debussy" }
-        },
-        {
-          "title": "재즈 플루트 즉흥",
-          "goal": "Pitch bend, 숨소리 섞인 어택, 스윙 리듬으로 재즈 플루트의 표현을 듣는다.",
-          "style": "Solo jazz flute improvisation, swinging eighth notes, bluesy pitch bends, breathy accents and occasional flutter-tongue growls, cool and playful. Only one flute is playing. Dry studio recording, no rhythm section, no bass, no drums. Instrumental, 120 BPM swing.",
-          "ko": "곡은 재즈 플루트 독주 즉흥연주이고, 플루트 한 대만 연주한다. 연주는 스윙하는 8분음표, 블루스풍 pitch bend, 숨결 섞인 악센트, 이따금 flutter-tongue으로 으르렁거리는 소리를 들려주며 쿨하고 장난스럽다. 녹음은 건조한 스튜디오 녹음이고 리듬 섹션·베이스·드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 스윙이다."
-        },
-        {
+          "test": "articulation",
           "title": "현대음악 확장 주법",
           "goal": "Flutter-tongue, Air tone, Harmonics, key click 같은 확장 주법을 한 곡 안에서 듣는다.",
           "style": "Solo flute contemporary classical piece exploring extended techniques: flutter-tongue, airy breath tones, glassy harmonics, percussive key clicks and sudden silences, free and atmospheric. Only one flute is playing. Close-miked, dry recording. Instrumental, slow free tempo around 60 BPM.",
@@ -450,13 +413,7 @@
           "ref": { "title": "Density 21.5 (1936)", "by": "Edgard Varèse" }
         },
         {
-          "title": "바로크 무반주 파르티타",
-          "goal": "쉼 없는 16분음표와 Double Tonguing으로 플루트의 민첩함을 듣는다.",
-          "style": "Unaccompanied solo flute baroque partita movement in the early 18th-century German style, continuous sixteenth notes, wide leaps implying harmony, crisp articulation and clean double tonguing. Only one flute is playing. Warm chamber room sound, no harpsichord. Instrumental, 96 BPM.",
-          "ko": "곡은 18세기 초 독일 양식의 무반주 플루트 독주 파르티타(partita) 악장이고, 플루트 한 대만 연주한다. 연주는 쉼 없는 16분음표, 화성을 암시하는 넓은 도약, 또렷한 아티큘레이션, 깔끔한 double tonguing을 들려준다. 녹음은 따뜻한 실내악 방 울림을 살리고 하프시코드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다.",
-          "ref": { "title": "Partita in A minor for solo flute, BWV 1013 — I. Allemande", "by": "J. S. Bach" }
-        },
-        {
+          "test": "dynamics",
           "title": "영화음악 서정 선율",
           "goal": "따뜻한 Vibrato와 긴 호흡으로 플루트가 노래하는 감성적 음색을 듣는다.",
           "style": "Solo flute cinematic love theme, long expressive legato phrases climbing into the bright upper register, warm vibrato, gentle swells and soft endings. Only one flute is playing. Clean studio recording with light natural ambience, no orchestra. Instrumental, 72 BPM.",
@@ -655,28 +612,7 @@
         "tip": "셰나이도 겹리드 악기지만 관 끝이 나팔처럼 벌어지고 음과 음 사이를 미끄러지듯 잇는 장식이 많으며, 음색이 더 거칠고 쩌렁쩌렁하다. 오보에는 반음계를 고르게 오르내리고 음과 음이 또렷하게 분리된다."
       }
     ],
-    "references": [
-      {
-        "title": "Gabriel's Oboe (The Mission, 1986)",
-        "by": "Ennio Morricone",
-        "why": "영화 'The Mission'의 주제 선율이다. 오보에가 중음역에서 노래하는 서정적인 독주의 대표작이다."
-      },
-      {
-        "title": "Oboe Concerto in C major, K. 314",
-        "by": "Wolfgang Amadeus Mozart",
-        "why": "빠른 음계와 Trill, 맑은 중고음역으로 오보에의 민첩함과 우아함을 함께 들을 수 있다."
-      },
-      {
-        "title": "Swan Lake, Op. 20 — Act II, Scene",
-        "by": "Pyotr Ilyich Tchaikovsky",
-        "why": "백조의 주제를 오보에가 하프와 현악 tremolo 위에서 연주한다. 오보에의 애절한 음색이 극적인 장면을 이끄는 방식을 들을 수 있다."
-      },
-      {
-        "title": "Peter and the Wolf, Op. 67",
-        "by": "Sergei Prokofiev",
-        "why": "오리 역할을 오보에가 맡는다. 뒤뚱거리는 듯한 선율과 애처로운 음색이 오보에의 성격을 그대로 보여 준다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "oboe",
       "descriptor": "focused, nasal double-reed tone, sweet and plaintive with a clear reedy core",
@@ -689,14 +625,23 @@
         "harp"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "목가적 독주",
           "goal": "오보에 하면 떠오르는 전원 풍경의 단순하고 소박한 선율을 듣는다.",
           "style": "Solo oboe pastoral melody, a simple, rustic shepherd's tune evoking dawn over green hills, gentle legato, light ornaments, sweet nasal tone in the middle register. Only one oboe is playing. Natural room recording, no strings, no harp. Instrumental, 72 BPM.",
           "ko": "곡은 오보에 독주로 부르는 목가풍 선율이고, 오보에 한 대만 연주한다. 선율은 푸른 언덕 위의 새벽을 떠올리게 하는 단순하고 소박한 목동의 노래이고, 부드러운 legato와 가벼운 꾸밈음, 중음역의 달콤한 비음 섞인 음색으로 흘러간다. 녹음은 자연스러운 방 울림을 살린 녹음이고 현악기와 하프는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다."
         },
         {
+          "test": "register",
+          "title": "저음역의 투박한 성격",
+          "goal": "잘 쓰지 않는 Bb3–E4 저음역의 굵고 꽥꽥거리는 음색을 집중적으로 듣는다.",
+          "style": "Solo oboe character piece played mostly in its lowest register, gruff, honky and comic, heavy staccato notes and clumsy leaps, like a waddling duck. Only one oboe is playing. Dry, close-miked studio recording. Instrumental, 100 BPM.",
+          "ko": "곡은 주로 가장 낮은 음역에서 연주하는 오보에 독주 성격 소품(character piece)이고, 오보에 한 대만 연주한다. 연주는 퉁명스럽고 꽥꽥거리는 우스꽝스러운 음색에 무거운 staccato와 서툰 도약을 섞어, 뒤뚱거리며 걷는 오리처럼 들리게 한다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다."
+        },
+        {
+          "test": "articulation",
           "title": "바로크 협주곡 장식",
           "goal": "앞꾸밈음, 모르덴트, Trill로 꾸민 바로크 독주로 오보에의 우아함을 듣는다.",
           "style": "Solo oboe baroque concerto movement in the early 18th-century Venetian style, an ornate slow aria with appoggiaturas, mordents and cadential trills, then a lively fast passage. Only one oboe is playing. Warm chamber recording, no strings, no harpsichord. Instrumental, 66 BPM.",
@@ -704,23 +649,12 @@
           "ref": { "title": "Oboe Concerto in D minor — II. Adagio", "by": "Alessandro Marcello" }
         },
         {
-          "title": "저음역의 투박한 성격",
-          "goal": "잘 쓰지 않는 Bb3–E4 저음역의 굵고 꽥꽥거리는 음색을 집중적으로 듣는다.",
-          "style": "Solo oboe character piece played mostly in its lowest register, gruff, honky and comic, heavy staccato notes and clumsy leaps, like a waddling duck. Only one oboe is playing. Dry, close-miked studio recording. Instrumental, 100 BPM.",
-          "ko": "곡은 주로 가장 낮은 음역에서 연주하는 오보에 독주 성격 소품(character piece)이고, 오보에 한 대만 연주한다. 연주는 퉁명스럽고 꽥꽥거리는 우스꽝스러운 음색에 무거운 staccato와 서툰 도약을 섞어, 뒤뚱거리며 걷는 오리처럼 들리게 한다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다."
-        },
-        {
+          "test": "dynamics",
           "title": "영화음악 애가",
           "goal": "깊은 Vibrato와 긴 호흡으로 오보에의 애절함을 극대화한 서정 선율을 듣는다.",
           "style": "Solo oboe cinematic lament, slow and deeply emotional, long legato phrases with expressive vibrato, gentle swells and soft, aching high notes. Only one oboe is playing. Clean studio recording with light natural reverb, no orchestra. Instrumental, 60 BPM.",
           "ko": "곡은 영화음악풍 오보에 독주 애가이고, 오보에 한 대만 연주한다. 연주는 느리고 깊은 감정을 담아, 표현적인 vibrato를 건 긴 legato 악구와 부드럽게 부풀어 오르는 셈여림, 여리고 애달픈 고음을 들려준다. 녹음은 가벼운 자연 잔향이 있는 깨끗한 스튜디오 녹음이고 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
           "ref": { "title": "Gabriel's Oboe (The Mission, 1986)", "by": "Ennio Morricone" }
-        },
-        {
-          "title": "현대음악 확장 주법",
-          "goal": "Multiphonics, Flutter-tongue, 입술로 음정을 끌어내리는 bend로 오보에의 낯선 음색을 듣는다.",
-          "style": "Solo oboe contemporary classical study with extended techniques: rough multiphonics, flutter-tongued notes, lip bends, sudden sharp accents and long silences. Only one oboe is playing. Close-miked, dry recording, no other instruments. Instrumental, slow free tempo around 60 BPM.",
-          "ko": "곡은 확장 주법을 쓰는 현대 클래식 오보에 독주 연습곡(study)이고, 오보에 한 대만 연주한다. 연주는 거친 multiphonics(한 번에 여러 음을 내는 주법), flutter-tongue으로 떠는 음, 입술로 음정을 구부리는 bend, 갑작스럽고 날카로운 악센트, 긴 침묵을 들려준다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 안팎에서 느리고 자유롭게 움직인다."
         }
       ]
     },
@@ -886,28 +820,7 @@
         "tip": "음형이 E3 아래로 내려가면 잉글리시 호른은 불가능하므로 바순이다. 두 악기가 겹치는 G3–D4 구간에서 바순은 소리가 더 건조하고 리드의 떨림이 거칠며, 잉글리시 호른은 비음이 섞여 더 노래하듯 들린다."
       }
     ],
-    "references": [
-      {
-        "title": "Symphony No. 9 'From the New World', Op. 95 — II. Largo",
-        "by": "Antonín Dvořák",
-        "why": "관악기들의 느린 화음이 문을 연 뒤에 잉글리시 호른이 향수 어린 주제를 노래한다. 이 악기의 음색을 가장 많은 사람이 기억하는 장면이다."
-      },
-      {
-        "title": "The Swan of Tuonela (Lemminkäinen Suite, Op. 22)",
-        "by": "Jean Sibelius",
-        "why": "죽음의 강을 떠도는 백조를 잉글리시 호른 독주가 그린다. 어둡고 신비로운 중저음역의 교과서다."
-      },
-      {
-        "title": "Symphonie fantastique, Op. 14 — III. Scène aux champs",
-        "by": "Hector Berlioz",
-        "why": "무대 위의 잉글리시 호른과 무대 밖의 오보에가 목동의 피리처럼 멀리서 주고받는다. 두 겹리드 악기의 음색 차이와 거리감을 함께 들을 수 있다."
-      },
-      {
-        "title": "Tristan und Isolde — Act III, shepherd's tune ('alte Weise')",
-        "by": "Richard Wagner",
-        "why": "3막에서 목동이 부는 쓸쓸한 옛 노래를 잉글리시 호른이 반주 없이 길게 연주한다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "English horn",
       "descriptor": "dark, veiled cor anglais double-reed tone, round and melancholic with a soft nasal color",
@@ -920,22 +833,9 @@
         "orchestra"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "New World Largo 스타일",
-          "goal": "향수 어린 느린 독주로 잉글리시 호른의 가장 대표적인 음색을 듣는다.",
-          "style": "Solo English horn (cor anglais) playing a slow, nostalgic, hymn-like melody in the style of a late-Romantic symphonic largo, pentatonic and folk-like, long legato phrases, warm and veiled tone, soft dynamics. Only one English horn is playing. Natural concert hall ambience, no strings, no brass. Instrumental, 52 BPM.",
-          "ko": "곡은 후기 낭만주의 교향곡의 largo(아주 느린 악장) 양식으로 부르는, 느리고 향수 어린 찬송가풍 잉글리시 호른(cor anglais) 독주 선율이고, 잉글리시 호른 한 대만 연주한다. 선율은 5음 음계의 민요풍이며 긴 legato 악구, 따뜻하고 베일에 싸인 음색, 여린 셈여림으로 흘러간다. 녹음은 자연스러운 콘서트홀 울림을 살리고 현악기와 금관은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 52 BPM 이다.",
-          "ref": { "title": "Symphony No. 9 in E minor 'From the New World', Op. 95 — II. Largo", "by": "Antonín Dvořák" }
-        },
-        {
-          "title": "목동의 부름",
-          "goal": "자유 리듬의 쓸쓸한 선율로 멀리서 들려오는 듯한 거리감을 듣는다.",
-          "style": "Solo English horn (cor anglais) shepherd's call, free and unmeasured, a lonely melody rising and falling with long pauses, distant and mournful, gentle grace notes. Only one English horn is playing. Spacious natural reverb, no other instruments. Instrumental, free slow tempo around 50 BPM.",
-          "ko": "곡은 잉글리시 호른(cor anglais) 독주로 부르는 목동의 부름이고, 잉글리시 호른 한 대만 연주한다. 선율은 박자에 매이지 않고 자유롭게 오르내리며 긴 쉼을 두는 외로운 노래로, 아득하고 구슬프며 부드러운 꾸밈음을 곁들인다. 녹음은 공간감 있는 자연 잔향을 살리고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 50 BPM 안팎에서 느리고 자유롭게 움직인다.",
-          "ref": { "title": "Tristan und Isolde, Act III — shepherd's tune (alte Weise)", "by": "Richard Wagner" }
-        },
-        {
+          "test": "register",
           "title": "저음역의 그늘",
           "goal": "E3–A3 저음역의 어둡고 굵은 겹리드 음색을 집중적으로 듣는다.",
           "style": "Solo English horn (cor anglais) dark nocturne played mostly in its lowest register, brooding and mysterious, slow phrases with a thick, shadowy reed tone. Only one English horn is playing. Dry, close-miked recording. Instrumental, 56 BPM.",
@@ -943,10 +843,19 @@
           "ref": { "title": "Lemminkäinen Suite, Op. 22 — The Swan of Tuonela", "by": "Jean Sibelius" }
         },
         {
+          "test": "articulation",
           "title": "민요풍 춤곡",
           "goal": "Portato와 꾸밈음으로 잉글리시 호른이 소박한 민요 선율을 말하듯 노래하는 방식을 듣는다.",
           "style": "Solo English horn (cor anglais) rustic folk dance tune, modal melody with portato articulation, quick grace notes and gentle accents, earthy and wistful. Only one English horn is playing. Warm room recording, no accompaniment. Instrumental, 96 BPM.",
           "ko": "곡은 잉글리시 호른(cor anglais) 독주로 연주하는 소박한 민속 춤곡이고, 잉글리시 호른 한 대만 연주한다. 선율은 선법(mode) 위에서 portato(음을 살짝 떼면서 하나씩 부드럽게 누르는 아티큘레이션)로 이어지고, 빠른 꾸밈음과 부드러운 악센트로 흙내음 나면서도 아련한 성격을 띤다. 녹음은 따뜻한 방 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "목동의 부름",
+          "goal": "자유 리듬의 쓸쓸한 선율로 멀리서 들려오는 듯한 거리감을 듣는다.",
+          "style": "Solo English horn (cor anglais) shepherd's call, free and unmeasured, a lonely melody rising and falling with long pauses, distant and mournful, gentle grace notes. Only one English horn is playing. Spacious natural reverb, no other instruments. Instrumental, free slow tempo around 50 BPM.",
+          "ko": "곡은 잉글리시 호른(cor anglais) 독주로 부르는 목동의 부름이고, 잉글리시 호른 한 대만 연주한다. 선율은 박자에 매이지 않고 자유롭게 오르내리며 긴 쉼을 두는 외로운 노래로, 아득하고 구슬프며 부드러운 꾸밈음을 곁들인다. 녹음은 공간감 있는 자연 잔향을 살리고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 50 BPM 안팎에서 느리고 자유롭게 움직인다.",
+          "ref": { "title": "Tristan und Isolde, Act III — shepherd's tune (alte Weise)", "by": "Richard Wagner" }
         }
       ]
     },
@@ -1131,28 +1040,7 @@
         "tip": "오보에는 모든 음역에서 비음이 뚜렷하고 어택이 날카롭다. 클라리넷은 비음이 없고, 저음역이 오보에보다 훨씬 낮고(D3까지) 어둡다."
       }
     ],
-    "references": [
-      {
-        "title": "Rhapsody in Blue",
-        "by": "George Gershwin",
-        "why": "첫머리에서 클라리넷이 낮은 Trill에서 시작해 높은 음까지 미끄러져 올라가는 Glissando가 이 악기의 상징이 되었다."
-      },
-      {
-        "title": "Clarinet Concerto in A major, K. 622",
-        "by": "Wolfgang Amadeus Mozart",
-        "why": "A 클라리넷(원래는 음역이 더 낮은 basset clarinet)을 위한 협주곡이다. 2악장 Adagio에서 chalumeau의 어두운 음색과 clarion의 맑은 음색을 한 선율 안에서 오가는 방식을 들을 수 있다."
-      },
-      {
-        "title": "Sing, Sing, Sing (1937)",
-        "by": "Benny Goodman and His Orchestra (composed by Louis Prima)",
-        "why": "스윙 시대 클라리넷 리드의 대표 녹음이다. altissimo 고음과 빠른 즉흥 독주를 들을 수 있다."
-      },
-      {
-        "title": "Peter and the Wolf, Op. 67",
-        "by": "Sergei Prokofiev",
-        "why": "고양이 역할을 클라리넷이 맡는다. 낮은 음역에서 살금살금 걷는 듯한 가벼운 Staccato가 클라리넷의 민첩함을 보여 준다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "clarinet",
       "descriptor": "warm, woody clarinet tone, hollow and dark in the low register and clear and singing in the middle",
@@ -1165,40 +1053,22 @@
         "upright bass"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "chalumeau 저음의 어둠",
-          "goal": "클라리넷만의 속이 빈 듯한 저음 음색과 무에서 피어나는 여린 소리를 집중적으로 듣는다.",
-          "style": "Solo clarinet nocturne played almost entirely in the low chalumeau register, dark, hollow and velvety, slow phrases that emerge from silence and fade to nothing. Only one clarinet is playing. Intimate, close-miked dry recording, no piano, no strings. Instrumental, 60 BPM.",
-          "ko": "곡은 거의 낮은 chalumeau(샬뤼모) 음역에서만 연주하는 클라리넷 독주 야상곡(nocturne)이고, 클라리넷 한 대만 연주한다. 연주는 어둡고 속이 빈 듯한 벨벳 같은 음색으로, 침묵에서 피어나 완전히 사라질 때까지 잦아드는 느린 악구를 이어 간다. 녹음은 마이크를 가까이 댄 내밀하고 건조한 녹음이고 피아노와 현악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
-          "ref": { "title": "Quatuor pour la fin du temps — III. Abîme des oiseaux", "by": "Olivier Messiaen" }
-        },
-        {
-          "title": "스윙 시대 리드",
-          "goal": "Glissando, bend, altissimo 고음으로 스윙 재즈 클라리넷의 화려함을 듣는다.",
-          "style": "Solo clarinet hot swing improvisation in the virtuosic style of the mid-1930s, fast bluesy runs, rising glissandos, wailing altissimo high notes and swinging eighth notes. Only one clarinet is playing. Dry studio recording, no big band, no rhythm section, no drums. Instrumental, 160 BPM swing.",
-          "ko": "곡은 1930년대 중반의 기교적인 양식으로 연주하는 클라리넷 독주 핫 스윙 즉흥연주이고, 클라리넷 한 대만 연주한다. 연주는 빠른 블루스풍 악구, 솟아오르는 glissando, 울부짖는 altissimo(최고음역) 고음, 스윙하는 8분음표를 들려준다. 녹음은 건조한 스튜디오 녹음이고 빅밴드·리듬 섹션·드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 160 BPM 스윙이다.",
-          "ref": { "title": "Sing, Sing, Sing (1937)", "by": "Benny Goodman" }
-        },
-        {
-          "title": "클레즈머 흐느낌",
-          "goal": "흐느끼고 웃는 듯한 장식음(krekhts)과 bend로 클레즈머 클라리넷의 감정 표현을 듣는다.",
-          "style": "Solo clarinet klezmer doina, free and rubato, crying sobbing ornaments, bent notes, quick slides and laughing trills, then a lively freylekhs dance section. Only one clarinet is playing. Warm, natural room recording, no accordion, no violin. Instrumental, free tempo then 130 BPM.",
-          "ko": "곡은 클레즈머 doina(자유 리듬의 즉흥 애가)를 부르는 클라리넷 독주이고, 클라리넷 한 대만 연주한다. 연주는 rubato로 자유롭게 흐르며 울고 흐느끼는 장식음, 구부린 음, 빠른 미끄러짐, 웃음 같은 trill을 들려준 뒤 활기찬 freylekhs(클레즈머 원무곡) 춤곡 부분으로 넘어간다. 녹음은 따뜻하고 자연스러운 방 녹음이고 아코디언과 바이올린은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 처음에 자유롭다가 130 BPM 으로 바뀐다."
-        },
-        {
-          "title": "Mozart 스타일 Adagio",
-          "goal": "곧은 음(straight tone)과 넓은 셈여림으로 클래식 클라리넷의 순수한 서정성을 듣는다.",
-          "style": "Solo clarinet classical adagio in the late 18th-century Viennese style, pure straight tone without vibrato, long legato lines moving between the dark low register and the clear upper register, delicate pianissimo endings. Only one clarinet is playing. Clean concert hall recording, no orchestra. Instrumental, 56 BPM.",
-          "ko": "곡은 18세기 후반 빈 양식의 고전주의 클라리넷 독주 adagio이고, 클라리넷 한 대만 연주한다. 연주는 vibrato 없는 순수한 곧은 음(straight tone)으로 어두운 저음역과 맑은 고음역 사이를 오가는 긴 legato 선율을 잇고, 섬세한 pianissimo로 끝을 맺는다. 녹음은 깨끗한 콘서트홀 녹음이고 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 56 BPM 이다.",
-          "ref": { "title": "Clarinet Concerto in A major, K. 622 — II. Adagio", "by": "W. A. Mozart" }
-        },
-        {
+          "test": "register",
           "title": "음역 넘나들기",
           "goal": "chalumeau에서 altissimo까지 넓게 도약하며 음역마다 달라지는 음색을 한 번에 듣는다.",
           "style": "Solo clarinet virtuoso study with wide leaps and fast arpeggios sweeping from the dark low chalumeau register through the clear clarion to bright altissimo, a rising glissando at the climax. Only one clarinet is playing. Dry, close-miked studio recording. Instrumental, 108 BPM.",
           "ko": "곡은 클라리넷 독주를 위한 비르투오소 연습곡(study)이고, 클라리넷 한 대만 연주한다. 연주는 넓은 도약과 빠른 아르페지오로 어두운 chalumeau 저음역에서 맑은 clarion 음역을 거쳐 밝은 altissimo까지 휩쓸어 오르고, 클라이맥스에서 상행 glissando를 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 108 BPM 이다.",
           "ref": { "title": "Rhapsody in Blue (1924) — opening clarinet glissando", "by": "George Gershwin" }
+        },
+        {
+          "test": "articulation",
+          "title": "스윙 시대 리드",
+          "goal": "Glissando, bend, altissimo 고음으로 스윙 재즈 클라리넷의 화려함을 듣는다.",
+          "style": "Solo clarinet hot swing improvisation in the virtuosic style of the mid-1930s, fast bluesy runs, rising glissandos, wailing altissimo high notes and swinging eighth notes. Only one clarinet is playing. Dry studio recording, no big band, no rhythm section, no drums. Instrumental, 160 BPM swing.",
+          "ko": "곡은 1930년대 중반의 기교적인 양식으로 연주하는 클라리넷 독주 핫 스윙 즉흥연주이고, 클라리넷 한 대만 연주한다. 연주는 빠른 블루스풍 악구, 솟아오르는 glissando, 울부짖는 altissimo(최고음역) 고음, 스윙하는 8분음표를 들려준다. 녹음은 건조한 스튜디오 녹음이고 빅밴드·리듬 섹션·드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 160 BPM 스윙이다.",
+          "ref": { "title": "Sing, Sing, Sing (1937)", "by": "Benny Goodman" }
         }
       ]
     },
@@ -1368,28 +1238,7 @@
         "tip": "바리톤 색소폰은 금속 원뿔형 관이라 훨씬 크고 밝으며 쩌렁쩌렁하다. 바순은 같은 음역에서 더 작고 건조하며 나무 결 같은 음색이다. 재즈나 펑크 맥락이면 대개 바리톤 색소폰이다."
       }
     ],
-    "references": [
-      {
-        "title": "The Rite of Spring — Introduction",
-        "by": "Igor Stravinsky",
-        "why": "첫머리에서 바순이 음역의 꼭대기 근처(C5)로 독주를 시작한다. 바순의 고음이 얼마나 낯설고 가냘프게 들리는지 보여 주는 대표 사례다."
-      },
-      {
-        "title": "The Sorcerer's Apprentice (L'apprenti sorcier)",
-        "by": "Paul Dukas",
-        "why": "물을 길어 나르는 빗자루의 주제를 바순들이 Staccato로 연주한다. 바순의 익살스러운 성격의 교과서다."
-      },
-      {
-        "title": "Peter and the Wolf, Op. 67",
-        "by": "Sergei Prokofiev",
-        "why": "할아버지 역할을 바순이 맡는다. 투덜거리는 듯한 저음 선율이 바순의 성격을 그대로 보여 준다."
-      },
-      {
-        "title": "Bassoon Concerto in B-flat major, K. 191",
-        "by": "Wolfgang Amadeus Mozart",
-        "why": "빠른 도약과 노래하는 중음역을 함께 담은 바순 협주곡의 대표작이다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "bassoon",
       "descriptor": "woody, reedy bassoon tone, warm and dry in the middle, buzzy and heavy in the low register",
@@ -1402,22 +1251,9 @@
         "tuba"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "익살스러운 캐릭터",
-          "goal": "저음 Staccato와 큰 도약으로 바순의 익살스러운 성격을 듣는다.",
-          "style": "Solo bassoon comic scherzo, bouncy low staccato notes, wide clumsy leaps and sudden accents, like a cartoon character sneaking and stumbling, playful and dry. Only one bassoon is playing. Dry, close-miked studio recording, no orchestra. Instrumental, 116 BPM.",
-          "ko": "곡은 익살스러운 바순 독주 스케르초(scherzo)이고, 바순 한 대만 연주한다. 연주는 통통 튀는 낮은 staccato, 서툴게 넓은 도약, 갑작스러운 악센트로 만화 캐릭터가 살금살금 걷다 비틀거리는 모습을 그리며 장난스럽고 건조하다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 116 BPM 이다.",
-          "ref": { "title": "L'apprenti sorcier (The Sorcerer's Apprentice)", "by": "Paul Dukas" }
-        },
-        {
-          "title": "Rite of Spring식 고음",
-          "goal": "바순 최고음역의 낯설고 가냘픈 음색을 집중적으로 듣는다.",
-          "style": "Solo bassoon playing a slow, eerie folk-like melody very high in its register, thin, strained and haunting, free rubato, in the spirit of the opening of an early 20th-century Russian primitivist ballet. Only one bassoon is playing. Natural hall ambience, no other instruments. Instrumental, free slow tempo around 50 BPM.",
-          "ko": "곡은 20세기 초 러시아 원시주의 발레의 도입부를 떠올리게 하는 바순 독주이고, 바순 한 대만 연주한다. 연주는 악기 음역의 아주 높은 곳에서 느리고 으스스한 민요풍 선율을 자유로운 rubato로 부르며, 가늘고 쥐어짜는 듯한 음색이 귓가에 맴돈다. 녹음은 자연스러운 홀 울림을 살리고 다른 악기는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 50 BPM 안팎에서 느리고 자유롭게 움직인다.",
-          "ref": { "title": "The Rite of Spring — Introduction", "by": "Igor Stravinsky" }
-        },
-        {
+          "test": "timbre",
           "title": "서정적 테너 선율",
           "goal": "중음역에서 노래하는 따뜻하고 애수 어린 바순을 듣는다.",
           "style": "Solo bassoon lyrical romance, a warm, melancholic melody in the tenor register, long legato phrases with gentle vibrato and soft dynamics. Only one bassoon is playing. Clean, warm chamber recording, no piano. Instrumental, 63 BPM.",
@@ -1425,12 +1261,15 @@
           "ref": { "title": "Romance for Bassoon and Orchestra, Op. 62", "by": "Edward Elgar" }
         },
         {
-          "title": "바로크 베이스 선율",
-          "goal": "음계와 arpeggio로 화성을 받치는 바순의 기본 역할을 혼자 듣는다.",
-          "style": "Solo bassoon baroque sonata movement, a running bass line of steady eighth and sixteenth notes, arpeggios and scales outlining the harmony, crisp articulation. Only one bassoon is playing. Warm chamber room sound, no harpsichord, no cello. Instrumental, 100 BPM.",
-          "ko": "곡은 바로크 소나타 악장이고, 바순 한 대만 연주한다. 연주는 고른 8분음표와 16분음표로 달려가는 베이스 선율을 잇고, 아르페지오와 음계로 화성의 윤곽을 그리며 아티큘레이션을 또렷하게 끊는다. 녹음은 따뜻한 실내악 방 울림을 살리고 하프시코드와 첼로는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 100 BPM 이다."
+          "test": "articulation",
+          "title": "익살스러운 캐릭터",
+          "goal": "저음 Staccato와 큰 도약으로 바순의 익살스러운 성격을 듣는다.",
+          "style": "Solo bassoon comic scherzo, bouncy low staccato notes, wide clumsy leaps and sudden accents, like a cartoon character sneaking and stumbling, playful and dry. Only one bassoon is playing. Dry, close-miked studio recording, no orchestra. Instrumental, 116 BPM.",
+          "ko": "곡은 익살스러운 바순 독주 스케르초(scherzo)이고, 바순 한 대만 연주한다. 연주는 통통 튀는 낮은 staccato, 서툴게 넓은 도약, 갑작스러운 악센트로 만화 캐릭터가 살금살금 걷다 비틀거리는 모습을 그리며 장난스럽고 건조하다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 오케스트라는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 116 BPM 이다.",
+          "ref": { "title": "L'apprenti sorcier (The Sorcerer's Apprentice)", "by": "Paul Dukas" }
         },
         {
+          "test": "articulation",
           "title": "저음역 확장 주법",
           "goal": "Flutter-tongue과 Multiphonics로 바순 저음의 거칠고 기이한 소리를 듣는다.",
           "style": "Solo bassoon contemporary piece with growling low flutter-tongue, rough multiphonics, sudden accents and long dark held notes, ominous and strange. Only one bassoon is playing. Close-miked, dry recording. Instrumental, slow free tempo around 60 BPM.",
@@ -1635,28 +1474,7 @@
         "tip": "클라리넷은 원통형 관이라 소리가 더 가늘고 둥글며 저음에서 속이 빈 듯하다. 알토 색소폰은 짝수 배음까지 풍부해서 더 크고 밝으며, 음정을 휘게 하는 Scoop와 bend가 훨씬 자연스럽다."
       }
     ],
-    "references": [
-      {
-        "title": "Take Five (album Time Out, 1959)",
-        "by": "The Dave Brubeck Quartet (Paul Desmond, alto sax)",
-        "why": "Paul Desmond의 부드럽고 건조한 쿨 재즈 알토 음색을 대표하는 녹음이다. 5/4박자 위에서 과장 없는 담백한 선율을 들을 수 있다."
-      },
-      {
-        "title": "Ornithology",
-        "by": "Charlie Parker",
-        "why": "비밥 알토의 교과서다. 빠른 음표 라인과 반음계 경과음, 날카로운 어택을 들을 수 있다."
-      },
-      {
-        "title": "Concerto in E-flat major for alto saxophone and string orchestra, Op. 109",
-        "by": "Alexander Glazunov",
-        "why": "클래식 색소폰의 둥글고 고른 음색과 일정한 Vibrato를 들을 수 있는 협주곡이다. 재즈 알토와 같은 악기가 얼마나 다르게 들리는지 비교하기 좋다."
-      },
-      {
-        "title": "Pictures at an Exhibition — The Old Castle (orchestrated by Maurice Ravel)",
-        "by": "Modest Mussorgsky / Maurice Ravel",
-        "why": "Ravel이 오케스트라 편곡에서 알토 색소폰에게 쓸쓸한 중세풍 독주를 맡겼다. 오케스트라 안의 색소폰 음색을 들을 수 있다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "alto saxophone",
       "descriptor": "bright, vocal alto saxophone tone, agile and expressive with a singing edge",
@@ -1671,15 +1489,9 @@
         "brass section"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "비밥 즉흥",
-          "goal": "빠른 음표 라인과 반음계 경과음으로 비밥 알토의 민첩함을 듣는다.",
-          "style": "Solo alto saxophone bebop improvisation in the blues-rooted mid-1940s style, fast eighth-note lines, chromatic passing tones, sharp accents and ghosted notes, swinging hard. Only one alto saxophone is playing. Dry, close-miked studio recording, no piano, no bass, no drums. Instrumental, 200 BPM swing.",
-          "ko": "곡은 블루스에 뿌리를 둔 1940년대 중반 양식의 알토 색소폰 독주 비밥 즉흥연주이고, 알토 색소폰 한 대만 연주한다. 연주는 빠른 8분음표 라인, 반음계 경과음, 날카로운 악센트, 소리를 죽인 ghost note를 섞으며 거세게 스윙한다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 피아노·베이스·드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 200 BPM 스윙이다.",
-          "ref": { "title": "Ko-Ko (1945)", "by": "Charlie Parker" }
-        },
-        {
+          "test": "timbre",
           "title": "쿨 재즈 발라드",
           "goal": "Subtone과 느린 Vibrato로 알토의 부드럽고 담백한 음색을 듣는다.",
           "style": "Solo alto saxophone cool jazz ballad in the late-1950s West Coast style, soft dry airy tone, gentle subtone in the low register, long phrases with a slow vibrato at the ends of notes. Only one alto saxophone is playing. Intimate, close-miked recording, no rhythm section. Instrumental, 66 BPM.",
@@ -1687,23 +1499,42 @@
           "ref": { "title": "Take Five (album Time Out, 1959)", "by": "Paul Desmond (The Dave Brubeck Quartet)" }
         },
         {
-          "title": "80년대 팝 hook",
-          "goal": "밝고 톡 쏘는 팝 색소폰 음색과 Scoop, Fall, altissimo 고음을 듣는다.",
-          "style": "Solo alto saxophone 1980s pop and smooth jazz hook, bright edgy tone, bluesy scoops and falls, a soaring altissimo climax, catchy and emotional. Only one alto saxophone is playing. Polished studio recording with light reverb, no drums. Instrumental, 96 BPM.",
-          "ko": "곡은 1980년대 팝·스무스 재즈풍 알토 색소폰 독주 hook(귀에 꽂히는 짧은 선율)이고, 알토 색소폰 한 대만 연주한다. 연주는 밝고 날이 선 음색에 블루스풍 scoop(음을 아래에서 끌어올리기)과 fall(음 끝을 떨어뜨리기)을 섞고, 높이 솟는 altissimo 클라이맥스로 귀에 쏙 들어오는 감정적인 흐름을 만든다. 녹음은 가벼운 잔향을 더한 매끈한 스튜디오 녹음이고 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다."
+          "test": "timbre",
+          "title": "클래식 색소폰",
+          "goal": "클래식 마우스피스의 둥글고 고른 음색과 일정한 Vibrato를 재즈 음색과 비교한다.",
+          "style": "Solo alto saxophone classical concert piece in the French style, round, sweet and homogeneous tone, steady even vibrato, elegant legato lines and light staccato runs. Only one alto saxophone is playing. Concert hall recording, no orchestra, no piano. Instrumental, 84 BPM.",
+          "ko": "곡은 프랑스 양식의 클래식 알토 색소폰 독주 연주회용 작품이고, 알토 색소폰 한 대만 연주한다. 연주는 둥글고 달콤하며 고른 음색에 일정하고 균일한 vibrato를 걸고, 우아한 legato 선율과 가벼운 staccato 악구를 들려준다. 녹음은 콘서트홀 녹음이고 오케스트라와 피아노는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 84 BPM 이다.",
+          "ref": { "title": "Alto Saxophone Concerto in E-flat major, Op. 109", "by": "Alexander Glazunov" }
         },
         {
+          "test": "register",
+          "title": "서정 선율에서 altissimo까지",
+          "goal": "2악장 Larghetto의 서정 선율이 높은 음역으로 솟구치며 부드럽던 소리가 가늘고 밝게 바뀌는 과정과, 곡 곳곳에서 altissimo(보통 음역 위의 최고음)까지 올라갈 때 소리가 얼마나 날카롭고 투명해지는지 들어 본다.",
+          "style": "Solo alto saxophone in a 1930s French neoclassical chamber concerto style, a slow lyrical song that begins low and dark, warm and covered in the bottom notes, then soars step by step through the singing middle into the bright upper register and finally into thin, piercing altissimo peaks held long enough to hear the change of color, then a short virtuosic cadenza. Only one alto saxophone is playing. Dry, close-miked concert recording, no accompaniment. Instrumental, 60 BPM.",
+          "ko": "곡은 1930년대 프랑스 신고전주의 실내 협주곡 양식의 알토 색소폰 독주이고, 알토 색소폰 한 대만 연주한다. 연주는 느리고 서정적인 노래를 맨 아래 음역에서 어둡고 따뜻하게 감싼 소리로 시작해, 노래하는 중음역을 지나 밝은 고음역으로 한 단계씩 솟아오르고, 마지막에는 가늘고 날카로운 altissimo 꼭대기 음을 음색 변화가 들릴 만큼 길게 끈 뒤 짧고 화려한 cadenza를 붙인다. 녹음은 마이크를 가까이 댄 건조한 연주회 녹음이고 반주는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
+          "ref": { "title": "Concertino da camera — II. Larghetto – Animato molto", "by": "Jacques Ibert" }
+        },
+        {
+          "test": "articulation",
           "title": "R&B Growl과 블루스",
           "goal": "Growl, bend, Fall로 알토 색소폰의 거칠고 끈적한 블루스 표현을 듣는다.",
           "style": "Solo alto saxophone slow blues, gritty growled notes, bending scoops, long falls, wailing high notes and raw emotional phrasing in the style of R&B saxophone. Only one alto saxophone is playing. Dry, close-miked studio recording, no band. Instrumental, 70 BPM, 12/8 feel.",
           "ko": "곡은 알토 색소폰 독주 슬로 블루스이고, 알토 색소폰 한 대만 연주한다. 연주는 R&B 색소폰 양식으로 거칠게 growl을 섞은 음, 구부려 끌어올리는 scoop, 길게 떨어뜨리는 fall, 울부짖는 고음, 날것의 감정이 담긴 프레이징을 들려준다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 밴드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 12/8 박자 느낌의 70 BPM 이다."
         },
         {
-          "title": "클래식 색소폰",
-          "goal": "클래식 마우스피스의 둥글고 고른 음색과 일정한 Vibrato를 재즈 음색과 비교한다.",
-          "style": "Solo alto saxophone classical concert piece in the French style, round, sweet and homogeneous tone, steady even vibrato, elegant legato lines and light staccato runs. Only one alto saxophone is playing. Concert hall recording, no orchestra, no piano. Instrumental, 84 BPM.",
-          "ko": "곡은 프랑스 양식의 클래식 알토 색소폰 독주 연주회용 작품이고, 알토 색소폰 한 대만 연주한다. 연주는 둥글고 달콤하며 고른 음색에 일정하고 균일한 vibrato를 걸고, 우아한 legato 선율과 가벼운 staccato 악구를 들려준다. 녹음은 콘서트홀 녹음이고 오케스트라와 피아노는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 84 BPM 이다.",
-          "ref": { "title": "Alto Saxophone Concerto in E-flat major, Op. 109", "by": "Alexander Glazunov" }
+          "test": "dynamics",
+          "title": "부풀었다 잦아드는 발라드",
+          "goal": "긴 음마다 여리게 시작해 부풀었다가 잦아드는 셈여림과 음 사이를 미끄러지는 portamento로 알토가 사람 목소리처럼 노래하는 방식을 듣는다.",
+          "style": "Solo alto saxophone slow spiritual jazz ballad in the 1940s big-band style, a hymn-like melody sung through the horn, each long note swelling from a whisper to a full round tone and fading back, smooth portamento slides between notes, vibrato that widens as the sound grows. Only one alto saxophone is playing. Warm, close-miked studio recording, no band. Instrumental, 60 BPM.",
+          "ko": "곡은 1940년대 빅밴드 양식의 알토 색소폰 독주 느린 영가풍 재즈 발라드이고, 알토 색소폰 한 대만 연주한다. 연주는 찬송가 같은 선율을 악기로 노래하듯 부르며, 긴 음마다 속삭이듯 여린 소리에서 둥글고 꽉 찬 소리로 부풀었다가 다시 잦아들고, 음과 음 사이를 매끄러운 portamento로 미끄러지며, 소리가 커질수록 vibrato가 넓어진다. 녹음은 마이크를 가까이 댄 따뜻한 스튜디오 녹음이고 밴드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
+          "ref": { "title": "Come Sunday (from Black, Brown and Beige, 1943)", "by": "Duke Ellington and His Orchestra (Johnny Hodges, alto sax)" }
+        },
+        {
+          "test": "role",
+          "title": "80년대 팝 hook",
+          "goal": "밝고 톡 쏘는 팝 색소폰 음색과 Scoop, Fall, altissimo 고음을 듣는다.",
+          "style": "Solo alto saxophone 1980s pop and smooth jazz hook, bright edgy tone, bluesy scoops and falls, a soaring altissimo climax, catchy and emotional. Only one alto saxophone is playing. Polished studio recording with light reverb, no drums. Instrumental, 96 BPM.",
+          "ko": "곡은 1980년대 팝·스무스 재즈풍 알토 색소폰 독주 hook(귀에 꽂히는 짧은 선율)이고, 알토 색소폰 한 대만 연주한다. 연주는 밝고 날이 선 음색에 블루스풍 scoop(음을 아래에서 끌어올리기)과 fall(음 끝을 떨어뜨리기)을 섞고, 높이 솟는 altissimo 클라이맥스로 귀에 쏙 들어오는 감정적인 흐름을 만든다. 녹음은 가벼운 잔향을 더한 매끈한 스튜디오 녹음이고 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다."
         }
       ]
     },
@@ -1911,26 +1742,8 @@
       }
     ],
     "references": [
-      {
-        "title": "Body and Soul (1939)",
-        "by": "Coleman Hawkins",
-        "why": "재즈 테너 발라드의 기준이 된 녹음이다. 넓은 Vibrato와 굵고 따뜻한 음색으로 선율을 즉흥적으로 풀어 간다."
-      },
-      {
-        "title": "Giant Steps",
-        "by": "John Coltrane",
-        "why": "빠른 화성 진행 위를 쉼 없이 질주하는 음표 라인으로 테너의 민첩함과 강렬한 음색을 보여 준다."
-      },
-      {
-        "title": "The Girl from Ipanema (album Getz/Gilberto, 1964)",
-        "by": "Stan Getz & João Gilberto",
-        "why": "노래 뒤에 이어지는 Stan Getz의 독주에서 가볍고 숨결 섞인 부드러운 테너 음색을 들을 수 있다."
-      },
-      {
-        "title": "Jungleland",
-        "by": "Bruce Springsteen (Clarence Clemons, tenor sax)",
-        "why": "Clarence Clemons의 긴 테너 독주가 록 음악 속 색소폰의 서사적이고 울부짖는 음색을 보여 준다."
-      }
+      { "title": "Body and Soul (1939)", "by": "Coleman Hawkins", "why": "재즈 테너 발라드의 기준이 된 녹음이다. 넓은 Vibrato와 굵고 따뜻한 음색으로 선율을 즉흥적으로 풀어 간다.", "test": "dynamics" },
+      { "title": "Jungleland", "by": "Bruce Springsteen (Clarence Clemons, tenor sax)", "why": "Clarence Clemons의 긴 테너 독주가 록 음악 속 색소폰의 서사적이고 울부짖는 음색을 보여 준다.", "test": "role" }
     ],
     "suno": {
       "noun": "tenor saxophone",
@@ -1946,8 +1759,9 @@
         "brass section"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "스윙 시대 발라드",
           "goal": "넓은 Vibrato와 Subtone으로 스윙 시대 테너의 따뜻하고 관능적인 음색을 듣는다.",
           "style": "Solo tenor saxophone swing-era ballad in the rhapsodic late-1930s and 1940s style, big warm husky tone, breathy subtone, wide vibrato at the end of long notes, tender rubato phrasing. Only one tenor saxophone is playing. Intimate, close-miked dry recording, no piano, no bass, no drums. Instrumental, 60 BPM.",
@@ -1955,19 +1769,7 @@
           "ref": { "title": "Coleman Hawkins Encounters Ben Webster (album, recorded 1957)", "by": "Coleman Hawkins & Ben Webster" }
         },
         {
-          "title": "Coltrane식 질주",
-          "goal": "쉼 없는 arpeggio 질주(sheets of sound)와 강렬한 음색을 듣는다.",
-          "style": "Solo tenor saxophone modern jazz improvisation in the late-1950s sheets-of-sound style, relentless fast runs and arpeggios, intense searching tone, rising into altissimo cries. Only one tenor saxophone is playing. Dry studio recording, no rhythm section. Instrumental, 220 BPM.",
-          "ko": "곡은 1950년대 후반 sheets of sound(음을 빽빽한 막처럼 쏟아 내는 주법) 양식의 테너 색소폰 독주 모던 재즈 즉흥연주이고, 테너 색소폰 한 대만 연주한다. 연주는 쉼 없는 빠른 악구와 아르페지오, 무언가를 찾아 헤매는 듯한 강렬한 음색으로 치달아 altissimo의 외침까지 솟아오른다. 녹음은 건조한 스튜디오 녹음이고 리듬 섹션은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 220 BPM 이다.",
-          "ref": { "title": "Giant Steps (album Giant Steps, 1960)", "by": "John Coltrane" }
-        },
-        {
-          "title": "로큰롤 honk",
-          "goal": "honk, Growl, 비명 같은 고음으로 1950년대 R&B 테너의 거친 음색을 듣는다.",
-          "style": "Solo tenor saxophone 1950s rock and roll and R&B showcase, honking repeated low notes, raspy growls, screaming high notes and wild energy. Only one tenor saxophone is playing. Raw, dry studio recording, no band, no drums, no guitar. Instrumental, 150 BPM.",
-          "ko": "곡은 1950년대 로큰롤과 R&B 양식으로 기량을 뽐내는 테너 색소폰 독주이고, 테너 색소폰 한 대만 연주한다. 연주는 꽥꽥대며 되풀이하는 낮은 honk, 쉰 소리의 growl, 비명 같은 고음으로 거친 에너지를 쏟아 낸다. 녹음은 날것 그대로의 건조한 스튜디오 녹음이고 밴드·드럼·기타는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 150 BPM 이다."
-        },
-        {
+          "test": "timbre",
           "title": "보사노바 Subtone",
           "goal": "Stan Getz식의 가볍고 숨결 섞인 부드러운 테너 음색을 듣는다.",
           "style": "Solo tenor saxophone bossa nova melody in the early-1960s jazz-samba style, light, airy and cool tone, soft subtone, relaxed laid-back phrasing with little vibrato. Only one tenor saxophone is playing. Warm, close-miked recording, no guitar, no percussion. Instrumental, 130 BPM.",
@@ -1975,6 +1777,22 @@
           "ref": { "title": "The Girl from Ipanema (album Getz/Gilberto, 1964)", "by": "Stan Getz & João Gilberto" }
         },
         {
+          "test": "register",
+          "title": "로큰롤 honk",
+          "goal": "honk, Growl, 비명 같은 고음으로 1950년대 R&B 테너의 거친 음색을 듣는다.",
+          "style": "Solo tenor saxophone 1950s rock and roll and R&B showcase, honking repeated low notes, raspy growls, screaming high notes and wild energy. Only one tenor saxophone is playing. Raw, dry studio recording, no band, no drums, no guitar. Instrumental, 150 BPM.",
+          "ko": "곡은 1950년대 로큰롤과 R&B 양식으로 기량을 뽐내는 테너 색소폰 독주이고, 테너 색소폰 한 대만 연주한다. 연주는 꽥꽥대며 되풀이하는 낮은 honk, 쉰 소리의 growl, 비명 같은 고음으로 거친 에너지를 쏟아 낸다. 녹음은 날것 그대로의 건조한 스튜디오 녹음이고 밴드·드럼·기타는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 150 BPM 이다."
+        },
+        {
+          "test": "articulation",
+          "title": "Coltrane식 질주",
+          "goal": "쉼 없는 arpeggio 질주(sheets of sound)와 강렬한 음색을 듣는다.",
+          "style": "Solo tenor saxophone modern jazz improvisation in the late-1950s sheets-of-sound style, relentless fast runs and arpeggios, intense searching tone, rising into altissimo cries. Only one tenor saxophone is playing. Dry studio recording, no rhythm section. Instrumental, 220 BPM.",
+          "ko": "곡은 1950년대 후반 sheets of sound(음을 빽빽한 막처럼 쏟아 내는 주법) 양식의 테너 색소폰 독주 모던 재즈 즉흥연주이고, 테너 색소폰 한 대만 연주한다. 연주는 쉼 없는 빠른 악구와 아르페지오, 무언가를 찾아 헤매는 듯한 강렬한 음색으로 치달아 altissimo의 외침까지 솟아오른다. 녹음은 건조한 스튜디오 녹음이고 리듬 섹션은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 220 BPM 이다.",
+          "ref": { "title": "Giant Steps (album Giant Steps, 1960)", "by": "John Coltrane" }
+        },
+        {
+          "test": "role",
           "title": "소울 혼 riff",
           "goal": "펑크와 소울 혼 섹션에서 테너가 찍는 짧고 단단한 riff를 혼자 듣는다.",
           "style": "Solo tenor saxophone funk and soul riffs, tight syncopated staccato stabs, punchy marcato hits, short falls and doits between phrases. Only one tenor saxophone is playing. Dry, punchy studio recording, no horn section, no bass, no drums. Instrumental, 104 BPM.",
@@ -2166,23 +1984,7 @@
         "tip": "트롬본은 입술 진동이라 어택이 둥글고 음이 넓게 퍼지며 슬라이드로 음을 잇는다. 바리톤 색소폰은 리드의 거친 buzzing이 섞이고 빠른 음형이 훨씬 민첩하다."
       }
     ],
-    "references": [
-      {
-        "title": "Line for Lyons",
-        "by": "Gerry Mulligan Quartet (with Chet Baker)",
-        "why": "Gerry Mulligan의 가볍고 부드러운 바리톤이 트럼펫과 대위법적으로 얽힌다. 바리톤이 무거운 저음 악기만이 아니라 유연한 선율 악기라는 것을 보여 준다."
-      },
-      {
-        "title": "What Is Hip?",
-        "by": "Tower of Power",
-        "why": "Stephen 'Doc' Kupka의 바리톤이 펑크 혼 섹션의 바닥에서 리듬을 단단히 찍는 방식을 들을 수 있다."
-      },
-      {
-        "title": "Moanin' (album Blues & Roots, 1959)",
-        "by": "Charles Mingus (Pepper Adams, baritone sax)",
-        "why": "곡의 첫머리를 Pepper Adams의 바리톤 riff가 혼자 연다. 거칠고 묵직한 블루스 바리톤 음색의 대표 장면이다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "baritone saxophone",
       "descriptor": "deep, thick baritone saxophone tone, punchy and growling in the low register and warm in the middle",
@@ -2197,8 +1999,40 @@
         "tuba"
       ],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "가스펠 블루스 riff",
+          "goal": "Mingus 'Moanin''처럼 무겁고 끈적한 블루스 riff를 듣는다.",
+          "style": "Solo baritone saxophone heavy gospel-blues riff in the late-1950s hard-bop style, gritty low call-and-response phrases, bluesy bends, growls and falls. Only one baritone saxophone is playing. Raw, dry studio recording, no band. Instrumental, 92 BPM.",
+          "ko": "곡은 1950년대 후반 하드 밥 양식으로 무거운 가스펠 블루스 리프를 부는 바리톤 색소폰 독주이고, 바리톤 색소폰 한 대만 연주한다. 연주는 거친 저음으로 부르고 답하는 악구에 블루스풍 bend, growl, fall을 섞는다. 녹음은 날것 그대로의 건조한 스튜디오 녹음이고 밴드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 92 BPM 이다.",
+          "ref": { "title": "Moanin' (album Blues & Roots, 1959)", "by": "Charles Mingus (Pepper Adams, baritone sax)" }
+        },
+        {
+          "test": "register",
+          "title": "최저음 굉음",
+          "goal": "C2–F2 최저음의 거대하고 거친 소리와 Slap tongue 어택을 집중적으로 듣는다.",
+          "style": "Solo baritone saxophone exploring its very lowest notes, huge honking low tones, raspy growls and slap-tongued attacks, heavy and menacing. Only one baritone saxophone is playing. Close-miked, dry studio recording. Instrumental, 80 BPM.",
+          "ko": "곡은 악기의 가장 낮은 음들을 탐구하는 바리톤 색소폰 독주이고, 바리톤 색소폰 한 대만 연주한다. 연주는 거대하게 꽥꽥대는 저음, 쉰 소리의 growl, slap tongue(혀로 리드를 쳐 내는 어택)으로 무겁고 위협적인 소리를 낸다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 80 BPM 이다."
+        },
+        {
+          "test": "articulation",
+          "title": "끊기지 않고 노래하는 legato",
+          "goal": "Harry Carney가 풍부하고 따뜻한 음으로 선율을 끊김 없이 이어 부르는 legato와, 곡 끝에서 순환호흡으로 1분 넘게 숨을 끊지 않고 끄는 마지막 음을 들어 본다.",
+          "style": "Solo baritone saxophone ballad in the 1930s big-band jazz style, a lush, slow melody sung in a smooth, unbroken legato, rich, warm and full-bodied tone, gentle vibrato, phrases connected without gaps, ending on one very long sustained final note held without a breath through circular breathing. Only one baritone saxophone is playing. Warm, close-miked concert recording, no band, no piano. Instrumental, 60 BPM.",
+          "ko": "곡은 1930년대 빅밴드 재즈 양식의 바리톤 색소폰 독주 발라드이고, 바리톤 색소폰 한 대만 연주한다. 연주는 풍성하고 느린 선율을 매끄럽고 끊김 없는 legato로 노래하며, 음색은 풍부하고 따뜻하고 꽉 차 있고, 은은한 vibrato를 걸고 악구 사이를 틈 없이 잇는다. 마지막은 순환호흡으로 숨을 끊지 않고 아주 길게 끄는 음 하나로 끝낸다. 녹음은 마이크를 가까이 댄 따뜻한 연주회 녹음이고 밴드와 피아노는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
+          "ref": { "title": "Sophisticated Lady (Harry Carney feature)", "by": "Duke Ellington and His Orchestra (Harry Carney, baritone sax)" }
+        },
+        {
+          "test": "dynamics",
+          "title": "숨결 같은 여림과 거친 포효",
+          "goal": "Serge Chaloff의 발라드 독주가 숨결이 섞인 섬세한 여린 대목과 금관처럼 쩌렁쩌렁하고 거친 큰 소리를 오가며, 세게 불 때 저음에 거친 배음과 '부르르' 하는 진동이 섞이는 변화를 들어 본다.",
+          "style": "Solo baritone saxophone ballad improvisation in the mid-1950s bebop style, a slow, emotional solo that alternates delicate, breathy subtone phrases whispered softly in the low register with sudden swells into loud, brassy, gruff outbursts full of rough overtones and buzzing low growl, crescendos and diminuendos inside single phrases, vibrato widening as it gets louder. Only one baritone saxophone is playing. Dry, close-miked studio recording, no piano, no bass, no drums. Instrumental, 66 BPM.",
+          "ko": "곡은 1950년대 중반 비밥 양식의 바리톤 색소폰 독주 발라드 즉흥연주이고, 바리톤 색소폰 한 대만 연주한다. 연주는 느리고 감정이 짙은 솔로로, 낮은 음역에서 숨결이 섞인 섬세한 subtone 악구를 속삭이듯 여리게 부르다가 거친 배음과 '부르르' 하는 낮은 진동이 가득한 크고 금관 같은 거친 외침으로 갑자기 부풀기를 오가며, 한 악구 안에서도 crescendo와 diminuendo를 걸고 소리가 커질수록 vibrato를 넓힌다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고 피아노·베이스·드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 66 BPM 이다.",
+          "ref": { "title": "Body and Soul (Boston Blow-Up!, 1955)", "by": "Serge Chaloff" }
+        },
+        {
+          "test": "role",
           "title": "펑크 베이스 riff",
           "goal": "짧고 펀치감 있는 저음 riff로 바리톤이 리듬 악기처럼 쓰이는 방식을 듣는다.",
           "style": "Solo baritone saxophone funk riff in the 1970s Oakland soul-funk style, tight syncopated low staccato notes, punchy accents and short growls, locked into a groove. Only one baritone saxophone is playing. Dry, punchy studio recording, no bass guitar, no drums, no horn section. Instrumental, 104 BPM.",
@@ -2206,24 +2040,12 @@
           "ref": { "title": "What Is Hip? (1973)", "by": "Tower of Power" }
         },
         {
+          "test": "role",
           "title": "쿨 재즈 선율 독주",
           "goal": "Gerry Mulligan식의 부드럽고 유연한 바리톤 선율을 듣는다.",
           "style": "Solo baritone saxophone cool jazz melody and improvisation in the early-1950s West Coast style, light warm tone, relaxed swinging lines, gentle subtone and a soft vibrato. Only one baritone saxophone is playing. Intimate, close-miked dry recording, no piano, no bass. Instrumental, 120 BPM swing.",
           "ko": "곡은 1950년대 초 웨스트 코스트 양식의 바리톤 색소폰 독주 쿨 재즈 선율과 즉흥연주이고, 바리톤 색소폰 한 대만 연주한다. 연주는 가볍고 따뜻한 음색으로 느긋하게 스윙하는 라인을 잇고, 은은한 subtone과 부드러운 vibrato를 곁들인다. 녹음은 마이크를 가까이 댄 내밀하고 건조한 녹음이고 피아노와 베이스는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 120 BPM 스윙이다.",
           "ref": { "title": "Line for Lyons", "by": "Gerry Mulligan Quartet (with Chet Baker)" }
-        },
-        {
-          "title": "최저음 굉음",
-          "goal": "C2–F2 최저음의 거대하고 거친 소리와 Slap tongue 어택을 집중적으로 듣는다.",
-          "style": "Solo baritone saxophone exploring its very lowest notes, huge honking low tones, raspy growls and slap-tongued attacks, heavy and menacing. Only one baritone saxophone is playing. Close-miked, dry studio recording. Instrumental, 80 BPM.",
-          "ko": "곡은 악기의 가장 낮은 음들을 탐구하는 바리톤 색소폰 독주이고, 바리톤 색소폰 한 대만 연주한다. 연주는 거대하게 꽥꽥대는 저음, 쉰 소리의 growl, slap tongue(혀로 리드를 쳐 내는 어택)으로 무겁고 위협적인 소리를 낸다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이고, 곡은 보컬 없는 연주곡으로 템포는 80 BPM 이다."
-        },
-        {
-          "title": "가스펠 블루스 riff",
-          "goal": "Mingus 'Moanin''처럼 무겁고 끈적한 블루스 riff를 듣는다.",
-          "style": "Solo baritone saxophone heavy gospel-blues riff in the late-1950s hard-bop style, gritty low call-and-response phrases, bluesy bends, growls and falls. Only one baritone saxophone is playing. Raw, dry studio recording, no band. Instrumental, 92 BPM.",
-          "ko": "곡은 1950년대 후반 하드 밥 양식으로 무거운 가스펠 블루스 리프를 부는 바리톤 색소폰 독주이고, 바리톤 색소폰 한 대만 연주한다. 연주는 거친 저음으로 부르고 답하는 악구에 블루스풍 bend, growl, fall을 섞는다. 녹음은 날것 그대로의 건조한 스튜디오 녹음이고 밴드는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 92 BPM 이다.",
-          "ref": { "title": "Moanin' (album Blues & Roots, 1959)", "by": "Charles Mingus (Pepper Adams, baritone sax)" }
         }
       ]
     },

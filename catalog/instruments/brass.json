@@ -171,12 +171,7 @@
         "tip": "Bb3–F4가 겹치는 구간에서 트롬본은 그 음이 자기 고음역이라 팽팽하고 밝게 힘이 들어가고, 트럼펫은 같은 음이 저음역이라 둥글고 여유 있게 들린다. 음과 음 사이가 연속적으로 미끄러지면 슬라이드를 쓰는 트롬본이다."
       }
     ],
-    "references": [
-      { "title": "Trumpet Concerto in E-flat major, Hob. VIIe:1", "by": "Joseph Haydn", "why": "클래식 트럼펫의 밝고 단정한 음색과 빠른 텅잉 패시지를 교과서처럼 들을 수 있다." },
-      { "title": "West End Blues", "by": "Louis Armstrong and His Hot Five", "why": "첫머리의 무반주 카덴차 하나에 재즈 트럼펫의 음색·비브라토·고음 표현이 모두 담겨 있다." },
-      { "title": "'Round Midnight ('Round About Midnight)", "by": "Miles Davis", "why": "Harmon mute를 낀 트럼펫이 얼마나 내밀하고 가늘게 노래하는지 보여 준다." },
-      { "title": "Pictures at an Exhibition: Promenade (Ravel 편곡)", "by": "Modest Mussorgsky / Maurice Ravel", "why": "솔로 트럼펫이 오케스트라에 앞서 첫 선율을 여는 장면으로, 오케스트라 트럼펫의 당당한 오픈 음색을 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "trumpet",
       "descriptor": "bright, brilliant brass tone with a clear tongued attack and a focused, ringing core",
@@ -185,15 +180,9 @@
       "loopKo": "짧고 펀치감 있는 음으로 당김음을 넣어 반복하는 리프",
       "excludeAdd": ["horn section", "brass section", "saxophone"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "Harmon mute 발라드",
-          "goal": "Harmon mute가 트럼펫을 얼마나 내밀하고 가는 소리로 바꾸는지 듣는다.",
-          "style": "Solo jazz trumpet ballad played with a Harmon mute, intimate, buzzy and whispering tone, sparse phrasing with long pauses. Only one trumpet is playing. Instrumental, dry close-miked studio recording, no piano, no rhythm section. 60 BPM.",
-          "ko": "곡은 Harmon mute를 끼고 연주하는 재즈 트럼펫 독주 발라드이고, 트럼펫 한 대만 연주한다. 연주는 내밀하고 가늘게 지잉거리며 속삭이는 음색으로, 긴 쉼을 두는 성긴 프레이징을 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이며 피아노와 리듬 섹션은 넣지 않고, 템포는 60 BPM 이다.",
-          "ref": { "title": "'Round Midnight (album 'Round About Midnight, 1957)", "by": "Miles Davis" }
-        },
-        {
+          "test": "timbre",
           "title": "바로크 팡파르와 더블 텅잉",
           "goal": "밝고 당당한 오픈 음색과 빠른 텅잉의 또렷한 어택을 듣는다.",
           "style": "Solo baroque-style trumpet fanfare and ornamented melody, bright and regal, crisp double tonguing on fast repeated notes, ringing high register. Only one trumpet is playing. Instrumental, natural church acoustic recording, no organ, no other instruments. 100 BPM.",
@@ -201,23 +190,26 @@
           "ref": { "title": "Prince of Denmark's March (Trumpet Voluntary)", "by": "Jeremiah Clarke" }
         },
         {
-          "title": "Mariachi 비브라토",
-          "goal": "넓고 빠른 비브라토와 화려한 장식이 트럼펫의 성격을 어떻게 바꾸는지 듣는다.",
-          "style": "Solo mariachi-style trumpet melody, bold open tone with a wide, fast vibrato, dramatic lip slurs and ornamental turns. Only one trumpet is playing. Instrumental, dry close-miked recording, no guitars, no violins. 110 BPM.",
-          "ko": "곡은 마리아치 스타일의 트럼펫 독주 선율이고, 트럼펫 한 대만 연주한다. 연주는 넓고 빠른 vibrato를 건 대담한 오픈 음색에 극적인 lip slur(밸브를 바꾸지 않고 입술만으로 음을 잇는 주법)와 장식적인 turn을 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 기타와 바이올린은 넣지 않고, 템포는 110 BPM 이다."
+          "test": "articulation",
+          "title": "Harmon mute 발라드",
+          "goal": "Harmon mute가 트럼펫을 얼마나 내밀하고 가는 소리로 바꾸는지 듣는다.",
+          "style": "Solo jazz trumpet ballad played with a Harmon mute, intimate, buzzy and whispering tone, sparse phrasing with long pauses. Only one trumpet is playing. Instrumental, dry close-miked studio recording, no piano, no rhythm section. 60 BPM.",
+          "ko": "곡은 Harmon mute를 끼고 연주하는 재즈 트럼펫 독주 발라드이고, 트럼펫 한 대만 연주한다. 연주는 내밀하고 가늘게 지잉거리며 속삭이는 음색으로, 긴 쉼을 두는 성긴 프레이징을 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이며 피아노와 리듬 섹션은 넣지 않고, 템포는 60 BPM 이다.",
+          "ref": { "title": "'Round Midnight (album 'Round About Midnight, 1957)", "by": "Miles Davis" }
         },
         {
-          "title": "무반주 비밥 즉흥",
-          "goal": "반음계 선율, half-valve, 고음 클라이맥스로 재즈 트럼펫의 기교를 듣는다.",
-          "style": "Unaccompanied bebop trumpet improvisation, fast chromatic eighth-note lines, half-valve smears, ghosted notes and a soaring high-register climax. Only one trumpet is playing. Instrumental, dry close-miked studio recording, no rhythm section. 200 BPM.",
-          "ko": "곡은 반주 없는 비밥 트럼펫 즉흥연주이고, 트럼펫 한 대만 연주한다. 연주는 빠른 반음계 8분음표 라인, half-valve(밸브를 반만 눌러 흐린 음을 내는 주법)로 문지르는 smear, ghost note, 고음역으로 솟구치는 클라이맥스를 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이며 리듬 섹션은 넣지 않고, 템포는 200 BPM 이다.",
-          "ref": { "title": "Salt Peanuts (1945)", "by": "Dizzy Gillespie" }
-        },
-        {
+          "test": "articulation",
           "title": "펑크 리드 트럼펫의 Shake와 Fall",
           "goal": "고음 스탭, Shake, Doit, Fall 같은 펑크 장식을 하나씩 구분해 듣는다.",
           "style": "Solo funk lead trumpet playing high, punchy stabs decorated with shakes, doits and long falls, aggressive and bright. Only one trumpet is playing. Instrumental, dry studio recording, no horn section, no drums, no bass. 105 BPM.",
           "ko": "곡은 펑크 리드 트럼펫 독주이고, 트럼펫 한 대만 연주한다. 연주는 높고 펀치감 있는 스탭을 shake(음을 빠르게 흔들기), doit(음 끝을 위로 튕겨 올리기), 긴 fall로 꾸미며 공격적이고 밝다. 곡은 보컬 없는 연주곡이고, 녹음은 건조한 스튜디오 녹음이며 혼 섹션·드럼·베이스는 넣지 않고, 템포는 105 BPM 이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "Mariachi 비브라토",
+          "goal": "넓고 빠른 비브라토와 화려한 장식이 트럼펫의 성격을 어떻게 바꾸는지 듣는다.",
+          "style": "Solo mariachi-style trumpet melody, bold open tone with a wide, fast vibrato, dramatic lip slurs and ornamental turns. Only one trumpet is playing. Instrumental, dry close-miked recording, no guitars, no violins. 110 BPM.",
+          "ko": "곡은 마리아치 스타일의 트럼펫 독주 선율이고, 트럼펫 한 대만 연주한다. 연주는 넓고 빠른 vibrato를 건 대담한 오픈 음색에 극적인 lip slur(밸브를 바꾸지 않고 입술만으로 음을 잇는 주법)와 장식적인 turn을 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 기타와 바이올린은 넣지 않고, 템포는 110 BPM 이다."
         }
       ]
     },
@@ -386,10 +378,7 @@
       }
     ],
     "references": [
-      { "title": "Horn Concerto No. 4 in E-flat major, K. 495", "by": "W. A. Mozart", "why": "6/8 사냥 나팔풍 론도와 서정적인 느린 악장으로 호른의 두 얼굴을 모두 들을 수 있다." },
-      { "title": "Till Eulenspiegels lustige Streiche, Op. 28", "by": "Richard Strauss", "why": "첫머리의 유명한 호른 독주가 넓은 음역을 빠르게 오르내리며 호른의 기교와 영웅적 음색을 보여 준다." },
-      { "title": "Symphony No. 5 in E minor, Op. 64 (2악장)", "by": "Pyotr Ilyich Tchaikovsky", "why": "현악 화음 위로 솔로 호른이 길게 노래하는 장면으로, 중음역 서정 독주의 교과서다." },
-      { "title": "Horn Trio in E-flat major, Op. 40", "by": "Johannes Brahms", "why": "바이올린·피아노와 함께하는 실내악에서 호른이 어떻게 부드럽게 섞이고 또 앞으로 나오는지 비교할 수 있다." }
+      { "title": "Till Eulenspiegels lustige Streiche, Op. 28", "by": "Richard Strauss", "why": "첫머리의 유명한 호른 독주가 넓은 음역을 빠르게 오르내리며 호른의 기교와 영웅적 음색을 보여 준다.", "test": "register" }
     ],
     "suno": {
       "noun": "French horn",
@@ -399,28 +388,9 @@
       "loopKo": "화음을 펼쳐 부르는 반복 호른 신호(horn call) 음형",
       "excludeAdd": ["brass section", "strings", "timpani"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "사냥 나팔 론도",
-          "goal": "6/8 박자의 화음 도약과 lip trill로 호른의 고전적인 신호 선율을 듣는다.",
-          "style": "Solo French horn hunting call in the style of a classical horn concerto rondo, bright 6/8 arpeggios, lip trills and ringing open tones. Only one French horn is playing. Instrumental, natural concert-hall recording, no orchestra. 112 BPM.",
-          "ko": "곡은 고전주의 호른 협주곡의 론도(rondo) 양식으로 부는 호른 독주 사냥 신호이고, 호른 한 대만 연주한다. 연주는 밝은 6/8 박자 아르페지오, lip trill(입술로 떠는 trill), 쩌렁 울리는 오픈 음을 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 자연스러운 콘서트홀 녹음이며 오케스트라는 넣지 않고, 템포는 112 BPM 이다.",
-          "ref": { "title": "Horn Concerto No. 4 in E-flat major, K. 495 — III. Rondo", "by": "W. A. Mozart" }
-        },
-        {
-          "title": "Stopped horn과 오픈 소리의 대비",
-          "goal": "손으로 벨을 막는 것만으로 음색이 얼마나 극단적으로 바뀌는지 비교한다.",
-          "style": "Solo French horn study alternating open, round phrases with harsh, buzzy hand-stopped notes and soft muted echoes. Only one French horn is playing. Instrumental, dry close-miked recording, no other instruments. 70 BPM.",
-          "ko": "곡은 호른 독주 연습곡(study)이고, 호른 한 대만 연주한다. 연주는 둥근 오픈 악구와 손으로 벨을 막아 거칠고 지잉거리는 stopped 음, 부드럽게 약음된 메아리를 번갈아 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않고, 템포는 70 BPM 이다.",
-          "ref": { "title": "Villanelle for horn and piano (1906)", "by": "Paul Dukas" }
-        },
-        {
-          "title": "영화음악 클라이맥스",
-          "goal": "Rip과 cuivré로 터지는 호른의 영웅적인 최대 음량을 듣는다.",
-          "style": "Solo French horn heroic film-score theme, broad singing melody with big upward rips and fortissimo brassy peaks, triumphant and noble. Only one French horn is playing. Instrumental, large scoring-stage room recording, no orchestra, no strings. 84 BPM.",
-          "ko": "곡은 영웅적인 영화음악풍 호른 독주 테마이고, 호른 한 대만 연주한다. 연주는 넓게 노래하는 선율에 크게 치고 올라가는 rip과 금관 특유의 쨍한 fortissimo 정점을 더해 승리감 있고 고귀하게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 큰 영화음악 녹음 스테이지(scoring stage)의 공간에서 하며 오케스트라와 현악기는 넣지 않고, 템포는 84 BPM 이다."
-        },
-        {
+          "test": "timbre",
           "title": "낭만주의 서정 독주",
           "goal": "중음역에서 여리게 피어나고 사라지는 벨벳 같은 호른 음색을 듣는다.",
           "style": "Solo French horn romantic andante, slow velvety legato melody in the warm middle register, pianissimo phrases that bloom and fade. Only one French horn is playing. Instrumental, intimate concert-hall recording, no accompaniment. 60 BPM.",
@@ -428,10 +398,34 @@
           "ref": { "title": "Symphony No. 5 in E minor, Op. 64 — II. Andante cantabile", "by": "Pyotr Ilyich Tchaikovsky" }
         },
         {
+          "test": "register",
           "title": "4번 호른의 저음",
           "goal": "잘 들을 기회가 없는 호른 저음역의 어둡고 거친 질감을 듣는다.",
           "style": "Solo French horn exploring its dark low register, slow sustained notes and growling low phrases, mysterious and ominous. Only one French horn is playing. Instrumental, dry close-miked recording, no other instruments. 56 BPM.",
           "ko": "곡은 어두운 저음역을 탐구하는 호른 독주이고, 호른 한 대만 연주한다. 연주는 느리게 지속하는 음과 으르렁거리는 낮은 악구로 신비롭고 불길한 분위기를 만든다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않고, 템포는 56 BPM 이다."
+        },
+        {
+          "test": "articulation",
+          "title": "사냥 나팔 론도",
+          "goal": "6/8 박자의 화음 도약과 lip trill로 호른의 고전적인 신호 선율을 듣는다.",
+          "style": "Solo French horn hunting call in the style of a classical horn concerto rondo, bright 6/8 arpeggios, lip trills and ringing open tones. Only one French horn is playing. Instrumental, natural concert-hall recording, no orchestra. 112 BPM.",
+          "ko": "곡은 고전주의 호른 협주곡의 론도(rondo) 양식으로 부는 호른 독주 사냥 신호이고, 호른 한 대만 연주한다. 연주는 밝은 6/8 박자 아르페지오, lip trill(입술로 떠는 trill), 쩌렁 울리는 오픈 음을 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 자연스러운 콘서트홀 녹음이며 오케스트라는 넣지 않고, 템포는 112 BPM 이다.",
+          "ref": { "title": "Horn Concerto No. 4 in E-flat major, K. 495 — III. Rondo", "by": "W. A. Mozart" }
+        },
+        {
+          "test": "articulation",
+          "title": "Stopped horn과 오픈 소리의 대비",
+          "goal": "손으로 벨을 막는 것만으로 음색이 얼마나 극단적으로 바뀌는지 비교한다.",
+          "style": "Solo French horn study alternating open, round phrases with harsh, buzzy hand-stopped notes and soft muted echoes. Only one French horn is playing. Instrumental, dry close-miked recording, no other instruments. 70 BPM.",
+          "ko": "곡은 호른 독주 연습곡(study)이고, 호른 한 대만 연주한다. 연주는 둥근 오픈 악구와 손으로 벨을 막아 거칠고 지잉거리는 stopped 음, 부드럽게 약음된 메아리를 번갈아 들려준다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않고, 템포는 70 BPM 이다.",
+          "ref": { "title": "Villanelle for horn and piano (1906)", "by": "Paul Dukas" }
+        },
+        {
+          "test": "dynamics",
+          "title": "영화음악 클라이맥스",
+          "goal": "Rip과 cuivré로 터지는 호른의 영웅적인 최대 음량을 듣는다.",
+          "style": "Solo French horn heroic film-score theme, broad singing melody with big upward rips and fortissimo brassy peaks, triumphant and noble. Only one French horn is playing. Instrumental, large scoring-stage room recording, no orchestra, no strings. 84 BPM.",
+          "ko": "곡은 영웅적인 영화음악풍 호른 독주 테마이고, 호른 한 대만 연주한다. 연주는 넓게 노래하는 선율에 크게 치고 올라가는 rip과 금관 특유의 쨍한 fortissimo 정점을 더해 승리감 있고 고귀하게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 큰 영화음악 녹음 스테이지(scoring stage)의 공간에서 하며 오케스트라와 현악기는 넣지 않고, 템포는 84 BPM 이다."
         }
       ]
     },
@@ -627,10 +621,7 @@
       }
     ],
     "references": [
-      { "title": "Requiem in D minor, K. 626: Tuba mirum", "by": "W. A. Mozart", "why": "베이스 독창과 함께 솔로 테너 트롬본이 장엄한 선율을 길게 부르는 장면으로, 트롬본의 성악적인 코랄 음색을 들을 수 있다." },
-      { "title": "Boléro", "by": "Maurice Ravel", "why": "솔로 트롬본이 고음역에서 글리산도를 섞어 선율을 부르는 대목이 유명하며, 고음역 트롬본의 팽팽한 음색을 들을 수 있다." },
-      { "title": "I'm Getting Sentimental Over You", "by": "Tommy Dorsey and His Orchestra", "why": "스윙 시대 발라드 트롬본의 달콤하고 매끄러운 고음역 레가토를 보여 주는 대표 예다." },
-      { "title": "Black and Tan Fantasy", "by": "Duke Ellington and His Orchestra", "why": "Ellington 악단의 jungle 스타일을 대표하는 곡으로, 플런저 뮤트와 growl을 쓴 금관이 말하는 듯한 소리를 들을 수 있다." }
+      { "title": "Requiem in D minor, K. 626: Tuba mirum", "by": "W. A. Mozart", "why": "베이스 독창과 함께 솔로 테너 트롬본이 장엄한 선율을 길게 부르는 장면으로, 트롬본의 성악적인 코랄 음색을 들을 수 있다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "trombone",
@@ -640,8 +631,16 @@
       "loopKo": "짧고 펀치감 있는 음으로 반복하며 다운비트로 슬라이드해 들어가는 낮은 리프",
       "excludeAdd": ["horn section", "brass section", "tuba"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "브라스 코랄",
+          "goal": "pp에서 트롬본이 내는 부드럽고 엄숙한 코랄 음색을 듣는다.",
+          "style": "Solo trombone playing a slow, solemn chorale in the warm middle register, soft rounded attacks, long sustained tones, noble and dignified. Only one trombone is playing. Instrumental, natural church acoustic recording, no organ. 54 BPM.",
+          "ko": "곡은 트롬본 독주로 부는 느리고 엄숙한 코랄(chorale)이고, 트롬본 한 대만 연주한다. 연주는 따뜻한 중음역에서 부드럽고 둥근 어택과 길게 지속하는 음으로 고귀하고 품위 있게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 자연스러운 교회 울림을 살리며 오르간은 넣지 않고, 템포는 54 BPM 이다."
+        },
+        {
+          "test": "articulation",
           "title": "Tailgate 글리산도",
           "goal": "슬라이드만이 만들 수 있는 글리산도와 능청스러운 스미어를 집중적으로 듣는다.",
           "style": "Solo New Orleans tailgate trombone, playful slide glissandos, rips and smears, rhythmic bluesy phrases. Only one trombone is playing. Instrumental, dry close-miked recording, no band, no drums. 100 BPM.",
@@ -649,6 +648,7 @@
           "ref": { "title": "Muskrat Ramble (1926)", "by": "Kid Ory (Louis Armstrong and His Hot Five)" }
         },
         {
+          "test": "articulation",
           "title": "플런저 뮤트로 '말하는' 트롬본",
           "goal": "플런저 뮤트와 growl이 트롬본을 사람 목소리처럼 바꾸는 과정을 듣는다.",
           "style": "Solo jungle-style jazz trombone with a plunger mute, growling wah-wah phrases that sound like a talking human voice, bluesy and gritty. Only one trombone is playing. Instrumental, vintage dry studio recording, no other instruments. 80 BPM.",
@@ -656,18 +656,7 @@
           "ref": { "title": "Black and Tan Fantasy (1927)", "by": "Duke Ellington and His Orchestra (trombone: Tricky Sam Nanton)" }
         },
         {
-          "title": "브라스 코랄",
-          "goal": "pp에서 트롬본이 내는 부드럽고 엄숙한 코랄 음색을 듣는다.",
-          "style": "Solo trombone playing a slow, solemn chorale in the warm middle register, soft rounded attacks, long sustained tones, noble and dignified. Only one trombone is playing. Instrumental, natural church acoustic recording, no organ. 54 BPM.",
-          "ko": "곡은 트롬본 독주로 부는 느리고 엄숙한 코랄(chorale)이고, 트롬본 한 대만 연주한다. 연주는 따뜻한 중음역에서 부드럽고 둥근 어택과 길게 지속하는 음으로 고귀하고 품위 있게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 자연스러운 교회 울림을 살리며 오르간은 넣지 않고, 템포는 54 BPM 이다."
-        },
-        {
-          "title": "베이스 트롬본의 페달 톤",
-          "goal": "테너 트롬본과 다른 베이스 트롬본의 굵고 어두운 최저음을 듣는다.",
-          "style": "Solo bass trombone exploring the deepest register, heavy sustained low notes and rumbling pedal tones, dark and massive. Only one bass trombone is playing. Instrumental, dry close-miked studio recording, no tuba, no other instruments. 60 BPM.",
-          "ko": "곡은 가장 깊은 음역을 탐구하는 베이스 트롬본 독주이고, 베이스 트롬본 한 대만 연주한다. 연주는 무겁게 지속하는 저음과 우르릉 울리는 pedal tone(배음열의 기본음으로 내는 최저음)으로 어둡고 육중한 소리를 낸다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이며 튜바와 다른 악기는 넣지 않고, 템포는 60 BPM 이다."
-        },
-        {
+          "test": "role",
           "title": "스윙 발라드의 고음",
           "goal": "고음역에서 달콤하게 노래하는 트롬본의 부드러운 면을 듣는다.",
           "style": "Solo jazz trombone ballad in the high register, sweet, mellow and smooth with a gentle vibrato, crooning phrasing. Only one trombone is playing. Instrumental, intimate dry studio recording, no rhythm section. 66 BPM.",
@@ -847,11 +836,7 @@
         "tip": "활로 켠 더블베이스와 튜바는 같은 저음역을 공유한다. 더블베이스는 활이 현을 긁는 마찰음과 송진 질감이 있고 현의 여운이 남는다. 튜바는 숨으로 시작하고 숨이 끊기면 소리도 바로 끝난다."
       }
     ],
-    "references": [
-      { "title": "Tuba Concerto in F minor", "by": "Ralph Vaughan Williams", "why": "튜바 협주곡의 대표작으로, 민첩한 기교와 서정적인 느린 악장(Romanza)을 모두 들을 수 있다." },
-      { "title": "Pictures at an Exhibition: Bydło (Ravel 편곡)", "by": "Modest Mussorgsky / Maurice Ravel", "why": "튜바가 고음역에서 무거운 달구지를 그리는 선율을 길게 부르는 장면으로, 고음역 튜바의 서정성과 긴장감을 함께 들을 수 있다." },
-      { "title": "Symphonie fantastique, Op. 14 (5악장)", "by": "Hector Berlioz", "why": "'Dies irae' 선율을 저음 금관이 무겁게 부르는 대목이 유명하다. 원래 ophicleide를 위해 썼지만 오늘날에는 튜바가 연주한다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "tuba",
       "descriptor": "deep, round and warm low brass tone with a soft, blooming attack and a powerful fundamental",
@@ -860,21 +845,24 @@
       "loopKo": "근음과 5음을 번갈아 짚으며 반복하는 oom-pah(움파) 베이스 음형",
       "excludeAdd": ["brass band", "trombone", "bass guitar"],
       "excludeRemove": [],
-      "explore": [
+      "examples": [
         {
-          "title": "Oom-pah 폴카",
-          "goal": "통통 튀는 스타카토 저음으로 리듬의 뼈대를 만드는 튜바를 듣는다.",
-          "style": "Solo tuba playing a cheerful oom-pah polka bass line, bouncy short low notes alternating root and fifth with playful walking fills. Only one tuba is playing. Instrumental, dry close-miked recording, no band, no drums. 120 BPM.",
-          "ko": "곡은 튜바 독주로 연주하는 경쾌한 oom-pah 폴카 베이스 라인이고, 튜바 한 대만 연주한다. 연주는 근음과 5음을 번갈아 짚는 짧고 통통 튀는 저음에 장난스러운 워킹 필(fill)을 끼워 넣는다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 밴드와 드럼은 넣지 않고, 템포는 120 BPM 이다.",
-          "ref": { "title": "Škoda lásky (Beer Barrel Polka, 1927)", "by": "Jaromír Vejvoda" }
+          "test": "timbre",
+          "title": "가운데 음역의 둥근 튜바",
+          "goal": "튜바가 가장 편하게 울리는 가운데 음역에서 둥글고 묵직한 본래의 음색과 천천히 피어나는 어택을 듣는다.",
+          "style": "Mid-20th-century concert sonata for solo tuba, a sturdy, heavy-footed opening movement in the instrument's comfortable middle register, broad round tone, soft and slightly slow attacks, firm sustained notes and short marching phrases, warm and dignified. Only one tuba is playing. Dry, close-miked studio recording, no accompaniment. Instrumental, 92 BPM.",
+          "ko": "곡은 20세기 중반 연주회용 튜바 독주 소나타의 첫 악장처럼 묵직하게 걸어가는 곡이고, 튜바 한 대만 연주한다. 연주는 악기가 가장 편한 가운데 음역에서 넓고 둥근 음색으로, 부드럽고 약간 느리게 피어나는 어택, 단단하게 지속하는 음, 짧은 행진풍 악구를 따뜻하고 위엄 있게 이어 간다. 녹음은 마이크를 가까이 댄 건조한 스튜디오 녹음이며 반주는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 92 BPM 이다.",
+          "ref": { "title": "Sonata for Bass Tuba and Piano (1955)", "by": "Paul Hindemith" }
         },
         {
-          "title": "뉴올리언스 세컨드라인",
-          "goal": "당김음과 슬라이드로 그루브를 만드는 펑키한 튜바 베이스를 듣는다.",
-          "style": "Solo tuba playing a funky New Orleans second-line bass groove, syncopated punchy low notes, slides and growls, joyful and rhythmic. Only one tuba is playing. Instrumental, dry studio recording, no brass band, no drums. 96 BPM.",
-          "ko": "곡은 뉴올리언스 second line(퍼레이드 행렬의 리듬) 스타일의 펑키한 튜바 독주 베이스 그루브이고, 튜바 한 대만 연주한다. 연주는 당김음을 넣은 펀치감 있는 저음, 슬라이드, growl로 즐겁고 리드미컬하게 흘러간다. 곡은 보컬 없는 연주곡이고, 녹음은 건조한 스튜디오 녹음이며 브라스 밴드와 드럼은 넣지 않고, 템포는 96 BPM 이다."
+          "test": "register",
+          "title": "최저음과 페달 톤",
+          "goal": "음높이보다 진동으로 느껴지는 튜바 최저음의 질감을 헤드폰으로 듣는다.",
+          "style": "Solo tuba exploring its lowest register, slow sustained pedal tones and massive dark low notes that rumble, ominous and cinematic. Only one tuba is playing. Instrumental, close-miked studio recording, no other instruments. 50 BPM.",
+          "ko": "곡은 가장 낮은 음역을 탐구하는 튜바 독주이고, 튜바 한 대만 연주한다. 연주는 느리게 지속하는 pedal tone과 우르릉 울리는 거대하고 어두운 저음으로 불길하고 영화적인 분위기를 만든다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 스튜디오 녹음이며 다른 악기는 넣지 않고, 템포는 50 BPM 이다."
         },
         {
+          "test": "register",
           "title": "고음역 서정 독주",
           "goal": "무거운 이미지와 다른 튜바 고음역의 부드러운 노래를 듣는다.",
           "style": "Solo tuba lyrical concert piece in the high register, soft, singing, euphonium-like legato melody with gentle vibrato, melancholic and tender. Only one tuba is playing. Instrumental, natural concert-hall recording, no piano. 63 BPM.",
@@ -882,16 +870,34 @@
           "ref": { "title": "Tuba Concerto in F minor — II. Romanza", "by": "Ralph Vaughan Williams" }
         },
         {
-          "title": "최저음과 페달 톤",
-          "goal": "음높이보다 진동으로 느껴지는 튜바 최저음의 질감을 헤드폰으로 듣는다.",
-          "style": "Solo tuba exploring its lowest register, slow sustained pedal tones and massive dark low notes that rumble, ominous and cinematic. Only one tuba is playing. Instrumental, close-miked studio recording, no other instruments. 50 BPM.",
-          "ko": "곡은 가장 낮은 음역을 탐구하는 튜바 독주이고, 튜바 한 대만 연주한다. 연주는 느리게 지속하는 pedal tone과 우르릉 울리는 거대하고 어두운 저음으로 불길하고 영화적인 분위기를 만든다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 스튜디오 녹음이며 다른 악기는 넣지 않고, 템포는 50 BPM 이다."
-        },
-        {
+          "test": "articulation",
           "title": "Flutter와 Lip slur 현대 기법",
           "goal": "flutter-tongue, lip slur, 갑작스러운 강세로 튜바의 의외의 표현력을 듣는다.",
           "style": "Solo tuba contemporary study with flutter-tongue growls, lip slurs across harmonics and sudden staccato accents, playful and strange. Only one tuba is playing. Instrumental, dry close-miked recording, no other instruments. 90 BPM.",
           "ko": "곡은 현대음악 튜바 독주 연습곡(study)이고, 튜바 한 대만 연주한다. 연주는 flutter-tongue으로 으르렁거리는 소리, 배음 사이를 입술로 넘나드는 lip slur, 갑작스러운 staccato 악센트로 장난스럽고 기묘한 성격을 띤다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 다른 악기는 넣지 않고, 템포는 90 BPM 이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "여린 저음 주제와 ff 절정",
+          "goal": "첫머리에서 튜바와 유포니움이 여리게(p) 꺼내는 8마디 주제가 오르간 페달처럼 은은하게 깔리는 소리와, 절정에서 거의 모든 저음 악기가 같은 주제를 ff로 다시 부를 때 소리의 압력과 무게가 크게 불어나는 변화를 비교해 들어 본다.",
+          "style": "Solo tuba playing a noble eight-bar folk-like ground theme in the early-20th-century English military band style, first stated softly at piano like an organ pedal, round and veiled, then repeated in variations with a long crescendo until the theme returns fortissimo, heavy and massive with growing air pressure and a slight brassy blat on the loudest notes, ending in a sforzando accent. Only one tuba is playing. Dry, close-miked recording, no band, no drums. Instrumental, 76 BPM.",
+          "ko": "곡은 20세기 초 영국 군악대 양식의 고귀한 8마디 민요풍 반복 주제(ground)를 튜바 독주로 연주하는 곡이고, 튜바 한 대만 연주한다. 연주는 먼저 주제를 파이프 오르간의 페달처럼 둥글고 베일에 싸인 소리로 piano(여리게) 꺼낸 뒤, 변주로 되풀이하며 긴 crescendo를 걸어 주제가 fortissimo로 돌아올 때 공기 압력이 커지며 무겁고 거대해지고 가장 큰 음에서는 살짝 거친 금관 blat이 섞이며, 마지막은 sforzando 악센트로 끝낸다. 녹음은 마이크를 가까이 댄 건조한 녹음이고 밴드와 드럼은 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 76 BPM 이다.",
+          "ref": { "title": "First Suite in E-flat for Military Band, Op. 28 No. 1 — I. Chaconne", "by": "Gustav Holst" }
+        },
+        {
+          "test": "role",
+          "title": "Oom-pah 폴카",
+          "goal": "통통 튀는 스타카토 저음으로 리듬의 뼈대를 만드는 튜바를 듣는다.",
+          "style": "Solo tuba playing a cheerful oom-pah polka bass line, bouncy short low notes alternating root and fifth with playful walking fills. Only one tuba is playing. Instrumental, dry close-miked recording, no band, no drums. 120 BPM.",
+          "ko": "곡은 튜바 독주로 연주하는 경쾌한 oom-pah 폴카 베이스 라인이고, 튜바 한 대만 연주한다. 연주는 근음과 5음을 번갈아 짚는 짧고 통통 튀는 저음에 장난스러운 워킹 필(fill)을 끼워 넣는다. 곡은 보컬 없는 연주곡이고, 녹음은 마이크를 가까이 댄 건조한 녹음이며 밴드와 드럼은 넣지 않고, 템포는 120 BPM 이다.",
+          "ref": { "title": "Škoda lásky (Beer Barrel Polka, 1927)", "by": "Jaromír Vejvoda" }
+        },
+        {
+          "test": "role",
+          "title": "뉴올리언스 세컨드라인",
+          "goal": "당김음과 슬라이드로 그루브를 만드는 펑키한 튜바 베이스를 듣는다.",
+          "style": "Solo tuba playing a funky New Orleans second-line bass groove, syncopated punchy low notes, slides and growls, joyful and rhythmic. Only one tuba is playing. Instrumental, dry studio recording, no brass band, no drums. 96 BPM.",
+          "ko": "곡은 뉴올리언스 second line(퍼레이드 행렬의 리듬) 스타일의 펑키한 튜바 독주 베이스 그루브이고, 튜바 한 대만 연주한다. 연주는 당김음을 넣은 펀치감 있는 저음, 슬라이드, growl로 즐겁고 리드미컬하게 흘러간다. 곡은 보컬 없는 연주곡이고, 녹음은 건조한 스튜디오 녹음이며 브라스 밴드와 드럼은 넣지 않고, 템포는 96 BPM 이다."
         }
       ]
     },
@@ -1049,12 +1055,7 @@
         "tip": "1980년대 synth brass 패드는 혼 섹션을 흉내 낸 소리라서 헷갈린다. synth brass는 모든 음의 어택과 음색이 기계적으로 똑같고 숨소리나 음정의 미세한 흔들림이 없다. 진짜 혼 섹션은 연주자마다 어택 타이밍과 비브라토가 조금씩 달라 살아 있는 두께가 생긴다."
       }
     ],
-    "references": [
-      { "title": "September", "by": "Earth, Wind & Fire", "why": "밝고 흥겨운 디스코·펑크 혼 스탭과 리프가 곡 전체의 에너지를 만드는 대표 예다." },
-      { "title": "What Is Hip?", "by": "Tower of Power", "why": "16분음표로 쪼갠 칼 같은 스탭과 유니즌 리프로, 타이트한 펑크 혼 섹션의 교과서다." },
-      { "title": "25 or 6 to 4", "by": "Chicago", "why": "록 밴드 안에서 트럼펫·트롬본·색소폰 혼 섹션이 굵은 유니즌 리프를 연주하는 대표 예다." },
-      { "title": "Soul Man", "by": "Sam & Dave", "why": "Stax 소울 특유의 따뜻하고 묵직한 혼 섹션이 보컬 사이를 채우는 방식을 들을 수 있다." }
-    ],
+    "references": [],
     "suno": {
       "noun": "horn section",
       "descriptor": "tight, punchy brass-and-saxophone section sound with a bright trumpet lead on top and warm saxophones and trombone underneath",
@@ -1063,15 +1064,9 @@
       "loopKo": "짧은 혼 스탭으로 당김음을 넣어 반복하는 펑크 리프",
       "excludeAdd": ["bass guitar", "electric guitar", "rhythm section"],
       "excludeRemove": ["ensemble", "layered instrumentation"],
-      "explore": [
+      "examples": [
         {
-          "title": "Oakland 펑크 스탭",
-          "goal": "16분음표로 쪼갠 타이트한 스탭과 유니즌 리프에서 섹션의 정확한 어택을 듣는다.",
-          "style": "Funk horn section of trumpets, saxophones and trombone playing tight, syncopated sixteenth-note stabs and unison riffs, razor-sharp attacks, Oakland funk style. Only one horn section is playing. Instrumental, dry studio recording, no rhythm section, no drums, no bass. 104 BPM.",
-          "ko": "곡은 오클랜드 펑크 스타일이고, 트럼펫·색소폰·트롬본으로 이루어진 펑크 혼 섹션 하나만 연주한다. 섹션은 당김음을 넣은 타이트한 16분음표 스탭과 유니즌 리프를 면도날처럼 날카로운 어택으로 연주한다. 곡은 보컬 없는 연주곡이고, 녹음은 건조한 스튜디오 녹음이며 리듬 섹션·드럼·베이스는 넣지 않고, 템포는 104 BPM 이다.",
-          "ref": { "title": "What Is Hip? (1973)", "by": "Tower of Power" }
-        },
-        {
+          "test": "timbre",
           "title": "Memphis 소울 혼",
           "goal": "따뜻한 유니즌 선율과 부풀어 오르는 화음으로 소울 혼 섹션의 질감을 듣는다.",
           "style": "Memphis soul horn section, trumpet and saxophones playing warm, punchy unison lines and long swelling chords behind an imagined singer, gritty and soulful. Only one horn section is playing. Instrumental, vintage 1960s studio recording, no drums, no organ. 96 BPM.",
@@ -1079,6 +1074,23 @@
           "ref": { "title": "Soul Man (1967)", "by": "Sam & Dave" }
         },
         {
+          "test": "register",
+          "title": "굵은 트롬본 바닥과 비명 같은 트럼펫",
+          "goal": "트롬본이 낮은 음역에서 굵고 목을 긁는 듯한 소리로 리듬 패턴을 밀어붙이는 바닥과, 후반에 트럼펫 섹션이 가장 높은 음역에서 날카로운 불협화음으로 비명처럼 터지는 꼭대기를 비교해 들어 본다.",
+          "style": "Afro-Cuban big band horn section of trumpets, trombones and saxophones in the mid-century progressive jazz style, starting with a dark, guttural trombone and baritone saxophone ostinato riff low in the range, saxophones stacking a middle layer, then the trumpets climbing until they explode in shrieking, dissonant high-register blasts above the low riff, both extremes held long. Only one horn section is playing. Dry studio recording, no rhythm section, no drums, no bass. Instrumental, 112 BPM.",
+          "ko": "곡은 20세기 중반 프로그레시브 재즈 양식의 아프로쿠반 빅밴드 혼 섹션 곡이고, 트럼펫·트롬본·색소폰으로 이루어진 혼 섹션 하나만 연주한다. 섹션은 낮은 음역에서 트롬본과 바리톤 색소폰이 어둡고 목을 긁는 듯한 ostinato 리프로 시작하고, 색소폰이 가운데 층을 쌓은 뒤, 트럼펫이 올라가 낮은 리프 위에서 비명 같은 고음역 불협화음으로 터지며 양 끝 음역을 길게 유지한다. 녹음은 건조한 스튜디오 녹음이고 리듬 섹션·드럼·베이스는 넣지 않으며, 곡은 보컬 없는 연주곡으로 템포는 112 BPM 이다.",
+          "ref": { "title": "The Peanut Vendor (Kenton in Hi-Fi, 1956)", "by": "Stan Kenton and His Orchestra" }
+        },
+        {
+          "test": "articulation",
+          "title": "Oakland 펑크 스탭",
+          "goal": "16분음표로 쪼갠 타이트한 스탭과 유니즌 리프에서 섹션의 정확한 어택을 듣는다.",
+          "style": "Funk horn section of trumpets, saxophones and trombone playing tight, syncopated sixteenth-note stabs and unison riffs, razor-sharp attacks, Oakland funk style. Only one horn section is playing. Instrumental, dry studio recording, no rhythm section, no drums, no bass. 104 BPM.",
+          "ko": "곡은 오클랜드 펑크 스타일이고, 트럼펫·색소폰·트롬본으로 이루어진 펑크 혼 섹션 하나만 연주한다. 섹션은 당김음을 넣은 타이트한 16분음표 스탭과 유니즌 리프를 면도날처럼 날카로운 어택으로 연주한다. 곡은 보컬 없는 연주곡이고, 녹음은 건조한 스튜디오 녹음이며 리듬 섹션·드럼·베이스는 넣지 않고, 템포는 104 BPM 이다.",
+          "ref": { "title": "What Is Hip? (1973)", "by": "Tower of Power" }
+        },
+        {
+          "test": "articulation",
           "title": "빅밴드 Shout chorus",
           "goal": "리드 트럼펫이 맨 위에서 이끄는 큰 화음과 Shake·Doit·Fall을 한꺼번에 듣는다.",
           "style": "Big-band style horn section shout chorus, lead trumpet soaring high, saxophones and trombones in dense accented block chords with shakes, doits and long falls. Only one horn section is playing. Instrumental, live room recording, no rhythm section. 160 BPM.",
@@ -1086,17 +1098,19 @@
           "ref": { "title": "April in Paris (1955)", "by": "Count Basie and His Orchestra" }
         },
         {
+          "test": "dynamics",
+          "title": "부드러운 백킹 패드",
+          "goal": "여린 셈여림에서 색소폰이 앞으로 나오는 혼 섹션의 따뜻한 면을 듣는다.",
+          "style": "Soft horn section backing pads, warm sustained saxophone and muted trumpet chords that swell and fade like a choir, gentle and lush. Only one horn section is playing. Instrumental, intimate studio recording, no rhythm section. 72 BPM.",
+          "ko": "곡은 부드러운 혼 섹션 배킹 패드(pad)이고, 혼 섹션 하나만 연주한다. 연주는 따뜻하게 지속하는 색소폰 화음과 약음기를 낀 트럼펫 화음이 합창처럼 부풀었다 사라지며 부드럽고 풍성하게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 내밀한 스튜디오 녹음이며 리듬 섹션은 넣지 않고, 템포는 72 BPM 이다."
+        },
+        {
+          "test": "role",
           "title": "디스코 팡파르",
           "goal": "밝게 솟아오르는 리프와 fall-off로 디스코·펑크 혼의 화려함을 듣는다.",
           "style": "Disco-funk horn section fanfare, bright trumpets and saxophones playing joyful rising riffs and stabs with fall-offs, celebratory and polished. Only one horn section is playing. Instrumental, polished 1970s studio recording, no strings, no drums. 126 BPM.",
           "ko": "곡은 디스코 펑크 혼 섹션의 팡파르이고, 혼 섹션 하나만 연주한다. 연주는 밝은 트럼펫과 색소폰이 즐겁게 치솟는 리프와 스탭에 fall-off(음 끝을 떨어뜨리기)를 붙여 축제처럼 화려하고 매끈하게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 매끈한 1970년대 스튜디오 녹음이며 현악기와 드럼은 넣지 않고, 템포는 126 BPM 이다.",
           "ref": { "title": "September (1978)", "by": "Earth, Wind & Fire" }
-        },
-        {
-          "title": "부드러운 백킹 패드",
-          "goal": "여린 셈여림에서 색소폰이 앞으로 나오는 혼 섹션의 따뜻한 면을 듣는다.",
-          "style": "Soft horn section backing pads, warm sustained saxophone and muted trumpet chords that swell and fade like a choir, gentle and lush. Only one horn section is playing. Instrumental, intimate studio recording, no rhythm section. 72 BPM.",
-          "ko": "곡은 부드러운 혼 섹션 배킹 패드(pad)이고, 혼 섹션 하나만 연주한다. 연주는 따뜻하게 지속하는 색소폰 화음과 약음기를 낀 트럼펫 화음이 합창처럼 부풀었다 사라지며 부드럽고 풍성하게 울린다. 곡은 보컬 없는 연주곡이고, 녹음은 내밀한 스튜디오 녹음이며 리듬 섹션은 넣지 않고, 템포는 72 BPM 이다."
         }
       ]
     },

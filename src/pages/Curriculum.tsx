@@ -50,12 +50,11 @@ export function Curriculum() {
 }
 
 const ROWS: { slot: SlotId; label: string }[] = [
-  { slot: 'sounds', label: 'Sounds' },
-  { slot: 'timbre', label: 'T1 음색' },
-  { slot: 'register', label: 'T2 음역' },
-  { slot: 'articulation', label: 'T3 주법' },
-  { slot: 'dynamics', label: 'T4 강약' },
-  { slot: 'role', label: 'T5 역할' },
+  { slot: 'timbre', label: '음색' },
+  { slot: 'register', label: '음역' },
+  { slot: 'articulation', label: '주법' },
+  { slot: 'dynamics', label: '강약' },
+  { slot: 'role', label: '역할' },
   { slot: 'chords', label: '코드 랩' },
   { slot: 'logic', label: 'Logic bounce' },
 ];

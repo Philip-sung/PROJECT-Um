@@ -50,8 +50,8 @@ await check('instrument (empty)', async () => {
   if (r.exists) throw new Error('should not exist yet');
 });
 await check('checklist toggle', async () => {
-  const lab = await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'sounds', done: true }));
-  if (lab.checklist.sounds !== true) throw new Error('not saved');
+  const lab = await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'register', done: true }));
+  if (lab.checklist.register !== true) throw new Error('not saved');
 });
 await check('upload (한글 파일명)', async () => {
   const fd = new FormData();
@@ -137,13 +137,19 @@ await check('logic', async () => {
 // ── 프롬프트 풀이와 양식 스터디 ─────────────────────────────
 const { buildTestPrompt, buildSoundsPrompt } = await import('../shared/prompts');
 const { TEST_IDS } = await import('../shared/schema');
-const { frameOptions } = await import('../shared/styles');
-await check('prompts: every T1–T5 prompt has a Korean gloss and fits the 1,000-char Styles limit, with and without each style frame', async () => {
+const { stageExamples } = await import('../shared/styles');
+await check('prompts: every stage prompt has a Korean gloss and fits the 1,000-char Styles limit, with and without each style frame', async () => {
   let n = 0;
   for (const i of catalog.instruments) {
     for (const t of TEST_IDS) {
-      const frames = [null, ...frameOptions(i, t, catalog.lessons).map((f) => f.lesson.frame)];
-      const items = t === 'articulation' ? [...i.articulations.map((a) => a.id), 'tour'] : t === 'dynamics' ? i.dynamics.techniques.map((d) => d.id) : t === 'role' ? i.roles.map((r) => r.id) : [''];
+      const examples = stageExamples(i, t, catalog.lessons);
+      for (const e of examples) {
+        if (e.listen.length === 0 && e.kind !== 'prompt') throw new Error(`${i.id}/${t}: "${e.title}" has nothing to hear`);
+        if (e.prompt && (e.prompt.style.length > 1000 || !e.prompt.ko)) throw new Error(`${i.id}/${t}: "${e.title}" prompt too long or without gloss`);
+      }
+      const frames = [null, ...examples.flatMap((e) => (e.frame ? [e.frame] : []))];
+      // 거장 양식 틀은 항목 없이(''), 기준선은 항목마다 하나씩 프롬프트를 만든다
+      const items = ['', ...(t === 'articulation' ? i.articulations.map((a) => a.id) : t === 'dynamics' ? i.dynamics.techniques.map((d) => d.id) : t === 'role' ? i.roles.map((r) => r.id) : [])];
       for (const frame of frames) {
         for (const itemId of items) {
           const p = buildTestPrompt(i, catalog.instruments, t, { bpm: 80, dry: true, excludeConfusable: true, register: 'full', itemId, frame });
@@ -171,6 +177,45 @@ await check('styles: every lesson prompt fits Suno limits and every citation ope
     }
   }
   return `${catalog.units.length} units, ${catalog.lessons.length} lessons`;
+});
+await check('videos: address parsing, lookup without a key, bad address refused', async () => {
+  const { parseYouTubeId } = await import('../server/videos');
+  const id = 'dQw4w9WgXcQ';
+  for (const u of [id, `https://www.youtube.com/watch?v=${id}&t=30`, `https://youtu.be/${id}?si=x`, `https://m.youtube.com/watch?v=${id}`, `https://www.youtube.com/embed/${id}`, `https://youtube.com/shorts/${id}`]) {
+    if (parseYouTubeId(u) !== id) throw new Error(`parse ${u}`);
+  }
+  if (parseYouTubeId('https://vimeo.com/123') !== null) throw new Error('vimeo accepted');
+  const { VideoLookupResponseSchema } = await import('../shared/api');
+  const prevKey = process.env.YOUTUBE_API_KEY;
+  delete process.env.YOUTUBE_API_KEY;
+  try {
+    const r = await get(VideoLookupResponseSchema, `/api/videos?title=${encodeURIComponent('Cello Suite No. 1')}&by=Bach&search=1`);
+    if (r.video !== null || r.canSearch) throw new Error(JSON.stringify(r));
+    const bad = await fetch(`${base}/api/videos`, json('PUT', { title: 'Cello Suite No. 1', by: 'Bach', url: 'https://vimeo.com/123' }));
+    if (bad.status !== 400) throw new Error(`bad url status ${bad.status}`);
+    const { readFile } = await import('node:fs/promises');
+    const picked: Record<string, unknown> = JSON.parse(await readFile(join(import.meta.dirname, '..', 'catalog', 'videos.json'), 'utf8'));
+    const key = Object.keys(picked)[0] ?? '';
+    const [title = '', by = ''] = key.split(' — ').length > 1 ? [key.slice(0, key.lastIndexOf(' — ')), key.slice(key.lastIndexOf(' — ') + 3)] : [key, ''];
+    const c = await get(VideoLookupResponseSchema, `/api/videos?title=${encodeURIComponent(title)}&by=${encodeURIComponent(by)}`);
+    if (c.video?.source !== 'catalog') throw new Error(`catalog video not served for "${key}": ${JSON.stringify(c)}`);
+    return `${Object.keys(picked).length} catalog videos`;
+  } finally {
+    if (prevKey !== undefined) process.env.YOUTUBE_API_KEY = prevKey;
+  }
+});
+await check('stage pages: every stage starts with 알기 · 준비 and ends with MIDI · 결과', async () => {
+  const { stagePages } = await import('../src/lib/stages');
+  let n = 0;
+  for (const i of catalog.instruments) {
+    for (const t of TEST_IDS) {
+      const pages = stagePages(i, t, catalog.lessons);
+      const kinds = pages.map((p) => p.kind);
+      if (kinds[0] !== 'know' || kinds[1] !== 'setup' || kinds.at(-2) !== 'midi' || kinds.at(-1) !== 'results' || !kinds.includes('baseline')) throw new Error(`${i.id}/${t}: ${kinds.join(',')}`);
+      n += pages.length;
+    }
+  }
+  return `${n} pages`;
 });
 await check('patch note', async () => {
   const res = await fetch(`${base}/api/logic/notes`, json('PUT', { path: 'Studio Strings/Studio Violas', note: { feel: '건조하고 가까움', listened: true } }));
@@ -296,7 +341,7 @@ await check('history: checklist change can be undone and redone', async () => {
   await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'study', done: true }));
   if ((await labOf()).checklist.study !== true) throw new Error('not set');
   const u = await post('/api/history/undo');
-  if (!u.moved?.includes('스터디') || (await labOf()).checklist.study === true) throw new Error(`undo: ${u.moved}`);
+  if (!u.moved?.includes('노트') || (await labOf()).checklist.study === true) throw new Error(`undo: ${u.moved}`);
   const r = await post('/api/history/redo');
   if ((await labOf()).checklist.study !== true) throw new Error(`redo: ${r.moved}`);
   return u.moved;
@@ -352,14 +397,14 @@ await check('history: outside edit blocks undo with 409', async () => {
   if (res.status !== 409) throw new Error(`status ${res.status}`);
 });
 await check('journey: reopen un-completes a checklist step', async () => {
-  await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'sounds', done: true }));
+  await get(LabStateSchema, `/api/instruments/${ins.id}/checklist`, json('PUT', { item: 'register', done: true }));
   const { JourneySchema } = await import('../shared/schema');
   const j = await get(
     JourneySchema,
     '/api/journey',
-    json('POST', { state: {}, event: { action: 'reopen', path: 'curriculum', key: `i:${ins.id}:sounds` }, effects: { checklist: { instrument: ins.id, item: 'sounds', done: false } }, label: '완료 취소 · smoke' }),
+    json('POST', { state: {}, event: { action: 'reopen', path: 'curriculum', key: `i:${ins.id}:t2` }, effects: { checklist: { instrument: ins.id, item: 'register', done: false } }, label: '완료 취소 · smoke' }),
   );
-  if (j.history[j.history.length - 1]?.action !== 'reopen' || (await labOf()).checklist.sounds !== false) throw new Error('reopen not applied');
+  if (j.history[j.history.length - 1]?.action !== 'reopen' || (await labOf()).checklist.register !== false) throw new Error('reopen not applied');
 });
 
 // ── 실습 코스 ──────────────────────────────────────────────

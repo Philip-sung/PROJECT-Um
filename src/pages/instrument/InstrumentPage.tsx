@@ -6,10 +6,7 @@ import { href, navigate } from '../../lib/router';
 import { statusOf, useStore } from '../../lib/store';
 import { cx, hueStyle } from '../../lib/util';
 import { ProgressBar, StatusBadge } from '../../components/ui';
-import { OverviewTab } from './OverviewTab';
-import { SoundsTab } from './SoundsTab';
-import { TestTab } from './TestTab';
-import { ExploreTab } from './ExploreTab';
+import { StageTab } from './StageTab';
 import { LogicTab } from './LogicTab';
 import { MineTab, StudyTab } from './StudyTab';
 import { ChordLabTab } from './ChordLabTab';
@@ -22,19 +19,17 @@ interface TabDef {
   test?: TestId;
 }
 
+/** 악기 한 대를 정복하는 순서. 탭은 이 순서 하나뿐이고, ▶ 플레이어도 같은 순서로 간다 */
 export const TABS: readonly TabDef[] = [
-  { id: 'overview', label: '개요' },
-  { id: 'sounds', label: 'Sounds', check: 'sounds' },
-  { id: 't1', label: 'T1 음색', check: 'timbre', test: 'timbre' },
-  { id: 't2', label: 'T2 음역', check: 'register', test: 'register' },
-  { id: 't3', label: 'T3 주법', check: 'articulation', test: 'articulation' },
-  { id: 't4', label: 'T4 강약', check: 'dynamics', test: 'dynamics' },
-  { id: 't5', label: 'T5 역할', check: 'role', test: 'role' },
+  { id: 't1', label: '음색', check: 'timbre', test: 'timbre' },
+  { id: 't2', label: '음역', check: 'register', test: 'register' },
+  { id: 't3', label: '주법', check: 'articulation', test: 'articulation' },
+  { id: 't4', label: '강약', check: 'dynamics', test: 'dynamics' },
+  { id: 't5', label: '역할', check: 'role', test: 'role' },
   { id: 'chords', label: '코드 랩', check: 'chords' },
-  { id: 'explore', label: '심화 탐구' },
   { id: 'logic', label: 'Logic 패치', check: 'logic' },
   { id: 'mine', label: '내 연주', check: 'mine' },
-  { id: 'study', label: '스터디', check: 'study' },
+  { id: 'study', label: '노트', check: 'study' },
 ];
 
 const TAB_FOR_CHECK: Partial<Record<ChecklistId, string>> = Object.fromEntries(
@@ -52,7 +47,8 @@ export interface TabProps {
   setPrompt: (p: PromptState) => void;
 }
 
-export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
+/** sub 는 다섯 단계 안의 페이지 번호(1부터). 다른 탭에서는 쓰지 않는다 */
+export function InstrumentPage({ id, tab, sub }: { id: string; tab: string; sub: string }) {
   const store = useStore();
   const ins = store.instrument(id);
   const fam = ins ? store.family(ins.family) : undefined;
@@ -100,6 +96,8 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
   const items = checklistFor(ins);
   const tabs = TABS.filter((t) => !t.check || items.some((c) => c.id === t.check));
   const active = tabs.find((t) => t.id === tab) ?? tabs[0];
+  const after = active ? tabs[tabs.indexOf(active) + 1] : undefined;
+  const nextTab = after ? { id: after.id, label: `${tabs.indexOf(after) + 1} ${after.label}` } : undefined;
   const summary = store.summary(ins.id);
   const lab = data?.lab;
   const done = items.filter((c) => lab?.checklist[c.id] === true).length;
@@ -149,7 +147,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
       </header>
 
       <div className="tabs" role="tablist">
-        {tabs.map((t) => (
+        {tabs.map((t, i) => (
           <button
             key={t.id}
             role="tab"
@@ -157,7 +155,7 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
             className={cx('tab', t.id === active?.id && 'on', t.check && lab?.checklist[t.check] && 'done')}
             onClick={() => navigate(['i', ins.id, t.id])}
           >
-            {t.check && lab?.checklist[t.check] ? '✓ ' : ''}
+            {t.check && lab?.checklist[t.check] ? '✓ ' : `${i + 1} `}
             {t.label}
           </button>
         ))}
@@ -169,21 +167,15 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
           {!data ? (
             <div className="muted">불러오는 중…</div>
           ) : active?.test ? (
-            <TestTab key={active.test} test={active.test} ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
-          ) : active?.id === 'sounds' ? (
-            <SoundsTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
+            <StageTab key={active.test} test={active.test} tab={active.id} sub={sub} nextTab={nextTab} ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : active?.id === 'chords' ? (
             <ChordLabTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
-          ) : active?.id === 'explore' ? (
-            <ExploreTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : active?.id === 'logic' ? (
             <LogicTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : active?.id === 'mine' ? (
             <MineTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
-          ) : active?.id === 'study' ? (
-            <StudyTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           ) : (
-            <OverviewTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
+            <StudyTab ins={ins} data={data} refresh={refresh} prompt={prompt} setPrompt={setPrompt} />
           )}
         </main>
 
@@ -214,21 +206,6 @@ export function InstrumentPage({ id, tab }: { id: string; tab: string }) {
             </ul>
             {next && <p className="small muted">다음 할 일: {next.label}</p>}
           </div>
-          {ins.confusedWith.length > 0 && (
-            <div className="side-card">
-              <h4>헷갈리는 악기</h4>
-              <ul className="plain">
-                {ins.confusedWith.map((c) => {
-                  const other = store.instrument(c.id);
-                  return (
-                    <li key={c.id}>
-                      <a href={href('i', c.id)}>{other?.nameKo ?? c.id}</a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          )}
         </aside>
       </div>
     </div>

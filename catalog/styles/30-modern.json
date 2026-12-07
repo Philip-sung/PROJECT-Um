@@ -53,10 +53,7 @@
       "ko": "소리가 곧 색이 되는 인상주의 성격 소품. 나른하게 떠다니는 선율이 강한 종지 없이 온음음계와 5음음계 사이를 흘러가고, 반음씩 가라앉는 반음계의 한숨, 울리다 사라지기만 하는 분산화음이나 화음, 숨결처럼 여린 셈여림, 자유로운 rubato, 길게 울리는 음과 침묵이 안개 같고 무게 없는 시간감을 만든다."
     },
     "showcase": [
-      { "instrument": "flute", "test": "register", "ko": "Prélude à l'après-midi d'un faune는 반주 없는 플루트가 C♯5에서 반음씩 내려갔다 돌아오는 선율로 열린다. 낮은 음역과 가운데 음역의 경계에서 나는 숨결 섞인 몽롱한 소리를 이 틀로 들어 본다." },
-      { "instrument": "flute", "test": "timbre", "ko": "Syrinx는 끝에서 선율을 온음음계로 낮은 D♭까지 내려 숨결만 남은 듯 사라지게 한다. 반주가 없어 플루트의 숨과 음색 변화가 그대로 드러난다." },
-      { "instrument": "piano", "test": "timbre", "ko": "Clair de lune는 여린 화음을 페달로 겹쳐, 음 하나하나보다 화음의 울림이 흐릿하게 번지는 색을 중심에 놓는다. 이 틀로 만들면 페달의 잔향이 화성의 일부로 들리는지 확인한다." },
-      { "instrument": "harp", "test": "timbre", "ko": "Danses sacrée et profane는 Pleyel 사가 페달 대신 반음마다 줄을 둔 chromatic harp를 알리려고 의뢰한 곡이고, 오늘날에는 대부분 페달 하프로 연주한다. 고요한 Danse sacrée와 경쾌한 Danse profane에서 하프 음색의 대비를 듣는다." }
+      { "instrument": "flute", "test": "timbre", "ko": "Syrinx는 끝에서 선율을 온음음계로 낮은 D♭까지 내려 숨결만 남은 듯 사라지게 한다. 반주가 없어 플루트의 숨과 음색 변화가 그대로 드러난다.", "listen": [3] }
     ],
     "instruments": ["flute", "harp", "piano", "french-horn", "celesta"],
     "prompts": [
@@ -151,10 +148,8 @@
       "ko": "일정한 3박자의 최면 같은 춤. 하나의 긴 악구나 리듬이 거의 그대로 거듭 돌아오되 돌아올 때마다 음색, 음역, 아티큘레이션이 바뀌고, 하나로 고정된 템포의 흔들림 없는 박 위에서 정밀하고 또렷하게 연주되며, 속삭임에서 최대 음량까지 하나의 긴 crescendo로 커지다가, 끝 직전에 단 한 번 갑자기 밝아지는 변화 뒤에 무너지듯 끝난다."
     },
     "showcase": [
-      { "instrument": "trombone", "test": "register", "ko": "Boléro의 트롬본 독주는 테너 트롬본으로서는 높은 음역의 선율을 portamento로 미끄러뜨려, 관능적이면서 아슬아슬한 소리를 낸다. 이 틀로 높은 음역의 트롬본을 들어 본다." },
-      { "instrument": "orchestral-percussion", "test": "role", "ko": "Boléro의 작은북은 같은 리듬을 처음부터 끝까지 바꾸지 않고 되풀이하며, 아주 여리게 시작해 관현악과 함께 커진다. 작은북이 곡 전체의 시간과 crescendo를 떠받치는 역할을 듣는다." },
-      { "instrument": "flute", "test": "role", "ko": "Daphnis et Chloé 3부의 판토마임은 판 신이 피리를 부는 장면을 긴 플루트 독주로 그린다. 관현악이 물러난 자리에서 플루트가 낮은 음역부터 높은 음역까지 자유로운 리듬으로 노래하는 독주자의 역할을 듣는다." },
-      { "instrument": "harp", "test": "timbre", "ko": "Introduction et allegro는 에라르 사가 double-action pedal harp를 알리려고 의뢰한 곡으로, 하프를 플루트, 클라리넷, 현악 4중주와 섞어 맑고 투명한 실내악 색을 만든다. 하프가 홀로 연주하는 카덴차에서 그 음색을 듣는다." }
+      { "instrument": "trombone", "test": "register", "ko": "Boléro의 트롬본 독주는 테너 트롬본으로서는 높은 음역의 선율을 portamento로 미끄러뜨려, 관능적이면서 아슬아슬한 소리를 낸다. 이 양식으로 높은 음역의 트롬본을 들어 본다.", "listen": [0] },
+      { "instrument": "flute", "test": "role", "ko": "Daphnis et Chloé 3부의 판토마임은 판 신이 피리를 부는 장면을 긴 플루트 독주로 그린다. 관현악이 물러난 자리에서 플루트가 낮은 음역부터 높은 음역까지 자유로운 리듬으로 노래하는 독주자의 역할을 듣는다.", "listen": [1] }
     ],
     "instruments": ["flute", "clarinet", "tenor-sax", "trombone", "orchestral-percussion", "harp"],
     "prompts": [
@@ -242,12 +237,11 @@
       "ko": "20세기 초 모더니즘의 의식 춤. 민요풍의 짧은 선법 조각이 끈질긴 ostinato로 되풀이되고, 비대칭 박자가 쉬지 않고 바뀌며 예측할 수 없는 자리에 발을 구르는 강세가 떨어지고, 생각과 생각 사이가 블록처럼 갑자기 잘려 바뀌며, 부딪치는 불협 음정과 소리가 가늘고 낯설어지는 극단 음역을 쓰는, 거칠고 건조하고 원시적인 음악."
     },
     "showcase": [
-      { "instrument": "bassoon", "test": "register", "ko": "Le Sacre du printemps는 독주 바순이 C5 근처의 아주 높은 음역에서 반주 없이 선율을 부르며 시작한다. 익숙한 바순 대신 가늘고 낯설게 긴장된 소리를 이 틀로 들어 본다." },
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "L'Oiseau de feu의 서주에서 현은 줄 위를 가볍게 미끄러지며 자연 배음을 줄줄이 울리는 harmonic glissando를 낸다. 음 하나하나가 아니라 배음의 계단이 스쳐 가는 주법을 듣는다." },
-      { "instrument": "string-ensemble", "test": "role", "ko": "Augurs of Spring에서 현은 노래하는 대신 같은 불협화음을 모두 내림활로 내리찍어 리듬 기계가 된다. 현악 합주가 선율 대신 타악기의 역할을 맡는 방식을 듣는다." },
-      { "instrument": "french-horn", "test": "role", "ko": "Augurs of Spring에서 여덟 대의 호른이 예측할 수 없는 자리에 강세를 더한다. 호른이 선율이 아니라 리듬의 충격을 맡는 쓰임을 듣는다." },
-      { "instrument": "timpani", "test": "role", "ko": "Sacrificial Dance에서 팀파니는 큰북, 금관과 함께 마디마다 바뀌는 박자 위의 불규칙한 강세를 몸으로 때리듯 찍는다. 팀파니가 화성 대신 강세의 자리를 새기는 역할을 듣는다." },
-      { "instrument": "clarinet", "test": "role", "ko": "Petrushka 둘째 장면에서 두 대의 클라리넷이 C장3화음과 F♯장3화음을 동시에 분산화음으로 펼친다. 같은 악기 둘이 각자 다른 조의 음형을 맡아 두 화음이 따로 들리게 하는 방식을 듣는다." }
+      { "instrument": "bassoon", "test": "register", "ko": "Le Sacre du printemps는 독주 바순이 C5 근처의 아주 높은 음역에서 반주 없이 선율을 부르며 시작한다. 익숙한 바순 대신 가늘고 낯설게 긴장된 소리를 이 양식으로 들어 본다.", "listen": [0] },
+      { "instrument": "string-ensemble", "test": "role", "ko": "Augurs of Spring에서 현은 노래하는 대신 같은 불협화음을 모두 내림활로 내리찍어 리듬 기계가 된다. 현악 합주가 선율 대신 타악기의 역할을 맡는 방식을 듣는다.", "listen": [1] },
+      { "instrument": "french-horn", "test": "role", "ko": "Augurs of Spring에서 여덟 대의 호른이 예측할 수 없는 자리에 강세를 더한다. 호른이 선율이 아니라 리듬의 충격을 맡는 쓰임을 듣는다.", "listen": [1] },
+      { "instrument": "timpani", "test": "role", "ko": "Sacrificial Dance에서 팀파니는 큰북, 금관과 함께 마디마다 바뀌는 박자 위의 불규칙한 강세를 몸으로 때리듯 찍는다. 팀파니가 화성 대신 강세의 자리를 새기는 역할을 듣는다.", "listen": [2] },
+      { "instrument": "clarinet", "test": "role", "ko": "Petrushka 둘째 장면에서 두 대의 클라리넷이 C장3화음과 F♯장3화음을 동시에 분산화음으로 펼친다. 같은 악기 둘이 각자 다른 조의 음형을 맡아 두 화음이 따로 들리게 하는 방식을 듣는다.", "listen": [4] }
     ],
     "instruments": ["bassoon", "french-horn", "string-ensemble", "timpani", "clarinet", "trumpet"],
     "prompts": [
@@ -332,11 +326,7 @@
       "en": "an expressionist atonal miniature: brief angular fragments and isolated single notes scattered across extreme registers with wide leaps, each note given its own dynamic, articulation and colour so that tone colour itself carries the line; restless, fragile and intense, unresolved dissonance, long silences between gestures, and a very short, compressed form",
       "ko": "표현주의 무조 소품. 짧고 각진 조각과 떨어져 놓인 음 하나하나가 큰 도약으로 극단 음역에 흩어지고, 음마다 고유한 셈여림과 아티큘레이션과 색을 주어 음색 자체가 선율의 선을 이어 가게 하며, 불안하고 연약하고 강렬한 분위기에 해결되지 않는 불협화음, 몸짓 사이의 긴 침묵, 아주 짧게 압축된 형식을 갖는다."
     },
-    "showcase": [
-      { "instrument": "clarinet", "test": "role", "ko": "베베른의 Symphonie, Op. 21에서 클라리넷은 선율 전체가 아니라 음 하나나 몇 음만 맡고, 다음 음은 다른 악기와 음역으로 넘긴다. 클라리넷이 점묘적 짜임의 한 점이 되는 쓰임을 이 틀로 들어 본다." },
-      { "instrument": "clarinet", "test": "timbre", "ko": "베르크의 Violin Concerto 마지막 Adagio에서는 바흐의 코랄이 바흐의 화성 그대로 클라리넷들에 의해 오르간처럼 울린다. 클라리넷 여러 대가 겹쳐 오르간 같은 하나의 음색이 되는 소리를 듣는다." },
-      { "instrument": "violin", "test": "timbre", "ko": "베르크의 Violin Concerto는 바이올린의 열린 줄 G, D, A, E를 품은 음렬로 시작해, 12음 음악 안에서도 열린 줄의 울림과 조성의 기억이 비친다. 독주 바이올린의 열린 줄 소리가 무조의 짜임 속에서 어떻게 들리는지 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["flute", "clarinet", "violin", "cello", "piano", "celesta"],
     "prompts": [
       {
@@ -422,13 +412,9 @@
       "ko": "20세기 동유럽 민속에서 영감을 받은 곡. 장식음과 미끄러지는 굴곡이 붙은 농민 선법 선율, 2와 3으로 묶인 비대칭 춤 리듬, 타악기 같은 어택과 망치질하듯 되풀이하는 음이 나오고, 이어 숨죽인 밤의 음악 대목에서 섬뜩하게 조용한 클러스터와 벌레 소리 같은 웅얼거림과 새소리 조각이 나오며, 거칠고 흙냄새 나는 날카로운 불협화음을 갖는다."
     },
     "showcase": [
-      { "instrument": "xylophone", "test": "articulation", "ko": "Music for Strings, Percussion and Celesta 3악장은 실로폰의 높은 F 한 음이 점점 빨라졌다 다시 느려지는 리듬으로 열린다. 이 틀로 실로폰의 반복음 주법을 들어 본다." },
-      { "instrument": "timpani", "test": "articulation", "ko": "같은 곡 3악장에서 페달 팀파니의 glissando가 음높이가 미끄러지는 북소리를 만들어 밤의 소리 같은 분위기를 낸다. 실로폰 반복음 아래에서 '우웅' 하고 미끄러지는 팀파니를 듣는다." },
-      { "instrument": "celesta", "test": "timbre", "ko": "Music for Strings, Percussion and Celesta는 첼레스타를 피아노, 하프, 실로폰, 팀파니와 함께 두 현악 합주 사이에 놓아 반짝이는 금속성 색을 더한다. 3악장에서 현의 떨림 위로 뿌려지는 첼레스타를 듣는다." },
-      { "instrument": "viola", "test": "timbre", "ko": "Music for Strings, Percussion and Celesta 1악장은 약음기를 단 비올라가 반음계적인 푸가 주제를 조용히 시작한다. 약음 비올라의 베일에 싸인 알토 음색이 침묵에서 떠오르는 소리를 듣는다." },
-      { "instrument": "viola", "test": "articulation", "ko": "현악 4중주 4번의 4악장은 처음부터 끝까지 피치카토로만 연주하고, 줄을 세게 당겨 지판에 부딪치게 하는 snap pizzicato가 금속성 타격음을 낸다. 비올라의 뜯는 소리가 부드러운 뜯기에서 타격으로 바뀌는 순간을 듣는다." },
-      { "instrument": "string-ensemble", "test": "role", "ko": "Music for Strings, Percussion and Celesta는 두 현악 합주를 무대 양쪽에 나누어 앉히는 배치를 악보에 지시해, 같은 음형이 왼쪽과 오른쪽에서 주고받게 한다. 현악 합주가 공간을 나누어 대화하는 역할을 듣는다." },
-      { "instrument": "bassoon", "test": "timbre", "ko": "Concerto for Orchestra 2악장에서 두 바순은 6도 간격을 고정한 채 평행으로 움직이며 짝 관악기의 첫 색을 연다. 6도로 겹친 두 바순이 하나의 음색처럼 들리는지 듣는다." }
+      { "instrument": "xylophone", "test": "articulation", "ko": "Music for Strings, Percussion and Celesta 3악장은 실로폰의 높은 F 한 음이 점점 빨라졌다 다시 느려지는 리듬으로 열린다. 이 양식으로 실로폰의 반복음 주법을 들어 본다.", "listen": [0] },
+      { "instrument": "viola", "test": "articulation", "ko": "현악 4중주 4번의 4악장은 처음부터 끝까지 피치카토로만 연주하고, 줄을 세게 당겨 지판에 부딪치게 하는 snap pizzicato가 금속성 타격음을 낸다. 비올라의 뜯는 소리가 부드러운 뜯기에서 타격으로 바뀌는 순간을 듣는다.", "listen": [2] },
+      { "instrument": "bassoon", "test": "timbre", "ko": "Concerto for Orchestra 2악장에서 두 바순은 6도 간격을 고정한 채 평행으로 움직이며 짝 관악기의 첫 색을 연다. 6도로 겹친 두 바순이 하나의 음색처럼 들리는지 듣는다.", "listen": [3] }
     ],
     "instruments": ["viola", "xylophone", "timpani", "celesta", "bassoon", "string-ensemble"],
     "prompts": [
@@ -517,11 +503,8 @@
       "ko": "20세기 중엽 미국의 연주회용 작품. 4도와 5도의 넓게 열린 음정, 꺾이는 블루 노트와 매끄러운 미끄러짐이 섞인 소박한 민요풍 찬송이나 블루스 빛깔의 선율, 낮은 음과 높은 음 사이를 비워 둔 넓은 지속음, 강한 긴장 없는 단순한 온음계 화성을 쓰고, 고귀하고 희망찬 분위기에서 서두르지 않는 악구가 넓은 절정까지 부풀었다가 침묵으로 끊긴다."
     },
     "showcase": [
-      { "instrument": "clarinet", "test": "articulation", "ko": "Rhapsody in Blue는 첫머리에 낮은 트릴 뒤 치솟는 음계를 적었지만, 화이트먼 악단의 고먼이 리허설에서 이를 미끄러지는 glissando로 불었고 거슈윈이 그 연주를 받아들였다. 사람 목소리처럼 휘어 오르는 첫 glissando를 이 틀로 들어 본다." },
-      { "instrument": "clarinet", "test": "role", "ko": "Appalachian Spring의 Simple Gifts 변주에서는 클라리넷이 먼저 선율을 부르고 다른 악기들이 변주를 이어 가며 편성이 커진다. 클라리넷이 소박한 찬송 선율의 첫 목소리를 맡는 방식을 듣는다." },
-      { "instrument": "string-ensemble", "test": "dynamics", "ko": "Adagio for Strings는 여린 선율이 높은 음역의 fortissimo 절정까지 오른 뒤 갑작스러운 침묵으로 끊긴다. 현악 합주의 셈여림이 절정에서 침묵으로 떨어지는 순간을 듣는다." },
-      { "instrument": "trumpet", "test": "role", "ko": "Quiet City는 트럼펫과 cor anglais를 현 위에 함께 세워, 트럼펫의 밝은 부름에 cor anglais가 더 어둡게 대답하게 한다. 트럼펫이 밤의 도시를 걷는 사람의 고독한 목소리를 맡는 방식을 듣는다." },
-      { "instrument": "timpani", "test": "role", "ko": "Fanfare for the Common Man은 팀파니, 큰북, 탐탐의 큰 타격으로 넓은 공간을 연 뒤 트럼펫 유니즌을 들여보낸다. 팀파니가 선율 앞에서 공간 자체를 여는 역할을 듣는다." }
+      { "instrument": "clarinet", "test": "role", "ko": "Appalachian Spring의 Simple Gifts 변주에서는 클라리넷이 먼저 선율을 부르고 다른 악기들이 변주를 이어 가며 편성이 커진다. 클라리넷이 소박한 찬송 선율의 첫 목소리를 맡는 방식을 듣는다.", "listen": [1] },
+      { "instrument": "trumpet", "test": "role", "ko": "Quiet City는 트럼펫과 cor anglais를 현 위에 함께 세워, 트럼펫의 밝은 부름에 cor anglais가 더 어둡게 대답하게 한다. 트럼펫이 밤의 도시를 걷는 사람의 고독한 목소리를 맡는 방식을 듣는다.", "listen": [3] }
     ],
     "instruments": ["clarinet", "trumpet", "french-horn", "trombone", "timpani", "string-ensemble"],
     "prompts": [
@@ -608,12 +591,9 @@
       "ko": "황홀한 종교적 모더니즘 명상곡. 한 음을 아주 길게 늘여 거의 침묵에서 최대 음량까지 부풀려 시간이 거의 멈추게 하고, 밝고 날카로운 새소리 음형이 빠르고 불규칙한 리듬으로 갑자기 쏟아지며, 스테인드글라스의 색처럼 빛나는 대칭 선법 화성을 쓰고, added values로 늘어난 리듬 때문에 박이 끝내 자리 잡지 않는다."
     },
     "showcase": [
-      { "instrument": "clarinet", "test": "dynamics", "ko": "Abîme des oiseaux는 독주 클라리넷이 한 음을 거의 들리지 않는 여림에서 아주 큰 소리까지 길게 키우게 해, 넓은 셈여림 폭을 심연의 이미지로 쓴다. 이 틀로 긴 음이 무에서 솟아 비명처럼 커지는 crescendo를 들어 본다." },
-      { "instrument": "glockenspiel", "test": "role", "ko": "Turangalîla-Symphonie는 글로켄슈필, 첼레스타, 비브라폰을 한 무리로 묶어 가믈란과 비슷한 구실을 맡기고, 이 금속 건반들이 관현악 속에서 반짝이는 리듬의 대위를 이룬다. 금속 건반들이 겹쳐 종소리 같은 반복 음형을 만드는 대목을 듣는다." },
-      { "instrument": "vibraphone", "test": "role", "ko": "Turangalîla-Symphonie에서 비브라폰은 글로켄슈필, 첼레스타와 한 무리가 되어 가믈란 같은 반짝이는 층을 이룬다. 비브라폰이 독주가 아니라 금속 건반 무리의 한 겹을 맡는 쓰임을 듣는다." },
-      { "instrument": "piano", "test": "register", "ko": "Catalogue d'oiseaux는 새의 빠르고 높은 지저귐을 피아노의 날카로운 고음으로 옮긴다. 피아노 고음역의 짧고 밝은 어택이 새소리가 되는지 듣는다." },
-      { "instrument": "xylophone", "test": "timbre", "ko": "메시앙은 새의 빠르고 높은 지저귐을 실로폰처럼 짧고 밝게 발음하는 악기로 옮겼다. 실로폰의 마른 나무 어택이 새의 지저귐처럼 들리는지 듣는다." },
-      { "instrument": "cello", "test": "role", "ko": "Louange à l'éternité de Jésus에서 첼로는 '무한히 느리게'라는 지시 아래 피아노의 반복 화음 위로 아주 긴 선율을 부른다. 활이 한 음을 길게 끄는 동안 첼로가 시간을 멈추는 노래를 맡는 방식을 듣는다." }
+      { "instrument": "clarinet", "test": "dynamics", "ko": "Abîme des oiseaux는 독주 클라리넷이 한 음을 거의 들리지 않는 여림에서 아주 큰 소리까지 길게 키우게 해, 넓은 셈여림 폭을 심연의 이미지로 쓴다. 이 양식으로 긴 음이 무에서 솟아 비명처럼 커지는 crescendo를 들어 본다.", "listen": [0] },
+      { "instrument": "glockenspiel", "test": "role", "ko": "Turangalîla-Symphonie는 글로켄슈필, 첼레스타, 비브라폰을 한 무리로 묶어 가믈란과 비슷한 구실을 맡기고, 이 금속 건반들이 관현악 속에서 반짝이는 리듬의 대위를 이룬다. 금속 건반들이 겹쳐 종소리 같은 반복 음형을 만드는 대목을 듣는다.", "listen": [4] },
+      { "instrument": "cello", "test": "role", "ko": "Louange à l'éternité de Jésus에서 첼로는 '무한히 느리게'라는 지시 아래 피아노의 반복 화음 위로 아주 긴 선율을 부른다. 활이 한 음을 길게 끄는 동안 첼로가 시간을 멈추는 노래를 맡는 방식을 듣는다.", "listen": [1] }
     ],
     "instruments": ["clarinet", "piano", "cello", "vibraphone", "glockenspiel", "xylophone"],
     "prompts": [
@@ -699,10 +679,7 @@
       "ko": "악기를 물리적인 물체로 다루는 20세기 중엽의 실험음악. 성기고 의식 같은 리듬 음형, 소리마다 다른 어택과 감쇠와 잡음의 양, 둔탁한 쿵 소리와 징 같은 금속성 울림과 윙윙거림, 흐려진 음높이, 줄과 몸통을 직접 건드리는 확장 주법, 공간의 소리가 들리게 하는 긴 침묵을 갖고, 차분하고 담담하다."
     },
     "showcase": [
-      { "instrument": "piano", "test": "timbre", "ko": "Sonatas and Interludes는 현 사이에 나사, 볼트, 고무 조각을 끼우는 prepared piano로 건반마다 다른 타악기 소리를 낸다. 가믈란 같은 금속성 소리와 둔탁한 북소리가 섞이는 대목을 이 틀로 들어 본다." },
-      { "instrument": "piano", "test": "articulation", "ko": "카웰의 The Banshee는 건반을 누르지 않고 손가락 끝과 손톱으로 피아노 안의 줄을 문지르고 쓸며, The Aeolian Harp는 건반을 소리 없이 눌러 댐퍼를 든 채 줄을 쓸거나 뜯는다. 해머 대신 손가락이 줄을 건드리는 확장 주법을 듣는다." },
-      { "instrument": "piano", "test": "role", "ko": "Bacchanale에서 케이지는 타악기 합주를 둘 자리가 없는 공연장을 위해 피아노 줄 사이에 물건을 끼워 피아노 한 대를 타악기 합주로 바꾸었다. 피아노가 선율 악기가 아니라 타악기 합주의 역할을 맡는 방식을 듣는다." },
-      { "instrument": "piano", "test": "register", "ko": "카웰은 주먹과 손바닥과 팔뚝으로 이웃한 건반을 한꺼번에 눌러, 개별 음높이보다 덩어리의 폭과 음역이 중요한 tone cluster를 만들었다. 높은 음역의 cluster는 날카롭게, 낮은 음역의 cluster는 천둥처럼 들리는 차이를 듣는다." }
+      { "instrument": "piano", "test": "articulation", "ko": "카웰의 The Banshee는 건반을 누르지 않고 손가락 끝과 손톱으로 피아노 안의 줄을 문지르고 쓸며, The Aeolian Harp는 건반을 소리 없이 눌러 댐퍼를 든 채 줄을 쓸거나 뜯는다. 해머 대신 손가락이 줄을 건드리는 확장 주법을 듣는다.", "listen": [2, 3] }
     ],
     "instruments": ["piano"],
     "prompts": [
@@ -787,14 +764,7 @@
       "en": "an avant-garde sound-mass study: no melody and no beat, sustained tones that slide by microtones and glissandi, dense trills and tremolos that blur pitch into texture, the highest possible notes, scratchy noises from unusual bowing or striking positions, percussive taps on the instrument's body, slowly changing density and register, from a whisper to a scream",
       "ko": "아방가르드 sound mass 연구. 선율도 박도 없이, 미분음과 글리산도로 미끄러지는 지속음, 음높이를 질감으로 흐리는 빽빽한 트릴과 트레몰로, 낼 수 있는 가장 높은 음, 낯선 위치에서 긋거나 쳐서 나는 거친 잡음, 악기 몸통을 두드리는 타격을 쓰고, 밀도와 음역이 천천히 바뀌며 속삭임에서 비명까지 오간다."
     },
-    "showcase": [
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "Threnody to the Victims of Hiroshima는 52대의 현에게 4분음 클러스터와 가장 높은 음을 지시해 합주를 비명 같은 음향 덩어리로 만든다. 현들이 가장 높은 음으로 한꺼번에 찢어지듯 들어오는 첫머리를 이 틀로 들어 본다." },
-      { "instrument": "string-ensemble", "test": "dynamics", "ko": "Atmosphères는 넓은 음역에 걸친 클러스터가 아주 여린 셈여림으로 시작해 천천히 색과 밀도를 바꾼다. 현악 합주가 pianissimo의 소리 구름을 얼마나 오래 고르게 붙드는지 듣는다." },
-      { "instrument": "string-ensemble", "test": "role", "ko": "Metastaseis는 현악기 주자마다 서로 다른 파트를 맡겨, 같은 G음 하나에서 갈라지는 글리산도가 거대한 클러스터로 펼쳐지게 한다. 현악 합주가 선율과 반주 대신 하나의 소리 덩어리 역할을 맡는 방식을 듣는다." },
-      { "instrument": "violin", "test": "register", "ko": "Threnody는 각 악기의 정해지지 않은 가장 높은 음을 날카롭게 지속하며 시작한다. 바이올린이 낼 수 있는 가장 높은 음이 음높이보다 비명 같은 질감으로 들리는 소리를 듣는다." },
-      { "instrument": "double-bass", "test": "register", "ko": "같은 곡의 첫머리는 콘트라베이스에게도 그 악기의 가장 높은 음을 요구한다. 가장 낮은 현악기가 맨 위 음역에서 가늘고 긴장된 소리를 내는 순간을 듣는다." },
-      { "instrument": "cello", "test": "articulation", "ko": "Threnody는 줄받침과 줄걸이판 사이의 짧은 줄을 긋는 소리, 줄걸이판 자체를 긋는 소리, 손가락 끝으로 몸통을 두드리는 소리를 지시한다. 첼로 한 대에서 이 소리들을 들으면 악기의 몸 전체가 소리의 재료가 되는 것을 확인할 수 있다." }
-    ],
+    "showcase": [],
     "instruments": ["string-ensemble", "violin", "cello", "double-bass"],
     "prompts": [
       {
@@ -871,11 +841,7 @@
       "ko": "하나의 소리에 대한 스펙트럴 명상. 한 음을 치거나 긋거나 불거나 붙들어 울리게 두고 그 안쪽을 탐구하며, 배음을 하나씩 앞으로 끌어내고, 중심 둘레에서 느린 맥놀이와 미분음의 흔들림을 만들고, 음색을 맑고 유리 같은 음과 숨 섞이거나 거친 잡음 사이에서 오가게 하며, 느린 부풂과 긴 감쇠로 그 소리를 하나의 음이 아니라 살아 있는 화음으로 듣게 한다."
     },
     "showcase": [
-      { "instrument": "trombone", "test": "register", "ko": "Partiels는 트롬본이 세게 연주한 아주 낮은 E(약 41 Hz)에서 출발한다. 트롬본의 가장 낮은 음역에서 배음이 풍부하게 울리는 소리를 이 틀로 들어 본다." },
-      { "instrument": "trombone", "test": "timbre", "ko": "Partiels는 그 낮은 E의 스펙트럼을 분석해 얻은 부분음들을 앙상블의 악기들이 나눠 맡아 다시 합성한다. 트롬본 한 음 안에 들어 있는 배음의 화음을 듣는다." },
-      { "instrument": "tubular-bells", "test": "timbre", "ko": "튜블러 벨은 진짜 종처럼 배음이 정수배로 맞지 않아 음높이가 모호하게 들린다. Gondwana가 관현악으로 옮긴 종의 inharmonic spectrum을 악기 하나의 타격에서 직접 듣는다." },
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "셀시의 Quattro pezzi는 비올라와 첼로와 콘트라베이스를 쓰고 바이올린은 빼며, 중심음 둘레에서 미분음의 흔들림, 약음기와 트레몰로 같은 음색 변화, 옥타브 겹침을 끊임없이 일으킨다. 현의 주법만으로 한 음이 숨 쉬게 하는 방식을 듣는다." },
-      { "instrument": "string-ensemble", "test": "timbre", "ko": "사리아호는 현악기의 활 압력과 위치를 바꾸어 깨끗한 음에서 거친 마찰음으로 옮겨 가며, 이 축 위의 움직임을 화성의 긴장과 해결처럼 썼다. 현의 음색이 맑음에서 잡음으로 넘어가는 과정을 듣는다." }
+      { "instrument": "trombone", "test": "register", "ko": "Partiels는 트롬본이 세게 연주한 아주 낮은 E(약 41 Hz)에서 출발한다. 트롬본의 가장 낮은 음역에서 배음이 풍부하게 울리는 소리를 이 양식으로 들어 본다.", "listen": [0] }
     ],
     "instruments": ["trombone", "tubular-bells", "string-ensemble", "singing-bowls", "synth-pad"],
     "prompts": [
@@ -961,12 +927,10 @@
       "ko": "미니멀리즘의 과정 음악. 짧고 밝은 음형 하나가 고른 8분음표의 일정한 박동 속에서 되풀이되고, 음이 하나씩 더해지거나 빠지며 아주 천천히 바뀌며, 맞물리는 강세가 새로운 무늬를 떠오르게 하고, 협화적이고 정지한 화성은 아주 드물게만 바뀌며, 또렷하고 고른 발음으로 숨 길이의 물결처럼 부풀었다 잦아드는, 최면 같고 빛나는 음악."
     },
     "showcase": [
-      { "instrument": "marimba", "test": "articulation", "ko": "라이히의 Six Marimbas는 Six Pianos를 여섯 대의 마림바로 옮겨, 같은 짧은 음형이 겹치고 하나씩 바뀌며 결과 패턴이 떠오르게 한다. 여러 마림바의 반복 음형이 섞여 원래 없던 선율이 들리는 순간을 이 틀로 들어 본다." },
-      { "instrument": "xylophone", "test": "role", "ko": "Music for 18 Musicians는 마림바 셋과 실로폰 둘을 피아노와 함께 쉬지 않는 맥박 악기로 써서, 실로폰의 마른 어택이 박을 새기며 곡을 밀고 가게 한다. 맥박이 피아노와 마림바에서 마림바와 실로폰으로 넘어가는 구간을 듣는다." },
-      { "instrument": "vibraphone", "test": "role", "ko": "Music for 18 Musicians는 모터를 끈 비브라폰(metallophone)에게 짧은 신호 음형을 맡겨, 합주가 다음 패턴이나 구간으로 넘어가는 때를 소리로 알리게 한다. 비브라폰의 신호 뒤에 짜임새가 바뀌는 순간을 듣는다." },
-      { "instrument": "clarinet", "test": "dynamics", "ko": "Music for 18 Musicians의 클라리넷은 한 번의 숨 길이만큼 같은 음을 부풀렸다 줄이는 박동을 되풀이한다. 기계적인 반복 속에서 클라리넷의 셈여림이 사람의 호흡으로 들리는지 듣는다." },
-      { "instrument": "piano", "test": "role", "ko": "In C에서는 피아노가 높은 C음 옥타브를 8분음표로 쉬지 않고 두드리는 pulse가 모든 연주자를 묶는다. 피아노가 선율 대신 시간의 뼈대를 맡는 역할을 듣는다." },
-      { "instrument": "organ", "test": "role", "ko": "Einstein on the Beach에서는 전자 오르간의 빠른 아르페지오가 몇 시간 동안 이어진다. 초기 미니멀리즘 앙상블에서 전기 오르간이 일정한 세기의 지속음과 촘촘한 음형을 맡던 역할을 듣는다." }
+      { "instrument": "xylophone", "test": "role", "ko": "Music for 18 Musicians는 마림바 셋과 실로폰 둘을 피아노와 함께 쉬지 않는 맥박 악기로 써서, 실로폰의 마른 어택이 박을 새기며 곡을 밀고 가게 한다. 맥박이 피아노와 마림바에서 마림바와 실로폰으로 넘어가는 구간을 듣는다.", "listen": [0] },
+      { "instrument": "vibraphone", "test": "role", "ko": "Music for 18 Musicians는 모터를 끈 비브라폰(metallophone)에게 짧은 신호 음형을 맡겨, 합주가 다음 패턴이나 구간으로 넘어가는 때를 소리로 알리게 한다. 비브라폰의 신호 뒤에 짜임새가 바뀌는 순간을 듣는다.", "listen": [0] },
+      { "instrument": "clarinet", "test": "dynamics", "ko": "Music for 18 Musicians의 클라리넷은 한 번의 숨 길이만큼 같은 음을 부풀렸다 줄이는 박동을 되풀이한다. 기계적인 반복 속에서 클라리넷의 셈여림이 사람의 호흡으로 들리는지 듣는다.", "listen": [0] },
+      { "instrument": "piano", "test": "role", "ko": "In C에서는 피아노가 높은 C음 옥타브를 8분음표로 쉬지 않고 두드리는 pulse가 모든 연주자를 묶는다. 피아노가 선율 대신 시간의 뼈대를 맡는 역할을 듣는다.", "listen": [2] }
     ],
     "instruments": ["marimba", "piano", "xylophone", "vibraphone", "clarinet", "organ"],
     "prompts": [
@@ -1055,11 +1019,10 @@
       "ko": "성스러운 미니멀리즘의 tintinnabuli 곡. 하나의 중심음 둘레를 순차로 움직이는 느리고 단순한 선율이, 하나의 단3화음이나 장3화음에서만 가져온 음들과 짝을 이루거나 번갈아 나오며 작은 종처럼 울리고, 긴 음과 긴 침묵, 비브라토를 아낀 여리고 맑은 음색, 아주 느리고 고요한 경건함, 깊은 잔향의 공간을 갖는다."
     },
     "showcase": [
-      { "instrument": "piano", "test": "timbre", "ko": "Für Alina는 낮은 옥타브 B를 페달로 길게 울리는 동안 두 손이 선율 성부와 으뜸화음 성부를 나눠 맡는다. 피아노의 잔향과 감쇠가 음 사이의 침묵을 채우는 소리를 이 틀로 들어 본다." },
-      { "instrument": "violin", "test": "dynamics", "ko": "Spiegel im Spiegel에서는 바이올린 한 음의 길이와 셈여림과 비브라토가 곡의 표현 전부가 된다. 긴 음 하나가 부풀었다 잦아드는 모양을 듣는다." },
-      { "instrument": "cello", "test": "dynamics", "ko": "Spiegel im Spiegel은 첼로로도 연주되며, 첼로가 중심음을 향해 위아래에서 다가오는 느린 긴 음을 하나씩 낸다. 첼로 한 음의 셈여림과 비브라토가 바이올린판과 어떻게 다른지 듣는다." },
-      { "instrument": "tubular-bells", "test": "role", "ko": "Cantus in Memory of Benjamin Britten에서 종은 침묵 뒤에 세 번씩 울리고, 끝에서는 모든 현이 A단조 화음에 모인 뒤 종의 여운만 남는다. 종이 곡의 시작과 끝을 묶는 역할을 듣는다." },
-      { "instrument": "string-ensemble", "test": "role", "ko": "같은 곡에서 현악 합주의 각 성부는 A단조 음계를 서로 다른 속도로 내려오는 mensuration canon을 맡아, 여러 속도의 하강이 겹쳐 거대한 탄식이 된다. 현악 합주가 하나의 화음 대신 여러 시간의 층을 맡는 방식을 듣는다." }
+      { "instrument": "piano", "test": "timbre", "ko": "Für Alina는 낮은 옥타브 B를 페달로 길게 울리는 동안 두 손이 선율 성부와 으뜸화음 성부를 나눠 맡는다. 피아노의 잔향과 감쇠가 음 사이의 침묵을 채우는 소리를 이 양식으로 들어 본다.", "listen": [0] },
+      { "instrument": "violin", "test": "dynamics", "ko": "Spiegel im Spiegel에서는 바이올린 한 음의 길이와 셈여림과 비브라토가 곡의 표현 전부가 된다. 긴 음 하나가 부풀었다 잦아드는 모양을 듣는다.", "listen": [2] },
+      { "instrument": "cello", "test": "dynamics", "ko": "Spiegel im Spiegel은 첼로로도 연주되며, 첼로가 중심음을 향해 위아래에서 다가오는 느린 긴 음을 하나씩 낸다. 첼로 한 음의 셈여림과 비브라토가 바이올린판과 어떻게 다른지 듣는다.", "listen": [2] },
+      { "instrument": "tubular-bells", "test": "role", "ko": "Cantus in Memory of Benjamin Britten에서 종은 침묵 뒤에 세 번씩 울리고, 끝에서는 모든 현이 A단조 화음에 모인 뒤 종의 여운만 남는다. 종이 곡의 시작과 끝을 묶는 역할을 듣는다.", "listen": [1] }
     ],
     "instruments": ["piano", "cello", "violin", "tubular-bells", "string-ensemble"],
     "prompts": [

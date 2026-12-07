@@ -156,21 +156,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Blade Runner (Original Soundtrack)",
-        "by": "Vangelis",
-        "why": "Yamaha CS-80으로 만든 따뜻하고 넓은 패드가 영화 전체의 공기를 만든다."
-      },
-      {
-        "title": "Oxygène",
-        "by": "Jean-Michel Jarre",
-        "why": "70년대 아날로그 신시사이저와 스트링 머신으로 만든 패드와 효과음의 고전이다."
-      },
-      {
-        "title": "An Ending (Ascent)",
-        "by": "Brian Eno",
-        "why": "어택 없이 피어오르는 느린 패드만으로 이루어진 앰비언트 음악의 대표곡이다."
-      }
+      { "title": "Oxygène", "by": "Jean-Michel Jarre", "why": "70년대 아날로그 신시사이저와 스트링 머신으로 만든 패드와 효과음의 고전이다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "synth pad",
@@ -186,8 +172,9 @@
       "excludeRemove": [
         "synthesizers"
       ],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "Blade Runner식 아날로그 패드",
           "goal": "필터가 부풀어 오르는 따뜻한 폴리포닉 아날로그 패드의 표정을 듣는다.",
           "style": "Solo synth pad in the style of an early-1980s neo-noir sci-fi film score, warm brassy polyphonic analog chords with a slow attack, expressive filter swells and a long hall reverb, melancholic and cinematic. Only one synth pad is playing. Studio recording, no drums, no melody instruments. Instrumental, 60 BPM.",
@@ -195,24 +182,36 @@
           "ref": { "title": "Blade Runner (film score, 1982)", "by": "Vangelis" }
         },
         {
+          "test": "register",
+          "title": "느리게 내려앉은 낮은 패드",
+          "goal": "Music for Airports의 2/2는 ARP 2600 한 대로만 만든 곡인데, Eno가 녹음을 느리게 돌려 낮게 내려앉힌 긴 음들이 세 가지 에코와 겹치며 두껍고 따뜻하게 번지는 것을 듣고, 음을 낮출수록 패드가 무겁고 어두워지는 변화를 확인한다.",
+          "style": "Solo synth pad ambient piece in late-1970s minimalist ambient style, long soft analog tones slowed down and sunk into the low register around C2–C3, thick, dark and warm, overlapping with triple echoes, then a few tones lifted above C5 with the filter opened, airy and glassy, before sinking again. Only one synth pad is playing. Spacious studio recording, no piano, no voices. Instrumental, 60 BPM.",
+          "ko": "곡은 1970년대 후반 미니멀 앰비언트 양식의 앰비언트 곡이고, 신스 패드 하나만 연주한다. 연주는 부드러운 아날로그 장음을 느리게 늘여 C2–C3 부근 낮은 음역에 가라앉혀 두껍고 어둡고 따뜻하게 울리고, 세 겹의 에코와 겹치게 하며, 몇몇 음은 필터를 열어 C5 위로 들어 올려 공기 같고 유리처럼 맑게 낸 뒤 다시 가라앉힌다. 녹음은 공간이 넓은 스튜디오 녹음이며 피아노와 목소리는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 60 BPM 이다.",
+          "ref": { "title": "Ambient 1: Music for Airports (1978) — 2/2", "by": "Brian Eno" }
+        },
+        {
+          "test": "articulation",
           "title": "앰비언트 진화 텍스처",
           "goal": "음색 자체가 시간에 따라 바뀌는 granular·wavetable 계열 패드의 움직임을 듣는다.",
           "style": "Solo ambient synth pad, one slowly evolving granular texture that morphs over time, shimmering and grainy, deep and spacious with very slow movement. Only one synth pad is playing. Clean studio recording with long reverb, no beat. Instrumental, 50 BPM.",
           "ko": "앰비언트 신스 패드 하나만 연주한다. 시간에 따라 모양이 바뀌며 천천히 진화하는 granular 텍스처 하나가 반짝이면서 거친 입자감을 띠고, 아주 느린 움직임으로 깊고 넓은 공간을 만든다. 긴 리버브를 건 깨끗한 스튜디오 녹음으로 비트는 넣지 않으며, 보컬 없는 연주곡이고 템포는 50 BPM이다."
         },
         {
+          "test": "articulation",
           "title": "트랜스 supersaw 펌핑",
           "goal": "detune된 톱니파를 겹친 두께와 사이드체인 펌핑의 리듬을 듣는다.",
           "style": "Solo synth pad of huge detuned supersaw chords pumping rhythmically like sidechain compression on every beat, a euphoric trance progression. Only one synth pad is playing. Clean digital recording, no kick drum heard, no lead. Instrumental, 138 BPM.",
           "ko": "detune한 거대한 supersaw 화음으로 된 신스 패드 하나만 연주한다. 화음은 박마다 sidechain 컴프레션을 건 것처럼 리듬감 있게 펌핑하며, 희열에 찬 트랜스 코드 진행을 이룬다. 깨끗한 디지털 녹음으로 킥 드럼은 들리지 않게 하고 리드는 넣지 않으며, 보컬 없는 연주곡이고 템포는 138 BPM이다."
         },
         {
+          "test": "dynamics",
           "title": "필터 스윕 연구",
           "goal": "같은 화음에서 필터 cutoff만 움직일 때 음색이 얼마나 극적으로 바뀌는지 듣는다.",
           "style": "Solo synth pad holding one chord at a time while a resonant low-pass filter sweeps slowly from closed and dark to fully open and bright, then back down, warm analog character. Only one synth pad is playing. Dry studio recording, no other instruments. Instrumental, 80 BPM.",
           "ko": "신스 패드 하나만 한 번에 화음 하나씩 길게 누른다. 그동안 레조넌스가 걸린 low-pass 필터가 닫혀 어두운 소리에서 활짝 열린 밝은 소리까지 천천히 훑었다가 다시 내려오며, 따뜻한 아날로그 질감을 낸다. 건조한 스튜디오 녹음으로 다른 악기는 넣지 않으며, 보컬 없는 연주곡이고 템포는 80 BPM이다."
         },
         {
+          "test": "role",
           "title": "80년대 신스팝 화음",
           "goal": "chorus가 걸린 밝은 폴리포닉 패드가 곡의 분위기를 정하는 방식을 듣는다.",
           "style": "Solo synth pad in 1980s synth-pop style, bright chorused polyphonic chords with a medium attack, nostalgic and uplifting, a simple chord progression. Only one synth pad is playing. Dry studio recording, no drums, no bass. Instrumental, 112 BPM.",
@@ -428,21 +427,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Lucky Man",
-        "by": "Emerson, Lake & Palmer",
-        "why": "곡 끝의 Moog 솔로에서 portamento와 pitch bend로 노래하는 모노 리드의 원형을 들을 수 있다."
-      },
-      {
-        "title": "Frankenstein",
-        "by": "The Edgar Winter Group",
-        "why": "ARP 2600 리드가 록 밴드의 주인공으로 나선 연주곡이다."
-      },
-      {
-        "title": "Cars",
-        "by": "Gary Numan",
-        "why": "차갑고 두꺼운 신스 리프가 곡 전체를 이끄는 신스팝의 고전이다."
-      }
+      { "title": "Cars", "by": "Gary Numan", "why": "차갑고 두꺼운 신스 리프가 곡 전체를 이끄는 신스팝의 고전이다.", "test": "role" }
     ],
     "suno": {
       "noun": "synth lead",
@@ -458,8 +443,25 @@
       "excludeRemove": [
         "synthesizers"
       ],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "8-bit 칩튠",
+          "goal": "사각파 하나로 만드는 속 빈 게임 음악 음색과 빠른 꾸밈을 듣는다.",
+          "style": "Solo synth lead in 8-bit chiptune style, a pure square-wave melody with fast arpeggiated ornaments and quick vibrato, a bouncy retro video game feel. Only one synth lead is playing. Clean digital recording, no drums, no bass. Instrumental, 150 BPM.",
+          "ko": "8-bit 칩튠 양식으로 신스 리드 하나만 연주한다. 순수한 사각파 선율에 빠른 아르페지오 꾸밈과 빠른 비브라토를 더해 통통 튀는 레트로 비디오 게임의 느낌을 낸다. 깨끗한 디지털 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 150 BPM이다.",
+          "ref": { "title": "Super Mario Bros.: Ground Theme (1985)", "by": "Koji Kondo" }
+        },
+        {
+          "test": "register",
+          "title": "귀를 찌르는 높은 리드",
+          "goal": "Funky Worm에서 Junie Morrison의 ARP 신스 리드가 높은 음역에서 가늘게 '끼익' 하고 우는 소리(훗날 G-funk가 흉내 낸 high-pitched whine)를 듣고, 리드가 이 음역에서 굵기를 잃고 얇고 날카로워지는 것을 확인한다.",
+          "style": "Solo synth lead in early-1970s funk style, a thin, piercing monophonic analog lead whining and squealing high above C6, wriggling slides and bent notes, then dropping briefly to a fat, growling low phrase around C3 for contrast before leaping back up. Only one synth lead is playing. Dry vintage studio recording, no band. Instrumental, 96 BPM.",
+          "ko": "곡은 1970년대 초 펑크(funk) 양식이고, 신스 리드 하나만 연주한다. 연주는 가늘고 귀를 찌르는 모노포닉 아날로그 리드가 C6 위 높은 음역에서 낑낑대듯 울고, 꿈틀거리는 슬라이드와 bend 음을 섞으며, 대비를 위해 잠깐 C3 부근의 두껍고 으르렁거리는 낮은 악구로 내려갔다가 다시 위로 뛰어오른다. 녹음은 건조한 빈티지 스튜디오 녹음이며 밴드는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 96 BPM 이다.",
+          "ref": { "title": "Funky Worm (1973)", "by": "Ohio Players (synth: Junie Morrison)" }
+        },
+        {
+          "test": "articulation",
           "title": "70년대 Moog 솔로",
           "goal": "긴 portamento와 pitch bend로 노래하는 두꺼운 아날로그 모노 리드를 듣는다.",
           "style": "Solo synth lead in 1970s progressive rock style, a fat monophonic analog lead with long portamento glides, expressive pitch bends and slow vibrato, improvised and virtuosic. Only one synth lead is playing. Vintage analog studio recording, no band. Instrumental, 96 BPM.",
@@ -467,31 +469,27 @@
           "ref": { "title": "Lucky Man (1970)", "by": "Emerson, Lake & Palmer (synth: Keith Emerson)" }
         },
         {
-          "title": "G-funk 휘파람 리드",
-          "goal": "가는 사인파 리드가 느슨한 glide로 휘파람처럼 미끄러지는 소리를 듣는다.",
-          "style": "Solo synth lead in 1990s West Coast G-funk style, a high, thin whistling sine lead with lazy portamento slides and bluesy phrasing, laid-back and smooth. Only one synth lead is playing. Dry studio recording, no beat, no bass. Instrumental, 92 BPM.",
-          "ko": "1990년대 웨스트코스트 G-funk 양식으로 신스 리드 하나만 연주한다. 높고 가는 휘파람 같은 사인파 리드가 느슨한 portamento 슬라이드와 블루지한 악구로 느긋하고 매끄럽게 흐른다. 건조한 스튜디오 녹음으로 비트와 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 92 BPM이다.",
-          "ref": { "title": "Nuthin' but a 'G' Thang (1992)", "by": "Dr. Dre feat. Snoop Doggy Dogg" }
-        },
-        {
+          "test": "articulation",
           "title": "Sync 리드 록",
           "goal": "oscillator sync가 만드는 찢어지는 금속성 배음의 움직임을 듣는다.",
           "style": "Solo synth lead with aggressive oscillator sync, a tearing, metallic lead riff that sweeps through harmonics, overdriven and loud with 1980s rock energy. Only one synth lead is playing. Dry studio recording, no guitar, no drums. Instrumental, 128 BPM.",
           "ko": "공격적인 oscillator sync를 건 신스 리드 하나만 연주한다. 배음을 훑으며 찢어지는 듯한 금속성 리드 리프를 오버드라이브를 걸어 크게, 1980년대 록의 에너지로 친다. 건조한 스튜디오 녹음으로 기타와 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 128 BPM이다."
         },
         {
+          "test": "dynamics",
+          "title": "한 음 안에서 부풀어 오르는 리드",
+          "goal": "Chariots of Fire 주제 선율에서 Vangelis의 Yamaha CS-80 리드가 긴 음을 끌 때, 건반을 치는 세기와 누르는 압력(aftertouch)에 따라 한 음 안에서 소리가 점점 밝아지고 비브라토가 뒤늦게 붙으며 부풀어 오르는 표현을 듣는다.",
+          "style": "Solo synth lead in early-1980s cinematic anthem style, a broad brassy analog lead playing a slow heroic melody, each long note starting soft and dark then swelling louder and brighter as the filter opens, with vibrato arriving late, and hard-struck accents on the downbeats. Only one synth lead is playing. Large reverberant studio recording, no piano, no drums. Instrumental, 68 BPM.",
+          "ko": "곡은 1980년대 초 영화 송가 양식이고, 신스 리드 하나만 연주한다. 연주는 넓고 금관 같은 아날로그 리드가 느리고 영웅적인 선율을 노래하며, 긴 음마다 작고 어둡게 시작해 필터가 열리면서 점점 크고 밝게 부풀고, 비브라토는 늦게 걸리며, 센박에는 세게 친 강세를 준다. 녹음은 울림이 큰 스튜디오 녹음이며 피아노와 드럼은 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 68 BPM 이다.",
+          "ref": { "title": "Chariots of Fire (1981) — Titles", "by": "Vangelis" }
+        },
+        {
+          "test": "role",
           "title": "Supersaw EDM 훅",
           "goal": "detune된 톱니파를 겹친 거대한 리드가 훅을 노래하는 방식을 듣는다.",
           "style": "Solo synth lead playing a soaring festival EDM hook on a huge detuned supersaw, euphoric and anthemic with long reverb tails. Only one synth lead is playing. Clean digital recording, no drums, no chords. Instrumental, 128 BPM.",
           "ko": "페스티벌 EDM 훅을 신스 리드 하나만 detune한 거대한 supersaw 음색으로 높이 솟구치게 연주한다. 긴 리버브 꼬리와 함께 희열에 차고 찬가 같은 느낌을 낸다. 깨끗한 디지털 녹음으로 드럼과 화음은 넣지 않으며, 보컬 없는 연주곡이고 템포는 128 BPM이다.",
           "ref": { "title": "Levels (2011)", "by": "Avicii" }
-        },
-        {
-          "title": "8-bit 칩튠",
-          "goal": "사각파 하나로 만드는 속 빈 게임 음악 음색과 빠른 꾸밈을 듣는다.",
-          "style": "Solo synth lead in 8-bit chiptune style, a pure square-wave melody with fast arpeggiated ornaments and quick vibrato, a bouncy retro video game feel. Only one synth lead is playing. Clean digital recording, no drums, no bass. Instrumental, 150 BPM.",
-          "ko": "8-bit 칩튠 양식으로 신스 리드 하나만 연주한다. 순수한 사각파 선율에 빠른 아르페지오 꾸밈과 빠른 비브라토를 더해 통통 튀는 레트로 비디오 게임의 느낌을 낸다. 깨끗한 디지털 녹음으로 드럼과 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 150 BPM이다.",
-          "ref": { "title": "Super Mario Bros.: Ground Theme (1985)", "by": "Koji Kondo" }
         }
       ]
     },
@@ -698,26 +696,7 @@
       }
     ],
     "references": [
-      {
-        "title": "I Feel Love",
-        "by": "Donna Summer",
-        "why": "Moog 모듈러 신시사이저로 만든 시퀀스 베이스가 곡 전체를 끌고 가는 전자 음악의 이정표다."
-      },
-      {
-        "title": "Acid Tracks",
-        "by": "Phuture",
-        "why": "Roland TB-303의 resonance·slide·accent가 만든 acid 베이스의 원점이다."
-      },
-      {
-        "title": "Chameleon",
-        "by": "Herbie Hancock",
-        "why": "아날로그 신스 베이스 리프가 펑크 그루브의 주인공이 되는 대표곡이다."
-      },
-      {
-        "title": "Boogie On Reggae Woman",
-        "by": "Stevie Wonder",
-        "why": "Moog 신스 베이스의 둥글고 탄력 있는 펑크 라인을 들을 수 있다."
-      }
+      { "title": "Boogie On Reggae Woman", "by": "Stevie Wonder", "why": "Moog 신스 베이스의 둥글고 탄력 있는 펑크 라인을 들을 수 있다.", "test": "timbre" }
     ],
     "suno": {
       "noun": "synth bass",
@@ -733,21 +712,9 @@
       "excludeRemove": [
         "synthesizers"
       ],
-      "explore": [
+      "examples": [
         {
-          "title": "Acid 303 라인",
-          "goal": "resonance·slide·accent가 만드는 TB-303식 acid 베이스의 꿈틀거림을 듣는다.",
-          "style": "Solo synth bass playing a squelchy acid house line, highly resonant filter, accented notes and pitch slides, a hypnotic sixteenth-note sequence with a slowly evolving filter. Only one synth bass is playing. Dry studio recording, no drums, no pads. Instrumental, 124 BPM.",
-          "ko": "꿀렁거리는 애시드 하우스(acid house) 라인을 신스 베이스 하나만 연주한다. 레조넌스를 높게 올린 필터, 강세 음, 음높이 슬라이드를 쓰고, 필터가 천천히 변해 가는 최면적인 16분음표 시퀀스를 이룬다. 건조한 스튜디오 녹음으로 드럼과 패드는 넣지 않으며, 보컬 없는 연주곡이고 템포는 124 BPM이다.",
-          "ref": { "title": "Acid Tracks (1987)", "by": "Phuture" }
-        },
-        {
-          "title": "트랩 808 글라이드",
-          "goal": "길게 울리는 808과 음 사이를 미끄러지는 glide가 만드는 저음 선율을 듣는다.",
-          "style": "Solo synth bass of long, booming 808 sub notes with deep pitch glides between them, sparse and heavy, slight saturation on the low end. Only one synth bass is playing. Clean digital recording, no hi-hats, no drums. Instrumental, 140 BPM in a half-time feel.",
-          "ko": "길게 쿵 울리는 808 서브 음들로 된 신스 베이스 하나만 연주한다. 음과 음 사이를 깊은 pitch glide로 잇고, 음을 드문드문 묵직하게 놓으며 저역에 새추레이션을 살짝 건다. 깨끗한 디지털 녹음으로 하이햇과 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 half-time 느낌의 140 BPM이다."
-        },
-        {
+          "test": "timbre",
           "title": "Minimoog 펑크",
           "goal": "필터의 '뿅' 하는 어택과 옥타브 점프가 만드는 펑크 신스 베이스의 탄력을 듣는다.",
           "style": "Solo synth bass in 1970s funk style, a fat, rubbery analog bass with plucky filter snaps, syncopated rhythm, octave jumps and slides. Only one synth bass is playing. Dry vintage studio recording, no drums, no guitar. Instrumental, 104 BPM.",
@@ -755,12 +722,45 @@
           "ref": { "title": "Flash Light", "by": "Parliament (synth bass: Bernie Worrell)" }
         },
         {
+          "test": "register",
+          "title": "몸으로 느끼는 서브 베이스",
+          "goal": "Limit to Your Love에서 James Blake가 포화시킨 사인파 베이스가 고요한 피아노와 목소리 아래로 깊게 떨어질 때, 귀보다 몸으로 느껴지는 맨 아래 서브 베이스 구간의 무게와 위쪽의 고요함이 이루는 극단적인 대비를 듣는다.",
+          "style": "Solo synth bass in early-2010s post-dubstep style, a saturated sine-wave sub-bass dropping into the very bottom octave around C1, felt more than heard, with a slow tremolo wobble and long silences between drops, then a phrase lifted an octave or two to C3 where it turns audible, round and clear. Only one synth bass is playing. Dry studio recording, no piano, no drums. Instrumental, 72 BPM.",
+          "ko": "곡은 2010년대 초 포스트 덥스텝(post-dubstep) 양식이고, 신스 베이스 하나만 연주한다. 연주는 포화시킨 사인파 서브 베이스를 C1 부근 맨 아래 옥타브로 떨어뜨려 들리기보다 몸으로 느껴지게 하고, 느린 트레몰로로 출렁이게 하며 떨어지는 사이사이에 긴 정적을 두고, 이어 한두 옥타브 위 C3 부근으로 들어 올린 악구로 소리가 귀에 들리며 둥글고 또렷해지게 한다. 녹음은 건조한 스튜디오 녹음이며 피아노와 드럼은 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 72 BPM 이다.",
+          "ref": { "title": "Limit to Your Love (2010)", "by": "James Blake (Feist 곡)" }
+        },
+        {
+          "test": "articulation",
+          "title": "Acid 303 라인",
+          "goal": "resonance·slide·accent가 만드는 TB-303식 acid 베이스의 꿈틀거림을 듣는다.",
+          "style": "Solo synth bass playing a squelchy acid house line, highly resonant filter, accented notes and pitch slides, a hypnotic sixteenth-note sequence with a slowly evolving filter. Only one synth bass is playing. Dry studio recording, no drums, no pads. Instrumental, 124 BPM.",
+          "ko": "꿀렁거리는 애시드 하우스(acid house) 라인을 신스 베이스 하나만 연주한다. 레조넌스를 높게 올린 필터, 강세 음, 음높이 슬라이드를 쓰고, 필터가 천천히 변해 가는 최면적인 16분음표 시퀀스를 이룬다. 건조한 스튜디오 녹음으로 드럼과 패드는 넣지 않으며, 보컬 없는 연주곡이고 템포는 124 BPM이다.",
+          "ref": { "title": "Acid Tracks (1987)", "by": "Phuture" }
+        },
+        {
+          "test": "articulation",
+          "title": "트랩 808 글라이드",
+          "goal": "길게 울리는 808과 음 사이를 미끄러지는 glide가 만드는 저음 선율을 듣는다.",
+          "style": "Solo synth bass of long, booming 808 sub notes with deep pitch glides between them, sparse and heavy, slight saturation on the low end. Only one synth bass is playing. Clean digital recording, no hi-hats, no drums. Instrumental, 140 BPM in a half-time feel.",
+          "ko": "길게 쿵 울리는 808 서브 음들로 된 신스 베이스 하나만 연주한다. 음과 음 사이를 깊은 pitch glide로 잇고, 음을 드문드문 묵직하게 놓으며 저역에 새추레이션을 살짝 건다. 깨끗한 디지털 녹음으로 하이햇과 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 half-time 느낌의 140 BPM이다."
+        },
+        {
+          "test": "articulation",
           "title": "Dubstep wobble",
           "goal": "LFO가 필터를 리듬에 맞춰 여닫는 wobble의 원리를 듣는다.",
           "style": "Solo synth bass dubstep wobble, a heavy growling bass with an LFO-driven low-pass filter opening and closing in syncopated rhythms, distorted and aggressive. Only one synth bass is playing. Clean digital recording, no drums. Instrumental, 140 BPM.",
           "ko": "덥스텝 wobble을 신스 베이스 하나만 연주한다. LFO가 움직이는 low-pass 필터가 당김음 리듬에 맞춰 열리고 닫히는 묵직하게 으르렁거리는 베이스를 디스토션을 걸어 공격적으로 낸다. 깨끗한 디지털 녹음으로 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 140 BPM이다."
         },
         {
+          "test": "dynamics",
+          "title": "필터가 열리며 비명이 되는 애시드 라인",
+          "goal": "Higher State of Consciousness에서 Josh Wink가 TB-303 두 대로 만든 애시드 라인이, 처음엔 필터가 눌린 둔한 꿀렁임이었다가 필터와 레조넌스가 점점 열리며 강세 음마다 날카롭게 튀고 끝내 귀를 찢는 비명처럼 바뀌는 과정을 듣는다.",
+          "style": "Solo synth bass playing a mid-1990s acid techno line, a relentless sixteenth-note pattern on a distorted analog bass synth, starting muffled with the filter nearly closed, then the cutoff and resonance slowly rising over minutes so accented notes snap harder and the whole line climbs to a screaming peak. Only one synth bass is playing. Dry studio recording, no drums. Instrumental, 128 BPM.",
+          "ko": "곡은 1990년대 중반 애시드 테크노 라인이고, 신스 베이스 하나만 연주한다. 연주는 일그러뜨린 아날로그 베이스 신스로 쉼 없는 16분음표 패턴을 이어 가며, 필터를 거의 닫아 먹먹하게 시작했다가 몇 분에 걸쳐 cutoff와 레조넌스를 천천히 올려 강세 음이 점점 세게 튀고 라인 전체가 비명 같은 정점까지 치솟게 한다. 녹음은 건조한 스튜디오 녹음이며 드럼은 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 128 BPM 이다.",
+          "ref": { "title": "Higher State of Consciousness (1995)", "by": "Josh Wink" }
+        },
+        {
+          "test": "role",
           "title": "신스웨이브 옥타브",
           "goal": "8분음표 옥타브 패턴이 만드는 신스웨이브의 추진력을 듣는다.",
           "style": "Solo synth bass synthwave line, a relentless eighth-note octave pattern on a warm analog saw bass, nocturnal and driving with a 1980s retro mood. Only one synth bass is playing. Dry studio recording, no drums, no chords. Instrumental, 110 BPM.",
@@ -959,21 +959,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Stranger Things (Main Title Theme)",
-        "by": "Kyle Dixon & Michael Stein",
-        "why": "끊임없이 반복되는 아날로그 아르페지오가 긴장감을 만드는 대표 사례다."
-      },
-      {
-        "title": "Love on a Real Train",
-        "by": "Tangerine Dream",
-        "why": "시퀀서로 반복되는 짧은 신스 음형이 최면 같은 흐름을 만든다."
-      },
-      {
-        "title": "Strobe",
-        "by": "deadmau5",
-        "why": "단순한 플럭 아르페지오가 몇 분에 걸쳐 필터와 함께 서서히 열리는 빌드업을 들을 수 있다."
-      }
+      { "title": "Strobe", "by": "deadmau5", "why": "단순한 플럭 아르페지오가 몇 분에 걸쳐 필터와 함께 서서히 열리는 빌드업을 들을 수 있다.", "test": "dynamics" }
     ],
     "suno": {
       "noun": "pluck synth",
@@ -989,8 +975,40 @@
       "excludeRemove": [
         "synthesizers"
       ],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
+          "title": "어택만 남는 짧은 플럭",
+          "goal": "Just Can't Get Enough의 신스 리프에서 Roland Jupiter-4 음이 sustain 없이 '톡' 하는 어택 직후 바로 줄어드는 짧은 감쇠를 듣고, 음과 음 사이가 비어 리듬이 통통 튀는 플럭 음색의 기본 모양을 익힌다.",
+          "style": "Solo pluck synth in early-1980s synth-pop style, a bright, bouncy, catchy riff of short staccato notes with zero attack and no sustain, each note popping then decaying quickly so the gaps keep it springy and crisp, cheerful and danceable. Only one pluck synth is playing. Dry studio recording, no drums, no bass. Instrumental, 128 BPM.",
+          "ko": "곡은 1980년대 초 신스팝 양식이고, 플럭 신스 하나만 연주한다. 연주는 attack이 0이고 sustain이 없는 짧은 스타카토 음으로 밝고 통통 튀며 귀에 붙는 리프를 치고, 음마다 '톡' 터진 뒤 빠르게 감쇠해 음 사이의 빈틈이 소리를 탄력 있고 또렷하게 만들어, 경쾌하고 춤추기 좋은 느낌을 낸다. 녹음은 건조한 스튜디오 녹음이며 드럼과 베이스는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 128 BPM 이다.",
+          "ref": { "title": "Just Can't Get Enough (1981)", "by": "Depeche Mode (synth: Vince Clarke)" }
+        },
+        {
+          "test": "register",
+          "title": "높은 음역의 반짝이는 아르페지오",
+          "goal": "Love on a Real Train에서 Tangerine Dream의 시퀀서 아르페지오가 높은 음역에서 가늘고 짧은 '틱' 소리로 반짝이며 쉼 없이 돌 때, 낮은 음역 플럭의 둥근 '퉁' 소리와 달리 음 하나하나가 작은 빛의 점처럼 들리는 것을 듣는다.",
+          "style": "Solo pluck synth playing a gentle, dreamy sequencer arpeggio in early-1980s electronic film-score style, short glassy notes cycling high above C6, tiny ticking sparkles, then the same pattern moved down to the C3 octave where it turns round, thick and thumping, then rising back up to the top. Only one pluck synth is playing. Dry studio recording, no drums, no pads. Instrumental, 120 BPM.",
+          "ko": "곡은 1980년대 초 전자음악 영화음악 양식의 부드럽고 몽환적인 시퀀서 아르페지오이고, 플럭 신스 하나만 연주한다. 연주는 유리처럼 맑은 짧은 음들이 C6 위 높은 음역을 돌며 작게 '틱틱' 반짝이게 하고, 같은 패턴을 C3 옥타브로 내려 둥글고 두툼하게 '퉁퉁' 울린 뒤, 다시 꼭대기로 올라간다. 녹음은 건조한 스튜디오 녹음이며 드럼과 패드는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 120 BPM 이다.",
+          "ref": { "title": "Risky Business (soundtrack, 1983) — Love on a Real Train", "by": "Tangerine Dream" }
+        },
+        {
+          "test": "articulation",
+          "title": "Berlin School 시퀀스",
+          "goal": "스텝 시퀀서의 기계적 반복 속에서 필터와 음정이 천천히 변하는 흐름을 듣는다.",
+          "style": "Solo pluck synth playing a 1970s Berlin School sequencer pattern, a hypnotic repeating sixteen-step sequence that slowly shifts in filter brightness and pitch over time. Only one pluck synth is playing. Analog studio recording, no drums. Instrumental, 120 BPM.",
+          "ko": "1970년대 베를린 스쿨(Berlin School)의 시퀀서 패턴을 플럭 신스 하나만 연주한다. 최면적으로 되풀이하는 16스텝 시퀀스가 시간이 지나며 필터의 밝기와 음높이를 천천히 바꾼다. 아날로그 스튜디오 녹음으로 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 120 BPM이다.",
+          "ref": { "title": "Phaedra (1974)", "by": "Tangerine Dream" }
+        },
+        {
+          "test": "articulation",
+          "title": "점8분 딜레이 플럭",
+          "goal": "템포에 맞춘 딜레이 메아리가 드문드문한 음을 촘촘한 리듬으로 바꾸는 과정을 듣는다.",
+          "style": "Solo pluck synth playing sparse notes through a dotted-eighth tempo-synced delay, the echoes weaving a rolling, sparkling rhythm with a progressive house mood. Only one pluck synth is playing. Clean studio recording, no drums. Instrumental, 124 BPM.",
+          "ko": "플럭 신스 하나만 드문드문한 음을 템포에 맞춘 점8분음표 딜레이에 통과시켜 연주한다. 메아리가 굴러가며 반짝이는 리듬을 엮어 프로그레시브 하우스 무드를 낸다. 깨끗한 스튜디오 녹음으로 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 124 BPM이다."
+        },
+        {
+          "test": "role",
           "title": "80년대 스릴러 아르페지오",
           "goal": "쉬지 않고 반복되는 아날로그 아르페지오가 만드는 긴장과 필터의 고조를 듣는다.",
           "style": "Solo pluck synth playing a dark, relentless analog arpeggio in 1980s thriller style, steady sixteenth notes cycling through minor chords with a slowly opening filter. Only one pluck synth is playing. Dry studio recording, no drums, no pads. Instrumental, 106 BPM.",
@@ -998,23 +1016,11 @@
           "ref": { "title": "Stranger Things: Main Title Theme (2016)", "by": "Kyle Dixon & Michael Stein" }
         },
         {
+          "test": "role",
           "title": "트로피컬 하우스 플럭 화음",
           "goal": "짧은 플럭 화음이 리듬과 화성을 동시에 맡는 방식을 듣는다.",
           "style": "Solo pluck synth playing bouncy, bright pluck chords in a syncopated tropical house rhythm, short marimba-like decay, warm and summery. Only one pluck synth is playing. Clean digital recording, no drums, no vocals. Instrumental, 102 BPM.",
           "ko": "당김음이 섞인 트로피컬 하우스 리듬으로 통통 튀는 밝은 플럭 화음을 플럭 신스 하나만 연주한다. 마림바처럼 짧게 사라지는 소리로 따뜻한 여름 느낌을 낸다. 깨끗한 디지털 녹음으로 드럼과 보컬은 넣지 않은 연주곡이며, 템포는 102 BPM이다."
-        },
-        {
-          "title": "점8분 딜레이 플럭",
-          "goal": "템포에 맞춘 딜레이 메아리가 드문드문한 음을 촘촘한 리듬으로 바꾸는 과정을 듣는다.",
-          "style": "Solo pluck synth playing sparse notes through a dotted-eighth tempo-synced delay, the echoes weaving a rolling, sparkling rhythm with a progressive house mood. Only one pluck synth is playing. Clean studio recording, no drums. Instrumental, 124 BPM.",
-          "ko": "플럭 신스 하나만 드문드문한 음을 템포에 맞춘 점8분음표 딜레이에 통과시켜 연주한다. 메아리가 굴러가며 반짝이는 리듬을 엮어 프로그레시브 하우스 무드를 낸다. 깨끗한 스튜디오 녹음으로 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 124 BPM이다."
-        },
-        {
-          "title": "Berlin School 시퀀스",
-          "goal": "스텝 시퀀서의 기계적 반복 속에서 필터와 음정이 천천히 변하는 흐름을 듣는다.",
-          "style": "Solo pluck synth playing a 1970s Berlin School sequencer pattern, a hypnotic repeating sixteen-step sequence that slowly shifts in filter brightness and pitch over time. Only one pluck synth is playing. Analog studio recording, no drums. Instrumental, 120 BPM.",
-          "ko": "1970년대 베를린 스쿨(Berlin School)의 시퀀서 패턴을 플럭 신스 하나만 연주한다. 최면적으로 되풀이하는 16스텝 시퀀스가 시간이 지나며 필터의 밝기와 음높이를 천천히 바꾼다. 아날로그 스튜디오 녹음으로 드럼은 넣지 않으며, 보컬 없는 연주곡이고 템포는 120 BPM이다.",
-          "ref": { "title": "Phaedra (1974)", "by": "Tangerine Dream" }
         }
       ]
     },
@@ -1212,26 +1218,7 @@
       }
     ],
     "references": [
-      {
-        "title": "Strawberry Fields Forever",
-        "by": "The Beatles",
-        "why": "곡을 여는 Mellotron 플루트 선율로, 이 악기를 대중음악에 각인시킨 소리다."
-      },
-      {
-        "title": "Nights in White Satin",
-        "by": "The Moody Blues",
-        "why": "Mike Pinder의 Mellotron 현악이 곡 전체의 장엄하고 슬픈 분위기를 만든다."
-      },
-      {
-        "title": "Epitaph",
-        "by": "King Crimson",
-        "why": "앨범 In the Court of the Crimson King에 실린 곡으로, Mellotron 현악의 벽 같은 화음이 비극적인 분위기를 만든다."
-      },
-      {
-        "title": "The Rain Song",
-        "by": "Led Zeppelin",
-        "why": "John Paul Jones의 Mellotron 현악이 어쿠스틱 기타와 어우러지는 서정적인 사례다."
-      }
+      { "title": "Nights in White Satin", "by": "The Moody Blues", "why": "Mike Pinder의 Mellotron 현악이 곡 전체의 장엄하고 슬픈 분위기를 만든다.", "test": "role" }
     ],
     "suno": {
       "noun": "Mellotron",
@@ -1246,8 +1233,9 @@
       "excludeRemove": [
         "keyboards"
       ],
-      "explore": [
+      "examples": [
         {
+          "test": "timbre",
           "title": "Strawberry Fields 플루트",
           "goal": "숨결과 테이프 흔들림이 섞인 Mellotron 플루트의 아련한 선율을 듣는다.",
           "style": "Solo Mellotron flute in 1960s psychedelic style, a wistful, wobbly melody with soft breathy attacks and simple chords, dreamy and nostalgic. Only one Mellotron is playing. Vintage analog tape recording, no drums, no bass. Instrumental, 92 BPM.",
@@ -1255,6 +1243,22 @@
           "ref": { "title": "Strawberry Fields Forever (1967)", "by": "The Beatles" }
         },
         {
+          "test": "timbre",
+          "title": "Brass와 Cello 테이프",
+          "goal": "현악·플루트 밖의 테이프인 금관과 첼로가 Mellotron에서 어떻게 들리는지 비교한다.",
+          "style": "Solo Mellotron exploring its brass and cello tapes, short soft-edged brass chords answered by a slow, mournful cello melody, vintage and slightly out of tune. Only one Mellotron is playing. Dry analog recording. Instrumental, 76 BPM.",
+          "ko": "멜로트론 한 대만 금관과 첼로 테이프를 탐구한다. 가장자리가 부드러운 짧은 금관 화음에 느리고 구슬픈 첼로 선율이 답하며, 빈티지하고 음정이 살짝 어긋난 소리를 낸다. 건조한 아날로그 녹음이며, 보컬 없는 연주곡이고 템포는 76 BPM이다."
+        },
+        {
+          "test": "register",
+          "title": "왼손 베이스 테이프와 오른손 현·금관",
+          "goal": "Watcher of the Skies의 두 분 남짓한 인트로에서 Tony Banks가 Mk II의 오른쪽 건반으로 누르는 현·금관 테이프 화음과 왼쪽 건반의 Bass Accordion 테이프로 낮게 짚는 단선율을 나눠 듣고, 낮은 쪽이 테이프 잡음과 흔들림 때문에 더 굵고 탁하게 들리는 것을 비교한다.",
+          "style": "Solo Mellotron in early-1970s symphonic progressive rock style, an ominous slow fanfare of two shifting, dissonant chords on mixed string and brass tapes in the middle register, heavy and grand, over a single-note bass line on a low reed tape that sounds thick, dark and wobbly, lingering on the lowest notes, then the chords climb into the thin, wistful top octave. Only one Mellotron is playing. Vintage analog tape recording, no drums, no bass guitar. Instrumental, 76 BPM.",
+          "ko": "곡은 1970년대 초 심포닉 프로그레시브 록 양식이고, 멜로트론 한 대만 연주한다. 연주는 현과 금관을 섞은 테이프로 중간 음역에서 서로 엇갈리는 불협 화음 두 개를 오가는 불길하고 느린 팡파르를 무겁고 장엄하게 울리고, 그 아래 낮은 리드(reed) 테이프로 굵고 어둡게 흔들리는 단선율 베이스를 깔아 가장 낮은 음들에 머물며, 이어 화음이 얇고 아련한 맨 위 옥타브로 올라간다. 녹음은 빈티지 아날로그 테이프 녹음이며 드럼과 베이스 기타는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 76 BPM 이다.",
+          "ref": { "title": "Foxtrot (1972) — Watcher of the Skies", "by": "Genesis (Mellotron: Tony Banks)" }
+        },
+        {
+          "test": "articulation",
           "title": "프로그 록 현악의 벽",
           "goal": "다시 눌러 이어 가는 긴 현악 화음과 테이프 포화가 만드는 장엄함을 듣는다.",
           "style": "Solo Mellotron strings in 1970s progressive rock style, grand, melancholic sustained minor chords re-struck every few seconds, wavering tape pitch and rich vintage saturation. Only one Mellotron is playing. Analog studio recording, no band. Instrumental, 66 BPM.",
@@ -1262,16 +1266,19 @@
           "ref": { "title": "Epitaph (1969)", "by": "King Crimson" }
         },
         {
+          "test": "dynamics",
+          "title": "부풀어 오르는 현의 벽",
+          "goal": "Eleventh Earl of Mar에서 Tony Banks의 멜로트론 현 테이프가 조바꿈 대목을 향해 거대하게 부풀어 오를 때, velocity가 아니라 볼륨과 화음의 음 수가 늘어나며 소리가 두꺼운 벽처럼 커지는 것을 듣는다.",
+          "style": "Solo Mellotron in mid-1970s symphonic progressive rock style, sustained string-tape chords that start as a thin, distant two-note voicing, then swell steadily louder with a volume pedal while more notes are added until a massive, saturated wall of strings bursts into a key change, then thins back to a quiet dyad. Only one Mellotron is playing. Vintage analog tape recording, no drums, no bass. Instrumental, 84 BPM.",
+          "ko": "곡은 1970년대 중반 심포닉 프로그레시브 록 양식이고, 멜로트론 한 대만 연주한다. 연주는 현 테이프로 길게 누르는 화음이 얇고 멀리 들리는 두 음짜리 화음에서 시작해, 볼륨 페달로 꾸준히 키우면서 음을 하나씩 더해 마침내 꽉 찬 거대한 현의 벽이 되어 조바꿈으로 터져 나온 뒤, 다시 조용한 두 음으로 얇아진다. 녹음은 빈티지 아날로그 테이프 녹음이며 드럼과 베이스는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 84 BPM 이다.",
+          "ref": { "title": "Wind & Wuthering (1976) — Eleventh Earl of Mar", "by": "Genesis (Mellotron: Tony Banks)" }
+        },
+        {
+          "test": "role",
           "title": "유령 같은 합창",
           "goal": "합창 테이프와 테이프 잡음이 만드는 섬뜩하고 몽환적인 분위기를 듣는다.",
           "style": "Solo Mellotron choir, a slow, haunting chord progression of ghostly vocal tones with heavy tape wobble and hiss, eerie and cinematic. Only one Mellotron is playing. Lo-fi tape recording, no singers, no other instruments. Instrumental, 60 BPM.",
           "ko": "멜로트론 한 대만 합창 음색을 연주한다. 유령 같은 목소리 음색이 느리고 으스스하게 맴도는 코드 진행을 이루고, 테이프 흔들림과 히스 잡음이 짙게 섞여 섬뜩하고 영화적인 느낌을 낸다. 로파이 테이프 녹음으로 실제 가수와 다른 악기는 넣지 않은 연주곡이며, 템포는 60 BPM이다."
-        },
-        {
-          "title": "Brass와 Cello 테이프",
-          "goal": "현악·플루트 밖의 테이프인 금관과 첼로가 Mellotron에서 어떻게 들리는지 비교한다.",
-          "style": "Solo Mellotron exploring its brass and cello tapes, short soft-edged brass chords answered by a slow, mournful cello melody, vintage and slightly out of tune. Only one Mellotron is playing. Dry analog recording. Instrumental, 76 BPM.",
-          "ko": "멜로트론 한 대만 금관과 첼로 테이프를 탐구한다. 가장자리가 부드러운 짧은 금관 화음에 느리고 구슬픈 첼로 선율이 답하며, 빈티지하고 음정이 살짝 어긋난 소리를 낸다. 건조한 아날로그 녹음이며, 보컬 없는 연주곡이고 템포는 76 BPM이다."
         }
       ]
     },
@@ -1476,28 +1483,7 @@
         "tip": "길게 울리는 808 킥은 음정이 있어서 808 베이스와 헷갈린다. 킥은 리듬의 박에 맞춰 한 번 떨어지는 타격이고, 808 베이스는 여러 음정으로 선율을 만들며 음 사이를 미끄러지기도 한다."
       }
     ],
-    "references": [
-      {
-        "title": "Planet Rock",
-        "by": "Afrika Bambaataa & the Soulsonic Force",
-        "why": "TR-808의 킥·클랩·카우벨이 만든 일렉트로 리듬의 원형이다."
-      },
-      {
-        "title": "Sexual Healing",
-        "by": "Marvin Gaye",
-        "why": "TR-808이 소울·R&B의 그루브를 이끈 대표곡이다."
-      },
-      {
-        "title": "In the Air Tonight",
-        "by": "Phil Collins",
-        "why": "곡 앞부분의 Roland CR-78 리듬 패턴에서 초기 드럼 머신의 가볍고 기계적인 소리를 들을 수 있다."
-      },
-      {
-        "title": "When Doves Cry",
-        "by": "Prince",
-        "why": "Linn LM-1 드럼 머신으로 만든 건조하고 독특한 리듬이 곡의 뼈대다."
-      }
-    ],
+    "references": [],
     "suno": {
       "noun": "drum machine",
       "descriptor": "punchy, mechanical analog drum machine sound with a booming 808-style kick, crisp claps and tight metallic hi-hats",
@@ -1514,27 +1500,9 @@
         "percussion"
       ],
       "registerOverride": "Play each drum machine voice one at a time, clearly separated, from the lowest to the highest: the deep booming kick, then low, mid and high toms, then the snare, clap and rimshot, then cowbell and claves, and finally closed hi-hat, open hi-hat and cymbal.",
-      "explore": [
+      "examples": [
         {
-          "title": "TR-808 일렉트로",
-          "goal": "808의 킥·클랩·카우벨·콩가가 함께 만드는 일렉트로 리듬을 듣는다.",
-          "style": "Solo drum machine in classic 1980s electro style on a Roland TR-808 sound, booming kick, snappy handclaps, ringing cowbell, congas and crisp hi-hats, perfectly quantized. Only one drum machine is playing. Dry direct recording, no bass, no synths. Instrumental, 127 BPM.",
-          "ko": "고전적인 1980년대 일렉트로 양식으로 Roland TR-808 사운드의 드럼 머신 한 대만 연주한다. 쿵 울리는 킥, 탁 튀는 핸드클랩, 길게 울리는 카우벨, 콩가, 또렷한 하이햇을 박자에 완벽하게 맞춰(quantize) 찍는다. 라인으로 바로 받은(direct) 건조한 녹음으로 베이스와 신스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 127 BPM이다.",
-          "ref": { "title": "Planet Rock (1982)", "by": "Afrika Bambaataa & the Soulsonic Force" }
-        },
-        {
-          "title": "TR-909 하우스",
-          "goal": "909의 단단한 킥과 오프비트 열린 하이햇, choke가 만드는 하우스 그루브를 듣는다.",
-          "style": "Solo drum machine playing a Chicago house groove on a TR-909 sound, four-on-the-floor kick, off-beat open hi-hats choked by closed hats, claps on two and four, rides building the energy. Only one drum machine is playing. Dry direct recording, no bass, no chords. Instrumental, 124 BPM.",
-          "ko": "시카고 하우스 groove를 TR-909 사운드의 드럼 머신 한 대만 연주한다. four-on-the-floor 킥, 닫힌 하이햇이 끊어 주는(choke) 오프비트 열린 하이햇, 2·4박의 클랩을 치고 라이드가 에너지를 쌓는다. 라인으로 바로 받은(direct) 건조한 녹음으로 베이스와 화음은 넣지 않으며, 보컬 없는 연주곡이고 템포는 124 BPM이다."
-        },
-        {
-          "title": "트랩 하이햇 롤",
-          "goal": "긴 808 킥과 셋잇단·32분음표를 오가는 하이햇 롤의 대비를 듣는다.",
-          "style": "Solo drum machine trap beat, long booming 808 kicks, a half-time snare and fast stuttering hi-hat rolls switching between triplets and thirty-second notes, sparse and heavy. Only one drum machine is playing. Clean digital recording, no melody, no bass synth. Instrumental, 140 BPM.",
-          "ko": "트랩 비트를 드럼 머신 한 대만 연주한다. 길게 쿵 울리는 808 킥, half-time 스네어, 셋잇단과 32분음표를 오가며 더듬듯 쪼개지는 빠른 하이햇 롤로 드문드문하고 묵직한 느낌을 낸다. 깨끗한 디지털 녹음으로 선율과 신스 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 140 BPM이다."
-        },
-        {
+          "test": "timbre",
           "title": "CR-78과 LinnDrum 레트로",
           "goal": "초기 리듬 박스의 가벼운 소리와 80년대 샘플 드럼 머신의 단단한 소리를 비교한다.",
           "style": "Solo drum machine study of vintage rhythm boxes, first a soft, ticking CR-78 style rhythm with bongos, claves and tambourine, then a punchy LinnDrum style 1980s pop beat with a gated snare. Only one drum machine is playing. Dry recording, no other instruments. Instrumental, 96 BPM.",
@@ -1542,10 +1510,49 @@
           "ref": { "title": "In the Air Tonight (1981)", "by": "Phil Collins" }
         },
         {
+          "test": "register",
+          "title": "가장 낮게 늘인 808 킥",
+          "goal": "Set It Off에서 Strafe가 808 킥의 decay를 길게 늘려 지하 핵실험처럼 들리게 만든 낮은 '부웅' 울림을 듣고, 그 위에 짧게 찍히는 높은 타악기 소리와의 음역 차이를 비교한다.",
+          "style": "Solo drum machine in mid-1980s New York club style, a booming analog kick tuned low with a very long decay so each hit rumbles like a distant underground blast, sparse hand claps in the middle, and crisp, ticking closed hi-hats and a bright cowbell high on top, the kick alone for long stretches. Only one drum machine is playing. Dry direct recording, no bass, no synths. Instrumental, 112 BPM.",
+          "ko": "곡은 1980년대 중반 뉴욕 클럽 양식이고, 드럼 머신 한 대만 연주한다. 연주는 음정을 낮게 맞추고 decay를 아주 길게 늘린 아날로그 킥이 칠 때마다 멀리서 터지는 지하 폭발처럼 우르릉 울리고, 가운데 음역에는 드문드문 핸드클랩을, 맨 위에는 또렷하게 '칙칙' 하는 닫힌 하이햇과 밝은 카우벨을 얹으며, 킥만 홀로 울리는 구간을 길게 둔다. 녹음은 라인으로 바로 받은(direct) 건조한 녹음이며 베이스와 신스는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 112 BPM 이다.",
+          "ref": { "title": "Set It Off (1984)", "by": "Strafe" }
+        },
+        {
+          "test": "articulation",
+          "title": "트랩 하이햇 롤",
+          "goal": "긴 808 킥과 셋잇단·32분음표를 오가는 하이햇 롤의 대비를 듣는다.",
+          "style": "Solo drum machine trap beat, long booming 808 kicks, a half-time snare and fast stuttering hi-hat rolls switching between triplets and thirty-second notes, sparse and heavy. Only one drum machine is playing. Clean digital recording, no melody, no bass synth. Instrumental, 140 BPM.",
+          "ko": "트랩 비트를 드럼 머신 한 대만 연주한다. 길게 쿵 울리는 808 킥, half-time 스네어, 셋잇단과 32분음표를 오가며 더듬듯 쪼개지는 빠른 하이햇 롤로 드문드문하고 묵직한 느낌을 낸다. 깨끗한 디지털 녹음으로 선율과 신스 베이스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 140 BPM이다."
+        },
+        {
+          "test": "articulation",
           "title": "Boom bap 스윙",
           "goal": "스윙이 걸린 하이햇과 묵직한 킥·스네어가 만드는 힙합 그루브를 듣는다.",
           "style": "Solo drum machine boom bap hip-hop beat, a punchy dusty kick, a fat cracking snare and loosely swung sixteenth-note hi-hats, gritty sampler character. Only one drum machine is playing. Lo-fi sampler recording, no bass, no musical samples. Instrumental, 90 BPM.",
           "ko": "붐뱁(boom bap) 힙합 비트를 드럼 머신 한 대만 연주한다. 펀치감 있고 먼지 낀 듯한 킥, 두껍게 쩍 갈라지는 스네어, 느슨하게 swing한 16분음표 하이햇으로 거친 샘플러 질감을 낸다. 로파이 샘플러 녹음으로 베이스와 음악 샘플은 넣지 않으며, 보컬 없는 연주곡이고 템포는 90 BPM이다."
+        },
+        {
+          "test": "dynamics",
+          "title": "세 단계 볼륨으로 짠 킥 연타",
+          "goal": "Blue Monday 첫머리의 Oberheim DMX 킥 16분음표 연타에서, 볼륨이 세 단계뿐인 드럼 머신으로 큰 소리·중간·작은 소리를 차례로 배치해 짠 킥이 기계적이면서도 밀려오고 잦아드는 강약을 만드는 것을 듣는다.",
+          "style": "Solo drum machine in early-1980s synth-pop dance style, a stuttering sixteenth-note kick roll programmed in three fixed volume steps, loud, medium and soft, falling away like an echo, then a steady four-on-the-floor kick with accented snare hits and a build-up where the hi-hats grow from soft to loud. Only one drum machine is playing. Dry direct recording re-amped through a speaker into the room, no bass, no synths. Instrumental, 130 BPM.",
+          "ko": "곡은 1980년대 초 신스팝 댄스 양식이고, 드럼 머신 한 대만 연주한다. 연주는 큰 소리·중간·작은 소리의 고정된 세 단계 볼륨으로 짠 16분음표 킥 연타가 메아리처럼 잦아들며 더듬거리듯 이어지고, 이어 꾸준한 four-on-the-floor 킥에 강세 붙은 스네어를 얹으며, 하이햇이 작게 시작해 점점 커지는 빌드업을 만든다. 녹음은 라인으로 바로 받은(direct) 건조한 소리를 스피커로 다시 틀어 방 울림과 함께 받은 녹음이며 베이스와 신스는 넣지 않는다. 곡은 보컬 없는 연주곡으로 템포는 130 BPM 이다.",
+          "ref": { "title": "Blue Monday (1983)", "by": "New Order" }
+        },
+        {
+          "test": "role",
+          "title": "TR-808 일렉트로",
+          "goal": "808의 킥·클랩·카우벨·콩가가 함께 만드는 일렉트로 리듬을 듣는다.",
+          "style": "Solo drum machine in classic 1980s electro style on a Roland TR-808 sound, booming kick, snappy handclaps, ringing cowbell, congas and crisp hi-hats, perfectly quantized. Only one drum machine is playing. Dry direct recording, no bass, no synths. Instrumental, 127 BPM.",
+          "ko": "고전적인 1980년대 일렉트로 양식으로 Roland TR-808 사운드의 드럼 머신 한 대만 연주한다. 쿵 울리는 킥, 탁 튀는 핸드클랩, 길게 울리는 카우벨, 콩가, 또렷한 하이햇을 박자에 완벽하게 맞춰(quantize) 찍는다. 라인으로 바로 받은(direct) 건조한 녹음으로 베이스와 신스는 넣지 않으며, 보컬 없는 연주곡이고 템포는 127 BPM이다.",
+          "ref": { "title": "Planet Rock (1982)", "by": "Afrika Bambaataa & the Soulsonic Force" }
+        },
+        {
+          "test": "role",
+          "title": "TR-909 하우스",
+          "goal": "909의 단단한 킥과 오프비트 열린 하이햇, choke가 만드는 하우스 그루브를 듣는다.",
+          "style": "Solo drum machine playing a Chicago house groove on a TR-909 sound, four-on-the-floor kick, off-beat open hi-hats choked by closed hats, claps on two and four, rides building the energy. Only one drum machine is playing. Dry direct recording, no bass, no chords. Instrumental, 124 BPM.",
+          "ko": "시카고 하우스 groove를 TR-909 사운드의 드럼 머신 한 대만 연주한다. four-on-the-floor 킥, 닫힌 하이햇이 끊어 주는(choke) 오프비트 열린 하이햇, 2·4박의 클랩을 치고 라이드가 에너지를 쌓는다. 라인으로 바로 받은(direct) 건조한 녹음으로 베이스와 화음은 넣지 않으며, 보컬 없는 연주곡이고 템포는 124 BPM이다."
         }
       ]
     },

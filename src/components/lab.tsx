@@ -4,7 +4,6 @@ import { MIDI_KINDS } from '../../shared/midi-kinds';
 import { SLOT_DIRS, TEST_SLOTS } from '../../shared/slots';
 import { SlotIdSchema, SunoRouteSchema, type Generation, type GenerationInput, type Instrument, type LibFile, type Scores, type SlotId, type SunoRoute } from '../../shared/schema';
 import { api } from '../lib/api';
-import { href } from '../lib/router';
 import { useStore } from '../lib/store';
 import { cx, fmtDate, fmtSize } from '../lib/util';
 import { Empty } from './ui';
@@ -75,16 +74,16 @@ export function UploadZone({
 // ── 파일 목록 ───────────────────────────────────────────────
 
 const SLOT_LABEL: Record<SlotId, string> = {
-  sounds: 'Sounds',
-  timbre: 'T1 음색',
-  register: 'T2 음역',
-  articulation: 'T3 주법',
-  dynamics: 'T4 강약',
-  role: 'T5 역할',
-  explore: '심화',
+  sounds: 'Sounds (이전)',
+  timbre: '음색',
+  register: '음역',
+  articulation: '주법',
+  dynamics: '강약',
+  role: '역할',
+  explore: '심화 (이전)',
   logic: 'Logic',
   mine: '내 녹음',
-  study: '스터디',
+  study: '노트 자료',
   chords: '코드 랩',
 };
 
@@ -300,9 +299,9 @@ export function GenerationForm({
   initialFile?: string;
   /** 코드 랩에서 열면 Suno 경로·가사·진행 요약을 함께 기록한다 */
   chords?: { route: SunoRoute; lyrics: string; chart: string };
-  /** 양식 스터디 레슨 id (레슨에서 만들었거나 T1~T5 에 그 레슨의 양식 틀을 씌웠을 때) */
+  /** 거장 양식 예시로 만든 결과의 레슨 id */
   lesson?: string;
-  /** 레슨 프롬프트의 Lyrics 처럼 코드 랩 밖에서도 함께 남길 가사 칸 */
+  /** 코드 랩 밖에서도 함께 남길 가사 칸 */
   lyrics?: string;
   onSaved: () => void;
   onCancel: () => void;
@@ -441,9 +440,9 @@ function LessonBadge({ id }: { id: string }) {
   const { catalog } = useStore();
   const lesson = catalog.lessons.find((l) => l.id === id);
   return (
-    <a className="badge ghost link" href={href('style', id)} title="이 결과를 만든 양식 레슨">
+    <span className="badge ghost" title="이 결과를 만든 거장 양식 예시">
       양식 · {lesson?.title ?? id}
-    </a>
+    </span>
   );
 }
 

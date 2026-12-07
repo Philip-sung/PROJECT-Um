@@ -53,12 +53,10 @@
       "ko": "초기 낭만주의의 가사 없는 노래. 가수처럼 악구를 짓고 숨 쉬며 길게 이어지는 선율이 단순하고 균형 잡힌 절로 노래하고, 악구 사이에 짧은 반복 음형을 엮어 장면을 그리며, 3도 관계의 조로 갑자기 빛나듯 옮겨 가고 단조에서 장조로 씁쓸하고 달콤하게 바뀌며, 따뜻하고 친밀하다."
     },
     "showcase": [
-      { "instrument": "cello", "test": "register", "ko": "Arpeggione 소나타 D. 821을 첼로로 연주하면 원래 악기의 음역을 따라가느라 높은 음역의 노래와 빠른 아르페지오를 오래 다뤄야 한다. 첫 악장 주제가 중음역에서 높은 음역으로 올라갈 때 생기는 긴장을 듣는다." },
-      { "instrument": "cello", "test": "role", "ko": "현악 5중주 D. 956에서 두 첼로는 역할을 나눈다. 제1악장의 둘째 주제에서는 두 첼로가 3도로 겹쳐 노래하고, Adagio에서는 제1첼로가 가운데 성부의 선율을, 제2첼로가 피치카토 베이스를 맡는다." },
-      { "instrument": "viola", "test": "role", "ko": "현악 5중주 D. 956의 Adagio에서 비올라는 제2바이올린, 제1첼로와 함께 가운데 음역의 느리고 긴 선율을 지속한다. 안쪽 성부가 곧 선율이 되는 비올라의 역할을 듣는다." },
-      { "instrument": "violin", "test": "role", "ko": "현악 5중주 D. 956의 Adagio에서 제1바이올린은 선율을 맡지 않고 가운데 성부 위에서 짧은 조각을 흩뿌린다. 맨 위 악기가 장식으로 물러날 때의 역할을 듣는다." },
-      { "instrument": "piano", "test": "articulation", "ko": "「Erlkönig」의 피아노 오른손은 빠른 셋잇단 옥타브를 거의 쉬지 않고 연타하고, 「Ständchen」의 피아노는 끊어 치는 화음으로 뜯는 악기를 흉내 낸다. 같은 피아노가 발음 방식만으로 질주와 세레나데를 그리는 것을 듣는다." },
-      { "instrument": "piano", "test": "role", "ko": "「Gretchen am Spinnrade」에서 피아노 오른손은 물레바퀴를, 왼손은 발판을 밟는 움직임을 그린다. 반주가 장면을 그리는 두 번째 화자가 되는 역할을 듣는다." }
+      { "instrument": "cello", "test": "register", "ko": "Arpeggione 소나타 D. 821을 첼로로 연주하면 원래 악기의 음역을 따라가느라 높은 음역의 노래와 빠른 아르페지오를 오래 다뤄야 한다. 첫 악장 주제가 중음역에서 높은 음역으로 올라갈 때 생기는 긴장을 듣는다.", "listen": [4] },
+      { "instrument": "viola", "test": "role", "ko": "현악 5중주 D. 956의 Adagio에서 비올라는 제2바이올린, 제1첼로와 함께 가운데 음역의 느리고 긴 선율을 지속한다. 안쪽 성부가 곧 선율이 되는 비올라의 역할을 듣는다.", "listen": [3] },
+      { "instrument": "violin", "test": "role", "ko": "현악 5중주 D. 956의 Adagio에서 제1바이올린은 선율을 맡지 않고 가운데 성부 위에서 짧은 조각을 흩뿌린다. 맨 위 악기가 장식으로 물러날 때의 역할을 듣는다.", "listen": [3] },
+      { "instrument": "piano", "test": "role", "ko": "「Gretchen am Spinnrade」에서 피아노 오른손은 물레바퀴를, 왼손은 발판을 밟는 움직임을 그린다. 반주가 장면을 그리는 두 번째 화자가 되는 역할을 듣는다.", "listen": [1] }
     ],
     "instruments": ["cello", "viola", "violin", "piano"],
     "prompts": [
@@ -135,12 +133,7 @@
       "en": "a Romantic salon nocturne: a singing, bel canto melody on top that grows more ornate with each return, a flowing broken-chord accompaniment spread wide and held together by the sustain pedal, expressive rubato in the melody over a steady bass, soft silvery tone",
       "ko": "낭만주의 살롱 야상곡. 맨 위에서 bel canto처럼 노래하는 선율이 돌아올 때마다 장식이 늘어나고, 아래에서는 넓게 펼친 분산화음 반주가 지속 페달로 묶여 흐르며, 선율은 꾸준한 베이스 위에서 rubato로 밀고 당기고, 음색은 부드럽고 은빛이 난다."
     },
-    "showcase": [
-      { "instrument": "piano", "test": "articulation", "ko": "Nocturne Op. 9 No. 2에서 쇼팽은 왼손의 넓은 아르페지오를 페달로 이어 화음의 울림을 깔고, 그 위에서 오른손이 bel canto 가수처럼 장식음을 뿌리며 노래하게 했다. 주제가 돌아올 때마다 화려해지는 오른손 장식을 듣는다." },
-      { "instrument": "piano", "test": "timbre", "ko": "Étude Op. 25 No. 1에서는 빠른 아르페지오 전체가 흐린 울림이 되고 꼭대기 음만 선율로 떠오른다. 빠른 음형 자체가 음색이 되는 피아노 소리를 듣는다." },
-      { "instrument": "piano", "test": "role", "ko": "Nocturne Op. 27 No. 2에서 피아노 한 대는 왼손의 넓은 펼침화음으로 반주와 화성의 바닥을, 오른손으로 3도와 6도로 겹친 이중창을 맡는다. 페달이 두 역할을 하나의 울림으로 묶는 방식을 듣는다." },
-      { "instrument": "piano", "test": "register", "ko": "Polonaise in A-flat major, Op. 53의 중간부에서 왼손은 하강하는 옥타브 음형을 오래 반복해 말발굽이나 행진처럼 몰아친다. 낮은 음역 옥타브의 무게를 듣는다." }
-    ],
+    "showcase": [],
     "instruments": ["piano"],
     "prompts": [
       {
@@ -217,12 +210,7 @@
       "ko": "낭만주의 비르투오소 연주회용 소품. 대담한 주제 하나가 변주의 사슬을 거치며 바뀌고, 변주마다 하나의 눈부신 기법(튀거나 빠르게 반복되는 음, 울리는 harmonics나 종 같은 높은 음, 겹음, 전체 음역을 가로지르는 도약)을 중심에 두며, 장식적인 느린 서주가 빠른 춤으로 터져 나가고, 연주회장의 화려한 전시를 담는다."
     },
     "showcase": [
-      { "instrument": "violin", "test": "articulation", "ko": "파가니니는 Caprice No. 1에서 활을 튀기며 네 줄을 가로지르는 ricochet 아르페지오를, Caprice No. 24의 한 변주에서 왼손 pizzicato를 썼다. 활이 튀는 연속음과 왼손이 현을 뜯는 마른 음을 구별해 듣는다." },
-      { "instrument": "violin", "test": "timbre", "ko": "Caprice No. 9는 높은 음역의 부드러운 겹음으로 플루트를, 낮은 줄의 겹음으로 호른을 흉내 내며 사냥 장면을 그린다. 같은 바이올린이 음역과 겹음만으로 다른 악기의 음색을 빌리는 것을 듣는다." },
-      { "instrument": "piano", "test": "register", "ko": "리스트는 La campanella(S. 141 No. 3)에서 오른손이 높은 D♯을 종처럼 되풀이하며 큰 도약을 거듭하게 해, 고음역의 맑고 빨리 사라지는 소리를 종소리로 바꿨다. 높은 음역에서 반복되는 D♯을 듣는다." },
-      { "instrument": "piano", "test": "timbre", "ko": "Hungarian Rhapsody No. 2의 friska에서 높은 음역의 빠른 트레몰로와 같은 음 반복은 줄을 채로 쳐서 소리 내는 cimbalom을 흉내 낸다. 피아노가 다른 악기의 음색을 빌리는 순간을 듣는다." },
-      { "instrument": "piano", "test": "dynamics", "ko": "Transcendental Étude No. 4 \"Mazeppa\"에서 양손 옥타브와 화음의 연타는 피아노 한 대에서 관현악의 음량을 끌어낸다. 세게 칠수록 커질 뿐 아니라 밝아지는 피아노의 음색 변화를 함께 듣는다." },
-      { "instrument": "hammered-dulcimer", "test": "timbre", "ko": "Hungarian Rhapsody No. 2의 friska에서 피아노가 흉내 내는 cimbalom은 hammered dulcimer 계열의 악기다. 해머드 덜시머로 높은 음역의 빠른 트레몰로를 들어 보고, 채로 치는 금속 줄의 원래 소리와 리스트의 피아노 흉내를 비교한다." }
+      { "instrument": "piano", "test": "register", "ko": "리스트는 La campanella(S. 141 No. 3)에서 오른손이 높은 D♯을 종처럼 되풀이하며 큰 도약을 거듭하게 해, 고음역의 맑고 빨리 사라지는 소리를 종소리로 바꿨다. 높은 음역에서 반복되는 D♯을 듣는다.", "listen": [2] }
     ],
     "instruments": ["violin", "piano", "hammered-dulcimer"],
     "prompts": [
@@ -313,13 +301,11 @@
       "ko": "소리의 색으로 이야기를 들려주는 낭만주의 표제 교향시. 집착처럼 되풀이되는 주제 하나가 아티큘레이션, 음역, 셈여림의 변화로 성격을 바꾸고, 부름에 무대 밖에서 오는 듯한 먼 메아리가 대답하며, 서정적인 악상이 기괴한 춤으로 일그러지고, 불길한 성가 같은 선율이 흐른다."
     },
     "showcase": [
-      { "instrument": "english-horn", "test": "role", "ko": "Symphonie fantastique 3악장 Scène aux champs에서 베를리오즈는 무대 위의 잉글리시 호른과 무대 밖의 오보에가 목동의 가락을 주고받게 하고, 악장 끝에서는 잉글리시 호른의 부름에 팀파니의 먼 천둥만 대답하게 했다. 대답 없는 부름 뒤에 남는 천둥을 듣는다." },
-      { "instrument": "oboe", "test": "role", "ko": "Symphonie fantastique 3악장 Scène aux champs에서 오보에는 무대 뒤에 숨어 잉글리시 호른에 대답하는 먼 목동이 된다. 같은 겹리드 계열이 가까운 소리와 먼 소리로 나뉠 때 오보에의 소리가 거리 때문에 얼마나 흐려지는지 듣는다." },
-      { "instrument": "timpani", "test": "timbre", "ko": "Symphonie fantastique 3악장 Scène aux champs의 끝에서 베를리오즈는 스펀지 머리 말렛을 지시하고 여러 팀파니 주자에게 화음을 이루는 롤을 나눠 맡겨 먼 천둥을 그렸다. 잉글리시 호른의 부름 뒤에 이어지는 낮고 흐릿한 롤을 듣는다." },
-      { "instrument": "clarinet", "test": "articulation", "ko": "Symphonie fantastique 5악장 Songe d'une nuit du sabbat에서 idée fixe는 작고 날카로운 E♭ 클라리넷이 꾸밈음을 붙여 깡충거리는 춤으로 바뀐다. 같은 선율이 악기와 아티큘레이션만 바뀌어 성격이 정반대가 되는 것을 듣는다." },
-      { "instrument": "clarinet", "test": "role", "ko": "Symphonie fantastique 4악장 Marche au supplice의 끝에서 클라리넷은 idée fixe를 잠깐 회상하다가 관현악 전체의 강한 화음 한 번에 잘려 나간다. 독주 클라리넷이 주인공의 마지막 생각을 맡는 역할을 듣는다." },
-      { "instrument": "tuba", "test": "role", "ko": "Symphonie fantastique 5악장에서 베를리오즈는 장례 성가 Dies irae를 오피클레이드(오늘날은 튜바)와 바순의 낮은 유니즌에 맡기고 종소리를 곁들여, 마녀들의 잔치를 죽음의 의식으로 비틀었다. 종소리 뒤의 느린 성가를 듣는다." },
-      { "instrument": "tubular-bells", "test": "role", "ko": "Symphonie fantastique 5악장에서 베를리오즈는 마녀들의 잔치에 장례의 종소리를 울려, Dies irae 성가와 함께 죽음의 의식을 불러냈다. 낮고 무겁게 울리는 종소리와 그 뒤의 성가를 듣는다." }
+      { "instrument": "english-horn", "test": "role", "ko": "Symphonie fantastique 3악장 Scène aux champs에서 베를리오즈는 무대 위의 잉글리시 호른과 무대 밖의 오보에가 목동의 가락을 주고받게 하고, 악장 끝에서는 잉글리시 호른의 부름에 팀파니의 먼 천둥만 대답하게 했다. 대답 없는 부름 뒤에 남는 천둥을 듣는다.", "listen": [0] },
+      { "instrument": "oboe", "test": "role", "ko": "Symphonie fantastique 3악장 Scène aux champs에서 오보에는 무대 뒤에 숨어 잉글리시 호른에 대답하는 먼 목동이 된다. 같은 겹리드 계열이 가까운 소리와 먼 소리로 나뉠 때 오보에의 소리가 거리 때문에 얼마나 흐려지는지 듣는다.", "listen": [0] },
+      { "instrument": "timpani", "test": "timbre", "ko": "Symphonie fantastique 3악장 Scène aux champs의 끝에서 베를리오즈는 스펀지 머리 말렛을 지시하고 여러 팀파니 주자에게 화음을 이루는 롤을 나눠 맡겨 먼 천둥을 그렸다. 잉글리시 호른의 부름 뒤에 이어지는 낮고 흐릿한 롤을 듣는다.", "listen": [0] },
+      { "instrument": "tuba", "test": "role", "ko": "Symphonie fantastique 5악장에서 베를리오즈는 장례 성가 Dies irae를 오피클레이드(오늘날은 튜바)와 바순의 낮은 유니즌에 맡기고 종소리를 곁들여, 마녀들의 잔치를 죽음의 의식으로 비틀었다. 종소리 뒤의 느린 성가를 듣는다.", "listen": [2] },
+      { "instrument": "tubular-bells", "test": "role", "ko": "Symphonie fantastique 5악장에서 베를리오즈는 마녀들의 잔치에 장례의 종소리를 울려, Dies irae 성가와 함께 죽음의 의식을 불러냈다. 낮고 무겁게 울리는 종소리와 그 뒤의 성가를 듣는다.", "listen": [2] }
     ],
     "instruments": ["english-horn", "oboe", "timpani", "clarinet", "tubular-bells", "tuba"],
     "prompts": [
@@ -396,11 +382,9 @@
       "ko": "후기 낭만주의 악극의 전주곡. 반음씩 미끄러지며 끝내 자리 잡지 않는 그리움의 반음계 선율, 도착을 계속 미루는 한숨 같은 계류음과 거짓 종지, 긴 물결처럼 부풀었다 잦아드는 끝없는 선율, 고귀한 코랄풍 대목, 따뜻하고 이음매 없이 녹아든 음색을 갖춘다."
     },
     "showcase": [
-      { "instrument": "string-ensemble", "test": "register", "ko": "Lohengrin 전주곡에서 바그너는 바이올린을 여러 갈래로 나누어 아주 높은 음역에서 여리게 지속시켜, 성배의 빛이 내려오는 듯한 투명한 화음을 만들었다. 저음 없이 높은 divisi만으로 시작하는 첫머리를 듣는다." },
-      { "instrument": "trombone", "test": "dynamics", "ko": "Tannhäuser 서곡 끝에서 바그너는 순례자의 합창 선율을 트롬본들에게 세게 불게 하고, 그 위로 바이올린이 쉬지 않고 소용돌이치게 했다. 현의 빠른 음형을 뚫고 나오는 트롬본의 forte를 듣는다." },
-      { "instrument": "french-horn", "test": "role", "ko": "Das Rheingold 전주곡에서 여덟 대의 호른은 낮은 지속음 위로 하나씩 들어와 E♭장3화음을 펼친 동기를 돌림노래처럼 쌓는다. 호른이 선율보다 화음과 짜임을 키우는 역할을 듣는다." },
-      { "instrument": "french-horn", "test": "timbre", "ko": "Siegfried 제2막의 긴 호른 독주는 자연 배음에 기댄 사냥 신호의 소리가 곧 영웅의 성격이 되는 대목으로, 호른 연주자들이 가장 유명한 독주로 꼽는다. 숲에 울리는 듯한 독주 호른의 둥글고 먼 음색을 듣는다." },
-      { "instrument": "tuba", "test": "role", "ko": "Der Ring des Nibelungen은 베이스 트럼펫, 콘트라베이스 트롬본, 여러 대의 tuba로 금관 합주의 음역을 아래로 넓혀, 금관이 현악 합주처럼 높은 음역부터 가장 낮은 음역까지 완전한 화음을 갖게 했다. 가장 낮은 금관이 화음의 바닥을 채우는 역할을 듣는다." }
+      { "instrument": "string-ensemble", "test": "register", "ko": "Lohengrin 전주곡에서 바그너는 바이올린을 여러 갈래로 나누어 아주 높은 음역에서 여리게 지속시켜, 성배의 빛이 내려오는 듯한 투명한 화음을 만들었다. 저음 없이 높은 divisi만으로 시작하는 첫머리를 듣는다.", "listen": [3] },
+      { "instrument": "trombone", "test": "dynamics", "ko": "Tannhäuser 서곡 끝에서 바그너는 순례자의 합창 선율을 트롬본들에게 세게 불게 하고, 그 위로 바이올린이 쉬지 않고 소용돌이치게 했다. 현의 빠른 음형을 뚫고 나오는 트롬본의 forte를 듣는다.", "listen": [4] },
+      { "instrument": "french-horn", "test": "role", "ko": "Das Rheingold 전주곡에서 여덟 대의 호른은 낮은 지속음 위로 하나씩 들어와 E♭장3화음을 펼친 동기를 돌림노래처럼 쌓는다. 호른이 선율보다 화음과 짜임을 키우는 역할을 듣는다.", "listen": [2] }
     ],
     "instruments": ["string-ensemble", "french-horn", "tuba", "trombone"],
     "prompts": [
@@ -496,13 +480,10 @@
       "ko": "후기 낭만주의 절대 음악의 한 악장. 짧은 동기 하나가 developing variation으로 계속 자라고 바뀌며, 가을빛처럼 따뜻하고 내성적이고, 노래하는 선율은 악기의 어두운 가운데와 낮은 음역에 중심을 두며, hemiola가 3박자를 더 큰 2박 묶음으로 넓히고, 더 어둡고 즉흥적인 가운데 부분을 지나 조용히 처음으로 돌아온다."
     },
     "showcase": [
-      { "instrument": "clarinet", "test": "timbre", "ko": "Clarinet Quintet Op. 115에서 브람스는 클라리넷이 현악 4중주와 섞였다 떨어지는 색의 변화를 섬세하게 다뤘다. 2악장 가운데 부분에서 현 위로 화려한 장식 선율이 펼쳐지는 대목을 듣는다." },
-      { "instrument": "clarinet", "test": "register", "ko": "Clarinet Quintet Op. 115는 클라리넷 낮은 chalumeau 음역의 어둡고 부드러운 소리와 높은 음역의 맑은 소리를 모두 쓴다. 음역이 바뀔 때 가을빛 같은 색이 어떻게 밝아지는지 듣는다." },
-      { "instrument": "viola", "test": "timbre", "ko": "브람스는 클라리넷 소나타 두 곡(Op. 120)을 비올라용으로도 내놓았고, 같은 선율이 비올라에서는 활의 마찰이 섞인 더 어두운 알토 소리로 바뀐다. No. 1의 첫 주제를 클라리넷판과 번갈아 들을 때의 색 차이를 듣는다." },
-      { "instrument": "french-horn", "test": "dynamics", "ko": "Symphony No. 1 Op. 68의 4악장 서주에서 브람스는 어둡게 가라앉은 관현악을 걷어 내고, 현의 tremolo 위로 호른이 알프스 목동의 부름 같은 선율을 크게 울리게 했다. 어둠을 뚫고 호른이 터져 나오는 순간을 듣는다." },
-      { "instrument": "french-horn", "test": "timbre", "ko": "Horn Trio Op. 40에서 브람스는 밸브 호른이 아니라 자연 호른을 지정했다. 열린 음은 밝고 손으로 막은 음은 어둡게 눌려 음마다 색이 고르지 않은 소리를 듣는다." },
-      { "instrument": "trombone", "test": "role", "ko": "Symphony No. 1 Op. 68의 4악장에서 앞의 세 악장 동안 쉬던 트롬본이 처음으로 들어와 바순과 함께 엄숙한 코랄을 울린다. 오래 아껴 둔 악기가 장면을 바꾸는 역할을 듣는다." },
-      { "instrument": "cello", "test": "role", "ko": "Piano Concerto No. 2 Op. 83의 3악장은 독주 첼로의 긴 선율로 시작하고, 협주곡의 독주 악기인 피아노는 한참 뒤에야 들어온다. 관현악 안의 첼로가 독주자처럼 노래하는 역할을 듣는다." }
+      { "instrument": "clarinet", "test": "timbre", "ko": "Clarinet Quintet Op. 115에서 브람스는 클라리넷이 현악 4중주와 섞였다 떨어지는 색의 변화를 섬세하게 다뤘다. 2악장 가운데 부분에서 현 위로 화려한 장식 선율이 펼쳐지는 대목을 듣는다.", "listen": [0] },
+      { "instrument": "viola", "test": "timbre", "ko": "브람스는 클라리넷 소나타 두 곡(Op. 120)을 비올라용으로도 내놓았고, 같은 선율이 비올라에서는 활의 마찰이 섞인 더 어두운 알토 소리로 바뀐다. No. 1의 첫 주제를 클라리넷판과 번갈아 들을 때의 색 차이를 듣는다.", "listen": [3] },
+      { "instrument": "french-horn", "test": "dynamics", "ko": "Symphony No. 1 Op. 68의 4악장 서주에서 브람스는 어둡게 가라앉은 관현악을 걷어 내고, 현의 tremolo 위로 호른이 알프스 목동의 부름 같은 선율을 크게 울리게 했다. 어둠을 뚫고 호른이 터져 나오는 순간을 듣는다.", "listen": [1] },
+      { "instrument": "trombone", "test": "role", "ko": "Symphony No. 1 Op. 68의 4악장에서 앞의 세 악장 동안 쉬던 트롬본이 처음으로 들어와 바순과 함께 엄숙한 코랄을 울린다. 오래 아껴 둔 악기가 장면을 바꾸는 역할을 듣는다.", "listen": [1] }
     ],
     "instruments": ["clarinet", "french-horn", "viola", "cello", "trombone"],
     "prompts": [
@@ -591,12 +572,9 @@
       "ko": "낭만주의 발레의 character dance. 짧고 생생한 선율의 음색 자체가 한 인물의 몸짓을 그리고, 흔들리는 왈츠나 발끝으로 걷는 듯한 가벼운 걸음 같은 우아한 춤 리듬을 타며, 반음계로 떨어지는 한숨이 있는 달콤한 우수를 띠고, 투명하고 또렷하며, 속삭이듯 여린 pianissimo와 갑자기 터지는 찬란함이 극단적으로 대비된다."
     },
     "showcase": [
-      { "instrument": "celesta", "test": "timbre", "ko": "The Nutcracker의 Dance of the Sugar Plum Fairy에서 차이콥스키는 파리에서 발견한 새 악기 첼레스타를 다른 러시아 작곡가들이 먼저 쓰지 않도록 비밀로 들여와, 사탕 요정의 춤을 이 악기의 맑은 종소리로 그렸다. pizzicato 현 위로 첼레스타가 부르는 주제를 듣는다." },
-      { "instrument": "oboe", "test": "role", "ko": "Swan Lake에서 차이콥스키는 백조의 주제를 현의 tremolo와 하프의 아르페지오 위에서 오보에에 맡겼다. 떨리는 현 위로 오보에가 외롭게 떠오르는 선율을 듣는다." },
-      { "instrument": "harp", "test": "articulation", "ko": "The Nutcracker의 Waltz of the Flowers에서 차이콥스키는 왈츠 앞에 하프 독주 카덴차를 두어, 화음 아르페지오와 glissando로 꽃이 피어나는 장면을 열었다. 관현악 화음 사이를 하프가 홀로 쓸어 오르내리는 카덴차를 듣는다." },
-      { "instrument": "bassoon", "test": "timbre", "ko": "Pathétique 교향곡(Op. 74)은 나뉜 더블베이스의 낮은 화음 위에서 바순이 낮은 음역으로 부르는 어두운 독주로 시작한다. 리드의 떨림이 섞인 무겁고 건조한 첫 선율을 듣는다." },
-      { "instrument": "bassoon", "test": "dynamics", "ko": "Pathétique 교향곡(Op. 74) 1악장 제시부 끝에서 차이콥스키는 바순의 마지막 음들에 pppppp를 적었고, 많은 지휘자는 이 여림을 지키려고 그 음들을 베이스 클라리넷에 맡긴다. 소리가 거의 사라지는 그 몇 음과 직후에 터지는 총주의 대비를 듣는다." },
-      { "instrument": "string-ensemble", "test": "articulation", "ko": "Symphony No. 4 Op. 36의 3악장에서 현악기는 처음부터 끝까지 활을 쓰지 않고 피치카토로만 연주한다. 현악 합주 전체가 뜯는 악기가 될 때의 짧고 가벼운 소리를 듣는다." }
+      { "instrument": "celesta", "test": "timbre", "ko": "The Nutcracker의 Dance of the Sugar Plum Fairy에서 차이콥스키는 파리에서 발견한 새 악기 첼레스타를 다른 러시아 작곡가들이 먼저 쓰지 않도록 비밀로 들여와, 사탕 요정의 춤을 이 악기의 맑은 종소리로 그렸다. pizzicato 현 위로 첼레스타가 부르는 주제를 듣는다.", "listen": [1] },
+      { "instrument": "oboe", "test": "role", "ko": "Swan Lake에서 차이콥스키는 백조의 주제를 현의 tremolo와 하프의 아르페지오 위에서 오보에에 맡겼다. 떨리는 현 위로 오보에가 외롭게 떠오르는 선율을 듣는다.", "listen": [0] },
+      { "instrument": "bassoon", "test": "dynamics", "ko": "Pathétique 교향곡(Op. 74) 1악장 제시부 끝에서 차이콥스키는 바순의 마지막 음들에 pppppp를 적었고, 많은 지휘자는 이 여림을 지키려고 그 음들을 베이스 클라리넷에 맡긴다. 소리가 거의 사라지는 그 몇 음과 직후에 터지는 총주의 대비를 듣는다.", "listen": [4] }
     ],
     "instruments": ["celesta", "harp", "oboe", "string-ensemble", "bassoon", "clarinet"],
     "prompts": [
@@ -681,12 +659,11 @@
       "ko": "후기 낭만주의 국민악파 교향시의 한 장면. 5음음계나 선법으로 된 단순하고 노래 같은 민요풍 선율이 고향 목동의 노래처럼 숨 길고 향수 어리게 흐르고, 악구들이 서로 메아리치며 점점 강해져 돌아오고, 넓고 고요한 야외 풍경의 느낌을 준다."
     },
     "showcase": [
-      { "instrument": "english-horn", "test": "timbre", "ko": "From the New World(Op. 95)의 2악장 Largo에서 드보르자크는 주제를 금관의 느린 화음 뒤에 현의 부드러운 반주 위로 잉글리시 호른에 맡겼다. 가운데 음역에서 부르는 향수 어린 첫 선율을 듣는다." },
-      { "instrument": "english-horn", "test": "role", "ko": "The Swan of Tuonela(Op. 22 No. 2)에서 시벨리우스는 죽음의 강을 떠도는 백조의 노래를 잉글리시 호른 독주에 맡기고, 약음기를 낀 채 여러 갈래로 나뉜 현을 배경에 깔았다. 짙은 현 화음 위로 느리게 휘어지는 독주 선율을 듣는다." },
-      { "instrument": "flute", "test": "role", "ko": "Vltava 첫머리에서 두 대의 플루트가 블타바강의 두 수원이 되어, 한 플루트가 물결 같은 음형을 시작하면 다른 플루트가 엮여 들어온다. 플루트가 풍경을 그리는 역할을 듣는다." },
-      { "instrument": "oboe", "test": "timbre", "ko": "Peer Gynt 모음곡 1번의 Morning Mood에서 플루트와 오보에는 5음음계적인 선율을 번갈아 주고받으며 해가 떠오르는 장면을 그린다. 같은 악구가 숨결 섞인 플루트에서 초점이 또렷한 콧소리의 오보에로 옮겨 갈 때의 색 차이를 듣는다." },
-      { "instrument": "bassoon", "test": "role", "ko": "In the Hall of the Mountain King은 바순과 낮은 현의 피치카토가 조용히 주제를 시작하고, 같은 주제가 반복될 때마다 악기가 늘고 빨라진다. 바순이 맨 처음 낮고 건조한 소리로 오스티나토를 이끄는 역할을 듣는다." },
-      { "instrument": "string-ensemble", "test": "timbre", "ko": "The Swan of Tuonela에서 약음기를 단 현은 여러 갈래로 나뉘어 낮고 어두운 화음을 지속한다. 약음기가 밝은 배음을 깎아 낸 현악 합주의 어둡고 흐린 색을 듣는다." }
+      { "instrument": "english-horn", "test": "timbre", "ko": "From the New World(Op. 95)의 2악장 Largo에서 드보르자크는 주제를 금관의 느린 화음 뒤에 현의 부드러운 반주 위로 잉글리시 호른에 맡겼다. 가운데 음역에서 부르는 향수 어린 첫 선율을 듣는다.", "listen": [0] },
+      { "instrument": "flute", "test": "role", "ko": "Vltava 첫머리에서 두 대의 플루트가 블타바강의 두 수원이 되어, 한 플루트가 물결 같은 음형을 시작하면 다른 플루트가 엮여 들어온다. 플루트가 풍경을 그리는 역할을 듣는다.", "listen": [4] },
+      { "instrument": "oboe", "test": "timbre", "ko": "Peer Gynt 모음곡 1번의 Morning Mood에서 플루트와 오보에는 5음음계적인 선율을 번갈아 주고받으며 해가 떠오르는 장면을 그린다. 같은 악구가 숨결 섞인 플루트에서 초점이 또렷한 콧소리의 오보에로 옮겨 갈 때의 색 차이를 듣는다.", "listen": [1] },
+      { "instrument": "bassoon", "test": "role", "ko": "In the Hall of the Mountain King은 바순과 낮은 현의 피치카토가 조용히 주제를 시작하고, 같은 주제가 반복될 때마다 악기가 늘고 빨라진다. 바순이 맨 처음 낮고 건조한 소리로 오스티나토를 이끄는 역할을 듣는다.", "listen": [2] },
+      { "instrument": "string-ensemble", "test": "timbre", "ko": "The Swan of Tuonela에서 약음기를 단 현은 여러 갈래로 나뉘어 낮고 어두운 화음을 지속한다. 약음기가 밝은 배음을 깎아 낸 현악 합주의 어둡고 흐린 색을 듣는다.", "listen": [3] }
     ],
     "instruments": ["english-horn", "flute", "oboe", "bassoon", "string-ensemble"],
     "prompts": [
@@ -772,13 +749,10 @@
       "ko": "러시아 낭만주의 관현악 이야기. 이야기꾼처럼 굽이치고 장식이 많으며 리듬이 자유로운 독주 선율이 엄격하고 무겁게 되풀이되는 표어 같은 주제에 액자처럼 둘러싸이고, 증2도와 반음 장식으로 생생하고 이국적인 색을 내며, 극단적인 음역이나 약음기를 단 하소연하는 음색으로 인물을 그리고, 장엄하고 종소리 같은 끝맺음으로 맺는다."
     },
     "showcase": [
-      { "instrument": "violin", "test": "role", "ko": "Scheherazade(Op. 35)에서 림스키코르사코프는 하프의 화음 위에서 장식적인 카덴차를 부르는 독주 바이올린에 이야기꾼 셰에라자드의 역을 맡겼다. 악장마다 돌아오는 가늘고 유연한 독주 선율을 듣는다." },
-      { "instrument": "harp", "test": "role", "ko": "Scheherazade(Op. 35)에서 하프의 펼침화음은 이야기꾼 독주 바이올린이 노래할 바닥을 깐다. 하프가 화성과 울림의 받침을 맡는 역할을 듣는다." },
-      { "instrument": "alto-sax", "test": "role", "ko": "라벨은 Pictures at an Exhibition 관현악 편곡에서 The Old Castle의 선율을 알토 색소폰 독주에 맡겨, 중세 음유시인의 쓸쓸한 노래처럼 들리게 했다. 낮은 지속음 위로 흐르는 느린 색소폰 선율을 듣는다." },
-      { "instrument": "tuba", "test": "register", "ko": "라벨은 Pictures at an Exhibition 관현악 편곡의 Bydło에서 무거운 달구지 선율을 튜바 독주의 높은 음역에 맡겨, 무거운 악기가 힘겹게 노래하는 긴장을 만들었다. 이 독주는 음역이 높아 테너 튜바나 작은 F 튜바로 불기도 한다. 다가왔다 멀어지는 셈여림 위의 튜바 선율을 듣는다." },
-      { "instrument": "trumpet", "test": "timbre", "ko": "Pictures at an Exhibition 관현악 편곡의 Samuel Goldenberg und Schmuÿle에서 가난한 슈뮐레는 약음기를 단 트럼펫의 빠른 같은 음 반복으로 그려진다. 같은 금관이라도 약음기를 달면 소리가 가늘고 애처로워지는 것을 듣는다." },
-      { "instrument": "trumpet", "test": "role", "ko": "라벨 편곡의 첫 Promenade는 독주 트럼펫이 부르고 금관 합주가 받는다. 전시장을 걷는 관람객의 발걸음을 맑은 트럼펫 독주가 여는 역할을 듣는다." },
-      { "instrument": "tubular-bells", "test": "dynamics", "ko": "라벨은 The Great Gate of Kiev의 절정에서 종과 총주를 겹쳐, 대문 앞의 장엄한 행렬이 종소리 속에서 끝나게 했다. 마지막 총주에 실린 종의 울림을 듣는다." }
+      { "instrument": "violin", "test": "role", "ko": "Scheherazade(Op. 35)에서 림스키코르사코프는 하프의 화음 위에서 장식적인 카덴차를 부르는 독주 바이올린에 이야기꾼 셰에라자드의 역을 맡겼다. 악장마다 돌아오는 가늘고 유연한 독주 선율을 듣는다.", "listen": [0] },
+      { "instrument": "alto-sax", "test": "role", "ko": "라벨은 Pictures at an Exhibition 관현악 편곡에서 The Old Castle의 선율을 알토 색소폰 독주에 맡겨, 중세 음유시인의 쓸쓸한 노래처럼 들리게 했다. 낮은 지속음 위로 흐르는 느린 색소폰 선율을 듣는다.", "listen": [2] },
+      { "instrument": "tuba", "test": "register", "ko": "라벨은 Pictures at an Exhibition 관현악 편곡의 Bydło에서 무거운 달구지 선율을 튜바 독주의 높은 음역에 맡겨, 무거운 악기가 힘겹게 노래하는 긴장을 만들었다. 이 독주는 음역이 높아 테너 튜바나 작은 F 튜바로 불기도 한다. 다가왔다 멀어지는 셈여림 위의 튜바 선율을 듣는다.", "listen": [3] },
+      { "instrument": "trumpet", "test": "role", "ko": "라벨 편곡의 첫 Promenade는 독주 트럼펫이 부르고 금관 합주가 받는다. 전시장을 걷는 관람객의 발걸음을 맑은 트럼펫 독주가 여는 역할을 듣는다.", "listen": [2] }
     ],
     "instruments": ["violin", "harp", "tuba", "alto-sax", "trumpet", "tubular-bells"],
     "prompts": [
@@ -864,14 +838,12 @@
       "ko": "악기 자체가 인물을 연기하는 낭만주의 관현악 성격 소품. 짧고 생생한 주제의 음역, 무게, 아티큘레이션이 한 인물의 몸짓을 그리고, 재치 있고 동화책처럼 또렷하며, 우아하거나 섬뜩한 춤 리듬을 타고, 장난스러운 인용과 패러디를 섞으며, 돌아올 때마다 바로 알아들을 수 있는 선율을 갖는다."
     },
     "showcase": [
-      { "instrument": "cello", "test": "timbre", "ko": "Le cygne에서 생상스는 두 대의 피아노가 흐르는 아르페지오 위에서 첼로가 활 바꿈이 드러나지 않는 긴 legato를 부르게 했다. 중고음역의 긴 음에 넓게 걸리는 vibrato를 듣는다." },
-      { "instrument": "violin", "test": "timbre", "ko": "Danse macabre(Op. 40)에서 생상스는 독주 바이올린의 E현을 E♭으로 낮추는 scordatura로 개방현 A와 E♭의 tritone을 만들어, 죽음의 신이 바이올린을 조율하는 소리로 썼다. 하프의 자정 종소리 뒤에 나오는 쉰 듯한 개방현 겹음을 듣는다." },
-      { "instrument": "xylophone", "test": "timbre", "ko": "Danse macabre(Op. 40)에서 생상스는 해골들이 춤추며 뼈를 덜그럭거리는 소리를 실로폰으로 그려, 관현악에 이 악기를 들인 이른 예를 남겼다. 춤이 무르익을 때 건조하게 두드리는 실로폰 선율을 듣는다." },
-      { "instrument": "xylophone", "test": "role", "ko": "Le carnaval des animaux의 Fossiles에서 생상스는 화석을 그리며 자신의 Danse macabre 주제를 실로폰으로 인용해 뼈 소리를 농담처럼 되살렸다. 실로폰이 인용과 패러디의 주인공이 되는 첫머리 선율을 듣는다." },
-      { "instrument": "bassoon", "test": "role", "ko": "Peter and the Wolf(Op. 67)에서 프로코피예프는 할아버지를 바순에 맡겨, 투덜거리듯 무겁게 내려앉는 낮은 선율로 늙은이의 꾸지람을 그렸다. 할아버지가 피터를 꾸짖는 대목을 듣는다." },
-      { "instrument": "flute", "test": "register", "ko": "Peter and the Wolf(Op. 67)의 새는 플루트의 높은 음역에서 빠른 트릴과 도약으로 날아다닌다. 가볍고 빠른 높은 음역이 작은 새의 몸짓이 되는 것을 듣는다." },
-      { "instrument": "flute", "test": "articulation", "ko": "Le carnaval des animaux의 Volière에서 플루트는 현의 떨림 위에서 빠른 트릴과 음계로 날아다니는 새들을 그린다. 트릴과 빠른 음계의 또렷한 발음이 날갯짓으로 들리는지 듣는다." },
-      { "instrument": "clarinet", "test": "articulation", "ko": "Peter and the Wolf(Op. 67)의 고양이는 클라리넷의 낮은 음역 스타카토로 살금살금 걷는다. 부드럽고 어두운 낮은 음역과 짧게 끊는 아티큘레이션이 조심스러운 발걸음이 되는 것을 듣는다." }
+      { "instrument": "cello", "test": "timbre", "ko": "Le cygne에서 생상스는 두 대의 피아노가 흐르는 아르페지오 위에서 첼로가 활 바꿈이 드러나지 않는 긴 legato를 부르게 했다. 중고음역의 긴 음에 넓게 걸리는 vibrato를 듣는다.", "listen": [1] },
+      { "instrument": "violin", "test": "timbre", "ko": "Danse macabre(Op. 40)에서 생상스는 독주 바이올린의 E현을 E♭으로 낮추는 scordatura로 개방현 A와 E♭의 tritone을 만들어, 죽음의 신이 바이올린을 조율하는 소리로 썼다. 하프의 자정 종소리 뒤에 나오는 쉰 듯한 개방현 겹음을 듣는다.", "listen": [0] },
+      { "instrument": "xylophone", "test": "role", "ko": "Le carnaval des animaux의 Fossiles에서 생상스는 화석을 그리며 자신의 Danse macabre 주제를 실로폰으로 인용해 뼈 소리를 농담처럼 되살렸다. 실로폰이 인용과 패러디의 주인공이 되는 첫머리 선율을 듣는다.", "listen": [2] },
+      { "instrument": "bassoon", "test": "role", "ko": "Peter and the Wolf(Op. 67)에서 프로코피예프는 할아버지를 바순에 맡겨, 투덜거리듯 무겁게 내려앉는 낮은 선율로 늙은이의 꾸지람을 그렸다. 할아버지가 피터를 꾸짖는 대목을 듣는다.", "listen": [4] },
+      { "instrument": "flute", "test": "articulation", "ko": "Le carnaval des animaux의 Volière에서 플루트는 현의 떨림 위에서 빠른 트릴과 음계로 날아다니는 새들을 그린다. 트릴과 빠른 음계의 또렷한 발음이 날갯짓으로 들리는지 듣는다.", "listen": [3] },
+      { "instrument": "clarinet", "test": "articulation", "ko": "Peter and the Wolf(Op. 67)의 고양이는 클라리넷의 낮은 음역 스타카토로 살금살금 걷는다. 부드럽고 어두운 낮은 음역과 짧게 끊는 아티큘레이션이 조심스러운 발걸음이 되는 것을 듣는다.", "listen": [4] }
     ],
     "instruments": ["cello", "flute", "clarinet", "bassoon", "xylophone", "violin"],
     "prompts": [
@@ -959,14 +931,10 @@
       "ko": "한 목소리로 줄어든 거대한 후기 낭만주의 교향곡 악장. 숨죽이고 넓으며 거리감으로 가득하고, 자연 그 자체에서 오는 듯 길게 지속되는 음, 무대 밖에서처럼 멀리 들리는 부름, 단조의 엄숙한 장송 행진이 감상적인 시골 춤으로 미끄러지는 전환, 늦게 풀리는 한숨 같은 계류음, 완전히 닫히지 않은 채 잦아드는 끝맺음을 갖춘다."
     },
     "showcase": [
-      { "instrument": "double-bass", "test": "register", "ko": "Symphony No. 1의 3악장에서 말러는 약음기를 낀 더블베이스 독주가 높은 음역에서 Bruder Martin(Frère Jacques)을 단조로 부르는 장송 행진으로 악장을 열고, 그 음역의 힘겨운 소리를 기괴한 장례의 색으로 썼다. 팀파니의 두 음 반복 위로 들어오는 첫 독주를 듣는다." },
-      { "instrument": "string-ensemble", "test": "timbre", "ko": "Symphony No. 5의 Adagietto에서 말러는 이 악장을 현과 하프만으로 써서 관악 없이 짙고 따뜻한 색을 만들었다. 하프 아르페지오 위로 현이 길게 숨 쉬듯 부르는 첫 선율을 듣는다." },
-      { "instrument": "string-ensemble", "test": "register", "ko": "Symphony No. 1의 첫머리에서 현악기는 여러 옥타브에 걸쳐 A음 하나를 아주 여리게 지속하고, 바이올린은 이 음을 하모닉스로 내어 공기처럼 투명한 소리를 만든다. 가장 높은 하모닉스부터 낮은 현까지 한 음이 넓게 펼쳐지는 소리를 듣는다." },
-      { "instrument": "harp", "test": "role", "ko": "Symphony No. 5의 Adagietto에서 말러는 현의 긴 선율 아래에 하프의 아르페지오를 깔아 화음이 부드럽게 맥박치며 흐르게 했다. 현이 숨을 고르는 틈마다 들리는 하프의 분산화음을 듣는다." },
-      { "instrument": "trumpet", "test": "role", "ko": "Symphony No. 1의 서주에서 말러는 트럼펫들이 아주 먼 곳(in weiter Entfernung)에서 군대 신호를 불게 했다. 무대 밖 트럼펫이 소리의 크기보다 거리와 기억을 만드는 역할을 듣는다." },
-      { "instrument": "trumpet", "test": "timbre", "ko": "Symphony No. 5는 독주 트럼펫이 셋잇단음 못갖춘마디로 시작하는 장송 팡파르로 문을 연다. 밝고 꿰뚫는 트럼펫 한 대의 음색이 거대한 교향곡의 첫 소리이자 장례의 신호가 되는 것을 듣는다." },
-      { "instrument": "clarinet", "test": "role", "ko": "Symphony No. 1의 서주에서 클라리넷은 뻐꾸기 소리를 4도 하행으로 흉내 낸다. 클라리넷이 자연의 소리를 흉내 내는 역할을 듣는다." },
-      { "instrument": "french-horn", "test": "role", "ko": "Symphony No. 5의 제3악장에서는 독주 호른이 협주곡처럼 두드러진다. 거대한 관현악 안에서 호른 한 대가 독주자로 나서는 역할을 듣는다." }
+      { "instrument": "double-bass", "test": "register", "ko": "Symphony No. 1의 3악장에서 말러는 약음기를 낀 더블베이스 독주가 높은 음역에서 Bruder Martin(Frère Jacques)을 단조로 부르는 장송 행진으로 악장을 열고, 그 음역의 힘겨운 소리를 기괴한 장례의 색으로 썼다. 팀파니의 두 음 반복 위로 들어오는 첫 독주를 듣는다.", "listen": [1] },
+      { "instrument": "string-ensemble", "test": "register", "ko": "Symphony No. 1의 첫머리에서 현악기는 여러 옥타브에 걸쳐 A음 하나를 아주 여리게 지속하고, 바이올린은 이 음을 하모닉스로 내어 공기처럼 투명한 소리를 만든다. 가장 높은 하모닉스부터 낮은 현까지 한 음이 넓게 펼쳐지는 소리를 듣는다.", "listen": [0] },
+      { "instrument": "harp", "test": "role", "ko": "Symphony No. 5의 Adagietto에서 말러는 현의 긴 선율 아래에 하프의 아르페지오를 깔아 화음이 부드럽게 맥박치며 흐르게 했다. 현이 숨을 고르는 틈마다 들리는 하프의 분산화음을 듣는다.", "listen": [2] },
+      { "instrument": "trumpet", "test": "timbre", "ko": "Symphony No. 5는 독주 트럼펫이 셋잇단음 못갖춘마디로 시작하는 장송 팡파르로 문을 연다. 밝고 꿰뚫는 트럼펫 한 대의 음색이 거대한 교향곡의 첫 소리이자 장례의 신호가 되는 것을 듣는다.", "listen": [3] }
     ],
     "instruments": ["double-bass", "trumpet", "string-ensemble", "harp", "clarinet", "french-horn"],
     "prompts": [

@@ -8,13 +8,13 @@ import { useStore } from '../lib/store';
 import { cx, fmtDate } from '../lib/util';
 
 const TEST_LABEL: Record<string, string> = {
-  sounds: 'Sounds',
-  timbre: 'T1 음색',
-  register: 'T2 음역',
-  articulation: 'T3 주법',
-  dynamics: 'T4 강약',
-  role: 'T5 역할',
-  explore: '심화',
+  sounds: 'Sounds (이전)',
+  timbre: '음색',
+  register: '음역',
+  articulation: '주법',
+  dynamics: '강약',
+  role: '역할',
+  explore: '심화 (이전)',
   chords: '코드 랩',
 };
 

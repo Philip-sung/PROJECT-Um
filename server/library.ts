@@ -6,6 +6,7 @@ import {
   JourneySchema,
   LabStateSchema,
   PatchNotesSchema,
+  VideoMapSchema,
   QuizLogSchema,
   SettingsSchema,
   SlotIdSchema,
@@ -295,6 +296,9 @@ export async function trashProjectFile(id: string, rel: string): Promise<void> {
 export const readPatchNotes = () => readJsonFile(join(LIB_ROOT, 'logic-notes.json'), PatchNotesSchema, {});
 export const writePatchNotes = (n: z.infer<typeof PatchNotesSchema>) => writeJsonFile(join(LIB_ROOT, 'logic-notes.json'), n);
 
+export const readVideos = () => readJsonFile(join(LIB_ROOT, 'videos.json'), VideoMapSchema, {});
+export const writeVideos = (v: z.infer<typeof VideoMapSchema>) => writeJsonFile(join(LIB_ROOT, 'videos.json'), v);
+
 export const readQuizLog = () => readJsonFile(join(LIB_ROOT, 'quiz-log.json'), QuizLogSchema, []);
 export async function appendQuiz(r: QuizResult): Promise<void> {
   const log = await readQuizLog();
@@ -364,11 +368,11 @@ export async function ensureLibraryRoot(): Promise<void> {
         'Instrument Lab — 개인 학습 라이브러리',
         '',
         '<군>/<악기>/ 폴더 구조',
-        '  00-sounds/            Suno Sounds (One Shot · Loop) 결과',
-        '  01-timbre/ … 05-musical-role/   T1~T5 테스트별 폴더',
+        '  00-sounds/            이전 구성의 Suno Sounds 결과 (새 결과는 단계 폴더로 간다)',
+        '  01-timbre/ … 05-musical-role/   음색 · 음역 · 주법 · 강약 · 역할 단계별 폴더',
         '      suno/             Suno에서 받은 결과물',
         '      mine/             MIDI controller 등으로 직접 녹음한 것',
-        '  06-explore/           심화 탐구 프롬프트 결과',
+        '  06-explore/           이전 구성의 심화 탐구 · 양식 레슨 결과',
         '  07-logic-bounces/     Logic 패치별 bounce (파일명에 패치 이름을 넣으면 패치와 자동 연결)',
         '  08-my-recordings/     자유 녹음',
         '  09-study/             PDF·이미지·악보 등 스터디 자료',

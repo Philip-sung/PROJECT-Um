@@ -57,6 +57,7 @@ import {
   writeSettings,
 } from './library';
 import { buildMidi, MidiKindSchema } from './midi';
+import { findVideo, forgetVideo, parseYouTubeId, pinVideo, youtubeKey } from './videos';
 import { authGate } from './auth';
 import {
   HistoryConflict,
@@ -131,7 +132,7 @@ function body<S extends z.ZodType>(schema: S, req: Request): z.infer<S> {
   return r.data;
 }
 
-const SLOT_NAME: Record<string, string> = { explore: '심화 탐구', logic: 'Logic bounce', mine: '내 연주', study: '스터디 자료' };
+const SLOT_NAME: Record<string, string> = { sounds: 'Sounds (이전)', explore: '심화 탐구 (이전)', logic: 'Logic bounce', mine: '내 연주', study: '스터디 자료' };
 
 /** 변경 기록에 보일 짧은 이름 */
 function slotName(slot: string): string {
@@ -170,7 +171,7 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     res.json(await getCatalog());
   });
 
-  // 양식 스터디의 근거 문서 목록, 문서 전체, 또는 레슨이 인용한 절 하나
+  // 근거 문서 목록, 문서 전체, 또는 거장 양식 예시의 배경이 인용한 절 하나
   app.get('/api/study-docs', async (_req, res) => {
     res.json({ docs: await listStudyDocTitles() });
   });
@@ -180,6 +181,27 @@ export function createApp(opts: { password?: string } = {}): express.Express {
     const markdown = q.data.section ? await readDocSection(q.data.file, q.data.section) : await readDoc(q.data.file);
     if (markdown === null) throw new HttpError(404, `${q.data.file}${q.data.section ? ` 에서 "${q.data.section}" 절` : ''}을 찾지 못했다`);
     res.json({ markdown });
+  });
+
+  // 레퍼런스 연주를 앱 안에서 재생할 영상. search=1 이면 아직 없을 때 YouTube 에서 찾아 남긴다
+  const VideoTarget = z.object({ title: z.string().min(1).max(300), by: z.string().max(300).default('') });
+  app.get('/api/videos', async (req, res) => {
+    const q = VideoTarget.extend({ search: z.enum(['0', '1']).default('0') }).safeParse(req.query);
+    if (!q.success) throw new HttpError(400, 'title 이 필요하다');
+    const found = await findVideo(q.data.title, q.data.by, q.data.search === '1');
+    res.json({ ...found, canSearch: youtubeKey().length > 0 });
+  });
+  app.put('/api/videos', async (req, res) => {
+    const { title, by, url } = body(VideoTarget.extend({ url: z.string().min(1).max(500) }), req);
+    const id = parseYouTubeId(url);
+    if (!id) throw new HttpError(400, 'YouTube 영상 주소가 아니다');
+    const video = await inChange(`영상 지정 · ${title}`, null, () => pinVideo(title, by, id));
+    res.json({ video, canSearch: youtubeKey().length > 0, error: '' });
+  });
+  app.delete('/api/videos', async (req, res) => {
+    const { title, by } = body(VideoTarget, req);
+    await inChange(`영상 지정 해제 · ${title}`, null, () => forgetVideo(title, by));
+    res.json({ video: null, canSearch: youtubeKey().length > 0, error: '' });
   });
 
   app.get('/api/overview', async (_req, res) => {

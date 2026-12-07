@@ -306,7 +306,7 @@ export interface SnapshotInfo {
   files: number;
 }
 
-const ROOT_RECORDS = ['journey.json', 'logic-notes.json', 'quiz-log.json', 'settings.json'];
+const ROOT_RECORDS = ['journey.json', 'logic-notes.json', 'quiz-log.json', 'settings.json', 'videos.json'];
 /** 악기 폴더(<군>/<악기>/)의 기록과 실습 코스 폴더(projects/<id>/)의 기록 */
 const INSTRUMENT_RECORDS = ['lab.json', 'notes.md', 'project.json'];
 

@@ -12,6 +12,7 @@ import {
   OverviewResponseSchema,
   QuizPoolResponseSchema,
   UploadResponseSchema,
+  VideoLookupResponseSchema,
 } from '../../shared/api';
 import {
   JourneySchema,
@@ -59,10 +60,13 @@ const enc = encodeURIComponent;
 
 export const api = {
   catalog: () => request(CatalogResponseSchema, '/api/catalog'),
-  studyDocs: () => request(z.object({ docs: z.array(z.object({ file: z.string(), title: z.string() })) }), '/api/study-docs'),
   studyDoc: (file: string, section?: string) =>
     request(z.object({ markdown: z.string() }), `/api/study-doc?file=${enc(file)}${section ? `&section=${enc(section)}` : ''}`),
   overview: () => request(OverviewResponseSchema, '/api/overview'),
+  video: (title: string, by: string, search: boolean) =>
+    request(VideoLookupResponseSchema, `/api/videos?title=${enc(title)}&by=${enc(by)}&search=${search ? '1' : '0'}`),
+  pinVideo: (title: string, by: string, url: string) => request(VideoLookupResponseSchema, '/api/videos', json('PUT', { title, by, url })),
+  forgetVideo: (title: string, by: string) => request(VideoLookupResponseSchema, '/api/videos', json('DELETE', { title, by })),
   instrument: (id: string) => request(InstrumentLabResponseSchema, `/api/instruments/${enc(id)}`),
   setChecklist: (id: string, item: string, done: boolean) =>
     request(LabStateSchema, `/api/instruments/${enc(id)}/checklist`, json('PUT', { item, done })),
